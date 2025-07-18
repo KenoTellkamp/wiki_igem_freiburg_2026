@@ -1,7 +1,7 @@
-title = "iGEM Freiburg 2024"
-baseURL = "https://2024.igem.wiki/freiburg"
+title = "iGEM Freiburg 2025"
+baseURL = "https://2025.igem.wiki/freiburg"
 languageCode = "en-us"
-theme = "2024-freiburg-igem"
+theme = "2025-freiburg-igem"
 resourceDir = "../resources"
 
 DefaultContentLanguage = "en"

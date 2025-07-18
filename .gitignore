@@ -1,5 +1,2 @@
-env
-venv
-.vscode
-__pycache__
-public
+.hugo_build.lock
+public/

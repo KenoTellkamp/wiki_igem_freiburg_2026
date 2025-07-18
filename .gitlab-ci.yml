@@ -1,10 +1,10 @@
-image: python:3.6
+default:
+  image: "${CI_TEMPLATE_REGISTRY_HOST}/pages/hugo_extended:latest"
 
 pages:
   stage: build
   script:
-    - pip install --no-cache-dir -r dependencies.txt
-    - FLASK_APP=app.py flask freeze
+    - hugo
   artifacts:
     paths:
       - public
