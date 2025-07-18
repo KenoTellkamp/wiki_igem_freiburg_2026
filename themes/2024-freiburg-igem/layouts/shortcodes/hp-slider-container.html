@@ -1,0 +1,45 @@
+<div class="slider-container flex-ns pa3 w-100 center" id="hp-slider-container">
+    <div class="slider" id="{{ .Get "id" }}" id="hp-slider" style="height:520px;">
+        {{ .Inner }}
+    </div>
+    <button class="slider-button prev-button">&#10094;</button>
+    <button class="slider-button next-button">&#10095;</button>
+</div>
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+    function setMaxHeight() {
+        const sliderContainers = document.querySelectorAll('#hp-slider-container');
+        let maxHeight = 0;
+        const minHeight = 550; // Set your desired minimum height here
+
+        // Reset heights to auto to get the natural height
+        sliderContainers.forEach(container => {
+            container.style.height = 'auto';
+        });
+
+        // Calculate the maximum height needed for any slider-container
+        sliderContainers.forEach(container => {
+            const containerHeight = container.scrollHeight;
+            if (containerHeight > maxHeight) {
+                maxHeight = containerHeight;
+            }
+        });
+
+        // Ensure the maxHeight is at least the minHeight
+        if (maxHeight < minHeight) {
+            maxHeight = minHeight;
+        }
+
+        // Set this height for all slider-container elements
+        sliderContainers.forEach(container => {
+            container.style.height = `${maxHeight}px`;
+        });
+    }
+
+    // Set max height on page load
+    setMaxHeight();
+
+    // Set max height on window resize
+    window.addEventListener('resize', setMaxHeight);
+});
+</script>

@@ -1,0 +1,19 @@
+<div class="flex-ns" style="text-align:center;">
+    <img src="https://static.igem.wiki/teams/5057/{{ .Get "img" }}.svg" width="20%" class="center">
+    <div class="achievements-table-container pl4-ns" style="flex: 1; margin-top: 10px; margin-bottom: 10px;">
+        <div class="achievements-table" style="border-radius: 10px; border:#fbd604 4px solid;">
+            <h2 class="ma0 white" style="background-color:#fbd604; border-radius:0px;" id="{{.Get "id"}}">{{.Get "name"}}</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th style="width: 30%;">Criteria</th>
+                        <th style="width: 70%;">Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {{.Inner}}
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

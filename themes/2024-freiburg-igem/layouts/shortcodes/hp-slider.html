@@ -1,0 +1,9 @@
+    <div class="slide w-100" id="hp-slide" style="max-width: none;">
+        <div>
+            <img src="{{ .Get "link" }}" class="ma4 eng-cycle fl-left">
+            <div>
+                <h2 class="bg-transparent">{{ .Get "title" }}</h2>
+                <div class="ml4 mr4">{{ .Inner | markdownify }}</div>
+            </div>
+        </div>
+    </div>

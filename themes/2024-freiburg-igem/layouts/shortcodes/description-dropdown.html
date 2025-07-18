@@ -1,0 +1,14 @@
+<div class="description-wrapper">
+    <div class="protocol-title">
+      <input type="checkbox" name="" id="{{ .Get "id"}}" />
+      <label for="{{ .Get "id" | markdownify }}" class="custom-label" style="background: linear-gradient(90deg, white, {{.Get "bg-color"}});">
+        <img src="{{ .Get "image"}}" class="ma2 custom-image">
+        <h2 class="tl bg-transparent mr4 custom-heading">{{ .Get "name" | markdownify}}</h2>
+    </label>
+      <div class="protocol-content-wrap">
+        <div class="protocol-content">
+          {{ .Inner | markdownify}}
+        </div>
+      </div>
+    </div>
+  </div>

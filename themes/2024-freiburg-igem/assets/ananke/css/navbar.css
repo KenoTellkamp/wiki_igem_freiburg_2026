@@ -1,0 +1,230 @@
+
+.teamname {
+    font-family: 'Pathway Gothic One', sans-serif;
+    font-size: 30px;
+  }
+  
+  .dropdown-content {
+    min-width: 120px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color:#edffff;
+    top: 45.5px
+  }
+
+  .dropdown-content a {
+    color: #5aaeae;
+    font-size: 16px;
+    font-family: 'Tilda', sans-serif;
+    border: 2px solid transparent;
+  }
+
+  .dropdown-content::before {
+    content: ""; /* Creates an empty pseudo-element */
+    position: absolute; /* Position it relative to the dropdown */
+    top: -10px; /* Position it above the dropdown menu */
+    left: 50%; /* Center it horizontally */
+    transform: translateX(-50%); /* Adjust for centering */
+    border-left: 6px solid transparent; /* Left side of the triangle */
+    border-right: 6px solid transparent; /* Right side of the triangle */
+    border-bottom: 10px solid #edffff; /* Bottom side of the triangle (color matches dropdown background) */
+}
+
+  @media screen and (max-width: 1325px) {
+    .dropdown-content {
+      top: 39px;
+    }
+    .dropdown-content a {
+      font-size: 0.9rem;
+    }
+    .dropdown-content::before {
+      border-bottom: 12px solid #edffff;
+    }
+  }
+
+  .dropdown-content a:hover {
+      color: #30646d;
+      border: 2px solid #30646d;
+      border-radius: 9999px
+  }
+  
+  .dropdown.active .dropdown-content {
+    display: flex;
+    flex-direction: row;
+    white-space: nowrap;
+    }
+  
+  .dropdown.active .drop-triangle {
+    transform: rotateX(180deg);
+  }
+  
+  .drop-triangle {
+      max-width: 1.5rem;
+      pointer-events: none; /* This makes clicks pass through to the button */
+      align-self: center;
+    }
+  
+  .dropbtn {
+      background-color: #30646d;
+      color: white;
+      padding: 10px;
+      border: none;
+      cursor: pointer;
+      display: flex; /* Make it a flex container */
+      align-items: center; /* Center children vertically */
+      justify-content: center; /* Center children horizontally (optional) */
+    }
+
+  
+  /* Hide the hamburger icon by default */
+  .hamburger-icon {
+    display: none;
+  }
+  
+  /* Show the navigation menu by default */
+  .nav-menu {
+    display: block;
+  }
+  
+  /* Only show the hamburger icon and hide the navigation menu at a device width of 1070px or less */
+  @media screen and (max-width: 944px) {
+    .hamburger-icon {
+      display: block;
+      background-color:transparent;
+      position:absolute;
+      align-items: center;
+      border: none;
+      top: 20px; 
+      right: 15px;
+    }
+    .nav-menu {
+      display: none;
+      text-align:center;
+    }
+    .nav-menu.active {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .dropbtn{
+      display: inline-block;
+    }
+    .dropdown-content {
+      position: static;
+      display: none; /* Show dropdown content */
+      width: 100%;
+      text-align: center;
+      transform: none;
+  }
+  .dropdown-content.active {
+    display: flex; /* Show dropdown content */
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    display: inline-block;
+}
+    .dropdown-content a {
+      font-size: 0.9rem;
+      display: inline-block;
+      border-top: 2px solid transparent;
+      background-color: #5a52d0;
+      margin-top: 3px;
+    }
+    .children{
+      width: 100%;
+      font-size: 0.9rem;
+      text-align: center;
+    }
+    .nav-items{
+      width: 100%;
+      flex-direction: column;
+      text-align: center;
+      font-size: 0.9rem;
+      padding: 10px;
+    }
+    .drop-triangle{
+      width: 1.2rem;
+    }
+    .ul-class{
+      padding: 0px;
+    }
+  }
+
+  
+  #title-on-img {
+    font-size: clamp(3rem, 8vw, 12rem);
+  }
+
+  @media screen and (min-width: 944px) {
+  .nav-container {
+    display:flex;
+  }
+  .children{
+    width: auto;
+    font-size: 1.25rem;
+  }
+  .nav-items{
+    width: auto;
+    margin: 0;
+    font-size: 1.25rem;
+    flex-direction: row;
+  }
+  .second-navbar{
+    border-bottom: 2.2rem solid #5aaeae
+  }
+}
+
+
+.logo{
+  width: 30px;
+  transform: scale(4);
+  transform-origin: top left;
+}
+
+@media screen and (min-width: 1325px) {
+  .children{
+    font-size: 1.25rem;
+  }
+  .nav-items{
+    font-size: 1.25rem;
+  }
+}
+
+@media screen and (max-width: 1325px) and (min-width:944px){
+  .children{
+    font-size: 0.9rem;
+    padding: 0;
+  }
+  .nav-items{
+    font-size: 0.9rem;
+    padding: 0;
+  }
+  .teamname{
+    font-size: 1.2rem;
+  }
+  .capture{
+    font-size: 1.2rem;
+  }
+  .drop-triangle{
+    width: 1.2rem;
+  }
+  .logo{
+    width: 20px;
+  }
+  .second-navbar{
+    border-bottom: 2rem solid #5aaeae
+  }
+}
+
+
+@media screen and (max-width: 420px){
+  .capture{
+    display:none;
+  }
+}
+@media screen and (max-width: 315px){
+  .teamname{
+    display:none;
+  }
+}

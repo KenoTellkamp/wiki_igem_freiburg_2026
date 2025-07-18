@@ -1,0 +1,26 @@
+<!-- layouts/partials/sidebar.html -->
+<div id="sidebar-placeholder">
+  <aside id="sidebar">
+    <ul class="sidebar_ul">
+      {{ range .Page.Params.toc }}
+      <li class="{{ if .subpoints }}has-subpoints{{ end }}">
+        <a href="#{{ .id }}">
+          {{ .text | safeHTML}}
+          {{ if .subpoints }}
+            <button class="dropdown-button" style="z-index: 10;" >
+              <img src="https://static.igem.wiki/teams/5057/dropdown-black.svg" class="drop-triangle">
+            </button>
+          {{ end }}
+        </a>
+        {{ if .subpoints }}
+          <ul class="subpoints">
+            {{ range .subpoints }}
+              <li class="subpoint-item"><a href="#{{ .id }}">{{ .text | safeHTML }}</a></li>
+            {{ end }}
+          </ul>
+        {{ end }}
+      </li>
+      {{ end }}
+    </ul>
+  </aside>
+</div>

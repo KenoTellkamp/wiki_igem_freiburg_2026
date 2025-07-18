@@ -1,0 +1,15 @@
+<div class="hp-turnaround">
+  <div class="hp-inner">
+    <div class="hp-front tc">
+      <h2 style="background-color: #f51889">{{ .Get "name" }}</h2>
+      <div class="image-container">
+        <div class="learn-more-box-hp">learn more &#8594;</div>
+        <img src="{{ .Get "image" }}" alt="{{ .Get "name" }}" class="br3">
+      </div>
+    </div>
+    <div class="hp-back br3" style="background-color: {{ .Get "bg-color"}};#">
+      <h2 class="{{.Get "color" }}">{{ .Get "name" }}</h2>
+      {{ .Inner | markdownify }}
+    </div>
+  </div>
+</div>

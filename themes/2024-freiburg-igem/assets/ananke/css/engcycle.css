@@ -1,0 +1,177 @@
+/* engineering cycle */
+
+.slider-container {
+  position: relative;
+  flex-direction: column;
+  width: 100%; 
+  margin-bottom: 30px;
+  border-radius: 15px;
+  overflow-x: hidden;
+}
+
+.slider {
+  transition: transform 0.3s ease-in-out;
+  width: 100%; 
+  display: flex;
+  overflow-y: auto;
+  overflow-x: hidden;
+  height: 450px; /* Fixed height */
+}
+
+@media screen and (max-width: 600px) {
+  .slider {
+      width: 100%;
+      display: block;
+      text-align: center;
+  }
+  .slider img,
+  .slider > * {
+      display: inline-block; /* Ensure all child elements are treated as inline-block elements */
+      margin: 0 auto; /* Center each child element */
+  }
+}
+
+.clearfix::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.slide {
+  flex: 0 0 auto;
+  width: 100%;
+  max-width: 40rem;
+  display: none; 
+  margin-right: 30px;
+  word-wrap: break-word;
+  position: relative;
+  overflow-y: auto; /* Enables vertical scrolling */
+  max-height: 100%; /* Ensures the slide div does not exceed the container height */
+}
+
+.slide.active {
+  display: block;
+  position: relative;
+}
+
+.slider-button {
+  position: absolute;
+  cursor: pointer;
+  font-size: 24px;
+  background: rgba(255, 255, 255, 0.5);
+  padding: 100px 10px;
+  border: none;
+  border-radius: 5px;
+  outline: none;
+  transition: 0.6s ease;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.prev-button {
+  left: 10px;
+}
+
+.next-button {
+  right: 10px;
+}
+
+.eng-cycle {
+  max-width: 14rem;
+  margin-top: 100px;
+  margin-left: 30px;
+  margin-right: 20px;
+}
+
+/* screen size between 0-600px */
+@media screen and (max-width: 600px) {
+  .slide {
+      max-width: 64rem;
+  }
+}
+
+
+@media screen and (max-width: 1300px) and (min-width: 1000px) {
+  .eng-cycle {
+      max-width: 12rem; /* Adjust max-width for screens between 1201px and 1300px */
+  }
+}
+
+@media screen and (max-width: 1000px) and (min-width: 600px) {
+  .eng-cycle {
+      max-width: 10rem; /* Adjust max-width for screens between 601px and 800px */
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .eng-cycle {
+      max-width: 12rem;
+  }
+}
+
+.fl-left {
+  float: left;
+  margin-right: 2rem; /* Adjust the margin as needed */
+  margin-bottom: 1rem; /* Adjust the margin as needed */
+}
+
+/* screen size between 0-600px */
+
+@media screen and (max-width: 600px){
+  .slide {
+  max-width: 64rem;
+  }
+}
+
+/* Media queries for different screen sizes */
+@media screen and (min-width: 1300px) {
+  .slide {
+      max-width: 45rem; /* Adjust max-width for screens between 1201px and 1300px */
+  }
+}
+
+@media screen and (max-width: 1400px) and (min-width: 1300px) {
+  .slide {
+      max-width: 40rem; /* Adjust max-width for screens between 1201px and 1300px */
+  }
+}
+
+@media screen and (max-width: 1300px) and (min-width: 1200px) {
+  .slide {
+      max-width: 36rem; /* Adjust max-width for screens between 1201px and 1300px */
+  }
+}
+
+@media screen and (max-width: 1200px) and (min-width: 1100px) {
+  .slide {
+      max-width: 29rem; /* Adjust max-width for screens between 1101px and 1200px */
+  }
+}
+
+@media screen and (max-width: 1100px) and (min-width: 1000px) {
+  .slide {
+      max-width: 43rem; /* Adjust max-width for screens between 1001px and 1100px */
+  }
+}
+
+@media screen and (max-width: 1000px) and (min-width: 900px) {
+  .slide {
+      max-width: 37rem; /* Adjust max-width for screens between 801px and 1000px */
+  }
+}
+@media screen and (max-width: 900px) and (min-width: 820px) {
+  .slide {
+      max-width: 33rem; /* Adjust max-width for screens between 801px and 1000px */
+  }
+}
+@media screen and (max-width: 820px) and (min-width: 720px) {
+  .slide {
+      max-width: 27rem; /* Adjust max-width for screens between 601px and 800px */
+  }
+}
+@media screen and (max-width: 720px) and (min-width: 600px) {
+  .slide {
+      max-width: 21rem; /* Adjust max-width for screens between 601px and 800px */
+  }
+}
+
