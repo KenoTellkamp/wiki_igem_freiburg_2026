@@ -57,18 +57,6 @@
   </head>
 
 <body onload="hideLoader()" class="ma0 loading all {{ $.Param "body_classes"}}{{ with getenv "HUGO_ENV" }} {{ . }}{{ end }}">
-
-  <!-- loading screen only on homepage -->
-  {{ if .IsHome }}
-  <!-- Page Loader -->
-  <div class="page-loader">
-    <div class="spinner">
-      <img src="https://static.igem.wiki/teams/5057/spinner-infinty.gif" alt="Loading...">
-    </div>
-  </div>
-  {{ end }}
-
-
     {{ block "header" . }}{{ partial "site-header.html" .}}{{ end }}
       
     <!-- checks in markdown if sidebar should be loaded  -->
