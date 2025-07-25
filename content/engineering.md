@@ -34,10 +34,10 @@ Using the pET-22b(+) plasmid backbone we cloned three variants of Sushi S1:
 - Periplasmic: pelB signal sequence [[6]](#Ref6) 
 - Extracellular: insertion of heat-stable toxin II (HSTII) secretion sequence [[7]](#Ref7) 
 
-For cloning purposes and plasmid amplification we used *E.&nbsp;coli* Top 10. The nucleotide sequence of Sushi S1 was ordered as a synthesized G-block fragment from IDT. Our cloning strategy for the various plasmids consisted of a combination of restriction digest, Gibson assembly and Site Directed Mutagenesis (get more details about the cloning process in our [Notebook](https://2024.igem.wiki/freiburg/notebook)).
+For cloning purposes and plasmid amplification we used *E.&nbsp;coli* Top 10. The nucleotide sequence of Sushi S1 was ordered as a synthesized G-block fragment from IDT. Our cloning strategy for the various plasmids consisted of a combination of restriction digest, Gibson assembly and Site Directed Mutagenesis (get more details about the cloning process in our [Notebook](https://2025.igem.wiki/freiburg/notebook)).
     {{< /eng-slide >}}
     {{< eng-slide stage="Test">}}
-We performed growth curve experiments in *E.&nbsp;coli* BL21(DE3) and *E.&nbsp;coli* BL21(DE3)-pRARE2-LysS and measured OD<sub>600</sub> over time after induction of Sushi S1 expression (read more about our growth curve experiments on the [Results page](https://2024.igem.wiki/freiburg/results)). We compared the three localizations with the growth of two different controls (empty pET-22b(+) plasmid and non-induced cultures).
+We performed growth curve experiments in *E.&nbsp;coli* BL21(DE3) and *E.&nbsp;coli* BL21(DE3)-pRARE2-LysS and measured OD<sub>600</sub> over time after induction of Sushi S1 expression (read more about our growth curve experiments on the [Results page](https://2025.igem.wiki/freiburg/results)). We compared the three localizations with the growth of two different controls (empty pET-22b(+) plasmid and non-induced cultures).
 
 {{< figure 
 src="https://static.igem.wiki/teams/5057/results/plasmid/signaling-sequences-comparison.png" 

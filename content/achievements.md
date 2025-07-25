@@ -49,17 +49,17 @@ Photo: iGEM Foundation (CC BY 2.0)
     {{< achievement-table-inner 
         criteria = "Attributions"
         description = "We wrote an attribution page in standard form, clearly stating anything that was not done by us students. We clearly acknowledged all the people who helped us with our project on this page." 
-        link = "https://2024.igem.wiki/freiburg/attributions"
+        link = "https://2025.igem.wiki/freiburg/attributions"
     >}}
     {{< achievement-table-inner 
         criteria = "Project Description"
         description = "We wrote a description and inspiration for our project." 
-        link = "https://2024.igem.wiki/freiburg/description"
+        link = "https://2025.igem.wiki/freiburg/description"
     >}}
     {{< achievement-table-inner 
         criteria = "Contribution"
         description = "Contributions go here." 
-        link = "https://2024.igem.wiki/freiburg/contribution"
+        link = "https://2025.igem.wiki/freiburg/contribution"
     >}}
 {{< /achievement-table >}}
 
@@ -70,12 +70,12 @@ Photo: iGEM Foundation (CC BY 2.0)
     {{< achievement-table-inner 
         criteria = "Engineering Success"
         description = "We went through several iterations of the engineering design cycle for multiple parts of our project, carefully described on the engineering success site for each part of our project." 
-        link = "https://2024.igem.wiki/freiburg/engineering"
+        link = "https://2025.igem.wiki/freiburg/engineering"
     >}}   
     {{< achievement-table-inner 
         criteria = "Human Practices"
         description = "We discussed our/possible project(s) with a bioethicist early on. This led us to the question of who we want to help and what we want to promote. Finally, we chose values as a team that influenced our decision making in economic, social and research interest.<br><br>Being in the infectious diseases village, with main focus on clinical application, we considered what we would have to do to apply our project to the real-world and summarized our considerations in the treatment implementation." 
-        link = "https://2024.igem.wiki/freiburg/human-practices/#ihp"
+        link = "https://2025.igem.wiki/freiburg/human-practices/#ihp"
     >}}
 {{< /achievement-table >}}
 
@@ -101,7 +101,7 @@ Photo: iGEM Foundation (CC BY 2.0)
 ### Promotion Video
 
 <div class="video-container-contribution">
-    <iframe title="Freiburg: CAPTURE - capturing the ESKAPE pathogens (2024) - Project Promotion [English]" src="https://video.igem.org/videos/embed/39f06265-cd5d-40be-a816-7b8ff2e400fc?subtitle=en" frameborder="0" allowfullscreen="" sandbox="allow-same-origin allow-scripts allow-popups allow-forms"></iframe>
+    <iframe title="Freiburg: Our cool promotional video - Project Promotion [English]" src="https://video.igem.org/videos/embed/39f06265-cd5d-40be-a816-7b8ff2e400fc?subtitle=en" frameborder="0" allowfullscreen="" sandbox="allow-same-origin allow-scripts allow-popups allow-forms"></iframe>
 </div>
 
 

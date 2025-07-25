@@ -9,7 +9,7 @@ js: "hp-slider.js"
 
 ## Human Practices {#hp-h2}
 
-<a href="https://2024.igem.wiki/freiburg/human-practices/#h2" id="ihpb">
+<a href="https://2025.igem.wiki/freiburg/human-practices/#h2" id="ihpb">
   <img src="https://static.igem.wiki/teams/5057/hpmap/ihp-button.svg" id="hp-img">
 </a>
 
