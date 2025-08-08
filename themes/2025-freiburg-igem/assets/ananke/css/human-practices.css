@@ -144,9 +144,6 @@ a{
     border-radius: 50%; /* Ensure the shadow is round */
 }
 
-
-
-
 /* customize scrollbar */
 #popupWindow::-webkit-scrollbar {
     width: 10px; 
@@ -484,116 +481,115 @@ a{
     color: #e50026;
     font-weight: bold; 
 }
-   /* hp-flipcard/turnaround */ 
+/* hp-flipcard/turnaround */ 
+.hp-turnaround {
+    width: 600px; /* Adjust as needed */
+    height: 500px; /* Adjust as needed */
+    margin: 20px;
+    perspective: 1000px;
+    transform-style: preserve-3d;
+    transform: translateZ(0);
+}
+
+.hp-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+    transition: transform 1.5s;
+}
+
+/* Media query for smaller screens (phones) */
+@media (max-width: 600px) {
     .hp-turnaround {
-      width: 600px; /* Adjust as needed */
-      height: 500px; /* Adjust as needed */
-      margin: 20px;
-      perspective: 1000px;
-      transform-style: preserve-3d;
-      transform: translateZ(0);
-    }
-  
-    .hp-inner {
-      position: relative;
-      width: 100%;
-      height: 100%;
-      transform-style: preserve-3d;
-      transition: transform 1.5s;
-    }
-  
-    /* Media query for smaller screens (phones) */
-    @media (max-width: 600px) {
-      .hp-turnaround {
-        width: 400px; /* Smaller width for phones */
-        height: 600px; /* Smaller height for phones */
-      }
-  
-      .hp-turnaround p {
-        font-size: 15px !important;
-      }
-    }
-  
-    .hp-turnaround:hover .hp-inner {
-      transform: rotateY(180deg);
-    }
-    
-    .hp-front {
-      position: absolute;
-      width: 100%;
-      height: 100%; /* This will make the front and back the same height as the inner element */
-      backface-visibility: hidden;
-      text-align: center;
-      transform: rotateY(0.1deg);
-    }
-  
-    .hp-front h2{
-      backface-visibility: hidden;
-      position: absolute;
-      top: 20px;
-      z-index: 10;
-      color: white;
-      margin: 0;
-      padding: 10px;
-      border-top-right-radius: 10px;
-      border-bottom-right-radius: 10px;
-      border-top-left-radius: 0px;
-      border-bottom-left-radius: 0px;
+    width: 400px; /* Smaller width for phones */
+    height: 600px; /* Smaller height for phones */
     }
 
-    .hp-back {
-        backface-visibility: hidden;
-        position: absolute;
-        text-align: justify;
-        display: inline-block;
-        width: 100%;
-        height: 104%;
-        transform: rotateY(180deg);
-        color: black;
-        padding-right: 20px;
-        padding-left: 20px;
-        padding-top: 0px;
-        padding-bottom: 20px;
-        z-index: 20;
-        p{
-            line-height: 1.25;
-        }
-      }
-    
-      .hp-back h2{
-        background-color: transparent;
-        padding: 0;
-        text-align: left;
-      }
+    .hp-turnaround p {
+    font-size: 15px !important;
+    }
+}
 
-      .learn-more-box-hp {
-        position: absolute;
-        bottom: 10px; /* Adjust as needed */
-        right: 2px; /* Adjust as needed */
-        background-color: transparent;
-        color: black; /* Text color */
-        padding: 5px; /* Padding around the text */
-        border-radius: 0px; /* Rounded corners */
-        font-size: 20px; /* Font size */
-        cursor: pointer; /* Pointer cursor on hover */
-      }
+.hp-turnaround:hover .hp-inner {
+    transform: rotateY(180deg);
+}
+
+.hp-front {
+    position: absolute;
+    width: 100%;
+    height: 100%; /* This will make the front and back the same height as the inner element */
+    backface-visibility: hidden;
+    text-align: center;
+    transform: rotateY(0.1deg);
+}
+
+.hp-front h2{
+    backface-visibility: hidden;
+    position: absolute;
+    top: 20px;
+    z-index: 10;
+    color: white;
+    margin: 0;
+    padding: 10px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border-top-left-radius: 0px;
+    border-bottom-left-radius: 0px;
+}
+
+.hp-back {
+    backface-visibility: hidden;
+    position: absolute;
+    text-align: justify;
+    display: inline-block;
+    width: 100%;
+    height: 104%;
+    transform: rotateY(180deg);
+    color: black;
+    padding-right: 20px;
+    padding-left: 20px;
+    padding-top: 0px;
+    padding-bottom: 20px;
+    z-index: 20;
+    p{
+        line-height: 1.25;
+    }
+}
+    
+.hp-back h2{
+background-color: transparent;
+padding: 0;
+text-align: left;
+}
+
+.learn-more-box-hp {
+position: absolute;
+bottom: 10px; /* Adjust as needed */
+right: 2px; /* Adjust as needed */
+background-color: transparent;
+color: black; /* Text color */
+padding: 5px; /* Padding around the text */
+border-radius: 0px; /* Rounded corners */
+font-size: 20px; /* Font size */
+cursor: pointer; /* Pointer cursor on hover */
+}
 /* hp-slider*/
-      #hp-slide{
-        flex: 0 0 auto;
-        width: 100%;
-        display: none; 
-        word-wrap: break-word;
-        position: relative;
-        p {
-            line-height: 1.25;
-        }
-        h2{
-            text-align: left;
-        }
-        }
+#hp-slide{
+flex: 0 0 auto;
+width: 100%;
+display: none; 
+word-wrap: break-word;
+position: relative;
+    p {
+        line-height: 1.25;
+    }
+    h2{
+        text-align: left;
+    }
+}
 
-
-        /* screen size between 0-600px */
+/* screen size between 0-600px */
 #hp-slider-container{
     position: relative;
     display: flex;
