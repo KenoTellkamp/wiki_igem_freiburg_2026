@@ -6,7 +6,7 @@ featured_image: 'https://static.igem.wiki/teams/5057/team-members/teamphoto.jpeg
 
 ---
 
-<header class="title">Member Introduction</header>
+<header class="f1 athelas mt3 mb1 tc" style="color:#30646d">Member Introduction</header>
 
 <div class="memberBackgroundColor memberBackgroundPositionRight">
     <div>
