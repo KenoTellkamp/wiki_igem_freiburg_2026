@@ -114,7 +114,7 @@
 .question {
     background-color: #faefdb;
     position: absolute;
-    height: 35%;
+    height: 30%;
     width: 65%;
     top: 10px;
     margin-top: 10px;
@@ -129,10 +129,10 @@
 .answer {
     background-color: #faefdb;
     position: absolute;
-    height: 35%;
+    height: 30%;
     width: 65%;
-    bottom: 10px;
-    margin-bottom: 10px;
+    top: 80px;
+    margin-top: 10px;
     border-radius: 10px;
     padding:30px;
     color:black;
@@ -143,11 +143,14 @@
 
 .rightArrow {
   position:absolute;
-  right:0px;
+  right:5px;
+  bottom: -55px;
   margin-top: 30px;
 }
 
 .leftArrow {
-  position:absolute;
-  margin-top: 30px;
+    position:absolute;
+    left:5px;
+    bottom: -55px;
+    margin-top: 30px;
 }

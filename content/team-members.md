@@ -43,6 +43,8 @@ featured_image: 'https://static.igem.wiki/teams/5057/team-members/teamphoto.jpeg
         </article>
         <article class="answer" style="left: 32%">
             bla bla bla
+            <p class="rightArrow">&#x25BA</p>
+            <p class="leftArrow">&#x25C4</p>
         </article>
     </div>
     <article class="memberNameAndImage" style="left: 50px;">
@@ -58,6 +60,8 @@ featured_image: 'https://static.igem.wiki/teams/5057/team-members/teamphoto.jpeg
         </article>
         <article class="answer" style="right: 32%">
             bla bla bla #2
+            <p class="rightArrow">&#x25BA</p>
+            <p class="leftArrow">&#x25C4</p>
         </article>
     </div>
     <article class="memberNameAndImage" style="right: 50px;">
