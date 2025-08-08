@@ -24,7 +24,7 @@ featured_image: 'https://static.igem.wiki/teams/5057/featuredimages/achievements
     });
   </script>
   <iframe style='width: 100%' id="igem-attribution-form"
-    src="https://teams.igem.org/wiki/5057/attributions">
+    src="https://teams.igem.org/wiki/5672/attributions"> 
   </iframe>
 </div>
 <!-- DO NOT REMOVE THE IFRAME CODE ABOVE -->
