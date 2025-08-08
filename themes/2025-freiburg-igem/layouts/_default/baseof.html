@@ -10,7 +10,8 @@
     <script defer src="https://2025.igem.wiki/freiburg/js/menu.js"></script>
     <script defer src="https://2025.igem.wiki/freiburg/js/footer.js"></script>
     <script defer src="/freiburg/js/sidebar.js"></script>
-    <script defer src="https://2025.igem.wiki/freiburg/js/exploreProject.js"></script>
+    <!-- This script seems to only make images with the 'jump-on-hover' class jump, but errors due to gsap not being found --> 
+    <!--<script defer src="https://2025.igem.wiki/freiburg/js/exploreProject.js"></script>-->
     {{/* NOTE: the Site's title, and if there is a page title, that is set too */}}
     <title>{{ block "title" . }}{{ with .Params.Title }}{{ . }} | {{ end }}{{ .Site.Title }}{{ end }}</title>
     <meta name="viewport" content="width=device-width,min-width=200px minimum-scale=1">
@@ -55,7 +56,7 @@
 	{{ block "head" . }}{{ partial "head-additions.html" . }}{{ end }}
   </head>
 
-<body onload="hideLoader()" class="ma0 loading all {{ $.Param "body_classes"}}{{ with getenv "HUGO_ENV" }} {{ . }}{{ end }}">
+<body class="ma0 loading all {{ $.Param "body_classes"}}{{ with getenv "HUGO_ENV" }} {{ . }}{{ end }}">
     {{ block "header" . }}{{ partial "site-header.html" .}}{{ end }}
       
     <!-- checks in markdown if sidebar should be loaded  -->
