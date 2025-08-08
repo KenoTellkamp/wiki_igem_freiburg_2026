@@ -38,14 +38,10 @@
     {{ end }}
     {{ end }}
 
-
-    <!-- i think this two if statements get js and css set in fontmatter of each single site. For ex if on _index.md set js like js: "landing.js" it uses this script for the _index.md site -->
     {{ if .Params.js }}
-<!--         <script type="module" defer src="https://2024.igem.wiki/freiburg/js/{{ .Params.js }}"></script> -->
       <script defer src="/freiburg/js/{{ .Params.js }}"></script>
     {{ end }}
     {{ if .Params.css }}
-<!--       <link rel="stylesheet" href="https://2024.igem.wiki/freiburg/css/{{ .Params.css }}" /> -->
       <link rel="stylesheet" href="/freiburg/css/{{ .Params.css }}" />
     {{ end }}
 
