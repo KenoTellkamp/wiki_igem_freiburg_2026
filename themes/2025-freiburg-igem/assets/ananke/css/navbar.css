@@ -27,7 +27,8 @@
     transform: translateX(-50%); /* Adjust for centering */
     border-left: 6px solid transparent; /* Left side of the triangle */
     border-right: 6px solid transparent; /* Right side of the triangle */
-    border-bottom: 10px solid #edffff; /* Bottom side of the triangle (color matches dropdown background) */
+    border-bottom: 11px solid #edffff; /* Bottom side of the triangle (color matches dropdown background) */
+    z-index: -1; /* Send the triangle behind the dropdown */
 }
 
   @media screen and (max-width: 1325px) {
