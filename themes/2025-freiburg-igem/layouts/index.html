@@ -7,14 +7,27 @@
     <h1 class="tc mb5">Wiki under construction, look at this rotating protein instead:</h1>
   </div>
 
-  <div id="three-container" style="width: 400px; height: 300px; position: absolute; top: 500px; left: 50%; margin-left: -200px;">
+  <div id="three-container" style="width: 800px; height: 600px; position: absolute; top: 400px; left: 50%; margin-left: -400px;">
     <script type="module">
       import { renderModel } from '/freiburg/js/test/render_repebody.js';
       renderModel({ 
         modelPath: './repebody.glb', 
-        container_id: "three-container",
+        containerID: "three-container",
         animationFunc: (model) => {
           model.rotation.x += 0.1;
+        }
+      });
+    </script>
+  </div>
+
+  <div id="three-container2" style="width: 800px; height: 600px; position: absolute; top: 800px; left: 50%; margin-left: -400px;">
+    <script type="module">
+      import { renderModel } from '/freiburg/js/test/render_repebody.js';
+      renderModel({ 
+        modelPath: './repebody.glb', 
+        containerID: "three-container",
+        animationFunc: (model) => {
+          model.rotation.x -= 0.1;
         }
       });
     </script>

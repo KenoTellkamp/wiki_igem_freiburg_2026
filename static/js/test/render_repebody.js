@@ -2,9 +2,9 @@ import * as THREE from '/freiburg/js/threejs/three.module.js';
 import { GLTFLoader } from '/freiburg/js/threejs/GLTFLoader.js';
 
 
-export function renderModel({modelPath, container_id, animationFunc=(model)=>{}})
+export function renderModel({modelPath, containerID, animationFunc=(model)=>{}})
 {
-    const container = document.getElementById(container_id);
+    const container = document.getElementById(containerID);
     const scene = new THREE.Scene();
 
     // Camera
@@ -19,12 +19,13 @@ export function renderModel({modelPath, container_id, animationFunc=(model)=>{}}
 
     // Renderer
     const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
-    renderer.setClearColor(0x000000, 0);
-    renderer.setPixelRatio(window.devicePixelRatio);
+    renderer.setClearColor(0x000000, 0); // make background transparent
+    renderer.setPixelRatio(window.devicePixelRatio); // solves low-res problems???
     renderer.setSize(container.clientWidth, container.clientHeight);
-    container.appendChild(renderer.domElement);
+    renderer.domElement.style.position = 'absolute';
+    container.appendChild(renderer.domElement); // match size and position of element with id containerID
 
-    // Light
+    // Light (ideally remove light and change material to unlit)
     const light = new THREE.DirectionalLight(0xffffff, 1);
     light.position.set(0, 0, 0.5);
     scene.add(light);
@@ -38,16 +39,14 @@ export function renderModel({modelPath, container_id, animationFunc=(model)=>{}}
             model = gltf.scene;
             scene.add(gltf.scene);
 
-            // scale model 
+            // scale model to fit inside the rendered screen
             var box = new THREE.Box3().setFromObject(model);
             var size = box.getSize(new THREE.Vector3()).length();
-            var center = box.getCenter(new THREE.Vector3());
             model.scale.setScalar(1 / size);
 
-            // recompute model bounding box and center it
+            // move model so it's at (0, 0, 0) and the camera can see it
             box = new THREE.Box3().setFromObject(model);
-            size = box.getSize(new THREE.Vector3()).length();
-            center = box.getCenter(new THREE.Vector3());
+            var center = box.getCenter(new THREE.Vector3());
             model.position.sub(center);
         },
         undefined,
@@ -60,7 +59,10 @@ export function renderModel({modelPath, container_id, animationFunc=(model)=>{}}
     function animate() {
         requestAnimationFrame(animate);
         // add more animation code?
-        animationFunc(model);
+        if (model !== null)
+        {
+            animationFunc(model);
+        }
         renderer.render(scene, camera);
     }
     animate();
