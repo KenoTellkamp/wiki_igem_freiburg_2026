@@ -1,17 +1,23 @@
 {{ define "main" }}
 
-<div id="three-container" style="width: 400px; height: 300px; position: absolute; top: 500px; left: 50%; margin-left: -200px;">
-  <script type="module">
-    import { renderModel } from '/freiburg/js/test/render_repebody.js';
-    renderModel({ modelPath: './repebody.glb', container_id: "three-container" });
-  </script>
-</div>
-
 <div>
   <!-- Banner section -->
   <div class="mt5 flex flex-column" style="overflow: hidden;">
     <img class= "vh-50" style="width: 1000px; height: 1000px; margin-top: -350px; margin-bottom: -350px;" src="https://static.igem.wiki/teams/5672/logos/final-logo.svg" alt="In construction">
-    <h1 class="tc mb5">Wiki under construction</h1>
+    <h1 class="tc mb5">Wiki under construction, look at this rotating protein instead:</h1>
+  </div>
+
+  <div id="three-container" style="width: 400px; height: 300px; position: absolute; top: 500px; left: 50%; margin-left: -200px;">
+    <script type="module">
+      import { renderModel } from '/freiburg/js/test/render_repebody.js';
+      renderModel({ 
+        modelPath: './repebody.glb', 
+        container_id: "three-container",
+        animationFunc: (model) => {
+          model.rotation.x += 0.1;
+        }
+      });
+    </script>
   </div>
 
   <!-- Explore buttons section

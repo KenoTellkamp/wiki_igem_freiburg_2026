@@ -2,7 +2,7 @@ import * as THREE from '/freiburg/js/threejs/three.module.js';
 import { GLTFLoader } from '/freiburg/js/threejs/GLTFLoader.js';
 
 
-export function renderModel({modelPath, container_id})
+export function renderModel({modelPath, container_id, animationFunc=(model)=>{}})
 {
     const container = document.getElementById(container_id);
     const scene = new THREE.Scene();
@@ -60,8 +60,7 @@ export function renderModel({modelPath, container_id})
     function animate() {
         requestAnimationFrame(animate);
         // add more animation code?
-        console.log(model.rotation);
-        model.rotation.x += 0.1;
+        animationFunc(model);
         renderer.render(scene, camera);
     }
     animate();
