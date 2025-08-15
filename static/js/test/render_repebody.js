@@ -3,7 +3,8 @@ import { GLTFLoader } from '/freiburg/js/threejs/GLTFLoader.js';
 
 
 export function renderModel({modelPath, containerID, animationFunc=(model)=>{}})
-{
+{    
+    console.log("Rendering model:", modelPath, "in container:", containerID);
     const container = document.getElementById(containerID);
     const scene = new THREE.Scene();
 
