@@ -35,7 +35,7 @@
 
 #sidebar {
     position: sticky;
-    top: 700px; /* Use the custom property */
+    top: 70px; /* Use the custom property */
     left: 0;
     height: 100%;
     overflow: auto;
@@ -44,7 +44,7 @@
     font-size: 1.1rem;
     line-height: 1.5;
     background-color: #f8ddb0;
-    margin-top: 5vh;
+    margin-top: 10vh;
     border-radius: 15px;
     margin-left: 3vw;
     a:visited{
@@ -62,7 +62,7 @@
 }
 
 #sidebar-placeholder {
-    min-width: 5vw;
+    min-width: 10vw;
     position: sticky;
     top: 10vh;
 }
