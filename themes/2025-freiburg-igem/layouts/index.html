@@ -10,13 +10,27 @@
   <div id="three-container" style="width: 800px; height: 600px; position: absolute; top: 400px; left: 50%; margin-left: -400px;">
     <script type="module">
       import { renderModel } from '/freiburg/js/test/render_repebody.js';
-      renderModel({ 
-        modelPath: './repebody.glb', 
-        containerID: "three-container",
-        animationFunc: (model, deltaTime) => {
-          model.rotation.x += 2 * 3.1415 * deltaTime / 1000;
-        }
-      });
+      if (Math.random() < 0.5)
+      {
+        renderModel({ 
+          modelPath:'./repebody.glb', 
+          containerID: "three-container",
+          animationFunc: (model, deltaTime, elapsedTime) => {
+            model.rotation.x += 2 * 3.1415 * deltaTime / 1000;
+          }
+        });
+      }
+      else
+      {
+        renderModel({ 
+          modelPath:'./oiiaioooooiai_cat.glb', 
+          containerID: "three-container",
+          animationFunc: (model, deltaTime, elapsedTime) => {
+            model.rotation.y += 4 * 3.1415 * deltaTime / 1000;
+            model.position.y = Math.sin(10 * elapsedTime / 1000) * 0.03 - 0.1;
+          }
+        });
+      }
     </script>
   </div>
 
