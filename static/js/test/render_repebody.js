@@ -2,7 +2,7 @@ import * as THREE from '/freiburg/js/threejs/three.module.js';
 import { GLTFLoader } from '/freiburg/js/threejs/GLTFLoader.js';
 
 
-export function renderModel({modelPath, containerID, animationFunc=(model)=>{}})
+export function renderModel({modelPath, containerID, animationFunc=(model, deltaTime)=>{}})
 {    
     console.log("Rendering model:", modelPath, "in container:", containerID);
     const container = document.getElementById(containerID);
@@ -56,13 +56,19 @@ export function renderModel({modelPath, containerID, animationFunc=(model)=>{}})
         }
     );
 
+    // Keep track of the previous time
+    let previousTime = performance.now();
+
     // Animate
     function animate() {
         requestAnimationFrame(animate);
         // add more animation code?
+        let currentTime = performance.now();
+        let deltaTime = currentTime - previousTime;
+        previousTime = currentTime;
         if (model !== null)
         {
-            animationFunc(model);
+            animationFunc(model, deltaTime);
         }
         renderer.render(scene, camera);
     }
@@ -72,6 +78,7 @@ export function renderModel({modelPath, containerID, animationFunc=(model)=>{}})
     window.addEventListener('resize', () => {
         camera.aspect = container.clientWidth / container.clientHeight;
         camera.updateProjectionMatrix();
+        renderer.setPixelRatio(window.devicePixelRatio); 
         renderer.setSize(container.clientWidth, container.clientHeight);
     });
 }

@@ -13,8 +13,8 @@
       renderModel({ 
         modelPath: './repebody.glb', 
         containerID: "three-container",
-        animationFunc: (model) => {
-          model.rotation.x += 0.1;
+        animationFunc: (model, deltaTime) => {
+          model.rotation.x += 2 * 3.1415 * deltaTime / 1000;
         }
       });
     </script>
