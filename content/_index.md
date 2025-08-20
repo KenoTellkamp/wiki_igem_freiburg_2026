@@ -8,5 +8,8 @@ theme_version: '2.8.2'
 # featured_image: 
 js: "test/index.js"
 # css: "_landing.css"
-
+sitemap:
+    changefreq: "weekly"
+    priority: 0.8
+lastmod: 2025-08-19T00:40:04-07:00
 ---
