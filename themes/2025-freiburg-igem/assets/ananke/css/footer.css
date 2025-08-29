@@ -1,3 +1,7 @@
+.footer-background {
+    width: 100%;
+}
+
 /*slider footer from igem Freiburg 2023 */
 .slider-footer {
     width: 90%;
@@ -14,8 +18,8 @@
 }
 
 .slide-item {
-    height: 150px;
-    width: 250px;
+    height: 10vw;
+    width: 15vw;
     display: flex;
     align-items: center;
     padding-left: 15px;
