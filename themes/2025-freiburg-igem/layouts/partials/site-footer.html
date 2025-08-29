@@ -1,23 +1,492 @@
 {{ $footerImage := "" | relURL }}
-<footer class="bottom-0 w-100 relative" style="background-image: url('{{ $footerImage }}');background-size: cover; background-position: center; height: 600px;">
-  <div class="justify-between bottom-0 w-100 absolute">
+<footer class="bottom-0 w-100 flex flex-column justify-end" style="background-image: url('{{ $footerImage }}');background-size: cover; background-position: center; height: 600px;">
+  <div class="w-80 flex justify-center justify-between-ns relative items-center" style="overflow: hidden;">
+    <a href="{{ .Site.Home.RelPermalink }}" style="width: 60%" class="ml5">
+      <img src="https://static.igem.wiki/teams/5672/logos/final-logo-no-border.svg" alt="Logo">
+    </a>
+    <div class="pr3 dn db-ns" style="margin-top: 2.5%;">
+      {{ partial "social-follow.html" . }}
+    </div>
+  </div>
+
+  <script type="module">
+    const track = document.querySelector('.slider-track');
+    const items = document.querySelectorAll('.slide-item');
+    const totalItems = items.length / 2; // because we duplicated them
+    const itemWidth = items[0].offsetWidth;
+
+    let index = 0;
+
+    function scrollToNext() {
+      index++;
+      track.style.transition = "transform 1s ease"; 
+      track.style.transform = `translateX(-${index * itemWidth}px)`;
+
+      // If we've reached the duplicate set, reset instantly
+      if (index >= totalItems) {
+        setTimeout(() => {
+          track.style.transition = "none"; // remove animation for instant jump
+          track.style.transform = "translateX(0)";
+          index = 0;
+        }, 1100); // wait until after animation finishes
+      }
+    }
+
+    // move every 3s
+    setInterval(scrollToNext, 3000);
+  </script>
+
+  <div class="justify-between w-100" style="margin-top: 5%">
     <div class="slider-footer">
       <div class="slider-track">
-   
-    </div>
- </div>
- 
- <div class="flex justify-between items-end white" style="font-size: clamp(1rem, 1.5vw, 8rem)">
-  <p class="pl3">
-    <a href = "https://gitlab.igem.org/2025/freiburg" class="no-underline white">
-      gitlab.igem.org/2025/freiburg
-    </a>
-  | Creative Commons Attribution 4.0 License
-  </p>
-  <div class="pr3">
-      {{ partial "social-follow.html" . }}
-  </div>
-</div> 
-</div>
-</footer>
 
+        <!-- All logos and links, needs to have two sets for smooth repeat transition -->
+        <div class="slide-item">
+          <a href="https://www.addgene.org/" class="slide-picture">
+            <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/addgene.webp" alt="Sponsor logo">
+          </a>
+        </div>
+
+        <div class="slide-item">
+          <a href="https://www.analytik-jena.com/" class="slide-picture">
+            <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/analytik-jena.svg" alt="Sponsor logo">
+          </a>
+        </div>
+
+        <div class="slide-item">
+          <a href="https://www.atcc.org/" class="slide-picture">
+            <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/atcc.webp" alt="Sponsor logo">
+          </a>
+        </div>
+
+        <div class="slide-item">
+          <a href="https://www.biothera-stiftung.org/" class="slide-picture">
+            <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/bio-thera.webp" alt="Sponsor logo">
+          </a>
+        </div>
+
+        <div class="slide-item">
+          <a href="https://www.bioss.uni-freiburg.de/" class="slide-picture">
+            <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/bioss.svg" alt="Sponsor logo">
+          </a>
+        </div>
+
+        <div class="slide-item">
+          <a href="https://www.biotrend.com/" class="slide-picture">
+            <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/biotrend.webp" alt="Sponsor logo">
+          </a>
+        </div>
+
+        <div class="slide-item">
+          <a href="https://www.biozym.com/" class="slide-picture">
+            <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/biozym.webp" alt="Sponsor logo">
+          </a>
+        </div>
+
+        <div class="slide-item">
+          <a href="https://www.brand.de/en/" class="slide-picture">
+            <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/brand.svg" alt="Sponsor logo">
+          </a>
+        </div>
+
+        <div class="slide-item">
+          <a href="https://www.cibss.uni-freiburg.de/" class="slide-picture">
+            <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/cibss-big.svg" alt="Sponsor logo">
+          </a>
+        </div>
+
+        <div class="slide-item">
+          <a href="https://www.cibss.uni-freiburg.de/" class="slide-picture">
+            <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/cibss.svg" alt="Sponsor logo">
+          </a>
+        </div>
+
+        <div class="slide-item">
+          <a href="https://www.cultivarium.org/" class="slide-picture">
+            <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/cultivarium-big.webp" alt="Sponsor logo">
+          </a>
+        </div>
+
+        <div class="slide-item">
+          <a href="https://www.cultivarium.org/" class="slide-picture">
+            <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/cultivarium.webp" alt="Sponsor logo">
+          </a>
+        </div>
+
+        <div class="slide-item">
+          <a href="https://www.geneious.com/" class="slide-picture">
+            <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/geneious-alt.webp" alt="Sponsor logo">
+          </a>
+        </div>
+
+        <div class="slide-item">
+          <a href="https://www.geneious.com/" class="slide-picture">
+            <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/geneious-dotmatics.svg" alt="Sponsor logo">
+          </a>
+        </div>
+
+        <div class="slide-item">
+          <a href="https://www.geneious.com/" class="slide-picture">
+            <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/geneious.svg" alt="Sponsor logo">
+          </a>
+        </div>
+
+        <div class="slide-item">
+          <a href="https://www.genscript.com/" class="slide-picture">
+            <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/genscript.svg" alt="Sponsor logo">
+          </a>
+        </div>
+
+        <div class="slide-item">
+          <a href="https://www.gbo.com/" class="slide-picture">
+            <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/greiner-bio-one.webp" alt="Sponsor logo">
+          </a>
+        </div>
+
+        <div class="slide-item">
+          <a href="https://www.idtdna.com/" class="slide-picture">
+            <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/idt-big.webp" alt="Sponsor logo">
+          </a>
+        </div>
+
+        <div class="slide-item">
+          <a href="https://www.idtdna.com/" class="slide-picture">
+            <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/idt-cut.webp" alt="Sponsor logo">
+          </a>
+        </div>
+
+        <div class="slide-item">
+          <a href="https://www.idtdna.com/" class="slide-picture">
+            <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/idt.webp" alt="Sponsor logo">
+          </a>
+        </div>
+
+        <div class="slide-item">
+          <a href="https://www.microsynth.com/home-ch.html" class="slide-picture">
+            <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/microsynth.webp" alt="Sponsor logo">
+          </a>
+        </div>
+
+        <div class="slide-item">
+          <a href="https://www.neb.com/en" class="slide-picture">
+            <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/neb-notag.svg" alt="Sponsor logo">
+          </a>
+        </div>
+
+        <div class="slide-item">
+          <a href="https://www.neb.com/en" class="slide-picture">
+            <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/neb.svg" alt="Sponsor logo">
+          </a>
+        </div>
+
+        <div class="slide-item">
+          <a href="https://www.ratiolab.com/" class="slide-picture">
+            <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/ratiolab.svg" alt="Sponsor logo">
+          </a>
+        </div>
+
+        <div class="slide-item">
+          <a href="https://www.carlroth.com/" class="slide-picture">
+            <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/roth.webp" alt="Sponsor logo">
+          </a>
+        </div>
+
+        <div class="slide-item">
+          <a href="https://uni-freiburg.de/signalling-factory-robotics/" class="slide-picture">
+            <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/signallingfactory-robotics.webp" alt="Sponsor logo">
+          </a>
+        </div>
+
+        <div class="slide-item">
+          <a href="https://www.sparkasse.de/" class="slide-picture">
+            <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/sparkasse-white.svg" alt="Sponsor logo">
+          </a>
+        </div>
+
+        <div class="slide-item">
+          <a href="https://www.sparkasse.de/" class="slide-picture">
+            <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/sparkasse.webp" alt="Sponsor logo">
+          </a>
+        </div>
+
+        <div class="slide-item">
+          <a href="https://www.stura.uni-freiburg.de/" class="slide-picture">
+            <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/stura.webp" alt="Sponsor logo">
+          </a>
+        </div>
+
+        <div class="slide-item">
+          <a href="https://www.thermofisher.com/" class="slide-picture">
+            <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/thermofisher.svg" alt="Sponsor logo">
+          </a>
+        </div>
+
+        <div class="slide-item">
+          <a href="https://www.twistbioscience.com/" class="slide-picture">
+            <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/twist.svg" alt="Sponsor logo">
+          </a>
+        </div>
+
+        <div class="slide-item">
+          <a href="https://www.twistbioscience.com/" class="slide-picture">
+            <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/twist.webp" alt="Sponsor logo">
+          </a>
+        </div>
+
+        <div class="slide-item">
+          <a href="https://uni-freiburg.de/en/" class="slide-picture">
+            <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/uni-freiburg.svg" alt="Sponsor logo">
+          </a>
+        </div>
+
+        <div class="slide-item">
+          <a href="https://www.unveil.bio/" class="slide-picture">
+            <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/unveil-bio.svg" alt="Sponsor logo">
+          </a>
+        </div>
+
+        <div class="slide-item">
+          <a href="https://www.zymoresearch.de/" class="slide-picture">
+            <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/zymo-transparent.svg" alt="Sponsor logo">
+          </a>
+        </div>
+
+        <div class="slide-item">
+          <a href="https://www.zymoresearch.de/" class="slide-picture">
+            <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/zymo.svg" alt="Sponsor logo">
+          </a>
+        </div>
+
+                    <!-- second set of logos and links for smooth repeat transition -->
+                                    <div class="slide-item">
+                                      <a href="https://www.addgene.org/" class="slide-picture">
+                                        <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/addgene.webp" alt="Sponsor logo">
+                                      </a>
+                                    </div>
+
+                                    <div class="slide-item">
+                                      <a href="https://www.analytik-jena.com/" class="slide-picture">
+                                        <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/analytik-jena.svg" alt="Sponsor logo">
+                                      </a>
+                                    </div>
+
+                                    <div class="slide-item">
+                                      <a href="https://www.atcc.org/" class="slide-picture">
+                                        <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/atcc.webp" alt="Sponsor logo">
+                                      </a>
+                                    </div>
+
+                                    <div class="slide-item">
+                                      <a href="https://www.biothera-stiftung.org/" class="slide-picture">
+                                        <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/bio-thera.webp" alt="Sponsor logo">
+                                      </a>
+                                    </div>
+
+                                    <div class="slide-item">
+                                      <a href="https://www.bioss.uni-freiburg.de/" class="slide-picture">
+                                        <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/bioss.svg" alt="Sponsor logo">
+                                      </a>
+                                    </div>
+
+                                    <div class="slide-item">
+                                      <a href="https://www.biotrend.com/" class="slide-picture">
+                                        <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/biotrend.webp" alt="Sponsor logo">
+                                      </a>
+                                    </div>
+
+                                    <div class="slide-item">
+                                      <a href="https://www.biozym.com/" class="slide-picture">
+                                        <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/biozym.webp" alt="Sponsor logo">
+                                      </a>
+                                    </div>
+
+                                    <div class="slide-item">
+                                      <a href="https://www.brand.de/en/" class="slide-picture">
+                                        <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/brand.svg" alt="Sponsor logo">
+                                      </a>
+                                    </div>
+
+                                    <div class="slide-item">
+                                      <a href="https://www.cibss.uni-freiburg.de/" class="slide-picture">
+                                        <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/cibss-big.svg" alt="Sponsor logo">
+                                      </a>
+                                    </div>
+
+                                    <div class="slide-item">
+                                      <a href="https://www.cibss.uni-freiburg.de/" class="slide-picture">
+                                        <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/cibss.svg" alt="Sponsor logo">
+                                      </a>
+                                    </div>
+
+                                    <div class="slide-item">
+                                      <a href="https://www.cultivarium.org/" class="slide-picture">
+                                        <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/cultivarium-big.webp" alt="Sponsor logo">
+                                      </a>
+                                    </div>
+
+                                    <div class="slide-item">
+                                      <a href="https://www.cultivarium.org/" class="slide-picture">
+                                        <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/cultivarium.webp" alt="Sponsor logo">
+                                      </a>
+                                    </div>
+
+                                    <div class="slide-item">
+                                      <a href="https://www.geneious.com/" class="slide-picture">
+                                        <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/geneious-alt.webp" alt="Sponsor logo">
+                                      </a>
+                                    </div>
+
+                                    <div class="slide-item">
+                                      <a href="https://www.geneious.com/" class="slide-picture">
+                                        <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/geneious-dotmatics.svg" alt="Sponsor logo">
+                                      </a>
+                                    </div>
+
+                                    <div class="slide-item">
+                                      <a href="https://www.geneious.com/" class="slide-picture">
+                                        <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/geneious.svg" alt="Sponsor logo">
+                                      </a>
+                                    </div>
+
+                                    <div class="slide-item">
+                                      <a href="https://www.genscript.com/" class="slide-picture">
+                                        <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/genscript.svg" alt="Sponsor logo">
+                                      </a>
+                                    </div>
+
+                                    <div class="slide-item">
+                                      <a href="https://www.gbo.com/" class="slide-picture">
+                                        <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/greiner-bio-one.webp" alt="Sponsor logo">
+                                      </a>
+                                    </div>
+
+                                    <div class="slide-item">
+                                      <a href="https://www.idtdna.com/" class="slide-picture">
+                                        <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/idt-big.webp" alt="Sponsor logo">
+                                      </a>
+                                    </div>
+
+                                    <div class="slide-item">
+                                      <a href="https://www.idtdna.com/" class="slide-picture">
+                                        <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/idt-cut.webp" alt="Sponsor logo">
+                                      </a>
+                                    </div>
+
+                                    <div class="slide-item">
+                                      <a href="https://www.idtdna.com/" class="slide-picture">
+                                        <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/idt.webp" alt="Sponsor logo">
+                                      </a>
+                                    </div>
+
+                                    <div class="slide-item">
+                                      <a href="https://www.microsynth.com/home-ch.html" class="slide-picture">
+                                        <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/microsynth.webp" alt="Sponsor logo">
+                                      </a>
+                                    </div>
+
+                                    <div class="slide-item">
+                                      <a href="https://www.neb.com/en" class="slide-picture">
+                                        <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/neb-notag.svg" alt="Sponsor logo">
+                                      </a>
+                                    </div>
+
+                                    <div class="slide-item">
+                                      <a href="https://www.neb.com/en" class="slide-picture">
+                                        <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/neb.svg" alt="Sponsor logo">
+                                      </a>
+                                    </div>
+
+                                    <div class="slide-item">
+                                      <a href="https://www.ratiolab.com/" class="slide-picture">
+                                        <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/ratiolab.svg" alt="Sponsor logo">
+                                      </a>
+                                    </div>
+
+                                    <div class="slide-item">
+                                      <a href="https://www.carlroth.com/" class="slide-picture">
+                                        <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/roth.webp" alt="Sponsor logo">
+                                      </a>
+                                    </div>
+
+                                    <div class="slide-item">
+                                      <a href="https://uni-freiburg.de/signalling-factory-robotics/" class="slide-picture">
+                                        <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/signallingfactory-robotics.webp" alt="Sponsor logo">
+                                      </a>
+                                    </div>
+
+                                    <div class="slide-item">
+                                      <a href="https://www.sparkasse.de/" class="slide-picture">
+                                        <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/sparkasse-white.svg" alt="Sponsor logo">
+                                      </a>
+                                    </div>
+
+                                    <div class="slide-item">
+                                      <a href="https://www.sparkasse.de/" class="slide-picture">
+                                        <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/sparkasse.webp" alt="Sponsor logo">
+                                      </a>
+                                    </div>
+
+                                    <div class="slide-item">
+                                      <a href="https://www.stura.uni-freiburg.de/" class="slide-picture">
+                                        <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/stura.webp" alt="Sponsor logo">
+                                      </a>
+                                    </div>
+
+                                    <div class="slide-item">
+                                      <a href="https://www.thermofisher.com/" class="slide-picture">
+                                        <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/thermofisher.svg" alt="Sponsor logo">
+                                      </a>
+                                    </div>
+
+                                    <div class="slide-item">
+                                      <a href="https://www.twistbioscience.com/" class="slide-picture">
+                                        <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/twist.svg" alt="Sponsor logo">
+                                      </a>
+                                    </div>
+
+                                    <div class="slide-item">
+                                      <a href="https://www.twistbioscience.com/" class="slide-picture">
+                                        <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/twist.webp" alt="Sponsor logo">
+                                      </a>
+                                    </div>
+
+                                    <div class="slide-item">
+                                      <a href="https://uni-freiburg.de/en/" class="slide-picture">
+                                        <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/uni-freiburg.svg" alt="Sponsor logo">
+                                      </a>
+                                    </div>
+
+                                    <div class="slide-item">
+                                      <a href="https://www.unveil.bio/" class="slide-picture">
+                                        <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/unveil-bio.svg" alt="Sponsor logo">
+                                      </a>
+                                    </div>
+
+                                    <div class="slide-item">
+                                      <a href="https://www.zymoresearch.de/" class="slide-picture">
+                                        <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/zymo-transparent.svg" alt="Sponsor logo">
+                                      </a>
+                                    </div>
+
+                                    <div class="slide-item">
+                                      <a href="https://www.zymoresearch.de/" class="slide-picture">
+                                        <img class="slide-image" src="https://static.igem.wiki/teams/5672/logos/sponsors/zymo.svg" alt="Sponsor logo">
+                                      </a>
+                                    </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="justify-center items-end flex">
+    <p class = "mb2 mb0-ns" style="font-size: clamp(1rem, 0.8vw, 8rem); color: #30646d;">
+      <a href = "https://gitlab.igem.org/2025/freiburg" class="no-underline gitlab-link">
+        gitlab.igem.org/2025/freiburg
+      </a>
+      | Creative Commons Attribution 4.0 License
+    </p>
+    <div class="pr3 dn-ns ml4">
+      {{ partial "social-follow.html" . }}
+    </div>
+  </div>
+</footer>

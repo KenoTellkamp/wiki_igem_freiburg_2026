@@ -2,12 +2,41 @@
 
 <div>
   <!-- Banner section -->
-  <div class="mt5 flex flex-column">
-    <img class= "vh-50" src="https://static.igem.wiki/teams/5672/larrys/bfh-fig-lampray1isause-modified.svg" alt="In construction">
-    <h1 class="tc mb5">Wiki in construction</h1>
+  <div class="mt5 flex flex-column" style="overflow: hidden;">
+    <img class= "vh-50" style="width: 1000px; height: 1000px; margin-top: -350px; margin-bottom: -350px;" src="https://static.igem.wiki/teams/5672/logos/final-logo.svg" alt="In construction">
+    <h1 class="tc mb5">Wiki under construction, look at this protein instead:</h1>
   </div>
 
-  <!-- Explore buttons section -->
+  <div id="three-container" style="width: 900px; height: 600px; position: absolute; top: 400px; left: 50%; margin-left: -400px;">
+    <script type="module">
+      import { renderModel } from '/freiburg/js/test/render_repebody.js';
+      if (Math.random() < 0.9)
+      {
+        renderModel({ 
+          modelPath:'https://static.igem.wiki/teams/5672/models/repebodyrotated.glb', 
+          containerID: "three-container",
+          animationFunc: (model, deltaTime, elapsedTime) => {
+            //model.rotation.x += 1 * 2 * 3.1415 * deltaTime / 1000;
+            model.rotation.z = 3.1415 + 0.05 * Math.sin(0.5 * elapsedTime/1000);
+            model.position.y = Math.sin(elapsedTime / 1000) * 0.02 - 0.1;
+          }
+        });
+      }
+      else
+      {
+        renderModel({ 
+          modelPath:'https://static.igem.wiki/teams/5672/models/oiiai.glb', 
+          containerID: "three-container",
+          animationFunc: (model, deltaTime, elapsedTime) => {
+            model.rotation.y += 4 * 3.1415 * deltaTime / 1000;
+            model.position.y = Math.sin(10 * elapsedTime / 1000) * 0.03 - 0.1;
+          }
+        });
+      }
+    </script>
+  </div>
+
+  <!-- Explore buttons section
   <div class="flex items-start explore-container justify-center w-100">
     <div class="pa4 explore-button">
       <a href="https://2025.igem.wiki/freiburg/description" class="no-underline black">
@@ -33,6 +62,6 @@
         </div>
       </a>
     </div>
-  </div>
+  </div> -->
 </div>
 {{ end }}

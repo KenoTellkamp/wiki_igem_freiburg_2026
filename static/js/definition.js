@@ -1,4 +1,5 @@
     document.addEventListener("DOMContentLoaded", function() {
+      console.log("Test");
       const tooltips = document.querySelectorAll('.tooltip');
     
       tooltips.forEach(tooltip => {
