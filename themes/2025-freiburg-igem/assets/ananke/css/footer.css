@@ -1,28 +1,19 @@
 /*slider footer from igem Freiburg 2023 */
 .slider-footer {
     width: 90%;
-    overflow: hidden;
+    overflow-x: hidden;
+    overflow-y: visible;
     position: relative;
     margin-left: auto;
     margin-right: auto;
-    }
-    
-    .slider-track {
-    display: flex;
-    width: calc(250px * 44); 
-    animation: scroll 30s linear infinite;
-    }
-    
-    @keyframes scroll {
-    0% {
-        transform: translateX(0);
-    }
-    100% {
-        transform: translateX(calc(-250px * 22));
-    }
-    }
-    
-    .slide-footer {
+    padding-top: 10px;
+}
+
+.slider-track {
+    display: inline-flex; 
+}
+
+.slide-item {
     height: 150px;
     width: 250px;
     display: flex;
@@ -30,48 +21,59 @@
     padding-left: 15px;
     padding-right: 15px;
     perspective: 100px;
-    transition: transform 0.3s ease, z-index 0s 0.3s; 
+    transition: transform 0.3s ease, z-index 0s 0.3s;
     position: relative; 
     z-index: 1; 
-    overflow: hidden; 
-    }
+    overflow: visible; 
+}
 
-    
-    
-    #slide-picture {
+.slide-picture {
     width: 100%;
-    height: auto;
+    height: 100%;
     transition: transform 0.3s ease; 
-    }
-    #slide-picture2 {
+}
+
+.slide-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain; 
+}
+
+#slide-picture-small {
     width: 80%;
-    height: auto;
-    transition: transform 0.3s ease; 
-    }
-    
-    .slide-footer:hover {
-    transform: scale(1.1); 
-    z-index: 2; 
-    }
-    
-    
-    .slider-footer::before,
-    .slider-footer::after {
-    background: linear-gradient(to right, #06d7fc 5%, rgba(255, 255, 255, 0) 100%);
-    content: '';
+}
+
+.slide-item:hover {
+    transform: translateY(-10px);  /* Raises the icon up a bit */
+    /* transform: scale(1.1); */
+}
+
+.slider-footer::before,
+.slider-footer::after {
+    content: ''; /*Needed to display the gradient without content?*/
     height: 100%;
     position: absolute;
     width: 15%;
-    z-index: 2;
-    }
-    
-    .slider-footer::before {
+    z-index: 2; /* Makes sure it's above the icons */
+    pointer-events: none; /* Allow clicks to pass through */
+}
+
+.slider-footer::before {
     left: 0;
     top: 0;
-    }
-    
-    .slider-footer::after {
+    background: linear-gradient(to right, #edffff 5%, rgba(255, 255, 255, 0) 100%);
+}
+
+.slider-footer::after {
     right: 0;
     top: 0;
-    transform: rotateZ(180deg);
-    }
+    background: linear-gradient(to left, #edffff 5%, rgba(255, 255, 255, 0) 100%);
+}
+.gitlab-link {
+    color: #30646d
+}
+
+.gitlab-link:hover {
+    color: #5aaeae;
+    text-decoration: underline;
+}
