@@ -4,7 +4,7 @@
   <!-- Banner section -->
   <div class="mt5 flex flex-column" style="overflow: hidden;">
     <img class= "vh-50" style="width: 1000px; height: 1000px; margin-top: -350px; margin-bottom: -350px;" src="https://static.igem.wiki/teams/5672/logos/final-logo.svg" alt="In construction">
-    <h1 class="tc mb5">Wiki under construction, look at this rotating protein instead:</h1>
+    <h1 class="tc mb5">Wiki under construction, look at this protein instead:</h1>
   </div>
 
   <div id="three-container" style="width: 900px; height: 600px; position: absolute; top: 400px; left: 50%; margin-left: -400px;">
@@ -16,7 +16,9 @@
           modelPath:'https://static.igem.wiki/teams/5672/models/repebodyrotated.glb', 
           containerID: "three-container",
           animationFunc: (model, deltaTime, elapsedTime) => {
-            model.rotation.x += 2 * 3.1415 * deltaTime / 1000;
+            //model.rotation.x += 1 * 2 * 3.1415 * deltaTime / 1000;
+            model.rotation.z = 3.1415 + 0.05 * Math.sin(0.5 * elapsedTime/1000);
+            model.position.y = Math.sin(elapsedTime / 1000) * 0.02 - 0.1;
           }
         });
       }
