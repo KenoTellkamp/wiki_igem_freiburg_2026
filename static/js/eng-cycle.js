@@ -1,53 +1,135 @@
 document.addEventListener('DOMContentLoaded', function() {
     function initSlider(sliderContainer) {
+        //initate slideIndex
         let slideIndex = 0;
-        let currentAngle = 0;
-        const image = sliderContainer.querySelector('.eng-cycle');
-        const slides = sliderContainer.querySelectorAll('.slide');
-        const colors = ["#06D7FC47", "#D004FB25", "#FBD60447", "#F5188a30","#06D7FC47", "#D004FB25", "#FBD60447", "#F5188a30"]; // colors for each slide
 
-        image.style.transition = 'transform 1s ease';
-        sliderContainer.style.transition = 'background-color 1s ease';
+        //call all elements
+        const slider = sliderContainer.querySelector('.slider');
+        const cloneSlider = sliderContainer.querySelector('.slider-clone');
+        const icons = sliderContainer.querySelectorAll('.slide-icon');
+        const slidesAll = sliderContainer.querySelectorAll('.slide');
 
-        function showSlide(n) {
-            slideIndex = n;
+        //split slides into normal and clone
+        const half = Math.floor(slidesAll.length / 2);
+        const slides = Array.from(slidesAll).slice(0, half);
+        const cloneSlides = Array.from(slidesAll).slice(half + 1);
+        cloneSlides.push(slidesAll[half]); //add first slide to end of clone slides for looping effect
 
+        //define colors for slides
+        const colors = ["#06D7FC47", "#D004FB25", "#FBD60447", "#F5188a30","#06D7FC47", "#D004FB25", "#FBD60447", "#F5188a30"];
+
+        //intial clone position
+        cloneSlider.style.transform = `rotate(90deg)`;
+        setTimeout(() => {
+            cloneSlider.style.transition = "transform 1s cubic-bezier(0.77, 0, 0.175, 1)";  //give clone correct transition animation
+        }, 20);
+
+
+        function showSlide(slideIndex) {
+            //hide all slides
             for (let i = 0; i < slides.length; i++) {
                 slides[i].style.display = 'none';
             }
-
-            slides[slideIndex].style.display = 'block';
-            image.style.transform = `rotate(${currentAngle}deg)`;
-            sliderContainer.style.backgroundColor = colors[slideIndex]; // Fixed variable name from currentIndex to slideIndex
+            //show current slide
+            slides[slideIndex].style.display = 'flex';
+            slider.style.backgroundColor = colors[slideIndex];
         }
 
-        function prevSlide() {
-            currentAngle += 90; // Adjusted to correctly rotate in the opposite direction
-            if (slideIndex === 0) {
-                showSlide(slides.length - 1);
-            } else {
-                showSlide(slideIndex - 1);
+        function showIcon(slideIndex) {
+            //hide all icons
+            for (let i = 0; i < icons.length; i++) {
+                icons[i].style.opacity = 0;
             }
+            //show current icon
+            icons[slideIndex].style.opacity = 1;
+        }
+
+        function showCloneSlide(slideIndex) {
+            //hide all clone slides
+            for (let i = 0; i < cloneSlides.length; i++) {
+                cloneSlides[i].style.display = 'none';
+            }
+            //show current clone slide
+            cloneSlides[slideIndex].style.display = 'flex';
+            cloneSlider.style.backgroundColor = colors[slideIndex + 1];
         }
 
         function nextSlide() {
-            currentAngle -= 90;
-            if (slideIndex === slides.length - 1) {
-                showSlide(0);
+            //Rotate both sliders
+            slider.style.transform = `rotate(-90deg)`;
+            cloneSlider.style.transform = `rotate(0deg)`;
+
+            //Show next icon or reset icons to beginning
+            if (slideIndex === slides.length - 1) { //if at the last slide
+                showIcon(0);    //show first icon
             } else {
-                showSlide(slideIndex + 1);
+                showIcon(slideIndex + 1);   //show next icon
             }
+
+            //Show next slide or reset slides to beginning, also rotate slides back to switch out clone for normal slide
+            setTimeout(() => {  //wait until animation is done
+                if (slideIndex === slides.length - 1) { //if at the last slide
+                    showSlide(0);   //show first slide
+                    setTimeout(() => {  //wait until new slide is shown
+                        //remove transition animations to make instant switch
+                        slider.style.transition = "none";
+                        cloneSlider.style.transition = "none";
+                        //rotate sliders back
+                        slider.style.transform = `rotate(0deg)`;
+                        cloneSlider.style.transform = `rotate(90deg)`;
+                        //add transitions animations back in
+                        setTimeout(() => { //wait until instant rotation is done
+                            slider.style.transition = "transform 1s cubic-bezier(0.77, 0, 0.175, 1)";
+                            cloneSlider.style.transition = "transform 1s cubic-bezier(0.77, 0, 0.175, 1)";
+                        }, 20);
+                        showCloneSlide(0);  //show second slide for clone (beginning)
+                        slideIndex = 0; //increase slide index
+                    }, 20);
+                } else {
+                    showSlide(slideIndex + 1);  //show next slide
+                    setTimeout(() => {  //wait until next slide is shown
+                        //remove transition animations to make instant switch
+                        slider.style.transition = "none";
+                        cloneSlider.style.transition = "none";
+                        //rotate slides back
+                        slider.style.transform = `rotate(0deg)`;
+                        cloneSlider.style.transform = `rotate(90deg)`;
+                        //add transitions animations back in
+                        setTimeout(() => {  //wait until instant rotation is done
+                            slider.style.transition = "transform 1s cubic-bezier(0.77, 0, 0.175, 1)";
+                            cloneSlider.style.transition = "transform 1s cubic-bezier(0.77, 0, 0.175, 1)";
+                        }, 20);
+                        showCloneSlide(slideIndex + 1);  //show next slide for clone
+                        slideIndex += 1; //increase slide index
+                    }, 20);
+                }
+            }, 1000);   //same time as transition animation
         }
 
-        showSlide(slideIndex);
+        
+        // function prevSlide() {
+        //     currentAngle += 90; // Adjusted to correctly rotate in the opposite direction
+        //     if (slideIndex === 0) {
+        //         showSlide(slides.length - 1);
+        //     } else {
+        //         showSlide(slideIndex - 1);
+        //     }
+        // }
 
-        const prevButton = sliderContainer.querySelector('.prev-button');
+
+        showSlide(slideIndex);  //show first slide
+        showIcon(slideIndex);   //show first icon
+        showCloneSlide(slideIndex); //show second slide for clone
+
+
+        //Button section
         const nextButton = sliderContainer.querySelector('.next-button');
+        //const prevButton = sliderContainer.querySelector('.prev-button');
 
-        prevButton.addEventListener('click', prevSlide);
         nextButton.addEventListener('click', nextSlide);
+        // prevButton.addEventListener('click', prevSlide);
     }
 
-    const sliderContainers = document.querySelectorAll('.slider-container');
-    sliderContainers.forEach(initSlider);
+    const sliderContainers = document.querySelectorAll('.slider-container');    //Select all slider containers
+    sliderContainers.forEach(initSlider);   //Initialize each slider
 });

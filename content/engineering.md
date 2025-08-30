@@ -19,7 +19,7 @@ toc:
 
 
 ### Cycle 1: Sushi S1 {#h1-1}
-{{< eng-slider-container id="slider3" >}}
+{{< eng-slider-container title="Retrons">}}
     {{< eng-slide stage="Design">}}
 During the initial planning process of our project, we decided to use an antimicrobial peptide called Sushi S1 which derives from the lipopolysaccharide (LPS)-binding region of Factor C of horseshoe crabs. Our literature research showed that Sushi S1 has one of the lowest minimum inhibitory concentrations (MIC) and minimum bactericidal concentrations (MBC) against gram-negative bacteria like *E.&nbsp;coli* in general [[1]](#Ref1) and our target pathogen *Pseudomonas aeruginosa* in particular [[2]](#Ref2). By choosing a highly effective AMP, we want to make sure that as much bacteria as possible are killed upon delivery of the plasmid and induction of peptide expression.
 
