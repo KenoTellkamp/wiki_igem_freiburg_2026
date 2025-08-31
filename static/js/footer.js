@@ -3,7 +3,7 @@
     icons.forEach(function(icon) {
       var service = icon.getAttribute('data-service');
       if (service) {  
-        fetch('https://static.igem.wiki/teams/5057/social-icons/' + service + '.svg')
+        fetch('https://static.igem.wiki/teams/5672/logos/' + service + '.svg')
           .then(function(response) {
             return response.text();
           })

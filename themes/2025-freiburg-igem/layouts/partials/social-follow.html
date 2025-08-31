@@ -1,17 +1,17 @@
-{{ $socials := where (partialCached "func/socials/Get" "socials/Get") "follow" "!=" false }}
+<!-- {{ $socials := where (partialCached "func/socials/Get" "socials/Get") "follow" "!=" false }}
 <div class="ananke-socials tr mt3">
   {{ range $socials }}
     <a href="{{ .url }}" target="_blank" class="{{ .name }} ananke-social-link link-transition stackoverflow link dib z-999" title="{{ .label }} link" rel="noopener" aria-label="follow on {{ .label }}——Opens in a new window">
       <span class="icon" data-service="{{ .name }}"></span>
     </a>
   {{ end }}
-</div>
+</div> -->
 
-<!-- <div class="ananke-socials">
+<div class="ananke-socials">
   <a href="https://instagram.com" class="ananke-social-link dib">
-    <img class="social-icon" src="https://static.igem.wiki/teams/5672/larrys/bfh-fig-lampray1isause-modified.svg">
+    <img class="social-icon" src="https://static.igem.wiki/teams/5672/logos/instagram.svg">
   </a>
   <a href="https://twitter.com" class="ananke-social-link dib">
-    <img class="social-icon" src="https://static.igem.wiki/teams/5672/larrys/bfh-fig-lampray1isause-modified.svg">
+    <img class="social-icon" src="https://static.igem.wiki/teams/5672/logos/linkedin.svg">
   </a>
-</div> -->
+</div>
