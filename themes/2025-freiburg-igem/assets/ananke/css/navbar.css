@@ -11,13 +11,22 @@
     display: block;
   }
 
+  .second-navbar{
+    display:none;
+  }
+
+  .second-nav-menu{
+    display:none;
+    margin-top: 2rem;
+  }
+
   .logo{
-    width: 30px;
+    width: 25px;
     transform: scale(4);
     transform-origin: top left;
   }
 
-  .second-navbar{
+  .first-navbar{
     border-bottom: 2.2rem solid #5aaeae
   }
 
@@ -144,8 +153,12 @@
       width: 20px;
     }
 
-    .second-navbar{
+    .first-navbar{
       border-bottom: 2rem solid #5aaeae
+    }
+
+    .second-navbar{
+      display:none;
     }
 }
 
@@ -153,28 +166,45 @@
   @media screen and (max-width: 767px) {
     .hamburger-icon {
       display: block;
+      cursor:pointer;
       background-color:transparent;
       position:absolute;
       align-items: center;
       border: none;
-      top: 20px; 
+      top: 30px; 
       right: 15px;
+    }
+
+    .first-navbar{
+      display:none;
     }
 
     .nav-menu {
       display: none;
-      text-align:center;
     }
 
-    .nav-menu.active {
+    .second-navbar{
+      display:block;
+      border-top: 1.5rem solid #30646d;
+      min-height: 4rem;
+    }
+
+    .second-nav-menu.active {
       display: flex;
       flex-wrap: wrap;
-      justify-content: center;
+      justify-content:center;
     }
 
-    .dropbtn{
-      display: inline-block;
-    }
+    .dropbtn {
+      background-color:transparent;
+      color:#30646d;
+      padding: 10px;
+      border: none;
+      cursor: pointer;
+      display: inline-block; /* Make it a flex container */
+      align-items: center; /* Center children vertically */
+      justify-content: center; /* Center children horizontally (optional) */
+  }
 
     .dropdown-content {
       position: static;
@@ -184,34 +214,35 @@
       transform: none;
     }
 
-  .dropdown-content.active {
+   .dropdown-content.active {
     display: flex; /* Show dropdown content */
     width: 100%;
     justify-content: center;
     align-items: center;
     flex-direction: column;
     display: inline-block;
-  }
+   }
 
     .dropdown-content a {
-      font-size: 0.9rem;
+      font-size: 1.1rem;
       display: inline-block;
       border-top: 2px solid transparent;
-      background-color: #5a52d0;
       margin-top: 3px;
     }
 
+    /*content with submenu*/
     .children{
       width: 100%;
-      font-size: 0.9rem;
-      text-align: center;
+      font-size: 1.1rem;
+      text-align: right;
     }
 
+    /*content without submenu*/
     .nav-items{
       width: 100%;
       flex-direction: column;
-      text-align: center;
-      font-size: 0.9rem;
+      text-align: right;
+      font-size: 1.1rem;
       padding: 10px;
     }
 
@@ -221,5 +252,12 @@
 
     .ul-class{
       padding: 0px;
+    }
+
+    .logo{
+      width: 20px;
+      top: 65px;
+      position: absolute;
+      transform-origin: bottom left;
     }
   }
