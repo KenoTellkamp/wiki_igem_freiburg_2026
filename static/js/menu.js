@@ -1,11 +1,14 @@
 function toggleMenu() {
   var navMenu = document.querySelector('.nav-menu');
+  var secondnavMenu = document.querySelector('.second-nav-menu');
   var menuButton = document.getElementById('menu-button');
 
   navMenu.classList.toggle('active');
+  secondnavMenu.classList.toggle('active');
+
 
   // If the nav menu is active, change the button text to 'X', otherwise change it back to '☰'
-  if (navMenu.classList.contains('active')) {
+  if (navMenu.classList.contains('active') || secondnavMenu.classList.contains('active')) {
       menuButton.textContent = 'X';
   } else {
       menuButton.textContent = '☰';
