@@ -8,6 +8,7 @@ document.addEventListener('DOMContentLoaded', function() {
         const cloneSlider = sliderContainer.querySelector('.slider-clone');
         const icons = sliderContainer.querySelectorAll('.slide-icon');
         const slidesAll = sliderContainer.querySelectorAll('.slide');
+        const buttons = sliderContainer.querySelectorAll('.button-icon');
 
         //split slides into normal and clone
         const half = Math.floor(slidesAll.length / 2);
@@ -34,6 +35,20 @@ document.addEventListener('DOMContentLoaded', function() {
             slides[slideIndex].style.display = 'flex';
             slider.style.backgroundColor = colors[slideIndex];
         }
+        
+        function dissappearText() {
+            for (let i = 0; i < slidesAll.length; i++) {
+                slidesAll[i].style.opacity = 0;
+            }
+            buttons.forEach(button => button.style.opacity = 0);
+        }
+
+        function appearText() {
+            for (let i = 0; i < slidesAll.length; i++) {
+                slidesAll[i].style.opacity = 1;
+            }
+            buttons.forEach(button => button.style.opacity = 1);
+        }
 
         function showIcon(slideIndex) {
             //hide all icons
@@ -55,6 +70,12 @@ document.addEventListener('DOMContentLoaded', function() {
         }
 
         function nextSlide() {
+            //Make text dissappear and reappear
+            // dissappearText(); //make text dissappear for transition
+            // setTimeout(() => {
+            //     appearText(); //make text reappear after transition
+            // }, 1000);
+
             //Rotate both sliders
             slider.style.transform = `rotate(-90deg)`;
             cloneSlider.style.transform = `rotate(0deg)`;
@@ -117,10 +138,6 @@ document.addEventListener('DOMContentLoaded', function() {
         // }
 
 
-        showSlide(slideIndex);  //show first slide
-        showIcon(slideIndex);   //show first icon
-        showCloneSlide(slideIndex); //show second slide for clone
-
 
         //Button section
         const nextButton = sliderContainer.querySelector('.next-button');
@@ -128,6 +145,10 @@ document.addEventListener('DOMContentLoaded', function() {
 
         nextButton.addEventListener('click', nextSlide);
         // prevButton.addEventListener('click', prevSlide);
+
+        showSlide(slideIndex);  //show first slide
+        showIcon(slideIndex);   //show first icon
+        showCloneSlide(slideIndex); //show second slide for clone
     }
 
     const sliderContainers = document.querySelectorAll('.slider-container');    //Select all slider containers
