@@ -101,7 +101,7 @@ Photo: iGEM Foundation (CC BY 2.0)
 ### Promotion Video
 
 <div class="video-container-contribution">
-    <iframe title="Freiburg: Our cool promotional video - Project Promotion [English]" src="https://video.igem.org/videos/embed/39f06265-cd5d-40be-a816-7b8ff2e400fc?subtitle=en" frameborder="0" allowfullscreen="" sandbox="allow-same-origin allow-scripts allow-popups allow-forms"></iframe>
+    <iframe title="Freiburg: Concave (2025) - Project Promotion [English]" width="560" height="315" src="https://video.igem.org/videos/embed/sJGR8vczjVKT9FHEc9azLp" style="border: 0px;" allow="fullscreen" sandbox="allow-same-origin allow-scripts allow-popups allow-forms"></iframe>
 </div>
 
 
