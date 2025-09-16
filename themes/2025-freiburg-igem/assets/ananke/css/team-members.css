@@ -46,7 +46,7 @@
 .speech-bubble-background.triangle-left::before {
     content: "";
     position: absolute;
-    left: -16px;
+    left: -14px;
     top: 40px;
     width: 0;
     height: 0;
@@ -58,7 +58,7 @@
 .speech-bubble-background.triangle-right::before {
     content: "";
     position: absolute;
-    right: -16px;
+    right: -14px;
     top: 40px;
     width: 0;
     height: 0;

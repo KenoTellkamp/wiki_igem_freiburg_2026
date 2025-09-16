@@ -7,7 +7,7 @@
     <h1 class="tc mb5">Wiki under construction, look at this protein instead:</h1>
   </div>
 
-  <div id="three-container" style="width: 900px; height: 600px; position: absolute; top: 400px; left: 50%; margin-left: -400px;">
+  <div id="three-container" style="width: 900px; height: 600px; position: relative; top: -100px; left: 50%; margin-left: -400px;">
     <script type="module">
       import { renderModel } from '/freiburg/js/test/render_repebody.js';
       if (Math.random() < 0.9)
@@ -24,7 +24,7 @@
       }
       else
       {
-        renderModel({ 
+        renderModel({
           modelPath:'https://static.igem.wiki/teams/5672/models/oiiai.glb', 
           containerID: "three-container",
           animationFunc: (model, deltaTime, elapsedTime) => {
