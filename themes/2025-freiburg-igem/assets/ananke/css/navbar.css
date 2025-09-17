@@ -176,7 +176,31 @@
       right: 0.3rem;
     }
 
+    .hamburger-icon.active {
+      display: none;
+      cursor:pointer;
+      background-color:transparent;
+      width: 1.8rem;
+      position:absolute;
+      align-items: center;
+      border: none;
+      top: 0.95rem; 
+      right: 0.3rem;
+    }
+
     .exit.X {
+      display: none;
+      cursor:pointer;
+      background-color:transparent;
+      width: 1.8rem;
+      position:absolute;
+      align-items: center;
+      border: none;
+      top: 0.95rem; 
+      right: 0.3rem;
+    }
+
+    .exit.X.active {
       display: block;
       cursor:pointer;
       background-color:transparent;
@@ -223,7 +247,7 @@
       position: static;
       display: none; /* Show dropdown content */
       width: 100%;
-      text-align: center;
+      text-align: right;
       transform: none;
       background-color: transparent;
     }
@@ -254,11 +278,8 @@
     }
 
      .dropdown-content a:hover {
-      color: inherit !important;
-      border: none !important;
-      border-radius: 0 !important;
-      background: none !important;
-      cursor: default !important;
+      color: #f8ddb0 !important;
+      border: none;
   }
 
     /*content with submenu*/
