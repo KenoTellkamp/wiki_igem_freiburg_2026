@@ -6,11 +6,11 @@ function toggleMenu() {
 
 
   // If the nav menu is active, change the button text to 'X', otherwise change it back to '☰'
-  if (secondnavMenu.classList.contains('active')) {
-      menuButton.textContent = 'X';
-  } else {
-      menuButton.textContent = '☰';
-  }
+  // if (secondnavMenu.classList.contains('active')) {
+  //     menuButton.textContent = 'X';
+  // } else {
+  //     menuButton.textContent = '☰';
+  // }
 }
 
 

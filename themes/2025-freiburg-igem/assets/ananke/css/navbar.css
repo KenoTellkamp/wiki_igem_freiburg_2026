@@ -168,11 +168,24 @@
       display: block;
       cursor:pointer;
       background-color:transparent;
+      width: 1.8rem;
       position:absolute;
       align-items: center;
       border: none;
-      top: 30px; 
-      right: 15px;
+      top: 0.95rem; 
+      right: 0.3rem;
+    }
+
+    .exit.X {
+      display: block;
+      cursor:pointer;
+      background-color:transparent;
+      width: 1.8rem;
+      position:absolute;
+      align-items: center;
+      border: none;
+      top: 0.95rem; 
+      right: 0.3rem;
     }
 
     .first-navbar{
@@ -212,6 +225,7 @@
       width: 100%;
       text-align: center;
       transform: none;
+      background-color: transparent;
     }
 
    .dropdown-content.active {
@@ -223,17 +237,34 @@
     display: inline-block;
    }
 
-    .dropdown-content a {
-      font-size: 1.1rem;
-      display: inline-block;
-      border-top: 2px solid transparent;
-      margin-top: 3px;
+     .dropdown.active .dropdown-content {
+    display: flex;
+    flex-direction: column;
+    white-space: nowrap;
     }
+
+    .dropdown-content a {
+      color: white;
+      font-size: 1.1rem;
+      font-family: 'Tilda', sans-serif;
+      display: inline-block;
+      border: none;
+      margin-top: 3px;
+      padding-right: 2rem;
+    }
+
+     .dropdown-content a:hover {
+      color: inherit !important;
+      border: none !important;
+      border-radius: 0 !important;
+      background: none !important;
+      cursor: default !important;
+  }
 
     /*content with submenu*/
     .children{
       width: 100%;
-      font-size: 1.1rem;
+      font-size: 1.3rem;
       text-align: right;
     }
 
@@ -242,8 +273,10 @@
       width: 100%;
       flex-direction: column;
       text-align: right;
-      font-size: 1.1rem;
+      font-size: 1.3rem;
+      font-weight: bold;
       padding: 10px;
+      padding-right: 2rem;
     }
 
     .drop-triangle{

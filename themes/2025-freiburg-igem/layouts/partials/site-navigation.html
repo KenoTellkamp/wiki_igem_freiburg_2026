@@ -49,12 +49,15 @@
       {{ end }}
     </a>
   <div class="nav-container items-center justify-between center ma0">
-    <button id="menu-button" class="hamburger-icon f2" style= "color:#e7eff1" onclick="toggleMenu()">
-      ☰
+    <button id="menu-button" class="hamburger-icon f2" onclick="toggleMenu()">
+      <img src="https://static.igem.wiki/teams/5672/symbols/hamburger.svg" class="hamburger-icon">
+    </button> 
+    <button id="menu-button" class="exit X f2" onclick="toggleMenu()">
+      <img src="https://static.igem.wiki/teams/5672/symbols/exit-dark-blue-light-blue.svg" class="exit X">
     </button> 
     <div class="ma0 second-nav-menu"> 
       {{ if .Site.Menus.main }}
-        <ul class="ma0 tc f3 ul-class">
+        <ul class="ma0 tr f3 ul-class">
           {{ range sort .Site.Menus.main "Weight" }}
             {{ if .URL }}
               <li class="list nav-items f5 fw4 dib w-100 pl3">
@@ -63,13 +66,13 @@
             {{ else if .HasChildren }}
               <li class="list children f5 fw4 dib w-100 ma0 pl3">
                 <div class="dropdown ma0 relative dib">
-                  <button class="dropbtn ma0 pa2 nowrap" onclick="toggleDropdown(event)">
+                  <button class="dropbtn ma0 pa2 nowrap fw9" onclick="toggleDropdown(event)">
                     {{ .Name }}
-                    <img src="https://static.igem.wiki/teams/5057/dropdown.svg" class="pl2 drop-triangle">
+                    <img src="https://static.igem.wiki/teams/5672/symbols/down-arrow-dark-blue.svg" class="pl2 drop-triangle">
                   </button>
-                  <div class="dropdown-content ma0 dn absolute z-1 br-pill ph1">
+                  <div class="dropdown-content ma0 dn absolute z-1 ph1 fw9">
                     {{ range sort .Children "Weight" }}
-                    <a href="{{ .URL }}" class="pa1 no-underline db fw9">{{ .Name }}</a>
+                    <a href="{{ .URL }}" class="pa1 no-underline db">{{ .Name }}</a>
                     {{ end }}
                   </div>
                 </div>
