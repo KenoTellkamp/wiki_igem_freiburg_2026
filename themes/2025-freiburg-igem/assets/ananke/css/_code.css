@@ -308,7 +308,7 @@ border-bottom: none;
   z-index: 100;
 }
 
-#div1Descr {
+.box-with-shadow {
   font-family:verdana;
   background-color:#faefdb;
   border-radius: 10px;
@@ -316,6 +316,7 @@ border-bottom: none;
   word-spacing: -2px;
   height: auto;
   margin-left: 10px;
+  margin-bottom: 30px;
   height:max-content;
   box-shadow: -10px 10px #fa907a;
 }

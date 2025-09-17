@@ -23,7 +23,7 @@ export function renderModel({modelPath, containerID, animationFunc=(model, delta
     renderer.setClearColor(0x000000, 0); // make background transparent
     renderer.setPixelRatio(window.devicePixelRatio); // solves low-res problems???
     renderer.setSize(container.clientWidth, container.clientHeight);
-    renderer.domElement.style.position = 'absolute';
+    //renderer.domElement.style.position = 'relative';
     container.appendChild(renderer.domElement); // match size and position of element with id containerID
 
     // Light (ideally remove light and change material to unlit)
