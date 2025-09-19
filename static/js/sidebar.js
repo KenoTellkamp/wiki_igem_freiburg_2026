@@ -2,17 +2,44 @@ document.addEventListener("DOMContentLoaded", function() {
     let headerHeight = document.querySelector('header').offsetHeight;
 
     // Handle click events
-    document.querySelectorAll('#sidebar ul li a[href^="#"]').forEach(anchor => {
+    document.querySelectorAll('.sidebar-chapter-background a[href^="#"]').forEach(anchor => {
         anchor.addEventListener('click', function(e) {
             e.preventDefault(); // prevents default behaviour to make modifying possible
 
             // Remove 'active' class from all sidebar links
-            document.querySelectorAll('#sidebar ul li a').forEach(link => {
+            document.querySelectorAll('.sidebar-chapter').forEach(link => {
                 link.classList.remove('active');
             });
+            document.querySelectorAll('.sidebar-chapter-background').forEach(link => {
+                link.classList.remove('active');
+                if (link.querySelector(".dropdown-button")) {
+                    link.querySelector(".dropdown-button").querySelectorAll('img').forEach(arrow => arrow.classList.remove('rotate_button'));
+                }
+            });
+            document.querySelectorAll(".subpoints").forEach(subpoint => {
+                subpoint.classList.remove("visible");
+                subpoint.classList.remove("active");
+            })
 
             // Add 'active' class to the clicked link
             this.classList.add('active');
+
+            if (this.parentElement.classList.contains("sidebar-chapter-background")) {
+                this.parentElement.classList.add('active');
+            }
+
+            if (this.parentElement.querySelector(".subpoints")) {
+                this.parentElement.querySelector(".subpoints").classList.add('visible');
+                this.parentElement.querySelector(".subpoints").classList.add("active");
+                this.parentElement.querySelector(".dropdown-button").querySelectorAll('img').forEach(arrow => arrow.classList.add('rotate_button'));
+            }
+
+            if (this.classList.contains("subpoint")) {
+                this.parentElement.parentElement.classList.add("visible");
+                this.parentElement.parentElement.classList.add("active");
+                this.parentElement.parentElement.parentElement.classList.add("active");
+                this.parentElement.parentElement.parentElement.querySelector(".dropdown-button").querySelectorAll('img').forEach(arrow => arrow.classList.add('rotate_button'));
+            }
 
             var targetElement = document.querySelector(this.getAttribute('href'));
             // defines how the and where to scroll
@@ -27,7 +54,7 @@ document.addEventListener("DOMContentLoaded", function() {
     });
 
     // Toggle function for submenu only if the dropdown-button gets clicked
-    const pointsWithSubpoints = document.querySelectorAll('#sidebar li.has-subpoints');
+    const pointsWithSubpoints = document.querySelectorAll('.sidebar-chapter-background.has-subpoints');
     pointsWithSubpoints.forEach(point => {
         const dropdownButton = point.querySelector('.dropdown-button');
         if (dropdownButton) {
@@ -39,6 +66,7 @@ document.addEventListener("DOMContentLoaded", function() {
 
                 if (subpoints) {
                     subpoints.classList.toggle('visible');
+                    point.classList.toggle("active");
                 }
 
                 // Call toggleRotate to rotate the image
@@ -47,13 +75,13 @@ document.addEventListener("DOMContentLoaded", function() {
         }
     });
     function toggleRotate(button) {
-        const img = button.querySelector('img');
-        img.classList.toggle('rotate_button');
+        const img = button.querySelectorAll('img');
+        img.forEach(arrow => arrow.classList.toggle('rotate_button'));
     }
 
     // Handle scroll events
     var sections = document.querySelectorAll('main section');
-    var sidebarLinks = document.querySelectorAll('#sidebar ul li a');
+    var sidebarLinks = document.querySelectorAll('.sidebar-chapter');
 
     var observerOptions = {
         root: null,
@@ -69,7 +97,7 @@ document.addEventListener("DOMContentLoaded", function() {
                     link.classList.remove('active');
                 });
                 // Add 'active' class to the corresponding sidebar link
-                let activeLink = document.querySelector(`#sidebar ul li a[href="#${entry.target.id}"]`);
+                let activeLink = document.querySelector(`.sidebar-chapter[href="#${entry.target.id}"]`);
                 console.log(activeLink)
 
                 if (activeLink) {
