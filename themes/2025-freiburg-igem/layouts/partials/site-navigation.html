@@ -39,16 +39,16 @@
   </div>
 </nav>
 <nav class="ph2 ph3-ns second-navbar" role="navigation" style="background-color:#5aaeae">
-  <a href="{{ .Site.Home.RelPermalink }}" class="f3 fw2 hover-white no-underline white-90 dib flex items-center">
-      {{ with .Site.Params.site_logo }}
-        <div class="pv1 ma0">
-          <img src="{{ . }}" alt="{{ $.Site.Title }}" class="logo"/>
-        </div>
-      {{ else }}
-        {{ $.Site.Title }}
-      {{ end }}
-    </a>
-  <div class="nav-container items-center justify-between center ma0">
+  <div class="nav-container items-center justify-between center ma0"></div>
+    <a href="{{ .Site.Home.RelPermalink }}" class="f3 fw2 dib flex items-center">
+        {{ with .Site.Params.site_logo }}
+          <div class="pv1 ma0">
+            <img src="{{ . }}" alt="{{ $.Site.Title }}" class="logo"/>
+          </div>
+        {{ else }}
+          {{ $.Site.Title }}
+        {{ end }}
+      </a>
     <button id="menu-button" class="hamburger-icon f2" onclick="toggleMenu()">
       <img src="https://static.igem.wiki/teams/5672/symbols/hamburger.svg" class="hamburger-icon">
     </button> 

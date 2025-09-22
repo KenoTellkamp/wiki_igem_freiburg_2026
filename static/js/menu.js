@@ -56,8 +56,22 @@ document.addEventListener("DOMContentLoaded", function() {
         });
       });
     });
+
+// Handle scroll events
+
+// Change logo size on scroll
+  window.addEventListener("scroll", function() {
+  const logo = document.querySelector(".logo");
+
+  if (window.scrollY > 50) {
+    logo.classList.add("scrolled");
+  } else {
+    logo.classList.remove("scrolled");
+  }
+});
+
   
-   // Handle scroll events
+   
    window.addEventListener('scroll', function() {
     var fromTop = window.scrollY + headerHeight;
 

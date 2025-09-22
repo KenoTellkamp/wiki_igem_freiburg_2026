@@ -30,6 +30,12 @@
     border-bottom: 2.2rem solid #5aaeae
   }
 
+  /* Logo gets smaller when scrolling down */
+  .logo.scrolled {
+    width: 20px;
+    transform: scale(2.7);              
+  }
+
 /*menu*/
   .dropbtn {
       background-color: #30646d;
@@ -122,7 +128,7 @@
   
   
   
-  @media screen and (min-width: 768px) and (max-width:1224px) {
+  @media screen and (min-width: 917px) and (max-width:1224px) {
     .dropdown-content {
       top: 39px;
     }
@@ -163,7 +169,7 @@
 }
 
   /* Only show the hamburger icon and hide the navigation menu at a device width of 1070px or less */
-  @media screen and (max-width: 767px) {
+  @media screen and (max-width: 917px) {
     .hamburger-icon {
       display: block;
       cursor:pointer;
