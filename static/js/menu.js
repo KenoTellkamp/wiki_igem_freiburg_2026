@@ -59,16 +59,16 @@ document.addEventListener("DOMContentLoaded", function() {
 
 // Handle scroll events
 
-// Change logo size on scroll
-  window.addEventListener("scroll", function() {
-  const logo = document.querySelector(".logo");
+  // Change logo size on scroll
+    window.addEventListener("scroll", function() {
+    const logo = document.querySelector(".logo");
 
-  if (window.scrollY > 50) {
-    logo.classList.add("scrolled");
-  } else {
-    logo.classList.remove("scrolled");
-  }
-});
+    if (window.scrollY > 10) {
+      logo.classList.add("scrolled");
+    } else {
+      logo.classList.remove("scrolled");
+    }
+  });
 
   
    

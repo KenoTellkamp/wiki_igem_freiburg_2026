@@ -32,8 +32,10 @@
 
   /* Logo gets smaller when scrolling down */
   .logo.scrolled {
-    width: 20px;
-    transform: scale(2.7);              
+    width: 22px;
+    transform: scale(3.2);    
+    position: absolute;
+    top: 0.25rem;          
   }
 
 /*menu*/
@@ -157,6 +159,14 @@
 
     .logo{
       width: 20px;
+    }
+
+    /* Logo gets smaller when scrolling down */
+    .logo.scrolled {
+      width: 20px;
+      transform: scale(3);    
+      position: absolute;
+      top: 0.3rem;          
     }
 
     .first-navbar{
@@ -316,8 +326,15 @@
 
     .logo{
       width: 20px;
-      top: 55px;
-      position: relative;
-      transform-origin: bottom left;
+      transform: scale(3.5);
+      transform-origin: left;
+    }
+
+    /* Logo gets smaller when scrolling down */
+    .logo.scrolled {
+      width: 17px;
+      transform: scale(3); 
+      position: absolute;
+      top: 1rem;
     }
   }
