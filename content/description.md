@@ -10,7 +10,7 @@ toc:
     text: "Abstract"
     subpoints: 
       - id: "h1-1"
-        text: "subpoint 1"
+        text: "Subpoint 1"
   - id: "h7"
     text: "References"
 ---
