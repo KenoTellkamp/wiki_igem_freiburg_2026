@@ -326,15 +326,17 @@
 
     .logo{
       width: 20px;
-      transform: scale(3.5);
-      transform-origin: left;
+      transform: scale(3);
+      position: absolute;
+      top: 0.15rem;
     }
 
     /* Logo gets smaller when scrolling down */
-    .logo.scrolled {
+    /*.logo.scrolled {
       width: 17px;
       transform: scale(3); 
       position: absolute;
       top: 1rem;
-    }
+      background-color: red;
+    }*/
   }
