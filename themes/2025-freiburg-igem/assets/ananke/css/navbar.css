@@ -1,4 +1,4 @@
-/*Normal sized display, min 1024px*/
+/*Normal sized display, min 1250px*/
 /*General stuff*/
 
   /* Hide the hamburger icon by default */
@@ -22,8 +22,11 @@
 
   .logo{
     width: 25px;
-    transform: scale(5);
+    transform: scale(4);
     transform-origin: top left;
+    transition: transform 0.3s cubic-bezier(0.77, 0, 0.175, 1), width 0.3s ease; 
+    position: absolute;
+    top: 0.25rem;      
   }
 
   .first-navbar{
@@ -32,10 +35,8 @@
 
   /* Logo gets smaller when scrolling down */
   .logo.scrolled {
-    width: 22px;
-    transform: scale(3.2);    
-    position: absolute;
-    top: 0.25rem;          
+    /* width: 22px; */
+    transform: scale(3.2);     
   }
 
 /*menu*/
@@ -130,7 +131,7 @@
   
   
   
-  @media screen and (min-width: 917px) and (max-width:1224px) {
+  @media screen and (min-width: 917px) and (max-width:1250px) {
     .dropdown-content {
       top: 39px;
     }
