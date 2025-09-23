@@ -3,19 +3,23 @@
   <aside id="sidebar">
     <ul class="sidebar_ul">
       {{ range .Page.Params.toc }}
-      <li class="{{ if .subpoints }}has-subpoints{{ end }}">
-        <a href="#{{ .id }}">
+      <li class="mb2 {{ if .subpoints }}has-subpoints{{ end }} sidebar-chapter-background">
+        <a class="sidebar-chapter" href="#{{ .id }}">
           {{ .text | safeHTML}}
           {{ if .subpoints }}
             <button class="dropdown-button" style="z-index: 10;" >
-              <img src="https://static.igem.wiki/teams/5057/dropdown-black.svg" class="drop-triangle">
+              <img src="https://static.igem.wiki/teams/5672/symbols/down-arrow-salmon.svg" class="sidebar-drop-triangle" alt="Dropdown arrow">
+              <img src="https://static.igem.wiki/teams/5672/symbols/down-arrow-dark-red.svg" class="sidebar-drop-triangle second-triangle" alt="Dropdown arrow">
             </button>
           {{ end }}
         </a>
         {{ if .subpoints }}
-          <ul class="subpoints">
+          <ul class="subpoints pa0">
             {{ range .subpoints }}
-              <li class="subpoint-item"><a href="#{{ .id }}">{{ .text | safeHTML }}</a></li>
+              <li class="flex items-center">
+                <img class="bullet-point-arrow" src="https://static.igem.wiki/teams/5672/symbols/down-arrow-dark-red.svg" alt="Bullet point">
+                <a class="subpoint" href="#{{ .id }}">{{ .text | safeHTML }}</a>
+              </li>
             {{ end }}
           </ul>
         {{ end }}

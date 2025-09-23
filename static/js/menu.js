@@ -1,16 +1,11 @@
 function toggleMenu() {
   var secondnavMenu = document.querySelector('.second-nav-menu');
   var menuButton = document.getElementById('menu-button');
+  var exitButton = document.getElementById('exit-button');
 
   secondnavMenu.classList.toggle('active');
-
-
-  // If the nav menu is active, change the button text to 'X', otherwise change it back to '☰'
-  if (secondnavMenu.classList.contains('active')) {
-      menuButton.textContent = 'X';
-  } else {
-      menuButton.textContent = '☰';
-  }
+  menuButton.classList.toggle('active');
+  exitButton.classList.toggle('active');
 }
 
 
@@ -61,8 +56,22 @@ document.addEventListener("DOMContentLoaded", function() {
         });
       });
     });
+
+// Handle scroll events
+
+  // Change logo size on scroll
+    window.addEventListener("scroll", function() {
+    const logo = document.querySelector(".logo");
+
+    if (window.scrollY > 10) {
+      logo.classList.add("scrolled");
+    } else {
+      logo.classList.remove("scrolled");
+    }
+  });
+
   
-   // Handle scroll events
+   
    window.addEventListener('scroll', function() {
     var fromTop = window.scrollY + headerHeight;
 

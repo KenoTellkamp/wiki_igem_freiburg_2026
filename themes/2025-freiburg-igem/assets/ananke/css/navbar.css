@@ -1,4 +1,4 @@
-/*Normal sized display, min 1024px*/
+/*Normal sized display, min 1250px*/
 /*General stuff*/
 
   /* Hide the hamburger icon by default */
@@ -24,10 +24,19 @@
     width: 25px;
     transform: scale(4);
     transform-origin: top left;
+    transition: transform 0.3s cubic-bezier(0.77, 0, 0.175, 1), width 0.3s ease; 
+    position: absolute;
+    top: 0.25rem;      
   }
 
   .first-navbar{
     border-bottom: 2.2rem solid #5aaeae
+  }
+
+  /* Logo gets smaller when scrolling down */
+  .logo.scrolled {
+    /* width: 22px; */
+    transform: scale(3.2);     
   }
 
 /*menu*/
@@ -122,7 +131,7 @@
   
   
   
-  @media screen and (min-width: 768px) and (max-width:1224px) {
+  @media screen and (min-width: 917px) and (max-width:1250px) {
     .dropdown-content {
       top: 39px;
     }
@@ -153,6 +162,14 @@
       width: 20px;
     }
 
+    /* Logo gets smaller when scrolling down */
+    .logo.scrolled {
+      width: 20px;
+      transform: scale(3);    
+      position: absolute;
+      top: 0.3rem;          
+    }
+
     .first-navbar{
       border-bottom: 2rem solid #5aaeae
     }
@@ -163,16 +180,53 @@
 }
 
   /* Only show the hamburger icon and hide the navigation menu at a device width of 1070px or less */
-  @media screen and (max-width: 767px) {
+  @media screen and (max-width: 917px) {
     .hamburger-icon {
       display: block;
       cursor:pointer;
       background-color:transparent;
+      width: 1.8rem;
       position:absolute;
       align-items: center;
       border: none;
-      top: 30px; 
-      right: 15px;
+      top: 0.95rem; 
+      right: 0.3rem;
+    }
+
+    .hamburger-icon.active {
+      display: none;
+      cursor:pointer;
+      background-color:transparent;
+      width: 1.8rem;
+      position:absolute;
+      align-items: center;
+      border: none;
+      top: 0.95rem; 
+      right: 0.3rem;
+    }
+
+    .exit.X {
+      display: none;
+      cursor:pointer;
+      background-color:transparent;
+      width: 1.8rem;
+      position:absolute;
+      align-items: center;
+      border: none;
+      top: 0.95rem; 
+      right: 0.3rem;
+    }
+
+    .exit.X.active {
+      display: block;
+      cursor:pointer;
+      background-color:transparent;
+      width: 1.8rem;
+      position:absolute;
+      align-items: center;
+      border: none;
+      top: 0.95rem; 
+      right: 0.3rem;
     }
 
     .first-navbar{
@@ -210,8 +264,9 @@
       position: static;
       display: none; /* Show dropdown content */
       width: 100%;
-      text-align: center;
+      text-align: right;
       transform: none;
+      background-color: transparent;
     }
 
    .dropdown-content.active {
@@ -223,17 +278,31 @@
     display: inline-block;
    }
 
-    .dropdown-content a {
-      font-size: 1.1rem;
-      display: inline-block;
-      border-top: 2px solid transparent;
-      margin-top: 3px;
+     .dropdown.active .dropdown-content {
+    display: flex;
+    flex-direction: column;
+    white-space: nowrap;
     }
+
+    .dropdown-content a {
+      color: white;
+      font-size: 1.1rem;
+      font-family: 'Tilda', sans-serif;
+      display: inline-block;
+      border: none;
+      margin-top: 3px;
+      padding-right: 2rem;
+    }
+
+     .dropdown-content a:hover {
+      color: #f8ddb0 !important;
+      border: none;
+  }
 
     /*content with submenu*/
     .children{
       width: 100%;
-      font-size: 1.1rem;
+      font-size: 1.3rem;
       text-align: right;
     }
 
@@ -242,8 +311,10 @@
       width: 100%;
       flex-direction: column;
       text-align: right;
-      font-size: 1.1rem;
+      font-size: 1.3rem;
+      font-weight: bold;
       padding: 10px;
+      padding-right: 2rem;
     }
 
     .drop-triangle{
@@ -256,8 +327,8 @@
 
     .logo{
       width: 20px;
-      top: 65px;
+      transform: scale(3);
       position: absolute;
-      transform-origin: bottom left;
+      top: 0.15rem;
     }
   }

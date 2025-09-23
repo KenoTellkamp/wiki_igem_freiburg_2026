@@ -11,26 +11,36 @@
     border: none;
     padding: 0;
     cursor: pointer;
-    min-width: 35px; /* Adjust the width as needed */
-    height: 40px; /* Adjust the height as needed */
+    width: 1.4rem;
+    height: 100%;
     display: flex;
     align-items: center;
     justify-content: center;
-    box-sizing: border-box; /* Include border in the button's dimensions */
     z-index: 10; /* Ensure the button is above other elements */
 }
 
-/* Style for the image inside the button */
-.dropdown-button img {
-    max-width: 60%; /* Ensure the image fits well within the button */
-    display: block;
-    transition: transform 0.3s ease; /* Smooth transition for rotation */
+/* Style for dropdown arrow */
+.sidebar-drop-triangle {
+    width: 100%;
+    transition: transform 0.3s ease, opacity 0.3s ease; /* Smooth transition for rotation */
     transform-origin: center; /* Ensure the image rotates around its center */
+    max-width: none;
+    position: relative;
+}
+/* Second arrow in different color */
+.second-triangle {
+    margin-left: -100%;
+    opacity: 0;
 }
 
-/* Rotate the image */
+/* Rotate the dropdown arrow and handle opacity for second arrow */
 .rotate_button {
     transform: rotate(180deg); /* Rotate the image 180 degrees */
+    opacity: 0;
+}
+
+.second-triangle.rotate_button {
+    opacity: 1;
 }
 
 #sidebar {
@@ -47,66 +57,114 @@
     margin-top: 10vh;
     border-radius: 15px;
     margin-left: 3vw;
-    a:visited{
-        color: black;
-    }
-    a:hover{
-        font-weight: bold;
-    }
     a{
         text-decoration: none;
-    }
-    ul{
-        list-style-type: none
     }
 }
 
 #sidebar-placeholder {
     min-width: 10vw;
     position: sticky;
-    top: 10vh;
+    top: 20vh;  /* Sidebar doesn't move further up with scrolling until bottom is hit */
 }
 
 .sidebar_ul {
-    margin-left: -20px;
+    padding-left: 20px;
+    padding-right: 20px;
+    list-style-type: none
 }
 
 html {
     scroll-behavior: smooth;
 }
 
-/* Active state for subchapters */
-#sidebar ul li a {
+/* Chapter design */
+.sidebar-chapter {
     position: relative;
     display: flex;
     justify-content: space-between;
-    padding: 5px 15px;
+    align-items: center;
+    padding: 0px 12px 0px 12px;
     color: #b94351;
     text-decoration: none;
-    overflow: hidden; 
-    margin-right: 20px;
+    overflow: hidden;
+    font-weight: bold;
 }
 
-#sidebar ul li a::before {
+.sidebar-chapter:hover {
+    font-weight: bolder; /* doesn't do anything?*/
+}
+
+/* Active state chapter design */
+.sidebar-chapter.active {
+    color: black;
+    font-weight: bolder;
+}
+
+.sidebar-chapter::before {
     content: '';
     position: absolute;
-    bottom: 0;
+    bottom: -3.5px;
     left: 0;
     margin-right: 15px;
-    height: 90%; /* Height of the small bar */
+    height: 101.5%; /* Height of the small bar*/
     transform: translateY(-10%);
     background-color: #fa907a;
-    border-top-right-radius: 5px;
-    border-bottom-right-radius: 5px;
-    border-top-left-radius: 5px;
-    border-bottom-left-radius: 5px;
-    width: 6%;
+    border-radius: 5px;
+    width: 4%;
     z-index: -1;
     transition: width 0.5s ease-in-out;
+} 
+
+
+/* Hover state handling for chapter dependants */
+.sidebar-chapter:hover::before {
+    width: 100%;
 }
 
-#sidebar ul li a.active::before {
+.sidebar-chapter:hover .sidebar-drop-triangle {
+    opacity: 0;
+}
+
+.sidebar-chapter:hover .second-triangle {
+    opacity: 1;
+}
+
+
+/* Active state handling for all chapter dependants */
+.sidebar-chapter.active::before {
     width: 100%;
+}
+
+.sidebar-chapter.active .sidebar-drop-triangle {
+    opacity: 0;
+}
+
+.sidebar-chapter.active .second-triangle {
+    opacity: 1;
+}
+
+.sidebar-chapter-background.active .sidebar-chapter::before {
+    width: 100%;
+}
+
+.sidebar-chapter-background.active {
+    background-color: #fa907a;
+    border-radius: 5px;
+}
+
+
+/* Possibly removable, kept in in case it's needed in the navbar*/
+.drop-triangle {
+    height: 55%;
+}
+
+/* Arrow for bullet points */
+.bullet-point-arrow {
+    height: 0.35rem;
+    transform: rotate(-90deg);
+    max-width: 1.5rem;
+    margin: 0.2rem 0 0.1rem;
 }
 
 /* if subpoints exist */
@@ -114,21 +172,32 @@ html {
     cursor: pointer;
     margin-left: 5px;
   }
-
-  #sidebar .subpoints {
-    margin-left: -20px;
-  }
   
   #sidebar .subpoints.show {
     display: block;
   }
 
 .subpoints {
+    padding-left: 15px; /* Subpoints indented */
     display: none;
 }
 
 .subpoints.visible {
     display: block;
+}
+
+/* Subpoint design */
+.subpoint {
+    color: #b94351;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.05rem;
+    padding-left: 5px;
+}
+
+/* Subpoint active state handling */
+.subpoint.active {
+    color: black;
 }
 
 .main-wrapper {
@@ -138,7 +207,7 @@ html {
 
 .content-grid {
     display: grid;
-    grid-template-columns: min(300px) 1fr; /* Sidebar min width 200px, max width 300px, and main content takes the remaining space */
+    grid-template-columns: clamp(200px, 20%, 300px) 1fr; /* Sidebar min width 200px, max width 300px, and main content takes the remaining space */
     gap: 20px; /* Gap between the columns */
     width: 100%;
     justify-content: center; /* Center the grid horizontally */
