@@ -15,6 +15,8 @@ toc:
 
 Das Konzept der künstlichen Intelligenz <a class="ref" href="#ref2">[2]</a> ist nicht neu und wurde bereits Mitte des 20. Jahrhunderts erforscht<sup><a class="ref" href="#ref1">[2]</a></sup>. Spätere Arbeiten, wie die von Goodfellow et al.<sup><a class="ref" href="#ref2">2</a></sup>, revolutionierten dann das Teilgebiet des maschinellen Lernens.<a class="ref" href="#ref2">2</a>
 
+Hier haben wir verschiedene <a href="/freiburg/plasmid-design/" class="no-underline">Plasmide</a> verwendet.
+
 ## Literaturverzeichnis
 
 1.  <a name="ref1"></a> Russell, Stuart J.; Norvig, Peter (2020). *Artificial Intelligence: A Modern Approach*. Pearson.
