@@ -14,3 +14,17 @@ document.addEventListener('DOMContentLoaded', function() {
 
     animate();
 });
+
+function showPopup()
+{
+    console.log("Show popup");
+    const popup = document.getElementById("person-popup");
+    popup.style.display = "block";
+}
+
+function hidePopup()
+{
+    console.log("Hide popup");
+    const popup = document.getElementById("person-popup");
+    popup.style.display = "none";
+}

@@ -9,9 +9,39 @@ js: "human-practices.js"
 
 <header class="f1 athelas mt3 mb1 tc" style="color:#30646d">Human Practices</header>
 
+<div class="nested-copy-line-height lh-copy tj f4 nested-links w-100 box-with-shadow" style="display: block" id="person-popup" onclick="hidePopup()">
+    <div style="display: inline-flex">
+        <img src="https://static.igem.wiki/teams/5672/larrys/larry-with-background.svg" style="width: 20%; height: auto"/>
+        <div style="background: red; width: 80%">
+            <div id="person-name" style="background: green; border-radius: 5px; padding-left: 5px">
+                Test
+            </div> 
+            <div id="person-field" style="background: blue; display: flex">
+                <img src="https://static.igem.wiki/teams/5672/larrys/bfh-fig-lampray1isause-modified.svg" style="width: 7%"/>
+                <div>
+                    Field of Research<br>Test
+                </div>
+            </div> 
+            <div id="person-research" style="background: white; display: flex">
+                <img src="https://static.igem.wiki/teams/5672/larrys/bfh-fig-lampray1isause-modified.svg" style="width: 7%"/>
+                <div>
+                    Research<br>Test
+                </div>
+            </div> 
+            I accidentally made the french flag
+        </div>
+    </div>
+    <div style="background: cyan">
+        Purpose
+    </div>
+    <div style="background: orange">
+        Contribution
+    </div>
+</div>
+
 <div class="image-container">
     <img src="https://static.igem.wiki/teams/5672/humanpractices/ihp12-no-people.svg"></img>
-    <button class="human-button" id="Jung" style="left:24%; top:31%" onclick="window.location.href='#jung-text'">
+    <button class="human-button" id="Jung" style="left:24%; top:31%" onclick="showPopup()">
         <div class="button-text">
             Jung
         </div>
