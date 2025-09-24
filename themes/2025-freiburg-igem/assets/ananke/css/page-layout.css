@@ -102,7 +102,7 @@ h3{
     align-self: flex-start; /* Ensures sticky works in grid/flex layouts */
     height: 130vh;
     width: 100%;
-    margin-top: -10vh;
+    /* margin-top: -10vh; */  /* uncomment this if rocks and sidebar should be moved up again */
 }
 
 .left-background {
@@ -111,6 +111,7 @@ h3{
     left: 0;
     width: 100%;
     height: 100%;
+    padding-top: 10vh; /* comment this out if rocks should be moved up again */
 }
 
 .sidebar {
@@ -126,7 +127,7 @@ h3{
     display: flex;
     justify-content: end;
     position: sticky;
-    margin-top: -10vh;
+    /* margin-top: -10vh; */  /* uncomment this if rocks should be moved up again */
     top: 20vh;
     align-self: flex-start; /* Ensures sticky works in grid/flex layouts */
     height: 130vh;
