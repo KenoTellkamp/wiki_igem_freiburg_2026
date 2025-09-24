@@ -49,11 +49,10 @@
     left: 0;
     height: 100%;
     overflow: auto;
-    color: black;
     cursor: pointer;
     font-size: 1.1rem;
     line-height: 1.5;
-    background-color: #f8ddb0;
+    background-color: #faefdb;
     margin-top: 10vh;
     border-radius: 15px;
     margin-left: 3vw;
@@ -97,7 +96,7 @@ html {
 
 /* Active state chapter design */
 .sidebar-chapter.active {
-    color: black;
+    color: #911b29;
     font-weight: bolder;
 }
 
@@ -197,5 +196,5 @@ html {
 
 /* Subpoint active state handling */
 .subpoint.active {
-    color: black;
+    color: #911b29;
 }

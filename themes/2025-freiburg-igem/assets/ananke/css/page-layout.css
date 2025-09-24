@@ -41,7 +41,7 @@ li{
 h2 {
     text-align:left;
     font-weight:bold;
-    color:#b94351;
+    color:#911b29;
     background-color:#fa907a;
     text-align: left;
     width: 100%;
@@ -134,6 +134,7 @@ h3{
     top: -10vh;
     left: 0;
     width: 100%;
+    z-index: 9;
 }
 
 .right-background {
