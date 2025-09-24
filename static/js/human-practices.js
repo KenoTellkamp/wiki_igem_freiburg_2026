@@ -15,16 +15,26 @@ document.addEventListener('DOMContentLoaded', function() {
     animate();
 });
 
-function showPopup()
+function showPopup(name)
 {
-    console.log("Show popup");
     const popup = document.getElementById("person-popup");
+
+    const imageContainer = document.querySelector('.image-container');
+    const rect = imageContainer.getBoundingClientRect();
+    popup.style.position = 'absolute';
+    popup.style.top = rect.top + window.scrollY + 'px';
+    popup.style.left = rect.left + window.scrollX + 'px';
+
+    const margin = 25;
+    popup.style.width = rect.width - 2 * margin + 'px';
+    popup.style.height = rect.height - 2 * margin + 'px';
+    popup.style.margin = margin + 'px';
+
     popup.style.display = "block";
 }
 
 function hidePopup()
 {
-    console.log("Hide popup");
     const popup = document.getElementById("person-popup");
     popup.style.display = "none";
 }
