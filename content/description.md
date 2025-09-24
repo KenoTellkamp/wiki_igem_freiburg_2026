@@ -3,6 +3,7 @@ title: Description
 featured_image: 'https://static.igem.wiki/teams/5057/featuredimages/project-description.jpg'
 omit_header_text: true
 sidebar: true 
+headerTitle: true
 description: Combating Antimicrobial Resistance.
 js: "definition.js"
 toc:

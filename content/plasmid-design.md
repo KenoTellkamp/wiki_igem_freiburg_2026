@@ -4,6 +4,7 @@ featured_image: 'https://static.igem.wiki/teams/5057/featuredimages/plasmid.jpg'
 omit_header_text: true
 description: Exploring Innovative Concepts and Strategies.
 sidebar: true
+headerTitle: true
 toc:
   - id: "h1"
     text: "Antimicrobial Peptide" 

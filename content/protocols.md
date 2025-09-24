@@ -3,6 +3,7 @@ title: Protocols
 featured_image: 'https://static.igem.wiki/teams/5057/featuredimages/protocols.jpg'
 omit_header_text: true
 sidebar: true
+headerTitle: true
 description: Access Our Standard Protocols Here.
 toc:
   - id: "h1"

@@ -61,6 +61,7 @@
       
     <!-- checks in markdown if sidebar should be loaded  -->
     <div class="main-wrapper">
+      {{ if .Params.headerTitle }}
       <!-- Page wave and title header, possible put into partial? -->
       <div class="page-header-container">
         <header class="mt4 w-100">
@@ -70,6 +71,7 @@
           <img class="divider-wave" src="https://static.igem.wiki/teams/5672/backgrounds/footer-lowamplitude.svg" alt="Dividing waves">
         </header>
       </div>
+      {{ end }}
       {{ if .Params.sidebar }}
       <div class="content-grid">
         <div class="left-column">
