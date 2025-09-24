@@ -1,30 +1,15 @@
 
 
 /* Default settings for texts ands stuff */
-
-@font-face {
-  font-family: 'Pathway Gothic One';
-  src: url('https://static.igem.wiki/teams/5057/fonts/pathwaygothicone-regular.woff') format('woff');
-  font-weight: normal;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: 'Roboto';
-  src: url('https://static.igem.wiki/teams/5057/fonts/roboto-regular.woff') format('woff');
-  font-weight: normal;
-  font-style: normal;
-}
-
 @font-face {
   font-family: 'Tilda';
-  src: url('https://static.igem.wiki/teams/5057/fonts/tildasans-vf.woff') format('woff');
+  src: url('https://tools.igem.org/uploads/teams/3879/fonts/tildasans-vf.woff2') format('woff2');
   font-weight: normal;
   font-style: normal;
 }
 
 body{
-  font-family: 'Tilda', sans-serif;
+  font-family: Verdana, 'Tilda', sans-serif;
   background-color: #edffff;
 }
 
@@ -74,7 +59,6 @@ h3{
 
 /* Text box style */
 .box-with-shadow {
-  font-family:verdana;
   background-color:#faefdb;
   border-radius: 20px;
   padding: 1rem 3rem;
