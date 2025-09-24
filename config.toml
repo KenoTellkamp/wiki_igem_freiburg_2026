@@ -31,7 +31,7 @@ enableRobotsTXT = true
   # choose a background color from any on this page: https://tachyons.io/docs/themes/skins/ and preface it with "bg-"
   background_color_class = "bg-iGEMblue"
   recent_posts_number = 3
-custom_css = ["page-layout.css", "_sidebar.css","engcycle.css","team.css","navbar.css","footer.css","protocol.css", "human-practices.css", "results.css", "measurement.css", "team-members.css", "basic.css"]
+custom_css = ["page-layout.css", "_sidebar.css","engcycle.css","team.css","navbar.css","footer.css","protocol.css", "human-practices.css", "results.css", "team-members.css", "basic.css"]
 
 [[params.ananke_socials]]
 name = "instagram" 
@@ -103,16 +103,12 @@ unsafe = true
         weight = 1
         parent = "Parts"  
 [[menu.main]]
-    name = "Measurement"
-    pageRef = "/measurement/"
-    weight = 40
-[[menu.main]]
     name = "Human Practices"
     pageRef = "/human-practices/"
-    weight = 50
+    weight = 40
 [[menu.main]]
     id = "Team"
-    weight = 60 
+    weight = 50 
 name = "Team"
     [[menu.main]] 
         name = "Team Members"
@@ -127,4 +123,4 @@ name = "Team"
 [[menu.main]]
     name = "Achievements"
     pageRef = "/achievements/"
-    weight = 70
+    weight = 60
