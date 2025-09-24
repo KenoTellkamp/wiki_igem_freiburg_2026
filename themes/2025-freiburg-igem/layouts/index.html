@@ -1,42 +1,43 @@
 {{ define "main" }}
 
-<div>
-  <!-- Banner section -->
-  <div class="mt5 flex flex-column" style="overflow: hidden;">
-    <img class= "vh-50" style="width: 1000px; height: 1000px; margin-top: -350px; margin-bottom: -350px;" src="https://static.igem.wiki/teams/5672/logos/final-logo.svg" alt="In construction">
-    <h1 class="tc mb5">Wiki under construction, look at this protein instead:</h1>
+<div style="width: 100%; display: grid; grid-template-columns: 10% 1fr 10%;">
+  <img src="https://static.igem.wiki/teams/5672/backgrounds/rocks-left-side.svg"/>
+  <div>
+    <!-- Banner section -->
+    <div class="mt5 flex flex-column items-center" style="overflow: hidden;">
+      <img class="vh-50" style="width: 1000px; height: 1000px; margin-top: -350px; margin-bottom: -350px;" src="https://static.igem.wiki/teams/5672/logos/final-logo.svg" alt="In construction">
+      <h1 class="tc mb5">Wiki under construction, look at this protein instead:</h1>
+    </div>
+    
+    <div id="three-container" style="width: 900px; height: 600px; position: relative; top: -100px; left: 50%; margin-left: -400px;">
+      <script type="module">
+        import { renderModel } from '/freiburg/js/test/render_repebody.js';
+        if (Math.random() < 0.9)
+        {
+          renderModel({ 
+            modelPath:'https://static.igem.wiki/teams/5672/models/repebodyrotated.glb', 
+            containerID: "three-container",
+            animationFunc: (model, deltaTime, elapsedTime) => {
+              //model.rotation.x += 1 * 2 * 3.1415 * deltaTime / 1000;
+              model.rotation.z = 3.1415 + 0.05 * Math.sin(0.5 * elapsedTime/1000);
+              model.position.y = Math.sin(elapsedTime / 1000) * 0.02 - 0.1;
+            }
+          });
+        }
+        else
+        {
+          renderModel({
+            modelPath:'https://static.igem.wiki/teams/5672/models/oiiai.glb', 
+            containerID: "three-container",
+            animationFunc: (model, deltaTime, elapsedTime) => {
+              model.rotation.y += 4 * 3.1415 * deltaTime / 1000;
+              model.position.y = Math.sin(10 * elapsedTime / 1000) * 0.03 - 0.1;
+            }
+          });
+        }
+      </script>
+    </div>
   </div>
-
-  <img src="https://static.igem.wiki/teams/5672/index/rock-right-side.svg" style="position: absolute; top: 100px; right: 0;"/>
-  <img src="https://static.igem.wiki/teams/5672/index/rocks-left-side.svg" style="position: absolute; top: 100px; left: 0; zoom: 65%;"/>
-
-  <div id="three-container" style="width: 900px; height: 600px; position: relative; top: -100px; left: 50%; margin-left: -400px;">
-    <script type="module">
-      import { renderModel } from '/freiburg/js/test/render_repebody.js';
-      if (Math.random() < 0.9)
-      {
-        renderModel({ 
-          modelPath:'https://static.igem.wiki/teams/5672/models/repebodyrotated.glb', 
-          containerID: "three-container",
-          animationFunc: (model, deltaTime, elapsedTime) => {
-            //model.rotation.x += 1 * 2 * 3.1415 * deltaTime / 1000;
-            model.rotation.z = 3.1415 + 0.05 * Math.sin(0.5 * elapsedTime/1000);
-            model.position.y = Math.sin(elapsedTime / 1000) * 0.02 - 0.1;
-          }
-        });
-      }
-      else
-      {
-        renderModel({
-          modelPath:'https://static.igem.wiki/teams/5672/models/oiiai.glb', 
-          containerID: "three-container",
-          animationFunc: (model, deltaTime, elapsedTime) => {
-            model.rotation.y += 4 * 3.1415 * deltaTime / 1000;
-            model.position.y = Math.sin(10 * elapsedTime / 1000) * 0.03 - 0.1;
-          }
-        });
-      }
-    </script>
-  </div>
+  <img src="https://static.igem.wiki/teams/5672/backgrounds/rock-right-side.svg"/>
 </div>
 {{ end }}
