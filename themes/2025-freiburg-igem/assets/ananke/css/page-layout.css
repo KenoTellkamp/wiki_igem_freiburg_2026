@@ -1,0 +1,175 @@
+
+
+/* Default settings for texts ands stuff */
+
+@font-face {
+  font-family: 'Pathway Gothic One';
+  src: url('https://static.igem.wiki/teams/5057/fonts/pathwaygothicone-regular.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Roboto';
+  src: url('https://static.igem.wiki/teams/5057/fonts/roboto-regular.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Tilda';
+  src: url('https://static.igem.wiki/teams/5057/fonts/tildasans-vf.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+
+body{
+  font-family: 'Tilda', sans-serif;
+  background-color: #edffff;
+}
+
+p{
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  line-height: 2;
+  text-align: justify;
+}
+
+li{
+  font-size: clamp(1rem, 2vw, 1.2rem);
+}
+
+h2 {
+    text-align:left;
+    font-weight:bold;
+    color:#b94351;
+    background-color:#fa907a;
+    text-align: left;
+    width: 100%;
+    font-size: 30px;
+    margin-top: 2px;
+    border-radius: 10px;
+    padding: 0.4rem 0.5rem;
+}
+
+h3{
+  font-size:clamp(1.25rem, 1.75vw, 1.5rem);
+  color:black;
+}
+
+
+/* Page wave and title header styles */
+.page-header-container {
+    background-color: white;
+}
+
+.page-header {
+    color:#30646d;
+    margin-bottom: -3rem;
+}
+
+.divider-wave {
+    margin-bottom: -10rem;
+}
+
+
+/* Text box style */
+.box-with-shadow {
+  font-family:verdana;
+  background-color:#faefdb;
+  border-radius: 20px;
+  padding: 1rem 3rem;
+  word-spacing: -2px;
+  height: auto;
+  margin-left: 10px;
+  margin-bottom: 30px;
+  height:max-content;
+  box-shadow: -1.3rem 1rem #fa907a;
+}
+
+/* Main wrapper style, grid layout style */
+
+.main-wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+}
+
+.content-grid {
+    display: grid;
+    grid-template-columns: clamp(200px, 20%, 300px) 1fr clamp(100px, 10%, 200px); /* Sidebar min width 200px, max width 300px, and main content takes the remaining space */
+    gap: 20px; /* Gap between the columns */
+    width: 100%;
+    justify-content: center; /* Center the grid horizontally */
+}
+
+.main-content {
+    justify-content: center !important;
+}
+
+.content-grid .main-content {
+    justify-self: center; /* Center items in the sidebar column */
+    max-width: 70rem;
+}
+
+/* Left and right column layouts */
+.left-column {
+    position: sticky;
+    top: 20vh;
+    align-self: flex-start; /* Ensures sticky works in grid/flex layouts */
+    height: 130vh;
+    width: 100%;
+    margin-top: -10vh;
+}
+
+.left-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.sidebar {
+    position: absolute;
+    top: -10vh;
+    left: 0;
+    width: 100%;
+}
+
+.right-background {
+    justify-self: end;
+    display: flex;
+    justify-content: end;
+    position: sticky;
+    margin-top: -10vh;
+    top: 20vh;
+    align-self: flex-start; /* Ensures sticky works in grid/flex layouts */
+    height: 130vh;
+    width: 75%;
+}
+
+.rock-background-left {
+    height: 100%;
+}
+
+.rock-background-right {
+    position: relative;
+    top: 10vh;
+    right: 0;
+    height: 60%;
+}
+
+/* Responsiveness */
+@media (max-width: 1250px) {
+    .content-grid {
+        grid-template-columns: 1fr; /* Only one column (main content) */
+    }
+
+    .content-grid .left-column {
+        display: none; /* Hide the sidebar and left background */
+    }
+
+    .content-grid .right-background {
+        display: none; /* Hide the right background*/
+    }
+}

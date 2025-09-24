@@ -47,59 +47,6 @@ code .hljs-keyword {
   box-sizing: border-box;
 }
 
-@font-face {
-  font-family: 'Pathway Gothic One';
-  src: url('https://static.igem.wiki/teams/5057/fonts/pathwaygothicone-regular.woff') format('woff');
-  font-weight: normal;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: 'Roboto';
-  src: url('https://static.igem.wiki/teams/5057/fonts/roboto-regular.woff') format('woff');
-  font-weight: normal;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: 'Tilda';
-  src: url('https://static.igem.wiki/teams/5057/fonts/tildasans-vf.woff') format('woff');
-  font-weight: normal;
-  font-style: normal;
-}
-
-body{
-  font-family: 'Tilda', sans-serif;
-  background-color: #edffff;
-}
-
-p{
-  font-size: clamp(1rem, 2vw, 1.2rem);
-  line-height: 1.5;
-}
-
-li{
-  font-size: clamp(1rem, 2vw, 1.2rem);
-}
-
-h2 {
-  text-align:left;
-  font-weight:bold;
-  color:#b94351;
-  background-color:#fa907a;
-  text-align: left;
-  width:45%;
-  font-size: 30px;
-  margin-top: 2px;
-  border-radius:5px;
-  padding-left:10px;
-}
-
-h3{
-  font-size:clamp(1.25rem, 1.75vw, 1.5rem);
-  color:black;
-}
-
 .text-shadow {
   text-shadow: 0px 0px 10px rgba(27, 23, 27, 0.726);
 }
@@ -306,17 +253,4 @@ border-bottom: none;
   right: 10px;
   color: #4c4c4c; 
   z-index: 100;
-}
-
-.box-with-shadow {
-  font-family:verdana;
-  background-color:#faefdb;
-  border-radius: 10px;
-  padding:10px;
-  word-spacing: -2px;
-  height: auto;
-  margin-left: 10px;
-  margin-bottom: 30px;
-  height:max-content;
-  box-shadow: -10px 10px #fa907a;
 }

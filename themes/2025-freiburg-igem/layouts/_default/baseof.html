@@ -60,24 +60,39 @@
     {{ block "header" . }}{{ partial "site-header.html" .}}{{ end }}
       
     <!-- checks in markdown if sidebar should be loaded  -->
-    {{ if .Params.sidebar }}
     <div class="main-wrapper">
+      <!-- Page wave and title header, possible put into partial? -->
+      <div class="page-header-container">
+        <header class="mt4 w-100">
+          <h1 class="page-header f1 athelas tc">
+            {{.Title}}
+          </h1>
+          <img class="divider-wave" src="https://static.igem.wiki/teams/5672/backgrounds/footer-lowamplitude.svg" alt="Dividing waves">
+        </header>
+      </div>
+      {{ if .Params.sidebar }}
       <div class="content-grid">
-        <div class="sidebar">
-          {{ partial "sidebar.html" . }}
+        <div class="left-column">
+          <div class="sidebar">
+            {{ partial "sidebar.html" . }}
+          </div>
+          <div class="left-background">
+            <img class="rock-background-left" src="https://static.igem.wiki/teams/5672/backgrounds/rocks-left-side.svg" alt="Left side background rocks">
+          </div>
         </div>
-        <main class="pb7 ma0 flex justify-center main-content" role="main">
-                <!-- Check if the current page is the homepage -->
+        <main class="ma0 flex justify-center main-content" role="main">
           {{ block "main" . }}{{ end }}
         </main>
+        <div class="right-background">
+            <img class="rock-background-right" src="https://static.igem.wiki/teams/5672/backgrounds/rock-right-side.svg" alt="Right side background rocks">
+        </div>
       </div>
+      {{ else }}
+        <main class="ma0 flex justify-center main-content" role="main">
+          {{ block "main" . }}{{ end }}
+        </main>
+      {{ end }}
     </div>
-  {{ else }}
-  
-    <main class="ma0 flex justify-center main-content" role="main">
-      {{ block "main" . }}{{ end }}
-    </main>
-  {{ end }}
 
     {{ block "footer" . }}{{ partialCached "site-footer.html" . }}{{ end }}
 
