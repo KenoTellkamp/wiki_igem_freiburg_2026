@@ -12,62 +12,18 @@ js: "human-practices.js"
 <div>
     <div class="image-container">
         <img src="https://static.igem.wiki/teams/5672/humanpractices/ihp12-no-people.svg"></img>
-        <button class="human-button" id="Jung" style="left:24%; top:31%" onclick="showPopup()">
-            <div class="button-text">
-                Jung
-            </div>
-        </button>
-        <button class="human-button" id="Babic" style="left:11%; top:55%" onclick="window.location.href='#babic-text'">
-            <div class="button-text">
-                Babic
-            </div>
-        </button>
-        <button class="human-button" id="Kraft" style="left:36%; top:42%" onclick="window.location.href='#kraft-text'">
-            <div class="button-text">
-                Kraft
-            </div>
-        </button>
-        <button class="human-button" id="Salavei" style="left:32%; top:56%" onclick="window.location.href='#salavei-text'">
-            <div class="button-text">
-                Salavei
-            </div>
-        </button>
-        <button class="human-button" id="Huesgen" style="left:16%; top:63%" onclick="window.location.href='#huesgen-text'">
-            <div class="button-text">
-                Huesgen
-            </div>
-        </button>
-        <button class="human-button" id="Delgado" style="left:45%; top:52%" onclick="window.location.href='#delgado-text'">
-            <div class="button-text">
-                Delgado
-            </div>
-        </button>
-        <button class="human-button" id="Boehm" style="left:58%; top:26%" onclick="window.location.href='#boehm-text'">
-            <div class="button-text">
-                Boehm
-            </div>
-        </button>
-        <button class="human-button" id="Bouveret" style="left:61%; top:52%" onclick="window.location.href='#bouveret-text'">
-            <div class="button-text">
-                Bouveret
-            </div>
-        </button>
-        <button class="human-button" id="Römer" style="left:81%; top:40%" onclick="window.location.href='#roemer-text'">
-            <div class="button-text">
-                Römer
-            </div>
-        </button>
-        <button class="human-button" id="Icking" style="left:83%; top:55%" onclick="window.location.href='#icking-text'">
-            <div class="button-text">
-                Icking
-            </div>
-        </button>
-        <button class="human-button" id="Cocioba" style="left:78%; top:69%" onclick="window.location.href='#cocioba-text'">
-            <div class="button-text">
-                Cocioba
-            </div>
-        </button>
-        <button class="sun-person" id="Boldt" style="left:96.7%; top:5%;" onclick="window.location.href='#boldt-text'">
+        {{< hp-human-button name="Jung" X="24" Y="31" >}}
+        {{< hp-human-button name="Babic" X="11" Y="55" >}}
+        {{< hp-human-button name="Kraft" X="36" Y="42" >}}
+        {{< hp-human-button name="Salavei" X="32" Y="56" >}}
+        {{< hp-human-button name="Huesgen" X="16" Y="63" >}}
+        {{< hp-human-button name="Delgado" X="45" Y="52" >}}
+        {{< hp-human-button name="Boehm" X="58" Y="26" >}}
+        {{< hp-human-button name="Bouveret" X="61" Y="52" >}}
+        {{< hp-human-button name="Römer" X="81" Y="40" >}}
+        {{< hp-human-button name="Icking" X="83" Y="55" >}}
+        {{< hp-human-button name="Cocioba" X="78" Y="69" >}}
+        <button class="sun-person" id="Boldt" style="left:96.7%; top:5%;" onclick="showPopup()">
             <div class="button-text">
                 Boldt
             </div>
@@ -82,39 +38,63 @@ js: "human-practices.js"
             </button> <!-- 2 in front so the text isn't hidden behind 3 -->
         </div>
     </div>
-    <div class="nested-copy-line-height lh-copy tj f4 nested-links w-100 box-with-shadow" style="display: block" id="person-popup">
+    <div class="nested-copy-line-height lh-copy tj f4 nested-links w-100 box-with-shadow" style="display: none" id="person-popup">
         <div style="display: inline-flex">
-            <img src="https://static.igem.wiki/teams/5672/larrys/larry-with-background.svg" style="width: 20%; height: auto"/>
-            <div style="width: 80%; height: 20%">
+            <img src="https://static.igem.wiki/teams/5672/humanpractices/stare.webp" style="width: 20%; height: auto; border-radius: 5%"/>
+            <div style="width: 80%; height: 20%; margin-left: 4%">
                 <div style="display: grid; grid-template-columns: 1fr 5%; column-gap: 5px"> 
-                    <div id="person-name">
+                    <div id="person-name" style="color: #911b29; font-weight: bold; font-size: 25px; height: 100%">
                         Name
                     </div>
                     <img src="https://static.igem.wiki/teams/5672/humanpractices/exit.svg" onclick="hidePopup()"/>
                 </div>
-                <div id="person-field" style="display: flex">
-                    <img src="https://static.igem.wiki/teams/5672/humanpractices/field-of-study.svg" style="width: 7%; padding: 5px"/>
-                    <div>
+                <div id="person-field" style="display: flex; margin-top: 25px">
+                    <img src="https://static.igem.wiki/teams/5672/humanpractices/field-of-study.svg" style="width: 7%"/>
+                    <div style="margin-left: 20px">
                         <span style="color: #911b29">Field of Study</span><br>Test
                     </div>
                 </div> 
                 <div id="person-research" style="display: flex">
-                    <img src="https://static.igem.wiki/teams/5672/humanpractices/research.svg" style="width: 7%; padding: 5px"/>
-                    <div>
+                    <img src="https://static.igem.wiki/teams/5672/humanpractices/research.svg" style="width: 7%"/>
+                    <div style="margin-left: 20px">
                         <span style="color: #911b29">Research</span><br>Test
                     </div>
                 </div>
             </div>
         </div>
-        <div style="color: #5aaeae">
-            <span style="font-size: 25px; font-weight: bold">Purpose</span><br>Purpose here
+        <div>
+            <span style="font-size: 25px; font-weight: bold; color: #911b29">Purpose</span><br>Purpose here
         </div>
-        <div style="color: #5aaeae">
-            <span style="font-size: 25px; font-weight: bold">Contribution</span><br>Contribution here
+        <div>
+            <span style="font-size: 25px; font-weight: bold; color: #911b29">Contribution</span><br>Contribution here
         </div>
     </div>
 </div>
 
+
+<div class="nested-copy-line-height lh-copy tj f4 nested-links w-100 box-with-shadow" style="display: inline-flex">
+    <img src="https://static.igem.wiki/teams/5672/humanpractices/stare.webp" style="width: 20%; height: auto; border-radius: 5%"/>
+    <div style="width: 80%; height: 20%; margin-left: 4%">
+        <div style="display: grid; grid-template-columns: 1fr 5%; column-gap: 5px"> 
+            <div id="person-name" style="color: #911b29; font-weight: bold; font-size: 25px; height: 100%">
+                Cat
+            </div>
+            <img src="https://static.igem.wiki/teams/5672/humanpractices/exit.svg" onclick="hidePopup()"/>
+        </div>
+        <div id="person-field" style="display: flex; margin-top: 25px">
+            <img src="https://static.igem.wiki/teams/5672/humanpractices/field-of-study.svg" style="width: 7%"/>
+            <div style="margin-left: 20px">
+                <span style="color: #911b29">Field of Study</span><br>Arson
+            </div>
+        </div> 
+        <div id="person-research" style="display: flex">
+            <img src="https://static.igem.wiki/teams/5672/humanpractices/research.svg" style="width: 7%"/>
+            <div style="margin-left: 20px">
+                <span style="color: #911b29">Research</span><br>Burning properties of various substances, Law
+            </div>
+        </div>
+    </div>
+</div>
 
 <div class="nested-copy-line-height lh-copy tj f4 nested-links w-100 box-with-shadow" id="jung-text">
     <h3>Prof. Dr. Manfred Jung</h3>
