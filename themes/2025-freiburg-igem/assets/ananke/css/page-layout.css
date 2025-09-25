@@ -50,7 +50,7 @@ h3{
 .page-header {
     color:#30646d;
     margin-bottom: -6rem;
-    margin-top: 4rem;
+    margin-top: 3rem;
 }
 
 .divider-wave {
@@ -158,5 +158,10 @@ h3{
 
     .content-grid .right-background {
         display: none; /* Hide the right background*/
+    }
+
+    .page-header {
+    margin-bottom: -2rem;
+    margin-top: 2rem;
     }
 }
