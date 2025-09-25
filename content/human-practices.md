@@ -24,7 +24,7 @@ js: "human-practices.js"
         {{< hp-human-button name="Icking" X="83" Y="55" >}}
         {{< hp-human-button name="Cocioba" X="78" Y="69" >}}
         <button class="sun-person" id="Boldt" style="left:96.7%; top:5%;" onclick="showPopup()">
-            <div class="button-text">
+            <div class="hp-button-text">
                 Boldt
             </div>
         </button>
@@ -32,7 +32,7 @@ js: "human-practices.js"
             <button class="human-button" id="Team1" style="left:37%; top: 31%" onclick="window.location.href='../team-members'"></button>
             <button class="human-button" id="Team3" style="left:41%; top: 31%" onclick="window.location.href='../team-members'"></button>
             <button class="human-button" id="Team2" style="left:39%; top: 32%" onclick="window.location.href='../team-members'">
-                <div class="button-text">
+                <div class="hp-button-text">
                     Team
                 </div>
             </button> <!-- 2 in front so the text isn't hidden behind 3 -->
