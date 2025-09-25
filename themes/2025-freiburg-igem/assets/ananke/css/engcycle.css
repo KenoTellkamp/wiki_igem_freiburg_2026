@@ -6,14 +6,26 @@
   border-radius: 15px;
   overflow-x: hidden;
   overflow-y: hidden;
-  border-color: #5aaeae;
+  border: none;
+  /* border-color: #5aaeae; */
+  background-color: #edffff;
+}
+
+.slide-container-title {
+  color: #30646d;
+  font-size: 3.5rem;
+  font-weight: bold;
+  margin-top: 4%;
 }
 
 .slider, .slider-clone {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex end;
   transition: transform 1s cubic-bezier(0.77, 0, 0.175, 1);
   /* clip-path: circle(100% at bottom right); */
   border-top-left-radius: 100%;
-  width: 100%;
+  width: 90%;
   aspect-ratio: 1/1; /* maybe not supported by all modern browsers, check that with people */
   overflow-y: auto;
   overflow-x: hidden;
@@ -24,10 +36,10 @@
 .slider-clone {
   transition: none;
   pointer-events: none; /* Prevent interaction */
-  /* position: absolute;
+  position: absolute;
   right: 0;
-  bottom: 0; */
-  margin-left: -100%;
+  bottom: 0;
+  /* margin-left: -100%; */
 }
   
 
@@ -76,9 +88,15 @@
   max-height: 100%; /* Ensures the slide div does not exceed the container height */
 }
 
-.slide.active {
-  display: block;
-  position: relative;
+.eng-cycle-para-text {
+  height: 70%;
+  padding-right: 1rem;
+}
+
+.eng-cycle-title {
+  color: #edffff;
+  font-size: 3.5rem;
+  font-weight: bold;
 }
 
 /* .slider-button {
