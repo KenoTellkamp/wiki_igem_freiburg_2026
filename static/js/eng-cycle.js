@@ -17,7 +17,7 @@ document.addEventListener('DOMContentLoaded', function() {
         cloneSlides.push(slidesAll[half]); //add first slide to end of clone slides for looping effect
 
         //define colors for slides
-        const colors = ["#06D7FC47", "#D004FB25", "#FBD60447", "#F5188a30","#06D7FC47", "#D004FB25", "#FBD60447", "#F5188a30"];
+        const colors = ["#5aaeae", "#D004FB", "#FBD604", "#F5188a", "#06D7FC", "#06D7FC", "#FBD60447", "#F5188a30"];
 
         //intial clone position
         cloneSlider.style.transform = `rotate(90deg)`;
@@ -29,6 +29,7 @@ document.addEventListener('DOMContentLoaded', function() {
         function showSlide(slideIndex) {
             //hide all slides
             for (let i = 0; i < slides.length; i++) {
+                slides[i].scrollTop = 0;
                 slides[i].style.display = 'none';
             }
             //show current slide
