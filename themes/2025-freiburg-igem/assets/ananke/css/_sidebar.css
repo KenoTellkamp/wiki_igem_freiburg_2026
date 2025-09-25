@@ -88,6 +88,7 @@ html {
     text-decoration: none;
     overflow: hidden;
     font-weight: bold;
+    border-radius: 5px;
 }
 
 .sidebar-chapter:hover {
