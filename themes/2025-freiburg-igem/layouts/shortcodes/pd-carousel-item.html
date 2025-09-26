@@ -1,0 +1,13 @@
+
+    <div class="carousel-item">
+      <h2 class="carousel-title">{{ .Get "Title"}}</h2>
+      <div class="carousel-body">
+        <div class="carousel-figure fl-left">
+          <img src="{{ .Get "img" }}" class="ma4"/>
+          <p class="carousel-caption">{{ .Get "Plasmid-name"}}</p>
+          </div>
+          <div class="carousel-text">
+            {{ .Inner | markdownify }}
+        </div>
+      </div>
+    </div>

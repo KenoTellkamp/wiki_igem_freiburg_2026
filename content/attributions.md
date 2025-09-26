@@ -21,6 +21,7 @@ featured_image: 'https://static.igem.wiki/teams/5057/featuredimages/achievements
         if (type === "igem-attribution-form") {
           const element = document.getElementById("igem-attribution-form");
           element.style.height = `${data + 100}px`;
+          element.style.border = "none";
         }
       }
     });
