@@ -108,6 +108,7 @@ h3{
 
 .left-background {
     position: absolute;
+    align-self: flex-start;
     top: 0;
     left: 0;
     width: 100%;
@@ -116,8 +117,8 @@ h3{
 }
 
 .sidebar {
-    position: absolute;
-    top: -10vh;
+    position: sticky;
+    top: 20vh;
     left: 0;
     width: 100%;
     z-index: 9;

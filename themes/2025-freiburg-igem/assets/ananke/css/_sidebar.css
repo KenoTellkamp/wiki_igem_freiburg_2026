@@ -53,7 +53,6 @@
     font-size: 1.1rem;
     line-height: 1.5;
     background-color: #faefdb;
-    margin-top: 10vh;
     border-radius: 15px;
     margin-left: 3vw;
     a{
@@ -83,7 +82,7 @@ html {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 0px 12px 0px 12px;
+    padding: 5px 15px 5px 12px;
     color: #b94351;
     text-decoration: none;
     overflow: hidden;
@@ -102,13 +101,12 @@ html {
 }
 
 .sidebar-chapter::before {
+    justify-self: start;
     content: '';
     position: absolute;
-    bottom: -3.5px;
     left: 0;
     margin-right: 15px;
-    height: 101.5%; /* Height of the small bar*/
-    transform: translateY(-10%);
+    height: 100%; /* Height of the small bar*/
     background-color: #fa907a;
     border-radius: 5px;
     width: 4%;
@@ -179,6 +177,7 @@ html {
 
 .subpoints {
     padding-left: 15px; /* Subpoints indented */
+    padding-bottom: 5px;
     display: none;
 }
 
