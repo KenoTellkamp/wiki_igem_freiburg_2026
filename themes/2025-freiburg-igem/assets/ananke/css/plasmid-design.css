@@ -3,7 +3,7 @@
   position: relative;
   display: flex;
   align-items: center;
-  background: #f0faf9;
+  background: #edffff;
   border-radius: 12px;
   padding: 1rem;
   box-shadow: 0 4px 10px rgba(0,0,0,0.1);
@@ -13,17 +13,23 @@
 
 /* Navigation Buttons */
 .carousel-btn {
-  background: #a3dcd5;
+  background: #a7dbd8;
   border: none;
-  font-size: 2rem;
-  width: 40px;
-  height: 60px;
-  border-radius: 8px;
+  padding: 0;
+  width: 4vh;
+  height: 17vh;
+  border-radius: 6px;
   cursor: pointer;
   transition: background 0.2s;
   z-index: 2;
 }
-.carousel-btn:hover { background: #7fc6bc; }
+.arrow1{
+  transform: scale(1.5) rotate(90deg);
+}
+.arrow2{
+  transform: scale(1.5) rotate(270deg);
+}
+.carousel-btn:hover { background: #a7dbd8; }
 .carousel-btn.prev { margin-right: 1rem; }
 .carousel-btn.next { margin-left: 1rem; }
 
@@ -39,7 +45,8 @@
   font-size: 1.8rem;
   font-weight: bold;
   margin-bottom: 1rem;
-  color: #2a4b52;
+  color: #30646d;
+  background-color: #edffff;
 }
 
 .carousel-body {
@@ -48,6 +55,7 @@
   overflow-y: auto;
   overflow-x: hidden;
   gap: 1.5rem;               /* Abstand zwischen Bild und Text */
+  background-color: #edffff
 }
 
 /* linke Spalte mit Bild + Caption */
@@ -69,24 +77,26 @@
   font-weight: bold;
   margin-top: 0.5rem;
   text-align: center;
+  color:#30646d;
 }
-
-/* rechte Spalte mit Text */
-.carousel-text {
-  flex: 1;                   /* nimmt restlichen Platz ein */
-  min-width: 0;              /* verhindert horizontales Überlaufen */
-}
-
 
 /* Text mit Scrollbar */
 .carousel-text {
-  background: white;
-  border-radius: 8px;
+  background: transparent;
+  border:none;
   padding: 1rem;
-  box-shadow: inset 0 0 6px rgba(0,0,0,0.1);
-  max-height: 250px;
+  max-height: 60vh;
   overflow-y: auto;
   line-height: 1.4;
+}
+.carousel-text::-webkit-scrollbar {
+  width: 10px;
+  margin: 20px 0;
+}
+.carousel-text::-webkit-scrollbar-thumb {
+  background: #30646d;
+  border-radius: 10px;
+  border: 3px solid transparent;
 }
 
 /* Slides ein-/ausblenden */
@@ -100,4 +110,10 @@
   opacity: 1;
 }
 
+/* Scrollbar Styling */
+.carousel-item::-webkit-scrollbar-thumb {
+  background: #edffff;
+  border-radius: 10px;
+  border: 3px solid transparent;
+}
 
