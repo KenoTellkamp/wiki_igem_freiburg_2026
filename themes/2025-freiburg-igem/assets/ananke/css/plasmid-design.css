@@ -1,0 +1,103 @@
+/* Hauptbox */
+.carousel-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: #f0faf9;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+
+/* Navigation Buttons */
+.carousel-btn {
+  background: #a3dcd5;
+  border: none;
+  font-size: 2rem;
+  width: 40px;
+  height: 60px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+  z-index: 2;
+}
+.carousel-btn:hover { background: #7fc6bc; }
+.carousel-btn.prev { margin-right: 1rem; }
+.carousel-btn.next { margin-left: 1rem; }
+
+/* Content */
+.carousel-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Titel */
+.carousel-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: #2a4b52;
+}
+
+.carousel-body {
+  display: flex;
+  align-items: flex-start;   /* Bild oben ausrichten */
+  overflow-y: auto;
+  overflow-x: hidden;
+  gap: 1.5rem;               /* Abstand zwischen Bild und Text */
+}
+
+/* linke Spalte mit Bild + Caption */
+.carousel-figure {
+  flex: 0 0 auto;            /* feste Breite, wächst nicht */
+  max-width: 14rem;
+  text-align: center;
+}
+
+/* das Bild selbst */
+.carousel-figure img {
+  width: 100%;
+  height: auto;
+  margin: 0;
+}
+
+/* die Bildunterschrift */
+.carousel-caption {
+  font-weight: bold;
+  margin-top: 0.5rem;
+  text-align: center;
+}
+
+/* rechte Spalte mit Text */
+.carousel-text {
+  flex: 1;                   /* nimmt restlichen Platz ein */
+  min-width: 0;              /* verhindert horizontales Überlaufen */
+}
+
+
+/* Text mit Scrollbar */
+.carousel-text {
+  background: white;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: inset 0 0 6px rgba(0,0,0,0.1);
+  max-height: 250px;
+  overflow-y: auto;
+  line-height: 1.4;
+}
+
+/* Slides ein-/ausblenden */
+.carousel-item {
+  display: none;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+.carousel-item.active {
+  display: block;
+  opacity: 1;
+}
+
+

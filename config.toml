@@ -31,7 +31,7 @@ enableRobotsTXT = true
   # choose a background color from any on this page: https://tachyons.io/docs/themes/skins/ and preface it with "bg-"
   background_color_class = "bg-iGEMblue"
   recent_posts_number = 3
-custom_css = ["page-layout.css", "_sidebar.css","engcycle.css","team.css","navbar.css","footer.css","protocol.css", "human-practices.css", "results.css", "team-members.css", "basic.css"]
+custom_css = ["page-layout.css", "_sidebar.css","engcycle.css","team.css","navbar.css","footer.css","protocol.css", "human-practices.css", "results.css", "team-members.css", "basic.css", "plasmid-design.css"]
 
 [[params.ananke_socials]]
 name = "instagram" 
