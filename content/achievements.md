@@ -4,6 +4,7 @@ description: ""
 omit_header_text: true
 #featured_image: 'https://static.igem.wiki/teams/5057/featuredimages/award-picture-stage.webp'
 sidebar: true
+headerTitle: true
 toc:
   - id: "h1"
     text: "Awards" 
