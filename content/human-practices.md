@@ -41,23 +41,23 @@ js: "human-practices.js"
         </div>
     </div>
     <div class="nested-copy-line-height lh-copy tj f4 nested-links w-100 box-with-shadow" style="display: none" id="person-popup">
-        <div style="display: inline-flex">
-            <img src="https://static.igem.wiki/teams/5672/humanpractices/stare.webp" style="width: 20%; height: auto; border-radius: 5%"/>
-            <div style="width: 80%; height: 20%; margin-left: 4%">
-                <div style="display: grid; grid-template-columns: 1fr 5%; column-gap: 5px"> 
-                    <div id="person-name" style="color: #911b29; font-weight: bold; font-size: 25px; height: 100%">
+        <div style="display: grid; grid-template-columns: 200px 1fr; width: 100%; height: 200px">
+            <img src="https://static.igem.wiki/teams/5672/humanpractices/stare.webp" style="border-radius: 5%; grid-column-start: 1"/>
+            <div style="position: relative; margin-left: 4%">
+                <div style="grid-column-start: 2; display: grid; grid-template-columns: 1fr 50px; column-gap: 5px; height: 50px"> 
+                    <div id="person-name" style="color: #911b29; font-weight: bold; grid-column-start: 1">
                         Name
                     </div>
-                    <img src="https://static.igem.wiki/teams/5672/humanpractices/exit.svg" onclick="hidePopup()"/>
+                    <img src="https://static.igem.wiki/teams/5672/humanpractices/exit.svg" style="grid-column-start: 2" onclick="hidePopup()"/>
                 </div>
-                <div id="person-field" style="display: flex; margin-top: 25px">
-                    <img src="https://static.igem.wiki/teams/5672/humanpractices/field-of-study.svg" style="width: 7%"/>
+                <div id="person-field" style="position: absolute; display: flex; height: 50px; top: 33%">
+                    <img src="https://static.igem.wiki/teams/5672/humanpractices/field-of-study-new.svg" style="height: 100%; width: 50px"/>
                     <div style="margin-left: 20px">
                         <span style="color: #911b29">Field of Study</span><br>Test
                     </div>
                 </div> 
-                <div id="person-research" style="display: flex">
-                    <img src="https://static.igem.wiki/teams/5672/humanpractices/research.svg" style="width: 7%"/>
+                <div id="person-research" style="position: absolute; display: flex; height: 50px; top: 66%">
+                    <img src="https://static.igem.wiki/teams/5672/humanpractices/research-new.svg" style="height: 100%; width: 50px"/>
                     <div style="margin-left: 20px">
                         <span style="color: #911b29">Research</span><br>Test
                     </div>
@@ -74,29 +74,6 @@ js: "human-practices.js"
 </div>
 
 <div style="width: 90%; margin-left: 5%">
-    <div class="nested-copy-line-height lh-copy tj f4 nested-links w-100 box-with-shadow" style="display: inline-flex">
-        <img src="https://static.igem.wiki/teams/5672/humanpractices/stare.webp" style="width: 20%; height: auto; border-radius: 5%"/>
-        <div style="width: 80%; height: 20%; margin-left: 4%">
-            <div style="display: grid; grid-template-columns: 1fr 5%; column-gap: 5px"> 
-                <div id="person-name" style="color: #911b29; font-weight: bold; font-size: 25px; height: 100%">
-                    Cat
-                </div>
-                <img src="https://static.igem.wiki/teams/5672/humanpractices/exit.svg" onclick="hidePopup()"/>
-            </div>
-            <div id="person-field" style="display: flex; margin-top: 25px">
-                <img src="https://static.igem.wiki/teams/5672/humanpractices/field-of-study.svg" style="width: 7%"/>
-                <div style="margin-left: 20px">
-                    <span style="color: #911b29">Field of Study</span><br>Arson
-                </div>
-            </div> 
-            <div id="person-research" style="display: flex">
-                <img src="https://static.igem.wiki/teams/5672/humanpractices/research.svg" style="width: 7%"/>
-                <div style="margin-left: 20px">
-                    <span style="color: #911b29">Research</span><br>Burning properties of various substances, Law
-                </div>
-            </div>
-        </div>
-    </div>
     <div class="nested-copy-line-height lh-copy tj f4 nested-links w-100 box-with-shadow" id="jung-text">
         <h3>Prof. Dr. Manfred Jung</h3>
         Text about Jung here
