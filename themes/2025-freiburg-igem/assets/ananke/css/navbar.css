@@ -22,7 +22,7 @@
 
   .logo{
     width: 25px;
-    transform: scale(4);
+    transform: scale(4.5);
     transform-origin: top left;
     transition: transform 0.3s cubic-bezier(0.77, 0, 0.175, 1), width 0.3s ease; 
     position: absolute;
