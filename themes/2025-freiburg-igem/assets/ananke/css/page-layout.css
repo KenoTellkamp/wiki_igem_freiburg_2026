@@ -14,13 +14,13 @@ body{
 }
 
 p{
-  font-size: clamp(1rem, 2vw, 1.2rem);
+  font-size: clamp(1rem, 2vw, 1.1rem);
   line-height: 2;
   text-align: justify;
 }
 
 li{
-  font-size: clamp(1rem, 2vw, 1.2rem);
+  font-size: clamp(1rem, 2vw, 1.1rem);
 }
 
 h2 {
@@ -30,7 +30,7 @@ h2 {
     background-color:#fa907a;
     text-align: left;
     width: 100%;
-    font-size: 30px;
+    font-size: clamp(1.5rem, 2.5vw, 2rem);
     margin-top: 2px;
     border-radius: 10px;
     padding: 0.4rem 0.5rem;
