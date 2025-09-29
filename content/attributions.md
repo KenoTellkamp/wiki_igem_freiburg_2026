@@ -2,7 +2,10 @@
 title: Attributions
 featured_image: ''
 omit_header_text: true
+sidecontent: true
 sidebar: false
+leftRocks: true
+rightRocks: true
 headerTitle: true
 description: 
 featured_image: 'https://static.igem.wiki/teams/5057/featuredimages/achievements.png'

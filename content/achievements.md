@@ -3,7 +3,10 @@ title: "Achievements"
 description: ""
 omit_header_text: true
 #featured_image: 'https://static.igem.wiki/teams/5057/featuredimages/award-picture-stage.webp'
+sidecontent: true
 sidebar: true
+leftRocks: true
+rightRocks: true
 headerTitle: true
 toc:
   - id: "h1"
