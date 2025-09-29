@@ -40,16 +40,16 @@
 
 .eng-icons {
   margin-bottom: 5%;
-  padding-top: 10%;
-  padding-right: 12%;
+  padding-top: 6%;
+  padding-right: 10%;
   z-index: 2;
 }
 
 .slide-icon {
   transition: opacity 0.2s ease;
   position: relative;
-  margin-left: -25%;
-  width: 25%;
+  margin-left: -30%;
+  width: 30%;
   top: 0;
   left: 0;
 }
@@ -152,11 +152,4 @@
   font-size: 1.5rem;
   text-align: left;
   font-weight: bold;
-}
-
-.eng-cycle {
-  max-width: 14rem;
-  margin-top: 100px;
-  margin-left: 30px;
-  margin-right: 20px;
 }
