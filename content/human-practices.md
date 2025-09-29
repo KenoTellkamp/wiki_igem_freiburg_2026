@@ -11,6 +11,12 @@ js: "human-practices.js"
 
 <header class="f1 athelas mt3 mb1 tc" style="color:#30646d">Human Practices</header>
 
+<div class="nested-copy-line-height lh-copy tj f4 nested-links w-100 box-with-shadow" style="width: 90%; margin-left: 5%">
+    Human Practices Text Yay
+</div>
+
+<header class="f1 athelas mt3 mb1 tc" style="color:#30646d">Integrated Human Practices</header>
+
 <div>
     <div class="image-container">
         <img src="https://static.igem.wiki/teams/5672/humanpractices/ihp12-no-people.svg"></img>
