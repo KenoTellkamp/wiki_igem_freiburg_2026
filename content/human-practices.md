@@ -2,8 +2,11 @@
 title: Human Practices
 featured_image: 'https://static.igem.wiki/teams/5057/featuredimages/human-practices.jpg'
 description: "Speak so that I see you."
-sidebar: false
-headerTitle: false
+sidecontent: false
+sidebar: true
+leftRocks: true
+rightRocks: true
+headerTitle: true
 layout: "single-no-sidebar"
 js: "human-practices.js"
 ---

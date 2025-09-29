@@ -2,7 +2,10 @@
 title: "Team members"
 date: 2024-05-14T11:27:20+02:00
 tags: []
+sidecontent: true
 sidebar: false
+leftRocks: true
+rightRocks: true
 headerTitle: true
 layout: "single-no-sidebar"
 featured_image: 'https://static.igem.wiki/teams/5057/team-members/teamphoto.jpeg'

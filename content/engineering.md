@@ -2,7 +2,10 @@
 title: Engineering Success
 featured_image: 'https://static.igem.wiki/teams/5057/featuredimages/engineering.jpg'
 omit_header_text: true
-sidebar: true 
+sidecontent: true
+sidebar: true
+leftRocks: true
+rightRocks: true
 headerTitle: true
 description: Design. Build. Test. Learn. Repeat.
 js: "eng-cycle.js"

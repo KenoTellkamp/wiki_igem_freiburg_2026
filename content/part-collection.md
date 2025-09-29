@@ -2,7 +2,10 @@
 title: Part Collection
 featured_image: 'https://static.igem.wiki/teams/5057/featuredimages/part.jpg'
 omit_header_text: true
-sidebar: true 
+sidecontent: true
+sidebar: true
+leftRocks: true
+rightRocks: true
 headerTitle: true
 description: A Detailed Overview. 
 toc:
