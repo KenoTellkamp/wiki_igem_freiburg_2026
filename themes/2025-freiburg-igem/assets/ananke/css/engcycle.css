@@ -32,16 +32,15 @@
 }
 
 .eng-thought-bubbles {
-  width: 70%;
+  width: 60%;
   position: absolute;
-  left: 30%;
+  left: 35%;
   top:0;
 }
 
 .eng-icons {
-  margin-bottom: 5%;
-  padding-top: 6%;
-  padding-right: 10%;
+  padding-top: 3.5%;
+  padding-right: 12%;
   z-index: 2;
 }
 
@@ -109,6 +108,7 @@
   overflow-y: auto; /* Enables vertical scrolling */
   max-height: 100%; /* Ensures the slide div does not exceed the container height */
   margin-right: 10px;
+  margin-bottom: 1rem;
 }
 
 .slide::-webkit-scrollbar {

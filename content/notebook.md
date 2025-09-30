@@ -14,13 +14,15 @@ toc:
 ---
 Introduction
 
-## Cloning {#h1}
+{{< protocol title="Cloning" >}}
 
-### pET-Plasmids
-<span id="pet-sushi">
-{{< protocol name="pET-Sushi">}}
-{{< pdf name="pet-sushi">}}
+<span id="pkt25-ssdna-optimized-repebody-6xhis-ggs">
+{{< protocol-content name="pKT25-ssDNA-optimized-mCherry-binding-Repebody-6xHis-GGS">}}
+{{< pdf name="bacth/pkt25-ssdna-optimized-repebody-6xhis-ggs">}}
 
-    {{< /pdf >}}
+{{< /pdf >}}
+{{< /protocol-content >}}
+</span>
+
+
 {{< /protocol >}}
-

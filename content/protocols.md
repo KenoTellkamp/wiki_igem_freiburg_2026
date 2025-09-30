@@ -14,10 +14,14 @@ toc:
 ---
 During our lab work, we created and refined a range of protocols to perfectly suit our applications. Over the course of the project, we continuously improved these protocols, ensuring they are reliable and effective. To support the repeatability of our work and assist future iGEM teams tackling similar challenges, we’ve gathered all of our final standard protocols in one place for easy reference.
 
-## Cloning {#h1}
-<span id="q5-pcr">
-{{< protocol name="PCR Q5">}}
-{{< pdf name="q5-pcr">}}
+{{< protocol title="Repebody" >}}
+
+<span id="pkt25-ssdna-optimized-repebody-6xhis-ggs">
+{{< protocol-content name="pKT25-ssDNA-optimized-mCherry-binding *Repebody*-6xHis-GGS">}}
+{{< pdf name="bacth/pkt25-ssdna-optimized-repebody-6xhis-ggs">}}
 
 {{< /pdf >}}
+{{< /protocol-content >}}
+</span>
+
 {{< /protocol >}}
