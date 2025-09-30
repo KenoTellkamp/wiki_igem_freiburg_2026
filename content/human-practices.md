@@ -2,19 +2,21 @@
 title: Human Practices
 featured_image: 'https://static.igem.wiki/teams/5057/featuredimages/human-practices.jpg'
 description: "Speak so that I see you."
-sidecontent: false
-sidebar: true
-leftRocks: true
-rightRocks: true
+sidebaroverlay: true
 headerTitle: true
 layout: "single-no-sidebar"
 js: "human-practices.js"
+toc:
+  - id: "hp"
+    text: "Human practices"
+  - id: "ihp"
+    text: "Integrated Human Practices"
 ---
-
 
 <header class="f1 athelas mt3 mb1 tc" style="color:#30646d">Human Practices</header>
 
-<div class="nested-copy-line-height lh-copy tj f4 nested-links w-100 box-with-shadow" style="width: 90%; margin-left: 5%">
+
+<div class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow" style="margin-left: 300px; margin-right: 5%">
     Human Practices Text Yay
 </div>
 
@@ -55,7 +57,7 @@ js: "human-practices.js"
                     <div id="person-name" style="color: #911b29; font-weight: bold; grid-column-start: 1">
                         Name
                     </div>
-                    <img src="https://static.igem.wiki/teams/5672/humanpractices/exit.svg" style="grid-column-start: 2" onclick="hidePopup()"/>
+                    <button id="hp-exit-button" style="grid-column-start: 2" onclick="hidePopup()"></button>
                 </div>
                 <div id="person-field" style="position: absolute; display: flex; height: 50px; top: 33%">
                     <img src="https://static.igem.wiki/teams/5672/humanpractices/field-of-study-new.svg" style="height: 100%; width: 50px"/>
@@ -80,7 +82,7 @@ js: "human-practices.js"
     </div>
 </div>
 
-<div style="width: 90%; margin-left: 5%">
+<div style="margin-left: 300px; margin-right: 5%">
     <div class="nested-copy-line-height lh-copy tj f4 nested-links w-100 box-with-shadow" id="jung-text">
         <h3>Prof. Dr. Manfred Jung</h3>
         Text about Jung here

@@ -10,12 +10,13 @@ document.addEventListener('DOMContentLoaded', function() {
             larry_appeared = true;
         }
         requestAnimationFrame(animate);
+        setPopupSize();
     }
-
     animate();
 });
 
-addEventListener("resize", (event) => {
+function setPopupSize()
+{
     const popup = document.getElementById("person-popup");
     if (popup.style.display === "block") {
         console.log("Resizing popup");
@@ -25,12 +26,18 @@ addEventListener("resize", (event) => {
         popup.style.top = rect.top + window.scrollY + 'px';
         popup.style.left = rect.left + window.scrollX + 'px';
 
-        const margin = 25;
-        popup.style.width = rect.width - 2 * margin + 'px';
-        popup.style.height = rect.height - 2 * margin + 'px';
-        popup.style.margin = margin + 'px';
+        const marginLeft = 300;
+        const marginRight = 50;
+        const marginTop = 100;
+        const marginBottom = 100;
+        popup.style.width = rect.width - marginLeft - marginRight + 'px';
+        popup.style.height = rect.height - marginTop - marginBottom + 'px';
+        popup.style.marginLeft = marginLeft + 'px';
+        popup.style.marginRight = marginRight + 'px';
+        popup.style.marginTop = marginTop + 'px';
+        popup.style.marginBottom = marginBottom + 'px';
     }
-});
+}
 
 function showPopup(name)
 {
