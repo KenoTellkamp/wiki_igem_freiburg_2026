@@ -2,8 +2,11 @@
 title: Human Practices
 featured_image: 'https://static.igem.wiki/teams/5057/featuredimages/human-practices.jpg'
 description: "Speak so that I see you."
-sidebar: false
-headerTitle: false
+sidecontent: false
+sidebar: true
+leftRocks: true
+rightRocks: true
+headerTitle: true
 layout: "single-no-sidebar"
 js: "human-practices.js"
 ---
@@ -11,34 +14,38 @@ js: "human-practices.js"
 
 <header class="f1 athelas mt3 mb1 tc" style="color:#30646d">Human Practices</header>
 
+<div class="nested-copy-line-height lh-copy tj f4 nested-links w-100 box-with-shadow" style="width: 90%; margin-left: 5%">
+    Human Practices Text Yay
+</div>
+
+<header class="f1 athelas mt3 mb1 tc" style="color:#30646d">Integrated Human Practices</header>
+
 <div>
     <div class="image-container">
-        <img src="https://static.igem.wiki/teams/5672/humanpractices/ihp12-no-people.svg"></img>
-        {{< hp-human-button name="Jung" X="24" Y="31" >}}
-        {{< hp-human-button name="Babic" X="11" Y="55" >}}
-        {{< hp-human-button name="Kraft" X="36" Y="42" >}}
-        {{< hp-human-button name="Salavei" X="32" Y="56" >}}
-        {{< hp-human-button name="Huesgen" X="16" Y="63" >}}
-        {{< hp-human-button name="Delgado" X="45" Y="52" >}}
-        {{< hp-human-button name="Boehm" X="58" Y="26" >}}
-        {{< hp-human-button name="Bouveret" X="61" Y="52" >}}
-        {{< hp-human-button name="Römer" X="81" Y="40" >}}
-        {{< hp-human-button name="Icking" X="83" Y="55" >}}
-        {{< hp-human-button name="Cocioba" X="78" Y="69" >}}
+        <img src="https://static.igem.wiki/teams/5672/humanpractices/ihp-background.svg"></img>
+        {{< hp-human-button name="Jung" X="34" Y="28" >}}
+        {{< hp-human-button name="Kraft" X="44" Y="30" >}}
+        {{< hp-human-button name="Babic" X="27" Y="40" >}}
+        {{< hp-human-button name="Römer" X="22" Y="50" >}}
+        {{< hp-human-button name="Ganley" X="15" Y="57" >}}
+        {{< hp-human-button name="Huesgen" X="31" Y="48" >}}
+        {{< hp-human-button name="Dierig" X="26" Y="59" >}}
+        {{< hp-human-button name="Salavei" X="45" Y="52" >}}
+        {{< hp-human-button name="Gensch" X="54" Y="30" >}}
+        {{< hp-human-button name="Boehm" X="66" Y="26" >}}
+        {{< hp-human-button name="Delgado" X="50" Y="42" >}}
+        {{< hp-human-button name="Koch" X="85" Y="38" >}}
+        {{< hp-human-button name="Bouveret" X="66" Y="52" >}}
+        {{< hp-human-button name="Icking" X="86" Y="52" >}}
+        {{< hp-human-button name="Cocioba" X="74" Y="63" >}}
+        {{< hp-human-button name="Schwab" X="29" Y="89" >}}
+        {{< hp-human-button name="Iannetti" X="66" Y="87" >}}
+        {{< hp-human-button name="Schäfer" X="80" Y="88" >}}
         <button class="sun-person" id="Boldt" style="left:96.7%; top:5%;" onclick="showPopup()">
             <div class="hp-button-text">
                 Boldt
             </div>
         </button>
-        <div id="Team">
-            <button class="human-button" id="Team1" style="left:37%; top: 31%" onclick="window.location.href='../team-members'"></button>
-            <button class="human-button" id="Team3" style="left:41%; top: 31%" onclick="window.location.href='../team-members'"></button>
-            <button class="human-button" id="Team2" style="left:39%; top: 32%" onclick="window.location.href='../team-members'">
-                <div class="hp-button-text">
-                    Team
-                </div>
-            </button> <!-- 2 in front so the text isn't hidden behind 3 -->
-        </div>
     </div>
     <div class="nested-copy-line-height lh-copy tj f4 nested-links w-100 box-with-shadow" style="display: none" id="person-popup">
         <div style="display: grid; grid-template-columns: 200px 1fr; width: 100%; height: 200px">
