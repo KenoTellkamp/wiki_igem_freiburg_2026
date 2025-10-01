@@ -78,7 +78,7 @@
         </div>
       {{ end}}
       {{ if .Params.sidecontent }}
-      <div class="content-grid">
+      <div class="{{ if .Params.sidebar }} content-grid {{ else }} content-grid-no-sidebar {{ end }}">
         <div class="left-column">
           {{ if .Params.sidebar }}
             <div class="sidebar">
