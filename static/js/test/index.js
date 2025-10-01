@@ -2,15 +2,14 @@
 document.addEventListener('DOMContentLoaded', function() {   
     normalizedMaximumScroll = 0
 
-    const knots = [[0, 0], [0.5, 0.5], [0.8, 0.3], [1, 0.4], [0, 1]]; // Any number of knots
+    const knots = [[0, 0], [0.5, 100], [0.8, 300], [1, 400], [0, 1000]]; // Any number of knots, X coordinate in %, Y in px
+    // this is so the x coordinates fit independent of screen width and y coordinates don't change if the div expands vertically
+
     const canvas = document.getElementById('bezier-canvas');
     const scaleFactor = 2;
     const ctx = canvas.getContext('2d');
     ctx.canvas.width = canvas.clientWidth * scaleFactor;
     ctx.canvas.height = canvas.clientHeight * scaleFactor;
-    console.log(canvas, ctx);
-    console.log(canvas.width, canvas.height);
-
 
     function everyFrame() {
         // Get current scroll position and normalize by page height
@@ -61,14 +60,14 @@ function drawPartialBezier(ctx, knots, t, steps = 100) {
     const lineWidth = 50;
 
     ctx.beginPath();
-    ctx.arc(curve[0].x * ctx.canvas.width, curve[0].y * ctx.canvas.height, lineWidth/2, 0, 2 * Math.PI);
-    ctx.arc(curve[curve.length - 1].x * ctx.canvas.width, curve[curve.length - 1].y * ctx.canvas.height, lineWidth/2, 0, 2 * Math.PI);
+    ctx.arc(curve[0].x * ctx.canvas.width, curve[0].y, lineWidth/2, 0, 2 * Math.PI);
+    ctx.arc(curve[curve.length - 1].x * ctx.canvas.width, curve[curve.length - 1].y, lineWidth/2, 0, 2 * Math.PI);
     ctx.fill();
 
     ctx.beginPath();
-    ctx.moveTo(curve[0].x * ctx.canvas.width, curve[0].y * ctx.canvas.height);
+    ctx.moveTo(curve[0].x * ctx.canvas.width, curve[0].y);
     for (let i = 1; i < curve.length; i++) {
-        ctx.lineTo(curve[i].x * ctx.canvas.width, curve[i].y * ctx.canvas.height);
+        ctx.lineTo(curve[i].x * ctx.canvas.width, curve[i].y);
     }
     ctx.lineWidth = lineWidth;
     ctx.stroke();
