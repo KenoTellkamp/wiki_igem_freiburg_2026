@@ -13,38 +13,38 @@ toc:
     text: "Integrated Human Practices"
 ---
 
-<header class="f1 athelas mt3 mb1 tc" style="color:#30646d">Human Practices</header>
+<header class="f1 mt3 mb1 tc verdana" style="color:#30646d">Human Practices</header>
 
 
-<div class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow" style="margin-left: 300px; margin-right: 5%">
+<div class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow verdana" style="margin-left: 300px; margin-right: 5%">
     Human Practices Text Yay
 </div>
 
-<header class="f1 athelas mt3 mb1 tc" style="color:#30646d">Integrated Human Practices</header>
+<header class="f1 mt3 mb1 tc verdana" style="color:#30646d">Integrated Human Practices</header>
 
 <div>
-    <div class="image-container">
-        <img src="https://static.igem.wiki/teams/5672/humanpractices/ihp-background.svg"></img>
-        {{< hp-human-button name="Jung" X="34" Y="28" >}}
-        {{< hp-human-button name="Kraft" X="44" Y="30" >}}
-        {{< hp-human-button name="Babic" X="27" Y="40" >}}
-        {{< hp-human-button name="Römer" X="22" Y="50" >}}
-        {{< hp-human-button name="Ganley" X="15" Y="57" >}}
-        {{< hp-human-button name="Huesgen" X="31" Y="48" >}}
-        {{< hp-human-button name="Dierig" X="26" Y="59" >}}
-        {{< hp-human-button name="Salavei" X="45" Y="52" >}}
-        {{< hp-human-button name="Gensch" X="54" Y="30" >}}
-        {{< hp-human-button name="Boehm" X="66" Y="26" >}}
-        {{< hp-human-button name="Delgado" X="50" Y="42" >}}
-        {{< hp-human-button name="Koch" X="85" Y="38" >}}
-        {{< hp-human-button name="Bouveret" X="66" Y="52" >}}
-        {{< hp-human-button name="Icking" X="86" Y="52" >}}
-        {{< hp-human-button name="Cocioba" X="74" Y="63" >}}
-        {{< hp-human-button name="Schwab" X="29" Y="89" >}}
-        {{< hp-human-button name="Iannetti" X="66" Y="87" >}}
-        {{< hp-human-button name="Schäfer" X="80" Y="88" >}}
+    <div class="image-container verdana">
+        <img src="https://static.igem.wiki/teams/5672/humanpractices/ihp-background2.svg"></img>
+        {{< hp-human-button name="Jung" X="39" Y="28" >}}
+        {{< hp-human-button name="Kraft" X="48" Y="30" >}}
+        {{< hp-human-button name="Babic" X="32" Y="40" >}}
+        {{< hp-human-button name="Römer" X="27" Y="50" >}}
+        {{< hp-human-button name="Ganley" X="20" Y="57" >}}
+        {{< hp-human-button name="Huesgen" X="36" Y="48" >}}
+        {{< hp-human-button name="Dierig" X="31" Y="59" >}}
+        {{< hp-human-button name="Salavei" X="46" Y="52" >}}
+        {{< hp-human-button name="Gensch" X="58" Y="30" >}}
+        {{< hp-human-button name="Boehm" X="69" Y="26" >}}
+        {{< hp-human-button name="Delgado" X="53" Y="42" >}}
+        {{< hp-human-button name="Koch" X="87" Y="38" >}}
+        {{< hp-human-button name="Bouveret" X="68" Y="52" >}}
+        {{< hp-human-button name="Icking" X="87" Y="52" >}}
+        {{< hp-human-button name="Cocioba" X="75" Y="63" >}}
+        {{< hp-human-button name="Schwab" X="34" Y="89" >}}
+        {{< hp-human-button name="Iannetti" X="70" Y="87" >}}
+        {{< hp-human-button name="Schäfer" X="81" Y="88" >}}
         <button class="sun-person" id="Boldt" style="left:96.7%; top:5%;" onclick="showPopup()">
-            <div class="hp-button-text">
+            <div class="hp-button-text" style="margin-left: -100px; margin-right: 0px">
                 Boldt
             </div>
         </button>
