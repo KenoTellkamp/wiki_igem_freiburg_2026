@@ -79,7 +79,7 @@ h3{
     justify-content: left;
 }
 
-.content-grid {
+.content-grid, .content-grid-no-sidebar {
     display: grid;
     grid-template-columns: clamp(200px, 20%, 300px) 1fr clamp(70px, 1%, 100px); /* Sidebar min width 200px, max width 300px, and main content takes the remaining space */
     gap: 20px; /* Gap between the columns */
@@ -87,13 +87,16 @@ h3{
     justify-content: center; /* Center the grid horizontally */
 }
 
+.content-grid-no-sidebar {
+    grid-template-columns: clamp(150px, 1%, 200px) 1fr clamp(70px, 1%, 100px);
+}
+
 .main-content {
     justify-content: center !important;
 }
 
-.content-grid .main-content {
+.content-grid .main-content, .content-grid-no-sidebar .main-content {
     justify-self: center; /* Center items in the sidebar column */
-    max-width: 70rem;
 }
 
 /* Left and right column layouts */
@@ -150,15 +153,15 @@ h3{
 
 /* Responsiveness */
 @media (max-width: 1250px) {
-    .content-grid {
+    .content-grid, .content-grid-no-sidebar {
         grid-template-columns: 1fr; /* Only one column (main content) */
     }
 
-    .content-grid .left-column {
+    .content-grid .left-column, .content-grid-no-sidebar .left-column {
         display: none; /* Hide the sidebar and left background */
     }
 
-    .content-grid .right-background {
+    .content-grid .right-background, .content-grid-no-sidebar .right-background {
         display: none; /* Hide the right background*/
     }
 
