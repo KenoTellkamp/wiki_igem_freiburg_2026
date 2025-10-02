@@ -10,19 +10,27 @@ document.addEventListener('DOMContentLoaded', function() {
             larry_appeared = true;
         }
         requestAnimationFrame(animate);
-        setPopupSize();
+        //setPopupSize();
     }
     animate();
+
+    const modal = document.querySelector(".hp-popup-modal");
+    window.onclick = function(event) {
+    if (event.target == modal) {
+        hidePopup();
+    }
+}
 });
 
+
+//function not in use, can be deleted but kept in case needed again
 function setPopupSize()
 {
     const popup = document.getElementById("person-popup");
-    if (popup.style.display === "block") {
+    if (popup.style.display === "flex") {
         console.log("Resizing popup");
         const imageContainer = document.querySelector('.image-container');
         const rect = imageContainer.getBoundingClientRect();
-        popup.style.position = 'absolute';
         popup.style.top = rect.top + window.scrollY + 'px';
         popup.style.left = rect.left + window.scrollX + 'px';
 
@@ -42,23 +50,17 @@ function setPopupSize()
 function showPopup(name)
 {
     const popup = document.getElementById("person-popup");
+    const modal = document.querySelector(".hp-popup-modal");
 
-    const imageContainer = document.querySelector('.image-container');
-    const rect = imageContainer.getBoundingClientRect();
-    popup.style.position = 'absolute';
-    popup.style.top = rect.top + window.scrollY + 'px';
-    popup.style.left = rect.left + window.scrollX + 'px';
-
-    const margin = 25;
-    popup.style.width = rect.width - 2 * margin + 'px';
-    popup.style.height = rect.height - 2 * margin + 'px';
-    popup.style.margin = margin + 'px';
-
-    popup.style.display = "block";
+    popup.style.display = "flex";
+    modal.style.display = "flex";
 }
 
 function hidePopup()
 {
     const popup = document.getElementById("person-popup");
+    const modal = document.querySelector(".hp-popup-modal");
+
     popup.style.display = "none";
+    modal.style.display = "none";
 }
