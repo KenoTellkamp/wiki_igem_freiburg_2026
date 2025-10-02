@@ -27,7 +27,7 @@ export function renderModel({modelPath, containerID, animationFunc=(model, delta
     container.appendChild(renderer.domElement); // match size and position of element with id containerID
 
     // Light (ideally remove light and change material to unlit)
-    const light = new THREE.DirectionalLight(0xffffff, 1);
+    const light = new THREE.DirectionalLight(0xffffff, 10);
     light.position.set(0, 0, 0.5);
     scene.add(light);
 
@@ -39,6 +39,20 @@ export function renderModel({modelPath, containerID, animationFunc=(model, delta
         function (gltf) {
             model = gltf.scene;
             scene.add(gltf.scene);
+
+            // Traverse and set all mesh materials to a lit material (e.g., MeshStandardMaterial)
+            model.traverse((child) => {
+                if (child.isMesh) {
+                    // If the mesh already has a material, copy its properties (like map)
+                    let oldMat = child.material;
+                    child.material = new THREE.MeshStandardMaterial({
+                        color: oldMat.color ? oldMat.color : new THREE.Color(0xffffff),
+                        map: oldMat.map ? oldMat.map : null,
+                        metalness: 1,
+                        roughness: 0.7
+                    });
+                }
+            });
 
             // scale model to fit inside the rendered screen
             var box = new THREE.Box3().setFromObject(model);
