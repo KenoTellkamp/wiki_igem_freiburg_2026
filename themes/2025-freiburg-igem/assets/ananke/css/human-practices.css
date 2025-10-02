@@ -1,11 +1,11 @@
 .human-button {
-    background-image: url('https://static.igem.wiki/teams/5672/humanpractices/person-blue.svg');
+    background-image: url('https://static.igem.wiki/teams/5672/humanpractices/person-blue-new.svg');
     background-size: 100% 100%;
     background-color: transparent;
     border: none;
     width: 2vw;
-    height: 4vw;
-    font-size: 1vw;
+    height: 3.2vw;
+    font-size: 0.9vw;
 }
 
 .human-button:hover {
@@ -19,7 +19,7 @@
     border: none;
     width: 3vw;
     height: 4vw;
-    font-size: 1vw;
+    font-size: 0.9vw;
 }
 
 .sun-person:hover {
@@ -29,6 +29,7 @@
 .image-container {
     position: relative;
     width: 100%;
+    overflow-x: hidden;
 }
 
 .image-container img {
@@ -44,9 +45,12 @@
 .hp-button-text {
     width: 10vw;
     margin-left: -4vw;
-    margin-top:-6vw;
-    font-size: 2vw;
-    color: #378b8b;
+    margin-top: -4vw;
+    font-size: 1vw;
+    font-weight: bold;
+    font-family: Verdana, "Tilda", sans-serif;
+    color: #30646d;
+    line-height: 1.05vw;
 }
 
 #person-name
@@ -68,4 +72,67 @@
 #hp-exit-button:hover
 {
     background-image: url("https://static.igem.wiki/teams/5672/humanpractices/exit-hover.svg");
+}
+
+.hp-grid {
+    display: grid;
+    grid-template-columns: clamp(200px, 20%, 300px) 1fr 0px;
+    gap: 4vw;
+}
+
+.hp-grid #sidebar {
+   margin-left: 2vw;
+   text-align: left;
+}
+
+.hp-value-title {
+    text-align: center;
+    color: #30646d;
+}
+
+.hp-value-text {
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+    overflow-y: auto;
+    padding-right: 1rem;
+    height: 100%;
+}
+
+.hp-value-container {
+    height: 20vw;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.hp-value-header {
+    transition: opacity 0.5s ease-in-out;
+    position: absolute;
+    pointer-events: none;
+}
+
+.hp-value-container h1 {
+    text-align: center;
+    font-size: 6vw;
+    margin: 0;
+    color: #911b29;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.hp-value-container strong {
+    font-size: 2vw;
+    text-align: center;
+    color: #911b29;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.hp-value-container:hover .hp-value-header {
+    opacity: 0;
+}
+
+.hp-value-container:hover .hp-value-text {
+    opacity: 1;
 }
