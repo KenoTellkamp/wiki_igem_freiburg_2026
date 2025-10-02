@@ -2,13 +2,20 @@
 document.addEventListener('DOMContentLoaded', function() {   
     normalizedMaximumScroll = 0
 
-    const knots = [
-        [0, 290], // defines the start point
-        [100, 0], // defines offset of the previous point
-        [0, 100],
-        [100, 0],
-        [0, 100],
-        [100, 0]
+    let knots = [
+        [0, 16], // defines the start point
+        [5, 0], // defines offset of the previous point
+        [0, 7],
+        [75, 0],
+        [0, 20],
+        [-60, 0],
+        [0, 5],
+        [40, 0],
+        [0, 10],
+        [-40, 0],
+        [0, 5],
+        [70, 0],
+        [0, 5],
     ];
 
     const canvas = document.getElementById('bezier-canvas');
@@ -17,9 +24,15 @@ document.addEventListener('DOMContentLoaded', function() {
     ctx.canvas.width = canvas.clientWidth * scaleFactor;
     ctx.canvas.height = canvas.clientHeight * scaleFactor;
 
+
     progress = 0;
 
     function everyFrame() {
+        // Resize canvas to fill window
+        ctx.canvas.width = canvas.clientWidth * scaleFactor;
+        ctx.canvas.height = canvas.clientHeight * scaleFactor;
+        let scaledKnots = knots.map((p) => [p[0] * ctx.canvas.width / 100, p[1] * ctx.canvas.height / 100]);
+
         // Get current scroll position and normalize by page height
         const scrollY = window.scrollY;
         const pageHeight = document.body.scrollHeight - window.innerHeight;
@@ -29,7 +42,7 @@ document.addEventListener('DOMContentLoaded', function() {
         normalizedMaximumScroll = Math.min(Math.max(normalizedMaximumScroll, normalizedScroll), 1);
 
         ctx.clearRect(0, 0, canvas.width, canvas.height);
-        drawLine(ctx, knots, progress);
+        drawLine(ctx, scaledKnots, progress);
         progress += 0.003;
 
         requestAnimationFrame(everyFrame);
@@ -46,12 +59,8 @@ function drawLine(ctx, knots, t)
     let currentY = curve[0].y;
     curve = curve.slice(1);
 
-    ctx.beginPath();
     lineWidth = 10;
     circleRadius = 25;
-    ctx.arc(currentX, currentY, lineWidth/2, 0, 2 * Math.PI);
-    ctx.strokeStyle = '#911b29';
-    ctx.fill();
 
     totalLength = 0;
     for (let i = 0; i < curve.length; i++)
@@ -117,10 +126,5 @@ function drawLine(ctx, knots, t)
     }
     ctx.lineWidth = lineWidth;
     ctx.stroke();
-
-    ctx.beginPath();
-    ctx.arc(currentX, currentY, lineWidth/2, 0, 2 * Math.PI);
-    ctx.strokeStyle = '#911b29';
-    ctx.fill();
 }
  

@@ -1,0 +1,8 @@
+.bold-text
+{
+    position:relative;
+    background-color: #edffff; 
+    font-size: 30px;
+    font-weight: bold;
+    display:inline;
+}
