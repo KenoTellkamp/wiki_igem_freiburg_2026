@@ -45,6 +45,7 @@ h3{
 /* Page wave and title header styles */
 .page-header-container {
     background-color: white;
+    margin-bottom: -14%;
 }
 
 .page-header {
@@ -54,7 +55,7 @@ h3{
 }
 
 .divider-wave {
-    margin-bottom: -10%;
+    /* margin-bottom: -10%; */
 }
 
 
@@ -85,6 +86,7 @@ h3{
     gap: 20px; /* Gap between the columns */
     width: 100%;
     justify-content: center; /* Center the grid horizontally */
+    background-color: #edffff;
 }
 
 .content-grid-no-sidebar {
