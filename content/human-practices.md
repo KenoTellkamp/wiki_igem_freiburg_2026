@@ -10,11 +10,11 @@ toc:
   - id: "hp"
     text: "Human practices"
     subpoints:
-        - id: "h1"
+        - id: "hp-h1"
           text: "Animal welfare"
-        - id: "h2"
+        - id: "hp-h2"
           text: "Bioeconomy"
-        - id: "h3"
+        - id: "hp-h3"
           text: "Open Science"
   - id: "ihp"
     text: "Integrated Human Practices"
@@ -24,7 +24,7 @@ toc:
         {{< sidebar-call >}}
     </div>
     <div>
-    <div class="nested-copy-line-height tj nested-links box-with-shadow">
+    <div id="arrow-start" class="nested-copy-line-height tj nested-links box-with-shadow">
 
 ## Ethics
 
@@ -36,12 +36,12 @@ toc:
 
 <h1 class="hp-value-title"> OUR 3 CORE VALUES </h1>
 
-<div id="h1" class="nested-copy-line-height tj nested-links box-with-shadow hp-value-container">
+<div id="hp-h1" class="nested-copy-line-height tj nested-links box-with-shadow hp-value-container">
         <div class="hp-value-header flex flex-column justify-center">
             <h1> Animal welfare </h1>
             <strong>Hover here!</strong>
         </div>
-<div class="hp-value-text">
+    <div class="hp-value-text">
 
 ## Animal welfare
 <p>
@@ -73,12 +73,12 @@ toc:
 </div>
 </div>
 
-<div  id="h2" class="nested-copy-line-height tj nested-links box-with-shadow hp-value-container">
+<div  id="hp-h2" class="nested-copy-line-height tj nested-links box-with-shadow hp-value-container">
         <div class="hp-value-header flex flex-column justify-center">
             <h1> Bioeconomy </h1>
             <strong>Hover here!</strong>
         </div>
-<div class="hp-value-text">
+    <div class="hp-value-text">
 
 ## Bioeconomy
 <p>
@@ -110,12 +110,12 @@ toc:
 </div>
 </div>
 
-<div id="h3" class="nested-copy-line-height tj nested-links box-with-shadow hp-value-container">
+<div id="hp-h3" class="nested-copy-line-height tj nested-links box-with-shadow hp-value-container">
         <div class="hp-value-header flex flex-column justify-center">
             <h1> Open Science </h1>
             <strong>Hover here!</strong>
         </div>
-<div class="hp-value-text">
+    <div class="hp-value-text">
 
 ## Open Science
 <p>
@@ -148,6 +148,24 @@ toc:
 </div>
 
 </div>
+ <!-- Responsive arrow SVG -->
+  <svg class="arrow-svg">
+    <defs>
+        <marker id="arrowHead" markerWidth="20" markerHeight="20" refX="15" refY="10" orient="auto">
+            <path d="M 0 0 H 10 A 5 5 0 0 1 15 5 V 15" 
+                stroke="black" fill="none" stroke-width="2"/>
+        </marker>
+    </defs>
+    <path id="arrowPath"
+          stroke=#911b29 fill="transparent" stroke-width="7"
+          marker-end="url(#notused)"/>
+    <path id="arrowPath2"
+          stroke=#911b29 fill="transparent" stroke-width="7"
+          marker-end="url(#notused)"/>
+    <path id="arrowPath3"
+          stroke=#911b29 fill="transparent" stroke-width="7"
+          marker-end="url(#notused)"/>
+  </svg>
 </div>
 
 <h1 id="ihp" class="hp-ihp-title">Integrated Human Practices</h1>
