@@ -21,7 +21,10 @@ document.addEventListener('DOMContentLoaded', function() {
         hidePopup();
     }
     }
-    
+
+    updateArrow();
+    window.addEventListener('resize', updateArrow);
+    window.addEventListener("load", updateArrow);
 });
 
 
@@ -67,4 +70,61 @@ function hidePopup()
         popup.style.display = "none";
     });
     modal.style.display = "none";
+}
+
+function updateArrow() {
+  const start = document.getElementById("arrow-start").getBoundingClientRect();
+  const end   = document.getElementById("hp-h1").getBoundingClientRect();
+  const end2   = document.getElementById("hp-h2").getBoundingClientRect();
+  const end3   = document.getElementById("hp-h3").getBoundingClientRect();
+  const middle = document.querySelector(".hp-value-title").getBoundingClientRect();
+  const container = document.querySelector(".hp-grid").getBoundingClientRect();
+//   const oneRem = parseFloat(getComputedStyle(document.documentElement).fontSize);
+
+  // Calculate positions relative to container
+  const radius = 12; // adjust corner roundness
+  const startX = start.right - start.width*0.1;
+  const startY = start.bottom - container.top; // bottom of start box
+  const midY = middle.bottom - container.top; // bottom of middle box
+  const endX   = end.left - container.left;    // left side of end box
+  const endY   = end.top + end.height/2 - container.top;
+  const endY2   = end2.top + end2.height/2 - container.top;
+  const endY3   = end3.top + end3.height/2 - container.top;
+
+  // Define a path with 90° angles (L-shape)
+  const pathData = `
+    M ${startX} ${startY}
+    V ${midY-radius}
+    A ${radius} ${radius} 0 0 1 ${startX - radius} ${midY}
+    H ${(endX-end.left*0.22)+radius}
+    A ${radius} ${radius} 0 0 0 ${(endX-end.left*0.22)} ${midY + radius}
+    V ${endY-radius}
+    A ${radius} ${radius} 0 0 0 ${(endX-end.left*0.22)+radius} ${endY}
+    H ${endX}
+  `;
+
+  // Define the forked path to the second div
+  const pathData2 = `
+    M ${endX-end.left*0.22} ${endY-radius}
+    V ${endY2-radius}
+    A ${radius} ${radius} 0 0 0 ${(endX-end.left*0.22)+radius} ${endY2}
+    H ${endX}
+  `;
+
+  // Define the forked path to the second div
+  const pathData3 = `
+    M ${endX-end.left*0.22} ${endY2-radius}
+    V ${endY3-radius}
+    A ${radius} ${radius} 0 0 0 ${(endX-end.left*0.22)+radius} ${endY3}
+    H ${endX}
+  `;
+
+  document.getElementById("arrowPath").setAttribute("d", pathData);
+  document.getElementById("arrowPath2").setAttribute("d", pathData2);
+  document.getElementById("arrowPath3").setAttribute("d", pathData3);
+
+  // Resize SVG to cover the container
+  const svg = document.querySelector(".arrow-svg");
+  svg.setAttribute("width", container.width);
+  svg.setAttribute("height", container.height);
 }

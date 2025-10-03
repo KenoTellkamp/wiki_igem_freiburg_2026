@@ -19,17 +19,22 @@
 .hp-value-title {
     text-align: center;
     color: #30646d;
+    padding-bottom: 1rem;
+    margin-bottom: 4rem;
 }
 
 /* hp value container */
 .hp-value-container {
     height: 20vw;
-    width: 100%;
+    width: 95%;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     overflow: hidden;
+    justify-self: right;
+    z-index: 3;
+    position: relative;
 }
 
 /* hp value container for non-hovered text */
@@ -71,6 +76,16 @@
 }
 .hp-value-container:hover .hp-value-text {
     opacity: 1;
+}
+
+#arrow-start {
+    z-index: 2;
+    position: relative;
+}
+
+.arrow-svg {
+  position: absolute;
+  pointer-events: none;
 }
 
 
