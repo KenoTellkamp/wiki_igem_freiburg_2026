@@ -3,23 +3,36 @@ document.addEventListener('DOMContentLoaded', function() {
     normalizedMaximumScroll = 0
 
     let knots = [
-        [0, 16], // defines the start point
+        [0, 3], // defines the start point
         [5, 0], // defines offset of the previous point
-        [0, 7],
+        [0, 1],
         [75, 0],
-        [0, 20],
-        [-60, 0],
-        [0, 5],
-        [40, 0],
-        [0, 10],
-        [-40, 0],
+        [0, 4.5],
+        [-70, 0],
+        [0, 1],
+        [50, 0],
+        [0, 4],
+        [-50, 0],
+        [0, 1.4],
+        [75, 0],
+        [0, 2.5],
+        [-70, 0],
         [0, 5],
         [70, 0],
+        [0, 1.5],
+        [-60, 0],
         [0, 5],
+        [60, 0],
+        [0, 2],
+        [-50, 0],
+        [0, 7],
+        [50, 0],
+        [0, 4],
+        [-75, 0],
     ];
 
     const canvas = document.getElementById('bezier-canvas');
-    const scaleFactor = 2;
+    const scaleFactor = 1;
     const ctx = canvas.getContext('2d');
     ctx.canvas.width = canvas.clientWidth * scaleFactor;
     ctx.canvas.height = canvas.clientHeight * scaleFactor;
@@ -42,8 +55,8 @@ document.addEventListener('DOMContentLoaded', function() {
         normalizedMaximumScroll = Math.min(Math.max(normalizedMaximumScroll, normalizedScroll), 1);
 
         ctx.clearRect(0, 0, canvas.width, canvas.height);
-        drawLine(ctx, scaledKnots, progress);
-        progress += 0.003;
+        drawLine(ctx, scaledKnots, 1);
+        progress += 0.01;
 
         requestAnimationFrame(everyFrame);
     }
@@ -59,7 +72,7 @@ function drawLine(ctx, knots, t)
     let currentY = curve[0].y;
     curve = curve.slice(1);
 
-    lineWidth = 10;
+    lineWidth = 5;
     circleRadius = 25;
 
     totalLength = 0;
