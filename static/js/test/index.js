@@ -7,9 +7,9 @@ document.addEventListener('DOMContentLoaded', function() {
         [5, 0], // defines offset of the previous point
         [0, 1],
         [85, 0],
-        [0, 3.5],
+        [0, 3.7],
         [-80, 0],
-        [0, 1],
+        [0, 0.8],
         [50, 0],
         [0, 3.5],
         [-50, 0],
