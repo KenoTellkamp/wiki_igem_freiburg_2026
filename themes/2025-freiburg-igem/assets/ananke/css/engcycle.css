@@ -158,7 +158,7 @@
 .back-button {
   position: absolute;
   right: 5%;
-  top: 8%;
+  top: 3%;
   display: flex;
   flex-direction: column;
 }
