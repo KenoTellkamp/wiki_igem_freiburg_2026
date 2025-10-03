@@ -2,13 +2,21 @@
   <div class="footer-background">
     <img class="footer-background" src="https://static.igem.wiki/teams/5672/backgrounds/footer-lowamplitude.svg" alt="Footer background">
   </div>
-  <div class="w-80 flex relative items-center" style="overflow: hidden; margin-top: -22vw">
-    <a href="{{ .Site.Home.RelPermalink }}" style="width: 50%; margin-left: 3dvb">
-      <img src="https://static.igem.wiki/teams/5672/logos/long-logo.svg" alt="Logo">
-    </a>
-    <div class="pl3 dn db-ns" style="margin-top: 5%;">
-      {{ partial "social-follow.html" . }}
+  <div class="w-100 flex" style="margin-top: -22vw;">
+    <div class="w-80 flex relative items-center" style="overflow: hidden;">
+      <a href="{{ .Site.Home.RelPermalink }}" style="width: 50%; margin-left: 3dvb">
+        <img src="https://static.igem.wiki/teams/5672/logos/long-logo.svg" alt="Logo">
+      </a>
+      <div class="pl3 dn db-ns" style="margin-top: 5%;">
+        {{ partial "social-follow.html" . }}
+      </div>
     </div>
+    <button class="move-top-button" onclick="window.scrollTo({top: 0, behavior: 'smooth'});">
+      <div class="move-top-button-img-container">
+        <img class="move-top-button-img" src="https://static.igem.wiki/teams/5672/symbols/down-arrow-light-mint.svg" alt="Back to top">
+      </div>
+      <span class="move-top-button-text">Scroll<br>up!</span>
+    </button>
   </div>
 
   <script type="module">

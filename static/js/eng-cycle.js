@@ -104,7 +104,7 @@ document.addEventListener('DOMContentLoaded', function() {
                             slider.style.transition = "transform 1s cubic-bezier(0.77, 0, 0.175, 1)";
                             cloneSlider.style.transition = "transform 1s cubic-bezier(0.77, 0, 0.175, 1)";
                         }, 20);
-                        showCloneSlide(0);  //show second slide for clone (beginning)
+                        showCloneSlide(0);  //show second slide for clone (beginning in array)
                         slideIndex = 0; //increase slide index
                     }, 20);
                 } else {
@@ -129,23 +129,83 @@ document.addEventListener('DOMContentLoaded', function() {
         }
 
         
-        // function prevSlide() {
-        //     currentAngle += 90; // Adjusted to correctly rotate in the opposite direction
-        //     if (slideIndex === 0) {
-        //         showSlide(slides.length - 1);
-        //     } else {
-        //         showSlide(slideIndex - 1);
-        //     }
-        // }
+        function prevSlide() {
+            // currentAngle += 90; // Adjusted to correctly rotate in the opposite direction
+            // if (slideIndex === 0) {
+            //     showSlide(slides.length - 1);
+            // } else {
+            //     showSlide(slideIndex - 1);
+            // }
+            cloneSlider.style.transition = "none"; //remove transition animation for clone to make instant switch
+            cloneSlider.style.transform = `rotate(-90deg)`; //rotate clone to front instantly
+            setTimeout(() => { //wait until instant rotation is done
+                cloneSlider.style.transition = "transform 1s cubic-bezier(0.77, 0, 0.175, 1)";
+
+                //Show next icon or reset icons to beginning
+                if (slideIndex === 0) { //if at the first slide
+                    showIcon(slides.length-1);    //show first icon
+                    showCloneSlide(slides.length - 2); //show last slide for clone
+                } else if (slideIndex === 1) { //if at the second slide
+                    showIcon(slideIndex - 1);    //show first icon
+                    showCloneSlide(slides.length - 1); //show first slide for clone
+                } else {
+                    showIcon(slideIndex - 1);   //show previous icon
+                    showCloneSlide(slideIndex - 2); //show previous slide for clone
+                }
+
+                //Rotate both sliders
+                slider.style.transform = `rotate(90deg)`;
+                cloneSlider.style.transform = `rotate(0deg)`;
+
+                //Show next slide or reset slides to beginning, also rotate slides back to switch out clone for normal slide
+                setTimeout(() => {  //wait until animation is done
+                    if (slideIndex === 0) { //if at the first slide
+                        showSlide(slides.length-1);   //show last slide
+                        setTimeout(() => {  //wait until new slide is shown
+                            //remove transition animations to make instant switch
+                            slider.style.transition = "none";
+                            cloneSlider.style.transition = "none";
+                            //rotate sliders back
+                            slider.style.transform = `rotate(0deg)`;
+                            cloneSlider.style.transform = `rotate(90deg)`;
+                            //add transitions animations back in
+                            setTimeout(() => { //wait until instant rotation is done
+                                slider.style.transition = "transform 1s cubic-bezier(0.77, 0, 0.175, 1)";
+                                cloneSlider.style.transition = "transform 1s cubic-bezier(0.77, 0, 0.175, 1)";
+                            }, 20);
+                            showCloneSlide(slides.length-1);  //show first slide for clone (end in array)
+                            slideIndex = slides.length-1; //increase slide index
+                        }, 20);
+                    } else {
+                        showSlide(slideIndex - 1);  //show next slide
+                        setTimeout(() => {  //wait until next slide is shown
+                            //remove transition animations to make instant switch
+                            slider.style.transition = "none";
+                            cloneSlider.style.transition = "none";
+                            //rotate slides back
+                            slider.style.transform = `rotate(0deg)`;
+                            cloneSlider.style.transform = `rotate(90deg)`;
+                            //add transitions animations back in
+                            setTimeout(() => {  //wait until instant rotation is done
+                                slider.style.transition = "transform 1s cubic-bezier(0.77, 0, 0.175, 1)";
+                                cloneSlider.style.transition = "transform 1s cubic-bezier(0.77, 0, 0.175, 1)";
+                            }, 20);
+                            showCloneSlide(slideIndex - 1);  //show next slide for clone
+                            slideIndex -= 1; //increase slide index
+                        }, 20);
+                    }
+                }, 1000);   //same time as transition animation
+            }, 20);
+        }
 
 
 
         //Button section
         const nextButton = sliderContainer.querySelector('.next-button');
-        //const prevButton = sliderContainer.querySelector('.prev-button');
+        const prevButton = sliderContainer.querySelector('.back-button');
 
         nextButton.addEventListener('click', nextSlide);
-        // prevButton.addEventListener('click', prevSlide);
+        prevButton.addEventListener('click', prevSlide);
 
         showSlide(slideIndex);  //show first slide
         showIcon(slideIndex);   //show first icon
