@@ -6,6 +6,7 @@
     display: grid;
     grid-template-columns: clamp(200px, 20%, 300px) 1fr 0px;
     gap: 4vw;
+    background-color: #edffff;
 }
 
 /* hp sidebar changes from standard sidebar */
