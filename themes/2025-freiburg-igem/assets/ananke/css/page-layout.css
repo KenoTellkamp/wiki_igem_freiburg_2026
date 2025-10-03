@@ -86,6 +86,7 @@ h3{
     gap: 20px; /* Gap between the columns */
     width: 100%;
     justify-content: center; /* Center the grid horizontally */
+    background-color: #edffff;
 }
 
 .content-grid-no-sidebar {
