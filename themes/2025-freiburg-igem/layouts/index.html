@@ -1,7 +1,7 @@
 {{ define "main" }}
 
 <div style="display: flex-column">
-  <header class="f1 verdana mt3 mb1 tc" style="color:#30646d">CONCAVE</header>
+  <img style="position: relative; left: 50%; margin-left: -30%; width: 60%; margin-top: 3%" src="https://static.igem.wiki/teams/5672/logos/long-logo.svg">
   <div id="three-container" style="width: 100%; height: 400px; position: relative; margin-bottom: -150px; margin-top: -100px">
     <script type="module">
       import { renderModel } from '/freiburg/js/test/render_repebody.js';
@@ -32,213 +32,285 @@
   </div>
   <img class="divider-wave" src="https://static.igem.wiki/teams/5672/backgrounds/footer-lowamplitude.svg" alt="Dividing waves" style="position: relative; width: 100%; z-index: -2">
   <div style="position: relative; width: 100vw; display: grid; grid-template-columns: 10% 1fr 10%;">
-    <img src="https://static.igem.wiki/teams/5672/backgrounds/rocks-left-side.svg" class="rock-background-left" style="grid-column-start: 1"/>
-    <img src="https://static.igem.wiki/teams/5672/backgrounds/rock-right-side.svg" class="rock-background-right" style="grid-column-start: 3"/>
-    <img src="https://static.igem.wiki/teams/5672/backgrounds/rock-right-side.svg" class="rock-background-right" style="grid-column-start: 1; transform: scaleX(-100%); justify-self: normal"/>
-    <img src="https://static.igem.wiki/teams/5672/backgrounds/rocks-left-side.svg" class="rock-background-left" style="grid-column-start: 3; transform: scaleX(-100%); justify-self: end"/>
-    <img src="https://static.igem.wiki/teams/5672/backgrounds/rocks-left-side.svg" class="rock-background-left" style="grid-column-start: 1"/>
-    <img src="https://static.igem.wiki/teams/5672/backgrounds/rock-right-side.svg" class="rock-background-right" style="grid-column-start: 3"/>
-    <img src="https://static.igem.wiki/teams/5672/backgrounds/rock-right-side.svg" class="rock-background-right" style="grid-column-start: 1; transform: scaleX(-100%); justify-self: normal"/>
-    <img src="https://static.igem.wiki/teams/5672/backgrounds/rocks-left-side.svg" class="rock-background-left" style="grid-column-start: 3; transform: scaleX(-100%); justify-self: end"/>
-    <img src="https://static.igem.wiki/teams/5672/backgrounds/rocks-left-side.svg" class="rock-background-left" style="grid-column-start: 1"/>
-    <img src="https://static.igem.wiki/teams/5672/backgrounds/rock-right-side.svg" class="rock-background-right" style="grid-column-start: 3"/>
-    <img src="https://static.igem.wiki/teams/5672/backgrounds/rock-right-side.svg" class="rock-background-right" style="grid-column-start: 1; transform: scaleX(-100%); justify-self: normal"/>
-    <img src="https://static.igem.wiki/teams/5672/backgrounds/rocks-left-side.svg" class="rock-background-left" style="grid-column-start: 3; transform: scaleX(-100%); justify-self: end"/>
-    <img src="https://static.igem.wiki/teams/5672/backgrounds/rocks-left-side.svg" class="rock-background-left" style="grid-column-start: 1"/>
-    <img src="https://static.igem.wiki/teams/5672/backgrounds/rock-right-side.svg" class="rock-background-right" style="grid-column-start: 3"/>
-    <img src="https://static.igem.wiki/teams/5672/backgrounds/rock-right-side.svg" class="rock-background-right" style="grid-column-start: 1; transform: scaleX(-100%); justify-self: normal"/>
-    <img src="https://static.igem.wiki/teams/5672/backgrounds/rocks-left-side.svg" class="rock-background-left" style="grid-column-start: 3; transform: scaleX(-100%); justify-self: end"/>
+    <img src="https://static.igem.wiki/teams/5672/backgrounds/rocks-left-side.svg" class="rock-background-left" style="z-index: 2; grid-column-start: 1"/>
+    <img src="https://static.igem.wiki/teams/5672/backgrounds/rock-right-side.svg" class="rock-background-right" style="z-index: 2; grid-column-start: 3"/>
+    <img src="https://static.igem.wiki/teams/5672/backgrounds/rock-right-side.svg" class="rock-background-right" style="z-index: 2; grid-column-start: 1; transform: scaleX(-100%); justify-self: normal"/>
+    <img src="https://static.igem.wiki/teams/5672/backgrounds/rocks-left-side.svg" class="rock-background-left" style="z-index: 2; grid-column-start: 3; transform: scaleX(-100%); justify-self: end"/>
+    <img src="https://static.igem.wiki/teams/5672/backgrounds/rocks-left-side.svg" class="rock-background-left" style="z-index: 2; grid-column-start: 1"/>
+    <img src="https://static.igem.wiki/teams/5672/backgrounds/rock-right-side.svg" class="rock-background-right" style="z-index: 2; grid-column-start: 3"/>
+    <img src="https://static.igem.wiki/teams/5672/backgrounds/rock-right-side.svg" class="rock-background-right" style="z-index: 2; grid-column-start: 1; transform: scaleX(-100%); justify-self: normal"/>
+    <img src="https://static.igem.wiki/teams/5672/backgrounds/rocks-left-side.svg" class="rock-background-left" style="z-index: 2; grid-column-start: 3; transform: scaleX(-100%); justify-self: end"/>
+    <img src="https://static.igem.wiki/teams/5672/backgrounds/rocks-left-side.svg" class="rock-background-left" style="z-index: 2; grid-column-start: 1"/>
+    <img src="https://static.igem.wiki/teams/5672/backgrounds/rock-right-side.svg" class="rock-background-right" style="z-index: 2; grid-column-start: 3"/>
+    <img src="https://static.igem.wiki/teams/5672/backgrounds/rock-right-side.svg" class="rock-background-right" style="z-index: 2; grid-column-start: 1; transform: scaleX(-100%); justify-self: normal"/>
+    <img src="https://static.igem.wiki/teams/5672/backgrounds/rocks-left-side.svg" class="rock-background-left" style="z-index: 2; grid-column-start: 3; transform: scaleX(-100%); justify-self: end"/>
+    <img src="https://static.igem.wiki/teams/5672/backgrounds/rocks-left-side.svg" class="rock-background-left" style="z-index: 2; grid-column-start: 1"/>
+    <img src="https://static.igem.wiki/teams/5672/backgrounds/rock-right-side.svg" class="rock-background-right" style="z-index: 2; grid-column-start: 3"/>
+    <img src="https://static.igem.wiki/teams/5672/backgrounds/rock-right-side.svg" class="rock-background-right" style="z-index: 2; grid-column-start: 1; transform: scaleX(-100%); justify-self: normal"/>
+    <img src="https://static.igem.wiki/teams/5672/backgrounds/rocks-left-side.svg" class="rock-background-left" style="z-index: 2; grid-column-start: 3; transform: scaleX(-100%); justify-self: end"/>
 
 
     <div style="position:absolute; left: 0; top: 0; width: 100%; height: 100%; grid-column: 1 / 4; margin-top: -250px">
-      <div style="position:absolute; left: 10%; top: 3%; width: 40%" class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow verdana">
-        <h2>Antibodies</h2>
-        Antibodies are the protein guards of our immune system. 
-        They recognize and bind to antigens, such as bacteria, 
-        viruses, fungi or toxins, thereby helping to protect our body. 
-        Beyond health, antibodies are indespensable research tools, used in 
-        techniques like Western Blots, ELISAs and flow cytometry, as well as 
-        in medicine through vaccines and therapeutic drugs.
+      <div style="position:absolute; left: 10%; top: 3%; width: 55%; display: grid; grid-template-columns: 65% 30%; column-gap: 5%" class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow verdana">
+        <p class="box-title verdana" style="grid-column-start: 1">Antibodies</p>
+        <p class="box-body-text verdana" style="grid-column-start: 1">
+          Antibodies are the protein guards of our immune system. 
+          They <b>recognize and bind to antigens</b>, such as bacteria, 
+          viruses, fungi or toxins, thereby helping to protect our body. 
+          Beyond health, antibodies are indespensable <b>research tools</b>, used in 
+          techniques like Western Blots, ELISAs and flow cytometry, as well as 
+          in medicine through vaccines and therapeutic drugs.
+        </p>
+        <div style="width: 100%; height: 100%; border-style: solid; grid-column-start: 2">Antibody Image</div> 
       </div>
-      <div style="position: absolute; left: 60%; top: 4.1%" class="verdana bold-text">
+      <div style="position: absolute; left: 70%; top: 4.1%" class="verdana bold-text">
         However
       </div>
-      <div  style="position: absolute; left: 30%; top: 8.9%" class="verdana bold-text">
-        They come with limitations
+      <img style="position: absolute; left: 77%; top: 5%; zoom: 50%" src="https://static.igem.wiki/teams/5672/homepage/dotdotdot.svg"/>
+      <div  style="position: absolute; left: 20%; top: 7.35%; display: grid; grid-template-columns: 5% 1fr 5%; width: 50%" class="verdana bold-text">
+        <img style="grid-column-start: 1; align-self: center; transform: scale(150%); z-index: 1" src="https://static.igem.wiki/teams/5672/homepage/lightning1.svg"/>
+        <p class="bold-text" style="grid-column-start: 2; text-align: center">They come with limitations</p>
+        <img style="grid-column-start: 3; align-self: center; transform: scale(150%); z-index: 1" src="https://static.igem.wiki/teams/5672/homepage/lightning2.svg"/>
       </div>
-      <div style="position: absolute; left: 20%; top: 10.2%" class="verdana bold-text">
+      <div style="position: absolute; left: 15%; top: 9.1%" class="verdana bold-text">
         Antibody production is:
       </div>
-      <div style="position:absolute; left: 40%; top: 11%; width: 40%; font-weight: bold" class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow verdana">
-        expensive
+      <img style="position: absolute; left: 5%; top: 10%; zoom: 50%; z-index: 1" src="https://static.igem.wiki/teams/5672/homepage/larry-exclamation.svg"/>
+      <div style="position:absolute; left: 40%; top: 9.7%; width: 50%; font-weight: bold" class="box-with-shadow-reduced-padding">
+        <p class="box-title verdana" style="font-size: 30px">expensive</p>
       </div>
-      <div style="position:absolute; left: 40%; top: 12.2%; width: 40%; font-weight: bold" class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow verdana">
-        centralized in corporations
+      <div style="position:absolute; left: 40%; top: 10.8%; width: 50%; font-weight: bold" class="box-with-shadow-reduced-padding">
+        <p class="box-title verdana" style="font-size: 30px">centralized in corporations</p>
       </div>
-      <div style="position:absolute; left: 40%; top: 13.4%; width: 40%; font-weight: bold" class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow verdana">
-        dependent on animal use
+      <div style="position:absolute; left: 40%; top: 11.9%; width: 50%; font-weight: bold" class="box-with-shadow-reduced-padding">
+        <p class="box-title verdana" style="font-size: 30px">dependent on animal use</p>
       </div>
-      <div style="position: absolute; left: 12%; top: 15%; line-height: 1.6" class="verdana bold-text">
+      <div style="position: absolute; left: 12%; top: 13.5%; line-height: 1.6" class="verdana bold-text">
         It's time to rethink:<br>Can we find a sustainable, efficient alternative?
       </div>
-      <div style="position:absolute; left: 8%; top: 17%; width: 70%" class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow verdana">
-        <h2>Variable Lymphocyte Receptors</h2>
-        Nature already offers an answer. Jawless fish, including
-        lampreys, like our mascot <b>Larry the Lamprey</b>, do not
-        use antibodies at all. Instead, their immune system
-        relies on <b>Variable Lymphocyte Receptors (VLRs)</b>.<br>
-        VLRs <b>function like antibodies</b>, but they are built
-        from repeating structural modules called Leucine-Rich
-        Repeats (LRRs). These repeats determine
-        the binding behavior of the protein through
-        changing the structure of the Concave face of
-        VLRs, mediating immune response
+      <div style="position:absolute; left: 8%; top: 15.5%; width: 70%; display: grid; grid-template-columns: 1fr 30%; column-gap: 5%" class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow verdana">
+        <p class="box-title verdana" style="grid-column-start: 1">Variable Lymphocyte Receptors</p>
+        <p class="box-body-text verdana" style="grid-column-start: 1">
+          Nature already offers an answer. Jawless fish, including
+          lampreys, like our mascot <b>Larry the Lamprey</b>, do not
+          use antibodies at all. Instead, their immune system
+          relies on <b>Variable Lymphocyte Receptors (VLRs)</b>.<br>
+          VLRs <b>function like antibodies</b>, but they are built
+          from repeating structural modules called <span style="color: #30646d; font-weight: bold">Leucine</span>-<span style="color: #5aaeae; font-weight: bold">Rich</span>
+          <span style="color: #fa907a; font-weight: bold">Repeats</span> (<span style="color: #911b29; font-weight: bold">LRRs</span>). These repeats <b>determine
+          the binding behavior</b> of the protein through
+          changing the structure of the <b>Concave face</b> of
+          VLRs, mediating immune response
+        </p> 
+        <div style="width: 100%; height: 100%; border-style: solid; grid-column-start: 2">VLR Image</div>
       </div>
-      <div style="position:absolute; left: 20%; top: 21.5%; width: 60%" class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow verdana">
-        However, VLRs are complex and difficult to express
-        in bacteria, which poses challenges for scalable
-        production. To overcome this problem, a small change
-        in structure is necessary
+      <div style="position:absolute; left: 20%; top: 21.5%; width: 60%; display: grid; grid-template-columns: 5% 1fr; column-gap: 5%" class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow verdana">
+        <img style="grid-column-start: 1; align-self: center; transform: scale(200%); z-index: 1" src="https://static.igem.wiki/teams/5672/homepage/lightning2.svg"/>
+        <p class="box-body-text verdana" style="grid-column-start: 2">
+          However, VLRs are complex and <b>difficult to express
+          in bacteria</b>, which poses challenges for scalable
+          production. To overcome this problem, a small change
+          in structure is necessary
+        </p>
       </div>
-      <div style="position: absolute; left: 50%; top: 23.8%" class="verdana bold-text">
+      <div style="position: absolute; left: 50%; top: 23.6%" class="verdana bold-text">
         Hence creating...
       </div>
-      <div style="position:absolute; left: 12%; top: 24.7%; width: 60%" class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow verdana">
-        <h2>Repebodies</h2>
-        Repebodies are modified versions of VLRs and
-        specifically designed to function in E. coli.
-        Replacing their N-terminal cap with that of the
-        bacterial protein Internalin-B improves their
-        solubility and production efficiency.<br>
-        This breakthrough means that repebodies can be
-        easily produced in bacteria, unlike antibodies.
-        Now that we have a scalable alternative to
-        antibodies, the question is...
+      <div style="position:absolute; left: 12%; top: 24.7%; width: 60%; display: grid; grid-template-columns: 1fr 30%; column-gap: 5%" class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow verdana">
+        <p class="box-title verdana">Repebodies</p>
+        <p class="box-body-text verdana" style="grid-column-start: 1">
+          Repebodies are <b>modified versions of VLRs</b> and
+          specifically designed to function in E. coli.
+          Replacing their <span style="color: #911b29; font-weight: bold">N-terminal cap</span> with that of the
+          bacterial protein Internalin-B <b>improves their
+          solubility and production efficiency</b>.<br>
+          This breakthrough means that repebodies can be
+          <b>easily produced in bacteria</b>, unlike antibodies.
+          Now that we have a scalable alternative to
+          antibodies, the question is...
+        </p>
+        <div style="width: 100%; height: 100%; border-style: solid; grid-column-start: 2">Repebody Image</div>
       </div>
       <div style="position: absolute; left: 38%; top: 29.4%; text-align: end; padding: 0" class="verdana bold-text">
         How can we generate entirely new<br>
         binding proteins?
       </div>
       <div style="position:absolute; left: 12%; top: 31%; width: 60%" class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow verdana">
-        <h2>Creating Diversity</h2>
-        To explore the huge potential of repebodies, we need diversity. Our approach
-        introduces mutations directly into the genes that code for repebodies,
-        thereby creating a vast library of variants.
+        <p class="box-title verdana">Creating Diversity</p>
+        <p class="box-body-text verdana">
+          To explore the huge potential of repebodies, we need diversity. Our approach
+          <b>introduces mutations</b> directly into the genes that code for repebodies,
+          thereby creating a <b>vast library of variants</b>.
+        </p>
       </div>
       <div style="position:absolute; left: 15%; top: 34%; width: 60%" class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow verdana">
-        <h2>Introducing Mutations</h2>
+        <p class="box-title verdana">Introducing Mutations</p>
         <div style="width: 100%; height: 200px; border-style: solid">Mutation image</div>
-        <ul>
-          <li>Short single-stranded DNA (ssDNA) fragments carrying the desired mutations are introduced into the cell.</li>
-          <li>During DNA replication, these ssDNAs anneal to the lagging strand, creating mismatches that lead to mutations in the leucine-rich repeat regions of the repebodies.</li>
-          <li>Over time and multiple cell divisions, these mismatches are permanently incorporated, generating a diverse set of repebody variants.</li>
-        </ul>
+        <p class="box-body-text verdana" style="grid-column-start: 1">
+          <ul>
+            <li>Short <b>single-stranded DNA (ssDNA)</b> fragments carrying the desired mutations are introduced into the cell.</li>
+            <li>During DNA replication, these ssDNAs anneal to the lagging strand, <b>creating mismatches</b> that lead to <b>mutations</b> in the leucine-rich repeat regions of the repebodies.</li>
+            <li>Over time and multiple cell divisions, these mismatches are <b>permanently incorporated</b>, generating a diverse set of repebody variants.</li>
+          </ul>
+        </p>
       </div>
       <div style="position: absolute; left: 15%; top: 41.05%; text-align: end" class="verdana bold-text">
         To close the circle, we use a clever bacterial tool
       </div>
       <div style="position:absolute; left: 25%; top: 42%; width: 60%" class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow verdana">
-        <h2>Retrons</h2>
-        Retrons are natural elements that produce ssDNAs
-        directly inside the cell. This allows our entire
-        diversification system to work fully in vivo,
-        without external DNA handling.
+        <p class="box-title verdana">Retrons</p>
+        <p class="box-body-text verdana">
+          Retrons are natural elements that <b>produce ssDNAs</b>
+          directly inside the cell. This allows our entire
+          <b>diversification system</b> to work <b>fully in vivo</b>,
+          without external DNA handling.
+        </p>
         <div style="width: 100%; height: 100px; border-style: solid">Retron image</div>
-        This process creates a large pool of different
-        repebodies, each with unique binding capabilities.
+        <p class="box-body-text verdana">
+          This process creates a large pool of different
+          repebodies, each with <b>unique binding capabilities</b>.
+        </p>
       </div>
       <div style="position: absolute; left: 40%; top: 46.8%; padding: 0" class="verdana bold-text">
         How do we select the <br>
         right Repebody?
       </div>
       <div style="position:absolute; left: 25%; top: 48.5%; width: 55%" class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow verdana">
-        <h2>Selection</h2>
-        Diversity is only useful if we can find the proteins we actually
-        want. That is why we developed a high-throughput
-        selection pipeline capable of screening large cultures to
-        identify repebodies that specifically bind to any protein of
-        interest<br>.
-        To optimize this process, we tested different readout systems
-        for selection, including the bacterial adenylate cyclase
-        two-hybrid (BACTH) system<br>
-        Learn more about our selection platforms
+        <p class="box-title verdana">Selection</p>
+        <p class="box-body-text verdana">
+          Diversity is only useful if we can find the proteins we actually
+          want. That is why we developed a <b>high-throughput
+          selection pipeline</b> capable of screening large cultures to
+          identify repebodies that specifically bind to any protein of
+          interest.<br>
+          To optimize this process, we tested different readout systems
+          for selection, including the <b>bacterial adenylate cyclase
+          two-hybrid (BACTH) system</b><br>
+          <b>Learn more about our selection platforms</b>
+        </p>
       </div>
       <div style="position: absolute; left: 27%; top: 53.85%" class="verdana bold-text">
         But we are more than an alternative
       </div>
       <div style="position:absolute; left: 10%; top: 55%; width: 70%" class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow verdana">
-        <h2>Targeted Protein Degradation</h2>
-        Targeted Protein Degradation involves hijacking the cell’s natural
-        degradation machinery to selectively eliminate a protein of interest
-        (POI). This is a recent alternative to protein inhibition.<br>
-        The great advantage: TPD aims to degrade the protein entirely, instead of
-        just inhibiting its functions. The process involves designing a targeting
-        chimera, which can bind both the POI and a degradation initiator (DI),
-        pulling the target into the degradation machinery.
+        <p class="box-title verdana">Targeted Protein Degradation</p>
+        <p class="box-body-text verdana" style="grid-column-start: 1">
+          Targeted Protein Degradation involves <b>hijacking</b> the cell’s <b>natural
+          degradation machinery</b> to selectively <b>eliminate a protein of interest
+          (POI)</b>. This is a recent alternative to protein inhibition.<br>
+          The great advantage: TPD <b>aims to degrade the protein entirely</b>, instead of
+          just inhibiting its functions. The process involves designing a <b>targeting
+          chimera</b>, which can bind both the <b>POI</b> and a <b>degradation initiator (DI)</b>,
+          pulling the target into the degradation machinery.
+        </p>
         <div style="width: 100%; height: 150px; border-style: solid">TPD image</div>
       </div>
       <div style="position: absolute; left: 27%; top: 61.4%" class="verdana bold-text">
         A problem we encountered...
       </div>
+      <img style="position: absolute; left: 0%; top: 62%; zoom: 50%; z-index: 1" src="https://static.igem.wiki/teams/5672/homepage/larry-exclamation.svg"/>
       <div style="position:absolute; left: 35%; top: 62.3%; width: 50%" class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow verdana">
-        The POI-Ligands often consisted of:
-        <ul>
-          <li>nanobodies, which requires antibodies</li>
-          <li>synthetic parts, which cannot be expressed in E.coli, essentially requiring a delivery system</li>
-        </ul>
+        <p class="box-body-text verdana">
+          The <b>POI-Ligands</b> often consisted of:
+          <ul>
+            <li>nanobodies, which <b>requires antibodies</b></li>
+            <li>synthetic parts, which cannot be expressed in E.coli, essentially <b>requiring a delivery system</b></li>
+          </ul>
+        </p>
       </div>
       <div style="position: absolute; left: 43%; top: 65.1%" class="verdana bold-text">
         Our approach
       </div>
       <div style="position:absolute; left: 20%; top: 65.9%; width: 70%" class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow verdana">
-        <h2>Repebodies in TPD</h2>
-        Repebodies, our alternative to antibodies, can be expressed in E.coli and can
-        be tailored to a protein of interest using our mutagenesis approach .
-        Integrating Repebodies as the POI ligand avoids the production of synthetic
-        parts or the need for ordering a nanobody specific to your POI.
+        <p class="box-title verdana">Repebodies in TPD</p>
+        <p class="box-body-text verdana" style="grid-column-start: 1">
+          Repebodies, our alternative to antibodies, <b>can be expressed in E.coli</b> and can
+          be tailored to a protein of interest using our mutagenesis approach.
+          Integrating <b>Repebodies as the POI ligand</b> avoids the production of synthetic
+          parts or the need for ordering a nanobody specific to your POI.
+        </p>
         <div style="width: 100%; height: 150px; border-style: solid">TPD-Repebody image</div>
-        This way you can degrade your protein of choice with our repebody!
+        <p class="box-body-text verdana" style="grid-column-start: 1">
+          This way you can <b>degrade your protein of choice</b> with <b>our repebody</b>!
+        </p>
       </div>
       <div style="position: absolute; left: 43%; top: 71.7%" class="verdana bold-text">
         This leads us to...
       </div>
       <img style="position: absolute; left: 20%; top: 72.5%; zoom: 50%" src="https://static.igem.wiki/teams/5672/logos/long-logo.svg">
-      <div style="position:absolute; left: 15%; top: 75.5%; width: 70%" class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow verdana">
-        <h2>Our project CONCAVE</h2>
-        We offer a toolkit for the easy creation of repebodies with desired
-        binding specificity to be used as an antibody alternative, combined
-        with an application in targeted protein degradation.<br>
-        This will include:
-        <ul>
-          <li>specific strain of E. Coli, applying the retron system + selection</li>
-          <li>a repebody sequence optimized for randomization</li>
-          <li>a template degrader construct for Targeted Protein Degradation</li>
-          <li>pCDF-DuetIso</li>
-        </ul>
+      <div style="position:absolute; left: 10%; top: 75.5%; width: 80%" class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow verdana">
+        <p class="box-title verdana">Our project <span style="color: #30646d">CONCAVE</span></p>
+        <div style="display: grid; grid-template-columns: 20% 1fr; column-gap: 5%">
+          <img style="position: relative; grid-column-start: 1; top: 50%" src="https://static.igem.wiki/teams/5672/homepage/toolkit.svg"/>
+          <p class="box-body-text verdana" style="grid-column-start: 2">
+            We offer a <b>toolkit</b> for the <b>easy creation of repebodies with desired
+            binding specificity</b> to be used as an antibody alternative, combined
+            with an <b>application in targeted protein degradation</b>.<br>
+            This will include:
+            <ul style="grid-column-start: 2">
+              <li><b>specific strain</b> of E. Coli, applying the <b>retron system + selection</b></li>
+              <li>a <b>repebody sequence optimized for randomization</b></li>
+              <li>a <b>template degrader</b> construct for <b>Targeted Protein Degradation</b></li>
+              <li>pCDF-DuetIso</li>
+            </ul>
+          </p>
+        </div>
       </div>
       <div style="position: absolute; left: 12%; top: 81%" class="verdana bold-text">
         Applications of our Toolkit include...
       </div>
-      <div style="position:absolute; left: 15%; top: 82%; width: 70%; height: 10%" class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow verdana">
-        <h2>Our Toolkit</h2>
-        Images and stuff here
+      <div style="position:absolute; left: 15%; top: 82%; width: 70%" class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow verdana">
+        <p class="box-title verdana">Our Toolkit</p>
+        <div style="display: grid; grid-template-columns: 30% 1fr 30%; grid-template-rows: 1fr 5% 50%; column-gap: 5%">
+          <img style="grid-row: 1 / 2; grid-column: 1 / 4" src="https://static.igem.wiki/teams/5672/homepage/toolkit-applications.svg">
+          <p style="grid-column-start: 1; grid-row-start: 2; text-align: center" class="box-body-text verdana">
+            a <b>powerful research
+            tool</b> for studying
+            protein interactions and
+            cellular processes
+          </p>
+          <p style="grid-column-start: 2; grid-row-start: 3; text-align: center" class="box-body-text verdana">
+            <b>increase
+            accessibility of
+            advanced analytics</b>,
+            such as assays and
+            diagnostics to detect
+            and quantify <b>target
+            proteins</b>
+          </p>
+          <p style="grid-column-start: 3; grid-row-start: 2; text-align: center" class="box-body-text verdana">
+            aid in the <b>creation of
+            new</b> and <b>innovative
+            therapeutics</b> based
+            on targeted protein
+            degradation or
+            modulations
+          </p>
+        </div>
       </div>
-      <div style="position:absolute; left: 20%; top: 93%; width: 70%" class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow verdana">
-        With our Repebody Toolkit, you can create
+      <div style="position:absolute; left: 20%; top: 93%; width: 65%" class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow verdana">
+        <p style="font-size: 30px; text-align: center" class="box-title verdana">With our <span style="color: #30646d">Repebody Toolkit</span>, you can create
         your own high-affinity binders in E. coli,
-        anytime, anywhere!
+        <span style="color: #30646d">anytime, anywhere!</span></p>
       </div>
       <div style="position: absolute; left: 20%; top: 95.8%" class="verdana bold-text">
         You would like to know more?
       </div>
-      <div style="position:absolute; left: 65%; top: 97%; width: 20%" class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow verdana">
-        <h2>TPD</h2>
+      <img style="position: absolute; right: 0; top: 95%; zoom: 45%" src="https://static.igem.wiki/teams/5672/homepage/larry-no-exclamation.svg">
+      <div style="position:absolute; left: 64%; top: 97%; width: 22%; height: 2.5%; display: grid; grid-template-rows: 25% 1fr 20%; align-items: center" class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow verdana">
+        <p class="box-title verdana" style="font-size: 30px; text-align: center">TPD</p>
+        <img src="https://static.igem.wiki/teams/5672/homepage/read-more-tpd.svg">
+        <a style="color: #911b29; text-align: center; font-weight: bold">Read more here</a>
       </div>
-      <div style="position:absolute; left: 40%; top: 97%; width: 20%" class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow verdana">
-        <h2>Repebody</h2>
+      <div style="position:absolute; left: 37%; top: 97%; width: 22%; height: 2.5%; display: grid; grid-template-rows: 25% 1fr 20%; align-items: center" class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow verdana">
+        <p class="box-title verdana" style="font-size: 30px; text-align: center">Selection</p>
+        <img src="https://static.igem.wiki/teams/5672/homepage/read-more-selection.svg">
+        <a style="color: #911b29; text-align: center; font-weight: bold">Read more here</a>
       </div>
-      <div style="position:absolute; left: 15%; top: 97%; width: 20%" class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow verdana">
-        <h2>Selection</h2>
+      <div style="position:absolute; left: 10%; top: 97%; width: 22%; height: 2.5%; display: grid; grid-template-rows: 25% 1fr 20%; align-items: center" class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow verdana">
+        <p class="box-title verdana" style="font-size: 30px; text-align: center">Repebodies</p>
+        <img src="https://static.igem.wiki/teams/5672/homepage/read-more-repebodies.svg">
+        <a style="color: #911b29; text-align: center; font-weight: bold">Read more here</a>
       </div>
       <canvas id="bezier-canvas" style="position:absolute; left: 0; top: 0; width: 100%; height: 100%; z-index: -1">
       </canvas>
