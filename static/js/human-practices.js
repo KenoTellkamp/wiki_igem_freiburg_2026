@@ -14,12 +14,14 @@ document.addEventListener('DOMContentLoaded', function() {
     }
     animate();
 
+    // Close hp-popup-modal when clicking on it --> outside of hp-popup-container
     const modal = document.querySelector(".hp-popup-modal");
     window.onclick = function(event) {
     if (event.target == modal) {
         hidePopup();
     }
-}
+    }
+    
 });
 
 
@@ -49,7 +51,7 @@ function setPopupSize()
 
 function showPopup(name)
 {
-    const popup = document.getElementById("person-popup");
+    const popup = document.getElementById(name);
     const modal = document.querySelector(".hp-popup-modal");
 
     popup.style.display = "flex";
@@ -58,9 +60,11 @@ function showPopup(name)
 
 function hidePopup()
 {
-    const popup = document.getElementById("person-popup");
+    const popups = document.querySelectorAll(".hp-popup-container");
     const modal = document.querySelector(".hp-popup-modal");
 
-    popup.style.display = "none";
+    popups.forEach(popup => {
+        popup.style.display = "none";
+    });
     modal.style.display = "none";
 }

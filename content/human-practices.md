@@ -152,7 +152,7 @@ toc:
 
 <header class="f1 mt3 mb1 tc verdana" style="color:#30646d">Integrated Human Practices</header>
 
-<div>
+<div class="dn db-ns">
     <div class="image-container verdana">
         <img src="https://static.igem.wiki/teams/5672/humanpractices/ihp-background2.svg"></img>
         {{< hp-human-button firstname="Manfred" name="Jung" X="38.5" Y="28" >}}
@@ -180,7 +180,7 @@ toc:
         </button>
     </div>
     <div class="hp-popup-modal">
-        <div class="nested-copy-line-height nested-links box-with-shadow hp-popup-container" id="person-popup">
+        <div class="nested-copy-line-height nested-links box-with-shadow hp-popup-container" id="Gensch">
             <div class="hp-popup-shareholder-header">
                 <img class="hp-popup-picture" src="https://static.igem.wiki/teams/5672/humanpractices/stare.webp"/>
                 <div class="flex flex-column justify-between">
@@ -247,7 +247,7 @@ toc:
     </div>
 </div>
 
-<!-- <div style="margin-left: 300px; margin-right: 5%">
+<div class="db dn-ns" style="margin: 5%;">
     <div class="nested-copy-line-height lh-copy tj f4 nested-links w-100 box-with-shadow" id="jung-text">
         <h3>Prof. Dr. Manfred Jung</h3>
         Text about Jung here
@@ -296,4 +296,4 @@ toc:
         <h3>Dr. Joachim Boldt</h3>
         Text about Boldt here
     </div>
-</div> -->
+</div>
