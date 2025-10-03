@@ -57,6 +57,7 @@
   display: flex;
   justify-content: space-between;
   align-items: flex end;
+  transform: rotate(0deg);
   transition: transform 1s cubic-bezier(0.77, 0, 0.175, 1);
   /* clip-path: circle(100% at bottom right); */
   border-top-left-radius: 100%;
@@ -136,8 +137,8 @@
   height: 10%;
   cursor: pointer;
   background-color: transparent;
-  margin-left: 1rem;
-  margin-bottom: 1.1rem;
+  margin-left: 3rem;
+  margin-bottom: 2rem;
   align-items: center;
 }
 
@@ -152,4 +153,24 @@
   font-size: 1.5rem;
   text-align: left;
   font-weight: bold;
+}
+
+.back-button {
+  position: absolute;
+  right: 5%;
+  top: 8%;
+  display: flex;
+  flex-direction: column;
+}
+
+.back-button .eng-cycle-button-text {
+  margin-left: 0;
+  margin-right: 0rem;
+  text-align: center;
+}
+
+.back-button .button-icon {
+  transform: rotate(-90deg);
+  height: 95%;
+  margin-bottom: -1rem;
 }
