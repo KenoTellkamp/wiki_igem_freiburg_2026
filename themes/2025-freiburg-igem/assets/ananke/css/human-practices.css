@@ -1,3 +1,105 @@
+
+/* --- HP STUFF --- */
+
+/* hp grid for sidebar and content */
+.hp-grid {
+    display: grid;
+    grid-template-columns: clamp(200px, 20%, 300px) 1fr 0px;
+    gap: 4vw;
+}
+
+/* hp sidebar changes from standard sidebar */
+.hp-grid #sidebar {
+   margin-left: 2vw;
+   text-align: left;
+}
+
+/* hp title for values area */
+.hp-value-title {
+    text-align: center;
+    color: #30646d;
+}
+
+/* hp value container */
+.hp-value-container {
+    height: 20vw;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+/* hp value container for non-hovered text */
+.hp-value-header {
+    transition: opacity 0.5s ease-in-out;
+    position: absolute;
+    pointer-events: none;
+}
+
+/* hp value non-hovered text title format */
+.hp-value-container h1 {
+    text-align: center;
+    font-size: 6vw;
+    margin: 0;
+    color: #911b29;
+    transition: opacity 0.5s ease-in-out;
+}
+
+/* hp value non-hovered text subtitle format */
+.hp-value-container strong {
+    font-size: 2vw;
+    text-align: center;
+    color: #911b29;
+    transition: opacity 0.5s ease-in-out;
+}
+
+/* hp value content text */
+.hp-value-text {
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+    overflow-y: auto;
+    padding-right: 1rem;
+    height: 100%;
+}
+
+/* hp value content swap on hover */
+.hp-value-container:hover .hp-value-header {
+    opacity: 0;
+}
+.hp-value-container:hover .hp-value-text {
+    opacity: 1;
+}
+
+
+/* --- IHP STUFF --- */
+
+/* ihp title */
+.hp-ihp-title {
+    margin-top: 4rem;
+    margin-bottom: 1rem;
+    font-size: 3rem;
+    text-align: center;
+    color: #30646d;
+}
+
+.image-container {
+    position: relative;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+.image-container img {
+    width: 100%;
+    height: auto;
+}
+
+.image-container button {
+    position: absolute;
+    padding: 0;
+}
+
 .human-button {
     background-image: url('https://static.igem.wiki/teams/5672/humanpractices/person-blue-new.svg');
     background-size: 100% 100%;
@@ -26,22 +128,6 @@
    background-image: url('https://static.igem.wiki/teams/5672/humanpractices/sun-person-red.svg');
 }
 
-.image-container {
-    position: relative;
-    width: 100%;
-    overflow-x: hidden;
-}
-
-.image-container img {
-    width: 100%;
-    height: auto;
-}
-
-.image-container button {
-    position: absolute;
-    padding: 0 0 0 0;
-}
-
 .hp-button-text {
     width: 10vw;
     margin-left: -4vw;
@@ -53,69 +139,7 @@
     line-height: 1.05vw;
 }
 
-.hp-grid {
-    display: grid;
-    grid-template-columns: clamp(200px, 20%, 300px) 1fr 0px;
-    gap: 4vw;
-}
-
-.hp-grid #sidebar {
-   margin-left: 2vw;
-   text-align: left;
-}
-
-.hp-value-title {
-    text-align: center;
-    color: #30646d;
-}
-
-.hp-value-text {
-    opacity: 0;
-    transition: opacity 0.5s ease-in-out;
-    overflow-y: auto;
-    padding-right: 1rem;
-    height: 100%;
-}
-
-.hp-value-container {
-    height: 20vw;
-    width: 100%;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    overflow: hidden;
-}
-
-.hp-value-header {
-    transition: opacity 0.5s ease-in-out;
-    position: absolute;
-    pointer-events: none;
-}
-
-.hp-value-container h1 {
-    text-align: center;
-    font-size: 6vw;
-    margin: 0;
-    color: #911b29;
-    transition: opacity 0.5s ease-in-out;
-}
-
-.hp-value-container strong {
-    font-size: 2vw;
-    text-align: center;
-    color: #911b29;
-    transition: opacity 0.5s ease-in-out;
-}
-
-.hp-value-container:hover .hp-value-header {
-    opacity: 0;
-}
-
-.hp-value-container:hover .hp-value-text {
-    opacity: 1;
-}
-
+/* ihp popup modal (background behind popup and positioning to screen)*/
 .hp-popup-modal {
     display: none;
     width: 100%;
@@ -127,7 +151,7 @@
     justify-content: center;
     align-items: center;
 }
-
+/* ihp popup container */
 .hp-popup-container {
     display: none;
     position: relative;
@@ -139,6 +163,7 @@
     flex-direction: column;
 }
 
+/* ihp popup container for picture and info to person */
 .hp-popup-shareholder-header {
     display: grid;
     grid-template-columns: clamp(200px, 20%, 500px) 1fr;
@@ -147,26 +172,24 @@
     margin-bottom: 1%;
 }
 
+/* ihp popup person picture */
 .hp-popup-picture {
     border-radius: 20px;
 }
 
-.hp-popup-person-field, .hp-popup-person-research {
-    display: flex;
-    height: 25%;
-    /* margin-bottom: 2%; */ /* uncomment, if justify-between is removed, will put more margin on the bottom */
-}
-
+/* ihp popup container for person name and exit button */
 .hp-popup-name-button {
     display: grid;
     grid-template-columns: 1fr clamp(50px, 5%, 100px);
     gap: 1%;
 }
 
+/* ihp popup person name */
 .hp-popup-person-name h2 {
     margin: 0;
 }
 
+/* ihp popup exit button */
 .hp-exit-button
 {
     background-size: 100% 100%;
@@ -174,16 +197,25 @@
     border: none;
     background-image: url("https://static.igem.wiki/teams/5672/humanpractices/exit.svg");
 }
-
+/* ihp popup exit button hover state */
 .hp-exit-button:hover
 {
     background-image: url("https://static.igem.wiki/teams/5672/humanpractices/exit-hover.svg");
 }
 
+/* ihp popup person info divs */
+.hp-popup-person-field, .hp-popup-person-research {
+    display: flex;
+    height: 25%;
+    /* margin-bottom: 2%; */ /* uncomment, if justify-between is removed, will put more margin on the bottom */
+}
+
+/* ihp popup person info icons */
 .hp-popup-icon {
     width: 10%;
 }
 
+/* ihp popup person info text */
 .hp-popup-person-info {
     margin-left: 1rem;
     display: flex;
@@ -191,28 +223,31 @@
     justify-content: space-between;
 }
 
+/* hp-popup person info title/type */
 .hp-popup-info-type {
     font-weight: bold;
     color: #911b29;
 }
 
-.hp-popup-text-header {
-    font-size: 1.5rem;
-    font-weight: bold;
-    width: 100%;
-}
-
+/* ihp popup text */
 .hp-popup-text {
     color: #911b29;
     overflow-y: auto;
     padding-right: 1rem;
 }
 
+/* ihp popup text header */
+.hp-popup-text-header {
+    font-size: 1.5rem;
+    font-weight: bold;
+    width: 100%;
+}
+
+/* ihp popup text scrollbar */
 .hp-popup-text::-webkit-scrollbar {
   width: 10px;
   margin: 20px 0;
 }
-
 .hp-popup-text::-webkit-scrollbar-thumb {
   background: #fa907a;
   border-radius: 10px;

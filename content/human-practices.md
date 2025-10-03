@@ -150,7 +150,7 @@ toc:
 </div>
 </div>
 
-<header class="f1 mt3 mb1 tc verdana" style="color:#30646d">Integrated Human Practices</header>
+<h1 class="hp-ihp-title">Integrated Human Practices</h1>
 
 <div class="dn db-ns">
     <div class="image-container verdana">
