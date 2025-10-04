@@ -1,6 +1,5 @@
    
 document.addEventListener('DOMContentLoaded', function() {   
-    normalizedMaximumScroll = 0
 
     let knots = [
         [0, 3], // defines the start point
@@ -74,17 +73,16 @@ document.addEventListener('DOMContentLoaded', function() {
         ctx.canvas.height = canvas.clientHeight * scaleFactor;
         let scaledKnots = knots.map((p) => [p[0] * ctx.canvas.width / 100, p[1] * ctx.canvas.height / 100]);
 
-        // Get current scroll position and normalize by page height
-        const scrollY = window.scrollY;
-        const pageHeight = document.body.scrollHeight - window.innerHeight;
-        const normalizedScroll = pageHeight > 0 ? scrollY / pageHeight : 1;
-
-        // Update maximum if current normalized scroll is greater
-        normalizedMaximumScroll = Math.min(Math.max(normalizedMaximumScroll, normalizedScroll), 1);
+        const canvasTop = canvas.getBoundingClientRect().top;
+        const canvasHeight = canvas.getBoundingClientRect().height;
+        const canvasScroll = (window.scrollY - canvasTop) / canvasHeight / 2;
 
         ctx.clearRect(0, 0, canvas.width, canvas.height);
-        drawLine(ctx, scaledKnots, 1);
-        progress += 0.01;
+        const currentY = drawLine(ctx, scaledKnots, progress);
+        if (currentY < canvasScroll)
+        { 
+            progress += 0.001;
+        }
 
         requestAnimationFrame(everyFrame);
     }
@@ -167,5 +165,7 @@ function drawLine(ctx, knots, t)
     }
     ctx.lineWidth = lineWidth;
     ctx.stroke();
+
+    return currentY / ctx.canvas.height;
 }
  

@@ -2,7 +2,7 @@
 {
     position:relative;
     background-color: #edffff; 
-    font-size: 30px;
+    font-size: 2.4vw;
     font-weight: bold;
     display:inline;
     padding-left: 20px;
@@ -12,7 +12,7 @@
 .box-title
 {
     font-weight: bold; 
-    font-size: 40px; 
+    font-size: 3vw; 
     margin: 0;
     color: #911b29;
     margin-top: 10px
@@ -23,6 +23,7 @@
     margin: 0;
     text-align: justify;
     margin-bottom: 25px;
+    font-size: 1.4vw;
 }
 
 .box-with-shadow-reduced-padding
@@ -45,7 +46,7 @@
     border-style: solid;
     padding-left: 10px;
     padding-right: 10px;
-    font-size: 15px;
+    font-size: 1vw;
     width: max-content;
     font-weight: bold;
     color: #30646d;

@@ -3,7 +3,7 @@
 <div style="display: flex-column">
   <div style="background: white; z-index: -1; position: relative">
     <img style="position: relative; left: 50%; margin-left: -30%; width: 60%; margin-top: 3%" src="https://static.igem.wiki/teams/5672/homepage/higher-concave.svg">
-    <div id="three-container" style="width: 100%; height: 500px; position: relative; margin-bottom: -150px; margin-top: -150px">
+    <div id="three-container" style="width: 100vw; height: 500px; position: relative; margin-bottom: -150px; margin-top: -150px">
       <script type="module">
         import { renderModel } from '/freiburg/js/test/render_repebody.js';
         if (Math.random() < 0.9)
@@ -31,9 +31,9 @@
         }
       </script>
     </div>
-    <img class="divider-wave" src="https://static.igem.wiki/teams/5672/backgrounds/footer-lowamplitude.svg" alt="Dividing waves" style="position: relative; width: 100%; margin-bottom: -5%; z-index: -1"/>
+    <img class="divider-wave" src="https://static.igem.wiki/teams/5672/backgrounds/footer-lowamplitude.svg" alt="Dividing waves" style="position: relative; width: 100vw; margin-bottom: -5%; z-index: -1"/>
   </div>
-  <div style="position: relative; width: 100vw; display: grid; grid-template-columns: 10% 1fr 10%;">
+  <div style="position: relative; width: 100%; display: grid; grid-template-columns: 10% 1fr 10%;">
     <img src="https://static.igem.wiki/teams/5672/backgrounds/rocks-left-side.svg" class="rock-background-left" style="z-index: 2; grid-column-start: 1"/>
     <img src="https://static.igem.wiki/teams/5672/backgrounds/rock-right-side.svg" class="rock-background-right" style="z-index: 2; grid-column-start: 3"/>
     <img src="https://static.igem.wiki/teams/5672/backgrounds/rock-right-side.svg" class="rock-background-right" style="z-index: 2; grid-column-start: 1; transform: scaleX(-100%); justify-self: normal"/>
@@ -69,9 +69,9 @@
         However
       </div>
       <img style="position: absolute; left: 77%; top: 5%; zoom: 50%" src="https://static.igem.wiki/teams/5672/homepage/dotdotdot.svg"/>
-      <div  style="position: absolute; left: 20%; top: 7.55%; display: grid; grid-template-columns: 5% 1fr 5%; width: 45%" class="verdana bold-text">
+      <div  style="position: absolute; left: 20%; top: 7.55%; display: grid; grid-template-columns: 5% 1fr 5%; width: 50%" class="verdana bold-text">
         <img style="grid-column-start: 1; align-self: center; transform: scale(175%); z-index: 1" src="https://static.igem.wiki/teams/5672/homepage/lightning1.svg"/>
-        <p class="bold-text" style="grid-column-start: 2; text-align: center; padding: 0">They come with limitations</p>
+        <p class="bold-text" style="grid-column-start: 2; text-align: center">They come with limitations</p>
         <img style="grid-column-start: 3; align-self: center; transform: scale(175%); z-index: 1" src="https://static.igem.wiki/teams/5672/homepage/lightning2.svg"/>
       </div>
       <div style="position: absolute; left: 15%; top: 9.1%" class="verdana bold-text">
@@ -79,13 +79,13 @@
       </div>
       <img style="position: absolute; left: 5%; top: 10%; zoom: 50%; z-index: 1" src="https://static.igem.wiki/teams/5672/homepage/larry-exclamation.svg"/>
       <div style="position:absolute; left: 40%; top: 9.7%; width: 50%; font-weight: bold" class="box-with-shadow-reduced-padding">
-        <p class="box-title verdana" style="font-size: 30px; margin: 0">expensive</p>
+        <p class="box-title verdana" style="font-size: 2.4vw; margin: 0">expensive</p>
       </div>
       <div style="position:absolute; left: 40%; top: 10.8%; width: 50%; font-weight: bold" class="box-with-shadow-reduced-padding">
-        <p class="box-title verdana" style="font-size: 30px; margin: 0">centralized in corporations</p>
+        <p class="box-title verdana" style="font-size: 2.4vw; margin: 0">centralized in corporations</p>
       </div>
       <div style="position:absolute; left: 40%; top: 11.9%; width: 50%; font-weight: bold" class="box-with-shadow-reduced-padding">
-        <p class="box-title verdana" style="font-size: 30px; margin: 0">dependent on animal use</p>
+        <p class="box-title verdana" style="font-size: 2.4vw; margin: 0">dependent on animal use</p>
       </div>
       <div style="position: absolute; left: 12%; top: 13.5%; line-height: 1.6" class="verdana bold-text">
         It's time to rethink:<br>Can we find a sustainable, efficient alternative?
@@ -248,7 +248,7 @@
       <div style="position: absolute; left: 43%; top: 71.7%" class="verdana bold-text">
         This leads us to...
       </div>
-      <img style="position: absolute; left: 12%; top: 72.5%; zoom: 50%" src="https://static.igem.wiki/teams/5672/homepage/lower-concave.svg">
+      <img style="position: absolute; left: 12%; top: 72.5%; zoom: 50%; max-width: 60%" src="https://static.igem.wiki/teams/5672/homepage/lower-concave.svg">
       <div style="position:absolute; left: 10%; top: 75.5%; width: 80%" class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow verdana">
         <p class="box-title verdana">Our project <span style="color: #30646d">CONCAVE</span></p>
         <div style="display: grid; grid-template-columns: 20% 1fr; column-gap: 5%">
@@ -323,7 +323,7 @@
         <img src="https://static.igem.wiki/teams/5672/homepage/read-more-repebodies.svg">
         <a style="color: #911b29; text-align: center; font-weight: bold">Read more here</a>
       </div>
-      <canvas id="bezier-canvas" style="position:absolute; left: 0; top: 0; width: 100%; height: 100%; z-index: -1">
+      <canvas id="bezier-canvas" style="background-color: black; position:absolute; left: 0; top: 0; width: 100%; height: 100%; z-index: -1">
       </canvas>
     </div>
   </div>
