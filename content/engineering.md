@@ -11,18 +11,47 @@ description: Design. Build. Test. Learn. Repeat.
 js: "eng-cycle.js"
 toc:
   - id: "h1"
-    text: "AMP Plasmid"
-    subpoints:
-    - id: "h1-1"
-      text: "Sushi S1"
-    - id: "h1-2"
-      text: "CONGA"
+    text: "Overview"
+  - id: "h2"
+    text: "Project Cycle"
+  - id: "h3"
+    text: "GBP"
   - id: "h4"
+    text: <p><i>Repebody</i> Characterization</p>
+    subpoints:
+    - id: "h4-1"
+      text: "Gel Filtration"
+    - id: "h4-2"
+      text: "Pulldown Assays"
+    - id: "h4-3"
+      text: "Far Western Blot"
+  - id: "h5"
+    text: "Retrons"
+    subpoints:
+      - id: "h5-1"
+        text: "Mutation reporter"
+      - id: "h5-2"
+        text: "pCDFDuetIso"
+  - id: "h6"
+    text: "Selection"
+    subpoints:
+      - id: "h6-1"
+        text: "BACTH"
+  - id: "re"
     text: "References"
 ---
 
+## Overview {#h1}
+  I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
+  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
+  Let them all be individuals. We'll put some happy little leaves here and there. These things happen automatically.
+  All you have to do is just let them happen. Everyone wants to enjoy the good parts - but you have to build the framework first. 
+  Let's do that again. I'm gonna start with a little Alizarin crimson and a touch of Prussian blue. 
+  The very fact that you're aware of suffering is enough reason to be overjoyed that you're alive and can experience it. If you do too much it's going to lose its effectiveness. 
+  If you don't think every day is a good day - try missing a few. You'll see. In life you need colors. Fluff it up a little and hypnotize it. We can fix anything. Automatically, 
+  all of these beautiful, beautiful things will happen. There we go. Look at them little <a id="stickbug" href="https://www.youtube.com/watch?v=rsDTJpsjxgs"title=";)">rascals</a>.
 
-### Cycle 1: Sushi S1 {#h1-1}
+##  Project cycle {#h2}
 {{< eng-slider-container title="Retrons">}}
     {{< eng-slide stage="Design">}}
 During the initial planning process of our project, we decided to use an antimicrobial peptide called Sushi S1 which derives from the lipopolysaccharide (LPS)-binding region of Factor C of horseshoe crabs. Our literature research showed that Sushi S1 has one of the lowest minimum inhibitory concentrations (MIC) and minimum bactericidal concentrations (MBC) against gram-negative bacteria like *E.&nbsp;coli* in general [[1]](#Ref1) and our target pathogen *Pseudomonas aeruginosa* in particular [[2]](#Ref2). By choosing a highly effective AMP, we want to make sure that as much bacteria as possible are killed upon delivery of the plasmid and induction of peptide expression.
@@ -78,7 +107,169 @@ Based on these findings, we decided to focus on HSTII-Sushi S1 in all following 
     {{< /eng-slide >}} 
 {{< /eng-slider-container >}}
 
-## References {#h4}
+
+## GBP binding EGFP {#h3}
+{{< eng-slider-container title="GBP" >}}
+
+{{< eng-slide stage="Design" >}}
+{{< /eng-slide >}}
+
+{{< eng-slide stage="Build" >}}
+{{< /eng-slide >}}
+
+{{< eng-slide stage="Test" >}}
+{{< /eng-slide >}}
+
+{{< eng-slide stage="Learn" >}}
+{{< /eng-slide >}}
+
+
+{{< /eng-slider-container >}}
+
+
+
+## *Repebody* characterization {#h4}
+### Cycle 1: Gel filtration {#h4-1}
+{{< eng-slider-container title="Gel filtration" >}}
+
+{{< eng-slide stage="Design" >}}
+1
+{{< /eng-slide >}}
+
+{{< eng-slide stage="Build" >}}
+2
+{{< /eng-slide >}}
+
+{{< eng-slide stage="Test" >}}
+3
+{{< /eng-slide >}}
+
+{{< eng-slide stage="Learn" >}}
+4
+{{< /eng-slide >}}
+
+{{< eng-slide stage="Design" >}}
+5
+{{< /eng-slide >}}
+
+{{< eng-slide stage="Build" >}}
+6
+{{< /eng-slide >}}
+
+{{< eng-slide stage="Test" >}}
+7
+{{< /eng-slide >}}
+
+{{< eng-slide stage="Learn" >}}
+8
+{{< /eng-slide >}}
+
+{{< eng-slide stage="Design" >}}
+9
+{{< /eng-slide >}}
+
+
+{{< /eng-slider-container >}}
+
+### Cycle 2: Pulldown assays {#h4-2}
+{{< eng-slider-container title="Pulldowns" >}}
+
+{{< eng-slide stage="Design" >}}
+{{< /eng-slide >}}
+
+{{< eng-slide stage="Build" >}}
+{{< /eng-slide >}}
+
+{{< eng-slide stage="Test" >}}
+{{< /eng-slide >}}
+
+{{< eng-slide stage="Learn" >}}
+{{< /eng-slide >}}
+
+
+{{< /eng-slider-container >}}
+
+### Cycle 3: Far western blot {#h4-3}
+{{< eng-slider-container title="Far western blot" >}}
+
+{{< eng-slide stage="Design" >}}
+{{< /eng-slide >}}
+
+{{< eng-slide stage="Build" >}}
+{{< /eng-slide >}}
+
+{{< eng-slide stage="Test" >}}
+{{< /eng-slide >}}
+
+{{< eng-slide stage="Learn" >}}
+{{< /eng-slide >}}
+
+
+{{< /eng-slider-container >}}
+
+## Retrons {#h5}
+  I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
+  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
+  Let them all be individuals. We'll put some happy little leaves here and there. These things happen automatically.
+  All you have to do is just let them happen. Everyone wants to enjoy the good parts - but you have to build the framework first. 
+### Cycle 1: Mutation reporter {#h5-1}
+{{< eng-slider-container title="Reporter" >}}
+
+{{< eng-slide stage="Design" >}}
+{{< /eng-slide >}}
+
+{{< eng-slide stage="Build" >}}
+{{< /eng-slide >}}
+
+{{< eng-slide stage="Test" >}}
+{{< /eng-slide >}}
+
+{{< eng-slide stage="Learn" >}}
+{{< /eng-slide >}}
+
+
+{{< /eng-slider-container >}}
+
+### Cycle 2: pCDFDuetIso expression characterization {#h5-2}
+{{< eng-slider-container title="pCDFDuetIso" >}}
+
+{{< eng-slide stage="Design" >}}
+{{< /eng-slide >}}
+
+{{< eng-slide stage="Build" >}}
+{{< /eng-slide >}}
+
+{{< eng-slide stage="Test" >}}
+{{< /eng-slide >}}
+
+{{< eng-slide stage="Learn" >}}
+{{< /eng-slide >}}
+
+
+{{< /eng-slider-container >}}
+
+## Selection {#h6}
+  I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
+  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
+### Cycle 1: BACTH {#6-1}
+{{< eng-slider-container title="BACTH" >}}
+
+{{< eng-slide stage="Design" >}}
+{{< /eng-slide >}}
+
+{{< eng-slide stage="Build" >}}
+{{< /eng-slide >}}
+
+{{< eng-slide stage="Test" >}}
+{{< /eng-slide >}}
+
+{{< eng-slide stage="Learn" >}}
+{{< /eng-slide >}}
+
+
+{{< /eng-slider-container >}}
+
+## References {#re}
 <div class="f5"> 
 <p id="Ref1"> [1] Li P, Sun M, Wohland T, Yang D, Ho B, Ding JL. Molecular Mechanisms that Govern the Specificity of Sushi Peptides for Gram-Negative Bacterial Membrane Lipids. Biochemistry. 2006 Sep 1;45(35):10554–62. </p>
 </div>
