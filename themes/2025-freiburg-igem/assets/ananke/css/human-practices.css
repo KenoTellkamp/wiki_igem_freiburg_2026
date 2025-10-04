@@ -117,7 +117,8 @@
 }
 
 .human-button {
-    background-image: url('https://static.igem.wiki/teams/5672/humanpractices/person-blue-new.svg');
+    cursor: pointer;
+    background-image: url('https://static.igem.wiki/teams/5672/humanpractices/person-blue2.svg');
     background-size: 100% 100%;
     background-color: transparent;
     border: none;
@@ -127,11 +128,12 @@
 }
 
 .human-button:hover {
-   background-image: url('https://static.igem.wiki/teams/5672/humanpractices/person-red.svg');
+   background-image: url('https://static.igem.wiki/teams/5672/humanpractices/person-red2.svg');
 }
 
 .sun-person {
-    background-image: url('https://static.igem.wiki/teams/5672/humanpractices/sun-person.svg');
+    cursor: pointer;
+    background-image: url('https://static.igem.wiki/teams/5672/humanpractices/sun-person2.svg');
     background-size: 100% 100%;
     background-color: transparent;
     border: none;
@@ -141,7 +143,7 @@
 }
 
 .sun-person:hover {
-   background-image: url('https://static.igem.wiki/teams/5672/humanpractices/sun-person-red.svg');
+   background-image: url('https://static.igem.wiki/teams/5672/humanpractices/sun-person-red2.svg');
 }
 
 .hp-button-text {
@@ -153,6 +155,30 @@
     font-family: Verdana, "Tilda", sans-serif;
     color: #30646d;
     line-height: 1.05vw;
+}
+
+.hp-sign {
+    cursor: pointer;
+    border: none;
+    background-color: transparent;
+    position: absolute;
+    padding: 0;
+    text-decoration: none;
+}
+
+.hp-sign-text {
+    font-size: 1.7vw;
+    font-weight: bold;
+    color: #b94351;
+}
+
+.hp-sign-svg {
+  width: 14vw;  /* adjust size as needed */
+  height: auto;
+}
+
+.hp-sign text {
+  font-family: sans-serif;
 }
 
 /* ihp popup modal (background behind popup and positioning to screen)*/

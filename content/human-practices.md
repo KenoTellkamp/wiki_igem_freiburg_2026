@@ -170,32 +170,59 @@ toc:
 
 <h1 id="ihp" class="hp-ihp-title">Integrated Human Practices</h1>
 
-<div class="dn db-ns">
+<div> <!-- class="dn db-ns"> -->
     <div class="image-container verdana">
-        <img src="https://static.igem.wiki/teams/5672/humanpractices/ihp-background2.svg"></img>
-        {{< hp-human-button firstname="Manfred" name="Jung" X="38.5" Y="28" >}}
-        {{< hp-human-button firstname="Claudine" name="Kraft" X="46.6" Y="30.5" >}}
-        {{< hp-human-button firstname="Riccardo" name="Babic" X="32.4" Y="42" >}}
-        {{< hp-human-button firstname="Winfried" name="Römer" X="27.8" Y="51" >}}
-        {{< hp-human-button firstname="Ian" name="Ganley" X="20.6" Y="58" >}}
-        {{< hp-human-button firstname="Pitter" name="Huesgen" X="36" Y="49" >}}
-        {{< hp-human-button firstname="Maya" name="Dierig" X="30.9" Y="58.8" >}}
-        {{< hp-human-button firstname="Pavel" name="Salavei" X="46.6" Y="54" >}}
-        {{< hp-human-button firstname="Nicole" name="Gensch" X="57" Y="31.1" >}}
-        {{< hp-human-button firstname="Thomas" name="Boehm" X="69" Y="27" >}}
-        {{< hp-human-button firstname="Gonzalez" name="Delgado" X="52.7" Y="43" >}}
-        {{< hp-human-button firstname="Hans-Georg" name="Koch" X="86" Y="39.6" >}}
-        {{< hp-human-button firstname="Emanuelle" name="Bouveret" X="69" Y="51" >}}
-        {{< hp-human-button firstname="Leon-Samuel" name="Icking" X="87" Y="53" >}}
-        {{< hp-human-button firstname="Sebastian" name="S. Cocioba" X="77.3" Y="62.6" >}}
-        {{< hp-human-button firstname="Markus" name="Schwab" X="34" Y="89.7" >}}
-        {{< hp-human-button firstname="Eligio" name="Iannetti" X="70" Y="87.7" >}}
-        {{< hp-human-button firstname="Richard" name="Schäfer" X="82" Y="88.7" >}}
+        <img src="https://static.igem.wiki/teams/5672/humanpractices/ihp-background4.svg"></img>
+        {{< hp-human-button firstname="Manfred" name="Jung" X="28.8" Y="27.4" >}}
+        {{< hp-human-button firstname="Claudine" name="Kraft" X="39.5" Y="35.5" >}}
+        {{< hp-human-button firstname="Riccardo" name="Babic" X="21.6" Y="42" >}}
+        {{< hp-human-button firstname="Winfried" name="Römer" X="16.3" Y="51.3" >}}
+        {{< hp-human-button firstname="Ian" name="Ganley" X="7.5" Y="58.6" >}}
+        {{< hp-human-button firstname="Pitter" name="Huesgen" X="25" Y="49" >}}
+        {{< hp-human-button firstname="Maya" name="Dierig" X="19" Y="59.5" >}}
+        {{< hp-human-button firstname="Pavel" name="Salavei" X="35.7" Y="51.4" >}}
+        {{< hp-human-button firstname="Nicole" name="Gensch" X="45.4" Y="29.6" >}}
+        {{< hp-human-button firstname="Thomas" name="Boehm" X="55" Y="31.6" >}}
+        {{< hp-human-button firstname="Winfried" name="Römer" X="61" Y="35.5" >}}
+        {{< hp-human-button firstname="Hak-Sung" name="Kim" X="63.5" Y="27.4" >}}
+        {{< hp-human-button firstname="Leon-Samuel" name="Icking" X="69.5" Y="33.8" >}}
+        {{< hp-human-button firstname="Gonzalez" name="Delgado" X="45.3" Y="45" >}}
+        {{< hp-human-button firstname="Hans-Georg" name="Koch" X="82.3" Y="45.3" >}}
+        {{< hp-human-button firstname="Emanuelle" name="Bouveret" X="63.2" Y="56.7" >}}
+        {{< hp-human-button firstname="Leon-Samuel" name="Icking" X="83" Y="59.3" >}}
+        {{< hp-human-button firstname="Sebastian" name="S. Cocioba" X="76.4" Y="63.5" >}}
+        {{< hp-human-button firstname="Markus" name="Schwab" X="18.1" Y="88.7" >}}
+        {{< hp-human-button firstname="Gabriel" name="Kalweit" X="29" Y="90.7" >}}
+        {{< hp-human-button firstname="Eligio" name="Iannetti" X="63" Y="87.7" >}}
+        {{< hp-human-button firstname="Richard" name="Schäfer" X="78.3" Y="89" >}}
         <button class="sun-person" id="Boldt" style="left:97.7%; top:5%;" onclick="showPopup()">
             <div class="hp-button-text" style="margin-left: -3.5vw; width: 6vw">
                 Joachim<br>Boldt
             </div>
         </button>
+        {{< hp-sign-text text="TPD" rotation="-2.7" X="34.6" Y="23.55" link="" >}}
+        {{< hp-sign-text text="Repebody" rotation="-2.7" X="49.2" Y="23.4" link="" >}}
+        {{< hp-sign-text text="Münster" rotation="-2.7" X="75" Y="25.3" link="" >}}
+        {{< hp-sign-text text="BFH" rotation="-2.7" X="93.65" Y="26.2" link="" >}}
+        {{< hp-sign-text text="Selection" rotation="0" X="71.2" Y="38.4" link="" >}}
+        {{< hp-sign-text text="Retrons" rotation="-5.36" X="52.4" Y="39.1" link="" >}}
+        {{< hp-sign-text text="Mammalia" rotation="-6.36" X="20.2" Y="34.65" link="" >}}
+        {{< hp-sign-text text="Bacteria" rotation="10.9" X="31.6" Y="44.4" link="" >}}
+        {{< hp-sign-text text="BACTH" rotation="-4.18" X="65.35" Y="49.65" link="" >}}
+        {{< hp-sign-text text="Surface Display" rotation="1.92" X="82.7" Y="50.4" link="" >}}
+        <a class="hp-sign" style="left:6.2%; top:20.8%; transform: rotate(-1deg);" href="">
+            <svg viewBox="0 0 200 100" class="hp-sign-svg">
+                <path id="curve" d="
+                M 0,100 
+                A 16,10 0 0,1 200,100
+                " fill="transparent" />
+                <text text-anchor="middle" fill="#b94351" font-size="29" font-weight="bold">
+                <textPath href="#curve" startOffset="50%">
+                    Faculty Day
+                </textPath>
+                </text>
+            </svg>
+        </a>
     </div>
     <div class="hp-popup-modal">
         <div class="nested-copy-line-height nested-links box-with-shadow hp-popup-container" id="Gensch">
