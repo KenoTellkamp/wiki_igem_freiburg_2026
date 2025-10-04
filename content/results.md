@@ -250,7 +250,7 @@ Anybody can do what I do. Just go back and put one little more happy tree in the
 ##### Conclusion
   I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
 
-### Degrader expression {#5-2}
+### Degrader expression {#h5-2}
 ##### Aim
   I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
   Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
@@ -263,7 +263,7 @@ Anybody can do what I do. Just go back and put one little more happy tree in the
 ##### Conclusion
   I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
 
-### Degradation {#5-3}
+### Degradation {#h5-3}
 ##### Aim
   I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
   Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
