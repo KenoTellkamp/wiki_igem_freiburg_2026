@@ -43,8 +43,8 @@
     border-color: #a7dbd8;
     border-radius: 10px;
     border-style: solid;
-    padding-left: 10%;
-    padding-right: 10%;
+    padding-left: 10px;
+    padding-right: 10px;
     font-size: 15px;
     width: max-content;
     font-weight: bold;
@@ -91,4 +91,11 @@
     left: 100%;
     top: 40%;
     content: "N-Terminal Cap";
+}
+
+.retron-info:hover::before
+{
+    left: 100%;
+    top: 52%;
+    content: "ssDNAs";
 }
