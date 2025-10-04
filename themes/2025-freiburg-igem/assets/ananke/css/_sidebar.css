@@ -198,3 +198,8 @@ html {
 .subpoint.active {
     color: #911b29;
 }
+
+#sidebar p {
+    line-height: 1.5;
+    margin: 0;
+}
