@@ -65,9 +65,20 @@ document.addEventListener('DOMContentLoaded', function() {
             for (let i = 0; i < cloneSlides.length; i++) {
                 cloneSlides[i].style.display = 'none';
             }
+
             //show current clone slide
             cloneSlides[slideIndex].style.display = 'flex';
-            cloneSlider.style.backgroundColor = colors[slideIndex + 1];
+            const title = cloneSlides[slideIndex].querySelector(".eng-cycle-title");
+            const titleText = title ? title.innerText.trim() : ""; // Use .innerText and trim whitespace
+            if (titleText === "Design") {
+                cloneSlider.style.backgroundColor = colors[0];
+            } else if (titleText === "Build") {
+                cloneSlider.style.backgroundColor = colors[1];
+            } else if (titleText === "Test") {
+                cloneSlider.style.backgroundColor = colors[2];
+            } else if (titleText === "Learn") {
+                cloneSlider.style.backgroundColor = colors[3];
+            }
         }
 
         function nextSlide() {
