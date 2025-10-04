@@ -192,6 +192,7 @@ html {
     font-weight: bold;
     font-size: 1rem;
     padding-left: 5px;
+    line-height: 1.1;
 }
 
 /* Subpoint active state handling */
