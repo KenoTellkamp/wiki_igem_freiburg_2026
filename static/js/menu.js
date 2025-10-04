@@ -101,21 +101,21 @@ document.addEventListener("DOMContentLoaded", function() {
             // Add 'active' class to the in-view section's link
             link.classList.add('active');
 
-            if (this.parentElement.classList.contains("sidebar-chapter-background")) {
-                this.parentElement.classList.add('active');
+            if (link.parentElement.classList.contains("sidebar-chapter-background")) {
+                link.parentElement.classList.add('active');
             }
 
-            if (this.parentElement.querySelector(".subpoints")) {
-                this.parentElement.querySelector(".subpoints").classList.add('visible');
-                this.parentElement.querySelector(".subpoints").classList.add("active");
-                this.parentElement.querySelector(".dropdown-button").querySelectorAll('img').forEach(arrow => arrow.classList.add('rotate_button'));
+            if (link.parentElement.querySelector(".subpoints")) {
+                link.parentElement.querySelector(".subpoints").classList.add('visible');
+                link.parentElement.querySelector(".subpoints").classList.add("active");
+                link.parentElement.querySelector(".dropdown-button").querySelectorAll('img').forEach(arrow => arrow.classList.add('rotate_button'));
             }
 
-            if (this.classList.contains("subpoint")) {
-                this.parentElement.parentElement.classList.add("visible");
-                this.parentElement.parentElement.classList.add("active");
-                this.parentElement.parentElement.parentElement.classList.add("active");
-                this.parentElement.parentElement.parentElement.querySelector(".dropdown-button").querySelectorAll('img').forEach(arrow => arrow.classList.add('rotate_button'));
+            if (link.classList.contains("subpoint")) {
+                link.parentElement.parentElement.classList.add("visible");
+                link.parentElement.parentElement.classList.add("active");
+                link.parentElement.parentElement.parentElement.classList.add("active");
+                link.parentElement.parentElement.parentElement.querySelector(".dropdown-button").querySelectorAll('img').forEach(arrow => arrow.classList.add('rotate_button'));
             }
         }
      });
