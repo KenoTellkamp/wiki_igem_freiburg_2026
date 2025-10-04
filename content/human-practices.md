@@ -202,8 +202,8 @@ toc:
         </button>
         {{< hp-sign-text text="TPD" rotation="-2.7" X="34.6" Y="23.55" link="" >}}
         {{< hp-sign-text text="Repebody" rotation="-2.7" X="49.2" Y="23.4" link="" >}}
-        {{< hp-sign-text text="Münster" rotation="-2.7" X="75" Y="25.3" link="" >}}
-        {{< hp-sign-text text="BFH" rotation="-2.7" X="93.65" Y="26.2" link="" >}}
+        {{< hp-sign-text-meetup text="Münster" rotation="-2.7" X="75" Y="25.3" link="" >}}
+        {{< hp-sign-text-meetup text="BFH" rotation="-2.7" X="93.65" Y="26.2" link="" >}}
         {{< hp-sign-text text="Selection" rotation="0" X="71.2" Y="38.4" link="" >}}
         {{< hp-sign-text text="Retrons" rotation="-5.36" X="52.4" Y="39.1" link="" >}}
         {{< hp-sign-text text="Mammalia" rotation="-6.36" X="20.2" Y="34.65" link="" >}}
@@ -224,7 +224,8 @@ toc:
             </svg>
         </a>
     </div>
-    <div class="hp-popup-modal">
+    
+<div class="hp-popup-modal">
         <div class="nested-copy-line-height nested-links box-with-shadow hp-popup-container" id="Gensch">
             <div class="hp-popup-shareholder-header">
                 <img class="hp-popup-picture" src="https://static.igem.wiki/teams/5672/humanpractices/stare.webp"/>
