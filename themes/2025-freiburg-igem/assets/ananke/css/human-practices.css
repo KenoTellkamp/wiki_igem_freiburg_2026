@@ -47,7 +47,7 @@
 /* hp value non-hovered text title format */
 .hp-value-container h1 {
     text-align: center;
-    font-size: 6vw;
+    font-size: clamp(1rem, 6vw, 20rem);
     margin: 0;
     color: #911b29;
     transition: opacity 0.5s ease-in-out;
@@ -55,7 +55,7 @@
 
 /* hp value non-hovered text subtitle format */
 .hp-value-container strong {
-    font-size: 2vw;
+    font-size: clamp(1rem, 2vw, 4rem);
     text-align: center;
     color: #911b29;
     transition: opacity 0.5s ease-in-out;
