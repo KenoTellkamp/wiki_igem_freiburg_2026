@@ -1,11 +1,11 @@
-        <div class="protocol-wrapper">
-          <div class="protocol-title">
-            <input type="checkbox" name="" id="{{ .Get "name"}}" />
-            <label for="{{ .Get "name"}}">{{ .Get "name"}}</label>
-            <div class="protocol-content-wrap">
-              <div class="protocol-content">
-                {{ .Inner | markdownify}}
-              </div>
-            </div>
-          </div>
-        </div>
+<div class="protocol-wrapper">
+  <div class="protocol-container ma2">
+    <button class="protocol-button ma0 pa0" onclick="showProtocol('{{ .Get "button-id" }}')">
+        <h3 class="protocol-name ma0 pa0">{{ .Get "name"}}</h3>
+        <img src="https://static.igem.wiki/teams/5672/symbols/down-arrow-dark-blue.svg" class="protocol-arrow">
+    </button>
+    <div id="{{ .Get "button-id" }}" class="protocol-content">
+        {{ .Inner | markdownify}}
+    </div>
+  </div>
+</div>

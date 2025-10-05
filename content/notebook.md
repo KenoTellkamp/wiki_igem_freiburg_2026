@@ -16,13 +16,12 @@ Introduction
 
 {{< protocol title="Cloning" >}}
 
-<span id="pkt25-ssdna-optimized-repebody-6xhis-ggs">
-{{< protocol-content name="pKT25-ssDNA-optimized-mCherry-binding-Repebody-6xHis-GGS">}}
+{{< protocol-content 
+name="pKT25-ssDNA-optimized-mCherry-binding Repebody-6xHis-GGS" 
+button-id="pkt25-ssdna-optimized-repebody-6xhis-ggs" >}}
 {{< pdf name="bacth/pkt25-ssdna-optimized-repebody-6xhis-ggs">}}
 
 {{< /pdf >}}
 {{< /protocol-content >}}
-</span>
-
 
 {{< /protocol >}}

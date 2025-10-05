@@ -8,6 +8,7 @@ leftRocks: true
 rightRocks: true
 headerTitle: true
 description: Access Our Standard Protocols Here.
+js: "protocols.js"
 toc:
   - id: "h1"
     text: "Cloning"
@@ -16,12 +17,12 @@ During our lab work, we created and refined a range of protocols to perfectly su
 
 {{< protocol title="Repebody" >}}
 
-<span id="pkt25-ssdna-optimized-repebody-6xhis-ggs">
-{{< protocol-content name="pKT25-ssDNA-optimized-mCherry-binding *Repebody*-6xHis-GGS">}}
+{{< protocol-content 
+name="pKT25-ssDNA-optimized-mCherry-binding Repebody-6xHis-GGS" 
+button-id="pkt25-ssdna-optimized-repebody-6xhis-ggs" >}}
 {{< pdf name="bacth/pkt25-ssdna-optimized-repebody-6xhis-ggs">}}
 
 {{< /pdf >}}
 {{< /protocol-content >}}
-</span>
 
 {{< /protocol >}}

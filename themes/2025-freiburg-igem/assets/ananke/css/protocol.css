@@ -1,109 +1,81 @@
-
-.protocol-title label {
-    padding-left: 2rem;
-    background-color: white;
-    border: solid #06d7fc;
-    margin-top: 1rem;
-    display: flex;
-    justify-content:space-between;
-    align-items: center;
-    cursor: pointer;
+.protocol-box {
+    width: 100%;
+    margin-bottom: 2rem;
+    margin-top: 2rem;
+    background-color: #a7dbd8;
     border-radius: 10px;
 }
 
-.protocol-title input {
-    display: none;
+.protocol-box-title {
+    color: #30646d;
+    background-color: #a7dbd8;
 }
 
-h4 {
-    margin-top: 1.5rem;
-    margin-bottom: 1.5rem;
+
+.protocol-wrapper {
+    width: 100%;
+    padding: 0.5rem;
 }
 
-.mb-4 {
-    margin-top: 1.5rem;
+.protocol-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: #edffff;
+    border-radius: 10px;
+    padding-left: 0.7rem;
+    padding-right: 0.7rem;
+    padding-bottom: 1rem;
+    padding-top: 1rem;
 }
 
-.protocol-title label::after {
-    content: "+";
+.protocol-button {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.protocol-name {
+    color: #30646d;
+    font-size: 1.2rem;
+    font-weight: normal;
+    background-color: transparent;
+    display: flex;
+    border-radius: 10px;
+}
+
+.protocol-arrow {
     font-size: 2rem;
-    margin-right: 1.5rem;
-    transition: rotate 0.5s;
+    margin-right: 0.7rem;
+    cursor: pointer;
 }
-
-.protocol-content-wrap {
-    max-height: 0;
-
-    overflow: hidden;
-    transition: max-height 0.3s;
-    background-color: white;
+.protocol-button.active .protocol-arrow {
+    transform: rotateX(180deg);
 }
 
 .protocol-content {
-    padding-left: 20px;
-    padding-right: 20px;
+    display: none;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    background-color: #edffff;
+}
+.protocol-content.active {
+    display: block;
 }
 
-.protocol-title input:checked ~ .protocol-content-wrap{
-    max-height: 10000px;
-}
 
-.protocol-title input:checked + label::after {
-    rotate: 45deg;
-}
-
-
-
-.description-wrapper{
-    .protocol-title label {
-        padding-left: 2rem;
-        margin-top: 1rem;
-        display: flex;
-        border: none;
-        gap: 0px 20px;
-        justify-content: end;
-        cursor: pointer;
-        border-radius: 10px;
-    }
-    .last-element {
-        margin-left: auto;
-    }
-    .protocol-title label:after {
-        font-size: 4rem;
-    }
-    .custom-image{
-        height: 120px;
-    }
-}
 
 @media screen and (max-width: 435px) {
     .protocol-title label {
         gap: 0px 0px;
-    }
-    .custom-image{
-        height: 50px !important;
     }
     .protocol-title label:after {
         font-size: 2rem !important;
     }
 }
 
-.custom-label {
-    display: flex;
-    align-items: right; /* Align items vertically centered */
-}
-
-.custom-image {
-    order: 1; /* First item */
-}
-
-.custom-heading {
-    order: 2; /* Second item */
-    margin-right: auto; /* Pushes the heading to the left */
-}
-
-.custom-label::after {
-    content: ''; /* Empty content to act as the last item */
-    order: 3; /* Last item */
-    margin-left: auto; /* Pushes this element to the far right */
-}
