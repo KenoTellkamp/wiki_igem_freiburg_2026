@@ -75,7 +75,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
         const canvasTop = canvas.getBoundingClientRect().top;
         const canvasHeight = canvas.getBoundingClientRect().height;
-        const canvasScroll = (window.scrollY - canvasTop - window.innerHeight) / canvasHeight / 2;
+        const canvasScroll = (window.scrollY - canvasTop - window.innerHeight / 2) / canvasHeight / 2;
 
         ctx.clearRect(0, 0, canvas.width, canvas.height);
         const currentY = drawLineNew(ctx, scaledKnots, 1.17 * progress);
