@@ -109,18 +109,38 @@ Based on these findings, we decided to focus on HSTII-Sushi S1 in all following 
 
 
 ## GBP binding EGFP {#h3}
+We began our binding studies by focusing on the GFP-binding protein (GBP), a well-characterized binder with potential for targeted protein degradation applications. This cycle aimed to assess the interaction between GBP and EGFP using affinity purification and detection techniques. Initial experiments highlighted challenges with non-specific binding and detection specificity. To address these challenges, we iteratively redesign constructs and adopt more precise detection, for example switching from general protein stains to Western blots. This cycle established a fundamental understanding of sample design and detection principles crucial for subsequent binding analyses.
 {{< eng-slider-container title="GBP" >}}
 
 {{< eng-slide stage="Design" >}}
+<p>
+To study the affinity of GBP to EGFP, several fusion constructs were used: EGFP-6xHis, GST-mTagBFP2-GBP, GST-mTagBFP2-mGBP, and GST-mTagBFP2 as a negative control. The binding of GBP to EGFP was tested using immobilized metal affinity chromatography (IMAC), followed by SDS-PAGE and Coomassie staining.
+</p>
 {{< /eng-slide >}}
 
 {{< eng-slide stage="Build" >}}
+<p>
+Proteins were expressed in *E. coli* BL21 (DE3), lysed by sonication, and soluble fractions were loaded onto Ni-NTA columns. EGFP-6xHis served as the bait protein, with co-application of GST-mTagBFP2-GBP and control variants to assess specific binding.
+</p>
 {{< /eng-slide >}}
 
 {{< eng-slide stage="Test" >}}
+<p>
+If GBP bound to EGFP, it would remain in the Ni-NTA elution. SDS-PAGE and Coomassie staining revealed bands corresponding to expected sizes, which suggests an interaction. However, the negative controls also showed band retention (Figure 1).
+
+{{< figure 
+src="https://static.igem.wiki/teams/5672/figures/sds-page/gbp-commassie-eng-cycle.webp" 
+alt="GBP coomassie staining" 
+caption="Figure 1: SDS-PAGE and Coomassie staining of indicated samples following IMAC assay. Negative controls (lane 3 to 5) show signals for the GST-fusion proteins." 
+width="100%">}}
+
+</p>
 {{< /eng-slide >}}
 
 {{< eng-slide stage="Learn" >}}
+<p>
+The results indicated that both GBP and non-specific proteins adhered to the Ni-NTA resin, likely due to background interaction from GST and mTagBFP2. Coomassie staining confirmed protein presence but could not discriminate between specific and non-specific interactions. These limitations highlighted the need for more specific tagging and detection methods.
+</p>
 {{< /eng-slide >}}
 
 
