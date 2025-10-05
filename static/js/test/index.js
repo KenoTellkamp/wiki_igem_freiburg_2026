@@ -1,28 +1,88 @@
    
 document.addEventListener('DOMContentLoaded', function() {   
-    normalizedMaximumScroll = 0
 
-    const knots = [[0, 0], [0.5, 0.5], [0.8, 0.3], [1, 0.4], [0, 1]]; // Any number of knots
+    let knots = [
+        [0, 3], // defines the start point
+        [5, 0], // defines offset of the previous point
+        [0, 1.3],
+        [85, 0],
+        [0, 4],
+        [-80, 0],
+        [0, 1.1],
+        [50, 0],
+        [0, 3.9],
+        [-50, 0],
+        [0, 1.5],
+        [75, 0],
+        [0, 1.5],
+        [-70, 0],
+        [0, 6],
+        [70, 0],
+        [0, 1.6],
+        [-60, 0],
+        [0, 5],
+        [65, 0],
+        [0, 3],
+        [-55, 0],
+        [0, 6],
+        [50, 0],
+        [0, 3.5],
+        [-75, 0],
+        [0, 1.1],
+        [25, 0],
+        [0, 5.7],
+        [35, 0],
+        [0, 1],
+        [-55, 0],
+        [0, 5],
+        [70, 0],
+        [0, 2],
+        [-65, 0],
+        [0, 5.6],
+        [55, 0],
+        [0, 3.7],
+        [-50, 0],
+        [0, 6.6],
+        [50, 0],
+        [0, 6],
+        [-70, 0],
+        [0, 3.3],
+        [70, 0],
+        [0, 8],
+        [15, 0],
+        [0, 4.5],
+        [-80, 0],
+        [0, 2.4],
+        [65, 0],
+        [0, 1.5],
+        [-100, 0],
+    ];
+
     const canvas = document.getElementById('bezier-canvas');
-    const scaleFactor = 2;
+    const scaleFactor = 1;
     const ctx = canvas.getContext('2d');
     ctx.canvas.width = canvas.clientWidth * scaleFactor;
     ctx.canvas.height = canvas.clientHeight * scaleFactor;
-    console.log(canvas, ctx);
-    console.log(canvas.width, canvas.height);
 
+
+    progress = 0;
 
     function everyFrame() {
-        // Get current scroll position and normalize by page height
-        const scrollY = window.scrollY;
-        const pageHeight = document.body.scrollHeight - window.innerHeight;
-        const normalizedScroll = pageHeight > 0 ? scrollY / pageHeight : 1;
+        // Resize canvas to fill window
+        ctx.canvas.width = canvas.clientWidth * scaleFactor;
+        ctx.canvas.height = canvas.clientHeight * scaleFactor;
+        let scaledKnots = knots.map((p) => [p[0] * ctx.canvas.width / 100, p[1] * ctx.canvas.height / 100]);
 
-        // Update maximum if current normalized scroll is greater
-        normalizedMaximumScroll = Math.min(Math.max(normalizedMaximumScroll, normalizedScroll), 1);
+        const canvasTop = canvas.getBoundingClientRect().top;
+        const canvasHeight = canvas.getBoundingClientRect().height;
+        const canvasScroll = (window.scrollY - canvasTop - window.innerHeight / 2) / canvasHeight / 2;
 
         ctx.clearRect(0, 0, canvas.width, canvas.height);
-        drawPartialBezier(ctx, knots, normalizedMaximumScroll);
+        const currentY = drawLineNew(ctx, scaledKnots, 1.17 * progress);
+        if (currentY < canvasScroll)
+        { 
+            progress += 0.003;
+        }
 
         requestAnimationFrame(everyFrame);
     }
@@ -30,47 +90,170 @@ document.addEventListener('DOMContentLoaded', function() {
     everyFrame();
 });
 
-// De Casteljau's algorithm for any number of knots
-function getBezierPoint(knots, t) {
-    let points = knots.map(p => ({x: p[0], y: p[1]}));
-    while (points.length > 1) {
-        points = points.map((p, i, arr) => {
-            if (i === arr.length - 1) return null;
-            return {
-                x: arr[i].x * (1 - t) + arr[i + 1].x * t,
-                y: arr[i].y * (1 - t) + arr[i + 1].y * t
-            };
-        }).filter(Boolean);
+function drawLine(ctx, knots, t)
+{
+    t = Math.min(t, 1);
+    let curve = knots.map(p => ({x: p[0], y: p[1]}));
+    let currentX = curve[0].x;
+    let currentY = curve[0].y;
+    let expectedY = currentY;
+    curve = curve.slice(1);
+
+    lineWidth = 5;
+    circleRadius = 25;
+
+    totalLength = 0;
+    for (let i = 0; i < curve.length; i++)
+    {
+        totalLength += Math.sqrt(curve[i].x * curve[i].x + curve[i].y * curve[i].y);
+        totalLength += Math.PI * circleRadius / 2;
     }
-    return points[0];
-}
 
-// Returns an array of points along the curve from 0 to t
-function getBezierCurve(knots, t, steps = 100) {
-    const points = [];
-    for (let i = 0; i <= steps * t; i++) {
-        const tt = i / steps;
-        points.push(getBezierPoint(knots, tt));
-    }
-    return points;
-}
-
-// Example usage: draw on canvas
-function drawPartialBezier(ctx, knots, t, steps = 100) {
-    const curve = getBezierCurve(knots, t, steps);
-    const lineWidth = 50;
-
+    currentLength = 0;
+    lineEnded = false;
     ctx.beginPath();
-    ctx.arc(curve[0].x * ctx.canvas.width, curve[0].y * ctx.canvas.height, lineWidth/2, 0, 2 * Math.PI);
-    ctx.arc(curve[curve.length - 1].x * ctx.canvas.width, curve[curve.length - 1].y * ctx.canvas.height, lineWidth/2, 0, 2 * Math.PI);
-    ctx.fill();
+    ctx.strokeStyle = '#911b29';
+    ctx.moveTo(currentX, currentY);
+    for (let i = 0; i < curve.length; i++) {
+        currentDir = [Math.sign(curve[i].x), Math.sign(curve[i].y)];
+        currentAng = Math.atan2(curve[i].y, curve[i].x);
 
-    ctx.beginPath();
-    ctx.moveTo(curve[0].x * ctx.canvas.width, curve[0].y * ctx.canvas.height);
-    for (let i = 1; i < curve.length; i++) {
-        ctx.lineTo(curve[i].x * ctx.canvas.width, curve[i].y * ctx.canvas.height);
+        direction = [curve[i].x - circleRadius * currentDir[0], curve[i].y - circleRadius * currentDir[1]];
+        if (Math.hypot(direction[0], direction[1]) + currentLength > totalLength * t)
+        {
+            direction = [
+                direction[0] / Math.hypot(direction[0], direction[1]) * (totalLength * t - currentLength),
+                direction[1] / Math.hypot(direction[0], direction[1]) * (totalLength * t - currentLength)
+            ];
+            lineEnded = true;
+        }
+        currentX += direction[0];
+        currentY += direction[1];
+        currentLength += Math.hypot(direction[0], direction[1]);
+        ctx.lineTo(currentX, currentY);
+        if (lineEnded || i === curve.length - 1) break;
+
+        futureDir = [Math.sign(curve[i+1].x), Math.sign(curve[i+1].y)];
+        futureAng = Math.atan2(-curve[i+1].y, -curve[i+1].x);
+        currentX += circleRadius * futureDir[0];
+        currentY += circleRadius * futureDir[1];
+        currentLength += Math.PI * circleRadius / 2;
+        
+        counterclockwise = currentAng - futureAng > Math.PI;
+        if (currentLength + Math.PI * circleRadius / 2 > totalLength * t)
+        {
+            remainder = (totalLength * t - currentLength) / (Math.PI * circleRadius / 2);
+            if (counterclockwise)
+            {
+                angDiff = Math.PI - (currentAng - futureAng);
+                currentAng = futureAng + angDiff * (remainder + 1) / 2;
+            }
+            else
+            {
+                angDiff = currentAng - futureAng;
+                currentAng = futureAng + angDiff * (remainder + 1) / 2;
+            }
+            
+            lineEnded = true;
+        }
+
+        ctx.arc(currentX, currentY, circleRadius, futureAng, currentAng, counterclockwise);
+        if (lineEnded) break;
+        
+        currentX += circleRadius * currentDir[0];
+        currentY += circleRadius * currentDir[1];
+        expectedY += curve[i].y;
+        currentLength += Math.hypot(circleRadius * currentDir[0], circleRadius * currentDir[1]);
+        ctx.strokeText("    " + Math.round(currentY / ctx.canvas.height * 100) + " " + Math.round(expectedY / ctx.canvas.height * 100), currentX, currentY);
+        ctx.moveTo(currentX, currentY);
     }
     ctx.lineWidth = lineWidth;
     ctx.stroke();
+
+    return currentY / ctx.canvas.height;
+}
+
+function drawLineNew(ctx, knots, t)
+{
+    let curve = knots.map(p => ({x: p[0], y: p[1]}));
+    let currentX = curve[0].x;
+    let currentY = curve[0].y;
+    let currentLength = 0;
+    curve = curve.slice(1);
+
+    lineWidth = 5;
+    circleRadius = 25;
+
+    totalLength = 0;
+    for (let i = 0; i < curve.length; i++)
+    {
+        totalLength += Math.hypot(curve[i].x, curve[i].y);
+        totalLength -= 2 * circleRadius + Math.PI * circleRadius / 2;
+    }
+    totalLength -= Math.PI * circleRadius / 2;
+    console.log(totalLength, curve.reduce((a, b) => a + Math.hypot(b.x, b.y), 0));
+
+    lineEnded = false;
+    ctx.beginPath();
+    ctx.strokeStyle = '#911b29';
+    ctx.moveTo(currentX, currentY);
+    for (let i = 0; i < curve.length; i++) {
+        currentDir = [Math.sign(curve[i].x), Math.sign(curve[i].y)];
+
+        oldX = currentX;
+        oldY = currentY;
+        currentX += curve[i].x;
+        currentY += curve[i].y;
+
+        // draw line segment
+        lineTarget = [currentX - currentDir[0] * circleRadius, currentY - currentDir[1] * circleRadius];
+        lineVector = [lineTarget[0] - oldX, lineTarget[1] - oldY];
+        lineVectorLength = Math.hypot(lineVector[0], lineVector[1]);
+        if (lineVectorLength + currentLength > totalLength * t)
+        {
+            scaling = (totalLength * t - currentLength) / lineVectorLength;
+            lineVector = [currentDir[0] * circleRadius + (lineVector[0] - currentDir[0] * circleRadius) * scaling, currentDir[1] * circleRadius + (lineVector[1] - currentDir[1] * circleRadius) * scaling];
+            lineTarget = [oldX + lineVector[0], oldY + lineVector[1]];
+            currentX = oldX + lineVector[0] * scaling;
+            currentY = oldY + lineVector[1] * scaling;
+            lineEnded = true;
+        }
+        ctx.lineTo(lineTarget[0], lineTarget[1]);
+        currentLength += Math.hypot(curve[i].x, curve[i].y) - 2 * circleRadius;
+        if (lineEnded || i == curve.length - 1) break;
+
+        // draw connecting arc
+        futureDir = [Math.sign(curve[i+1].x), Math.sign(curve[i+1].y)];
+        startAng = Math.atan2(-futureDir[1], -futureDir[0]);
+        endAng = Math.atan2(currentDir[1], currentDir[0]);
+        counterclockwise = endAng - startAng > Math.PI;
+        if (counterclockwise)
+        {
+            startAng += 2 * Math.PI;
+        }
+        angDiff = Math.abs(startAng - endAng);
+        angDiff = Math.min(angDiff, 2 * Math.PI - angDiff);
+        if (currentLength + circleRadius * angDiff > totalLength * t)
+        {
+            remainder = (totalLength * t - currentLength) / (circleRadius * angDiff);
+            endAng = startAng + (endAng - startAng) * remainder;
+            angDiff = Math.abs(startAng - endAng);
+            angDiff = Math.min(angDiff, 2 * Math.PI - angDiff);
+            lineEnded = true;
+        }
+        
+        ctx.arc(currentX - (currentDir[0] - futureDir[0]) * circleRadius, currentY - (currentDir[1] - futureDir[1]) * circleRadius, circleRadius, startAng, endAng, counterclockwise);
+        currentLength += circleRadius * angDiff;
+        if (lineEnded) break;
+
+        // move to the end of the arc
+        ctx.moveTo(currentX + futureDir[0] * circleRadius, currentY + futureDir[1] * circleRadius);
+        if (currentLength > totalLength * t) break;
+        console.log(currentLength, totalLength);
+    }
+    ctx.lineWidth = lineWidth;
+    ctx.stroke();
+
+    return currentY / ctx.canvas.height;
 }
  

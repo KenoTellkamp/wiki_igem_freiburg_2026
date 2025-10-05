@@ -2,85 +2,298 @@
 title: Human Practices
 featured_image: 'https://static.igem.wiki/teams/5057/featuredimages/human-practices.jpg'
 description: "Speak so that I see you."
-sidecontent: false
-sidebar: true
-leftRocks: true
-rightRocks: true
+sidebaroverlay: false
 headerTitle: true
 layout: "single-no-sidebar"
 js: "human-practices.js"
+toc:
+  - id: "hp"
+    text: "Human practices"
+    subpoints:
+        - id: "hp-h1"
+          text: "Animal welfare"
+        - id: "hp-h2"
+          text: "Bioeconomy"
+        - id: "hp-h3"
+          text: "Open Science"
+  - id: "ihp"
+    text: "Integrated Human Practices"
 ---
+<div id="hp" class="hp-grid">
+    <div class="sidebar">
+        {{< sidebar-call >}}
+    </div>
+    <div>
+    <div id="arrow-start" class="nested-copy-line-height tj nested-links box-with-shadow">
 
+## Ethics
 
-<header class="f1 athelas mt3 mb1 tc" style="color:#30646d">Human Practices</header>
+<p>
+    Ethics text yay
+</p>
 
-<div class="nested-copy-line-height lh-copy tj f4 nested-links w-100 box-with-shadow" style="width: 90%; margin-left: 5%">
-    Human Practices Text Yay
 </div>
 
-<header class="f1 athelas mt3 mb1 tc" style="color:#30646d">Integrated Human Practices</header>
+<h1 class="hp-value-title"> OUR 3 CORE VALUES </h1>
 
-<div>
-    <div class="image-container">
-        <img src="https://static.igem.wiki/teams/5672/humanpractices/ihp-background.svg"></img>
-        {{< hp-human-button name="Jung" X="34" Y="28" >}}
-        {{< hp-human-button name="Kraft" X="44" Y="30" >}}
-        {{< hp-human-button name="Babic" X="27" Y="40" >}}
-        {{< hp-human-button name="Römer" X="22" Y="50" >}}
-        {{< hp-human-button name="Ganley" X="15" Y="57" >}}
-        {{< hp-human-button name="Huesgen" X="31" Y="48" >}}
-        {{< hp-human-button name="Dierig" X="26" Y="59" >}}
-        {{< hp-human-button name="Salavei" X="45" Y="52" >}}
-        {{< hp-human-button name="Gensch" X="54" Y="30" >}}
-        {{< hp-human-button name="Boehm" X="66" Y="26" >}}
-        {{< hp-human-button name="Delgado" X="50" Y="42" >}}
-        {{< hp-human-button name="Koch" X="85" Y="38" >}}
-        {{< hp-human-button name="Bouveret" X="66" Y="52" >}}
-        {{< hp-human-button name="Icking" X="86" Y="52" >}}
-        {{< hp-human-button name="Cocioba" X="74" Y="63" >}}
-        {{< hp-human-button name="Schwab" X="29" Y="89" >}}
-        {{< hp-human-button name="Iannetti" X="66" Y="87" >}}
-        {{< hp-human-button name="Schäfer" X="80" Y="88" >}}
-        <button class="sun-person" id="Boldt" style="left:96.7%; top:5%;" onclick="showPopup()">
-            <div class="hp-button-text">
-                Boldt
+<div id="hp-h1" class="nested-copy-line-height tj nested-links box-with-shadow hp-value-container">
+        <div class="hp-value-header flex flex-column justify-center">
+            <h1> Animal welfare </h1>
+            <strong>Hover here!</strong>
+        </div>
+    <div class="hp-value-text">
+
+## Animal welfare
+<p>
+    I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
+  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
+  Let them all be individuals. We'll put some happy little leaves here and there. These things happen automatically.
+  All you have to do is just let them happen. Everyone wants to enjoy the good parts - but you have to build the framework first. 
+  Let's do that again. I'm gonna start with a little Alizarin crimson and a touch of Prussian blue. 
+  The very fact that you're aware of suffering is enough reason to be overjoyed that you're alive and can experience it. If you do too much it's going to lose its effectiveness. 
+  If you don't think every day is a good day - try missing a few. You'll see. In life you need colors. Fluff it up a little and hypnotize it. We can fix anything. Automatically, 
+  all of these beautiful, beautiful things will happen. There we go. Look at them little <a id="stickbug" href="https://www.youtube.com/watch?v=rsDTJpsjxgs"title=";)">rascals</a>.
+  <br>
+  <br>
+  Let's do a winter scene. Use your imagination, maybe there's a happy little tree...
+  he lives right there. Just sorta stir it up, don't overdo -- just enough to bring 
+  it together. I'm lazy... I look for easy ways to do things. Begin laying in just
+  some beautiful little highlights. We'll just sort of see what happens. The round 
+  brush is so fun, let's go back to that. Just make little X's, and we'll put in a
+  happy little sky. Always keep the brush moving. 
+  I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
+  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
+  Let them all be individuals. We'll put some happy little leaves here and there. These things happen automatically.
+  All you have to do is just let them happen. Everyone wants to enjoy the good parts - but you have to build the framework first. 
+  Let's do that again. I'm gonna start with a little Alizarin crimson and a touch of Prussian blue. 
+  The very fact that you're aware of suffering is enough reason to be overjoyed that you're alive and can experience it. If you do too much it's going to lose its effectiveness. 
+  If you don't think every day is a good day - try missing a few. You'll see. In life you need colors. Fluff it up a little and hypnotize it. We can fix anything. Automatically, 
+  all of these beautiful, beautiful things will happen. There we go. Look at them little <a id="stickbug" href="https://www.youtube.com/watch?v=rsDTJpsjxgs"title=";)">rascals</a>.
+</p>
+</div>
+</div>
+
+<div  id="hp-h2" class="nested-copy-line-height tj nested-links box-with-shadow hp-value-container">
+        <div class="hp-value-header flex flex-column justify-center">
+            <h1> Bioeconomy </h1>
+            <strong>Hover here!</strong>
+        </div>
+    <div class="hp-value-text">
+
+## Bioeconomy
+<p>
+    I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
+  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
+  Let them all be individuals. We'll put some happy little leaves here and there. These things happen automatically.
+  All you have to do is just let them happen. Everyone wants to enjoy the good parts - but you have to build the framework first. 
+  Let's do that again. I'm gonna start with a little Alizarin crimson and a touch of Prussian blue. 
+  The very fact that you're aware of suffering is enough reason to be overjoyed that you're alive and can experience it. If you do too much it's going to lose its effectiveness. 
+  If you don't think every day is a good day - try missing a few. You'll see. In life you need colors. Fluff it up a little and hypnotize it. We can fix anything. Automatically, 
+  all of these beautiful, beautiful things will happen. There we go. Look at them little <a id="stickbug" href="https://www.youtube.com/watch?v=rsDTJpsjxgs"title=";)">rascals</a>.
+  <br>
+  <br>
+  Let's do a winter scene. Use your imagination, maybe there's a happy little tree...
+  he lives right there. Just sorta stir it up, don't overdo -- just enough to bring 
+  it together. I'm lazy... I look for easy ways to do things. Begin laying in just
+  some beautiful little highlights. We'll just sort of see what happens. The round 
+  brush is so fun, let's go back to that. Just make little X's, and we'll put in a
+  happy little sky. Always keep the brush moving. 
+  I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
+  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
+  Let them all be individuals. We'll put some happy little leaves here and there. These things happen automatically.
+  All you have to do is just let them happen. Everyone wants to enjoy the good parts - but you have to build the framework first. 
+  Let's do that again. I'm gonna start with a little Alizarin crimson and a touch of Prussian blue. 
+  The very fact that you're aware of suffering is enough reason to be overjoyed that you're alive and can experience it. If you do too much it's going to lose its effectiveness. 
+  If you don't think every day is a good day - try missing a few. You'll see. In life you need colors. Fluff it up a little and hypnotize it. We can fix anything. Automatically, 
+  all of these beautiful, beautiful things will happen. There we go. Look at them little <a id="stickbug" href="https://www.youtube.com/watch?v=rsDTJpsjxgs"title=";)">rascals</a>.
+</p>
+</div>
+</div>
+
+<div id="hp-h3" class="nested-copy-line-height tj nested-links box-with-shadow hp-value-container">
+        <div class="hp-value-header flex flex-column justify-center">
+            <h1> Open Science </h1>
+            <strong>Hover here!</strong>
+        </div>
+    <div class="hp-value-text">
+
+## Open Science
+<p>
+    I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
+  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
+  Let them all be individuals. We'll put some happy little leaves here and there. These things happen automatically.
+  All you have to do is just let them happen. Everyone wants to enjoy the good parts - but you have to build the framework first. 
+  Let's do that again. I'm gonna start with a little Alizarin crimson and a touch of Prussian blue. 
+  The very fact that you're aware of suffering is enough reason to be overjoyed that you're alive and can experience it. If you do too much it's going to lose its effectiveness. 
+  If you don't think every day is a good day - try missing a few. You'll see. In life you need colors. Fluff it up a little and hypnotize it. We can fix anything. Automatically, 
+  all of these beautiful, beautiful things will happen. There we go. Look at them little <a id="stickbug" href="https://www.youtube.com/watch?v=rsDTJpsjxgs"title=";)">rascals</a>.
+  <br>
+  <br>
+  Let's do a winter scene. Use your imagination, maybe there's a happy little tree...
+  he lives right there. Just sorta stir it up, don't overdo -- just enough to bring 
+  it together. I'm lazy... I look for easy ways to do things. Begin laying in just
+  some beautiful little highlights. We'll just sort of see what happens. The round 
+  brush is so fun, let's go back to that. Just make little X's, and we'll put in a
+  happy little sky. Always keep the brush moving. 
+  I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
+  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
+  Let them all be individuals. We'll put some happy little leaves here and there. These things happen automatically.
+  All you have to do is just let them happen. Everyone wants to enjoy the good parts - but you have to build the framework first. 
+  Let's do that again. I'm gonna start with a little Alizarin crimson and a touch of Prussian blue. 
+  The very fact that you're aware of suffering is enough reason to be overjoyed that you're alive and can experience it. If you do too much it's going to lose its effectiveness. 
+  If you don't think every day is a good day - try missing a few. You'll see. In life you need colors. Fluff it up a little and hypnotize it. We can fix anything. Automatically, 
+  all of these beautiful, beautiful things will happen. There we go. Look at them little <a id="stickbug" href="https://www.youtube.com/watch?v=rsDTJpsjxgs"title=";)">rascals</a>.
+</p>
+</div>
+</div>
+
+</div>
+ <!-- Responsive arrow SVG -->
+  <svg class="arrow-svg">
+    <defs>
+        <marker id="arrowHead" markerWidth="20" markerHeight="20" refX="15" refY="10" orient="auto">
+            <path d="M 0 0 H 10 A 5 5 0 0 1 15 5 V 15" 
+                stroke="black" fill="none" stroke-width="2"/>
+        </marker>
+    </defs>
+    <path id="arrowPath"
+          stroke=#911b29 fill="transparent" stroke-width="7"
+          marker-end="url(#notused)"/>
+    <path id="arrowPath2"
+          stroke=#911b29 fill="transparent" stroke-width="7"
+          marker-end="url(#notused)"/>
+    <path id="arrowPath3"
+          stroke=#911b29 fill="transparent" stroke-width="7"
+          marker-end="url(#notused)"/>
+  </svg>
+</div>
+
+<h1 id="ihp" class="hp-ihp-title">Integrated Human Practices</h1>
+
+<div> <!-- class="dn db-ns"> -->
+    <div class="image-container verdana">
+        <img src="https://static.igem.wiki/teams/5672/humanpractices/ihp-background4.svg"></img>
+        {{< hp-human-button firstname="Manfred" name="Jung" X="28.8" Y="27.4" >}}
+        {{< hp-human-button firstname="Claudine" name="Kraft" X="39.5" Y="35.5" >}}
+        {{< hp-human-button firstname="Riccardo" name="Babic" X="21.6" Y="42" >}}
+        {{< hp-human-button firstname="Winfried" name="Römer" X="16.3" Y="51.3" >}}
+        {{< hp-human-button firstname="Ian" name="Ganley" X="7.5" Y="58.6" >}}
+        {{< hp-human-button firstname="Pitter" name="Huesgen" X="25" Y="49" >}}
+        {{< hp-human-button firstname="Maya" name="Dierig" X="19" Y="59.5" >}}
+        {{< hp-human-button firstname="Pavel" name="Salavei" X="35.7" Y="51.4" >}}
+        {{< hp-human-button firstname="Nicole" name="Gensch" X="45.4" Y="29.6" >}}
+        {{< hp-human-button firstname="Thomas" name="Boehm" X="55" Y="31.6" >}}
+        {{< hp-human-button firstname="Winfried" name="Römer" X="61" Y="35.5" >}}
+        {{< hp-human-button firstname="Hak-Sung" name="Kim" X="63.5" Y="27.4" >}}
+        {{< hp-human-button firstname="Leon-Samuel" name="Icking" X="69.5" Y="33.8" >}}
+        {{< hp-human-button firstname="Gonzalez" name="Delgado" X="45.3" Y="45" >}}
+        {{< hp-human-button firstname="Hans-Georg" name="Koch" X="82.3" Y="45.3" >}}
+        {{< hp-human-button firstname="Emanuelle" name="Bouveret" X="63.2" Y="56.7" >}}
+        {{< hp-human-button firstname="Leon-Samuel" name="Icking" X="83" Y="59.3" >}}
+        {{< hp-human-button firstname="Sebastian" name="S. Cocioba" X="76.4" Y="63.5" >}}
+        {{< hp-human-button firstname="Markus" name="Schwab" X="18.1" Y="88.7" >}}
+        {{< hp-human-button firstname="Gabriel" name="Kalweit" X="29" Y="90.7" >}}
+        {{< hp-human-button firstname="Eligio" name="Iannetti" X="63" Y="87.7" >}}
+        {{< hp-human-button firstname="Richard" name="Schäfer" X="78.3" Y="89" >}}
+        <button class="sun-person" id="Boldt" style="left:97.7%; top:5%;" onclick="showPopup()">
+            <div class="hp-button-text" style="margin-left: -3.5vw; width: 6vw">
+                Joachim<br>Boldt
             </div>
         </button>
+        {{< hp-sign-text text="TPD" rotation="-2.7" X="34.6" Y="23.55" link="" >}}
+        {{< hp-sign-text text="Repebody" rotation="-2.7" X="49.2" Y="23.4" link="" >}}
+        {{< hp-sign-text-meetup text="Münster" rotation="-2.7" X="75" Y="25.3" link="" >}}
+        {{< hp-sign-text-meetup text="BFH" rotation="-2.7" X="93.65" Y="26.2" link="" >}}
+        {{< hp-sign-text text="Selection" rotation="0" X="71.2" Y="38.4" link="" >}}
+        {{< hp-sign-text text="Retrons" rotation="-5.36" X="52.4" Y="39.1" link="" >}}
+        {{< hp-sign-text text="Mammalia" rotation="-6.36" X="20.2" Y="34.65" link="" >}}
+        {{< hp-sign-text text="Bacteria" rotation="10.9" X="31.6" Y="44.4" link="" >}}
+        {{< hp-sign-text text="BACTH" rotation="-4.18" X="65.35" Y="49.65" link="" >}}
+        {{< hp-sign-text text="Surface Display" rotation="1.92" X="82.7" Y="50.4" link="" >}}
+        <a class="hp-sign" style="left:6.2%; top:20.8%; transform: rotate(-1deg);" href="">
+            <svg viewBox="0 0 200 100" class="hp-sign-svg">
+                <path id="curve" d="
+                M 0,100 
+                A 16,10 0 0,1 200,100
+                " fill="transparent" />
+                <text text-anchor="middle" fill="#b94351" font-size="29" font-weight="bold">
+                <textPath href="#curve" startOffset="50%">
+                    Faculty Day
+                </textPath>
+                </text>
+            </svg>
+        </a>
     </div>
-    <div class="nested-copy-line-height lh-copy tj f4 nested-links w-100 box-with-shadow" style="display: none" id="person-popup">
-        <div style="display: grid; grid-template-columns: 200px 1fr; width: 100%; height: 200px">
-            <img src="https://static.igem.wiki/teams/5672/humanpractices/stare.webp" style="border-radius: 5%; grid-column-start: 1"/>
-            <div style="position: relative; margin-left: 4%">
-                <div style="grid-column-start: 2; display: grid; grid-template-columns: 1fr 50px; column-gap: 5px; height: 50px"> 
-                    <div id="person-name" style="color: #911b29; font-weight: bold; grid-column-start: 1">
-                        Name
+    
+<div class="hp-popup-modal">
+        <div class="nested-copy-line-height nested-links box-with-shadow hp-popup-container" id="Gensch">
+            <div class="hp-popup-shareholder-header">
+                <img class="hp-popup-picture" src="https://static.igem.wiki/teams/5672/humanpractices/stare.webp"/>
+                <div class="flex flex-column justify-between">
+                    <div class="hp-popup-name-button">
+                        <div class="hp-popup-person-name" >
+
+## Name Name
+</div>
+                        <button class="hp-exit-button" onclick="hidePopup()"></button>
                     </div>
-                    <img src="https://static.igem.wiki/teams/5672/humanpractices/exit.svg" style="grid-column-start: 2" onclick="hidePopup()"/>
-                </div>
-                <div id="person-field" style="position: absolute; display: flex; height: 50px; top: 33%">
-                    <img src="https://static.igem.wiki/teams/5672/humanpractices/field-of-study-new.svg" style="height: 100%; width: 50px"/>
-                    <div style="margin-left: 20px">
-                        <span style="color: #911b29">Field of Study</span><br>Test
-                    </div>
-                </div> 
-                <div id="person-research" style="position: absolute; display: flex; height: 50px; top: 66%">
-                    <img src="https://static.igem.wiki/teams/5672/humanpractices/research-new.svg" style="height: 100%; width: 50px"/>
-                    <div style="margin-left: 20px">
-                        <span style="color: #911b29">Research</span><br>Test
+                    <div class="hp-popup-person-field">
+                        <img class="hp-popup-icon" src="https://static.igem.wiki/teams/5672/humanpractices/field-of-study-new.svg"/>
+                        <div class="hp-popup-person-info">
+                            <span class="hp-popup-info-type">Field of Study:</span>
+                            <strong>Test</strong>
+                        </div>
+                    </div> 
+                    <div class="hp-popup-person-research">
+                        <img class="hp-popup-icon" src="https://static.igem.wiki/teams/5672/humanpractices/research-new.svg"/>
+                        <div class="hp-popup-person-info">
+                            <span class="hp-popup-info-type">Research:</span>
+                            <strong>Test</strong>
+                        </div>
                     </div>
                 </div>
             </div>
-        </div>
-        <div>
-            <span style="font-size: 25px; font-weight: bold; color: #911b29">Purpose</span><br>Purpose here
-        </div>
-        <div>
-            <span style="font-size: 25px; font-weight: bold; color: #911b29">Contribution</span><br>Contribution here
+            <div class="hp-popup-text">
+                <header class="hp-popup-text-header">Purpose</header>
+                <p>
+                  Let's do a winter scene. Use your imagination, maybe there's a happy little tree...
+  he lives right there. Just sorta stir it up, don't overdo -- just enough to bring 
+  it together. I'm lazy... I look for easy ways to do things. Begin laying in just
+  some beautiful little highlights. We'll just sort of see what happens. The round 
+  brush is so fun, let's go back to that. Just make little X's, and we'll put in a
+  happy little sky. Always keep the brush moving. 
+  I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
+  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
+  Let them all be individuals. We'll put some happy little leaves here and there. These things happen automatically.
+  All you have to do is just let them happen. Everyone wants to enjoy the good parts - but you have to build the framework first. 
+  Let's do that again. I'm gonna start with a little Alizarin crimson and a touch of Prussian blue. 
+  The very fact that you're aware of suffering is enough reason to be overjoyed that you're alive and can experience it. If you do too much it's going to lose its effectiveness. 
+  If you don't think every day is a good day - try missing a few. You'll see. In life you need colors. Fluff it up a little and hypnotize it. We can fix anything. Automatically, 
+  all of these beautiful, beautiful things will happen. There we go. Look at them little <a id="stickbug" href="https://www.youtube.com/watch?v=rsDTJpsjxgs"title=";)">rascals</a>.
+                </p>
+                <header class="hp-popup-text-header">Contribution</header>
+                <p>
+                  Let's do a winter scene. Use your imagination, maybe there's a happy little tree...
+  he lives right there. Just sorta stir it up, don't overdo -- just enough to bring 
+  it together. I'm lazy... I look for easy ways to do things. Begin laying in just
+  some beautiful little highlights. We'll just sort of see what happens. The round 
+  brush is so fun, let's go back to that. Just make little X's, and we'll put in a
+  happy little sky. Always keep the brush moving. 
+  I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
+  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
+  Let them all be individuals. We'll put some happy little leaves here and there. These things happen automatically.
+  All you have to do is just let them happen. Everyone wants to enjoy the good parts - but you have to build the framework first. 
+  Let's do that again. I'm gonna start with a little Alizarin crimson and a touch of Prussian blue. 
+  The very fact that you're aware of suffering is enough reason to be overjoyed that you're alive and can experience it. If you do too much it's going to lose its effectiveness. 
+  If you don't think every day is a good day - try missing a few. You'll see. In life you need colors. Fluff it up a little and hypnotize it. We can fix anything. Automatically, 
+  all of these beautiful, beautiful things will happen. There we go. Look at them little <a id="stickbug" href="https://www.youtube.com/watch?v=rsDTJpsjxgs"title=";)">rascals</a>.
+                </p>
+            </div>
         </div>
     </div>
 </div>
 
-<div style="width: 90%; margin-left: 5%">
+<div class="db dn-ns" style="margin: 5%;">
     <div class="nested-copy-line-height lh-copy tj f4 nested-links w-100 box-with-shadow" id="jung-text">
         <h3>Prof. Dr. Manfred Jung</h3>
         Text about Jung here

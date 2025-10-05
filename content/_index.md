@@ -7,7 +7,6 @@ theme_version: '2.8.2'
 # cascade:
 # featured_image: 
 js: "test/index.js"
-# css: "_landing.css"
 sitemap:
     changefreq: "weekly"
     priority: 0.8

@@ -87,9 +87,36 @@ document.addEventListener("DOMContentLoaded", function() {
             document.querySelectorAll('#sidebar ul li a').forEach(link => {
                 link.classList.remove('active');
             });
+            document.querySelectorAll('.sidebar-chapter-background').forEach(link => {
+                link.classList.remove('active');
+                if (link.querySelector(".dropdown-button")) {
+                    link.querySelector(".dropdown-button").querySelectorAll('img').forEach(arrow => arrow.classList.remove('rotate_button'));
+                }
+            });
+            document.querySelectorAll(".subpoints").forEach(subpoint => {
+                subpoint.classList.remove("visible");
+                subpoint.classList.remove("active");
+            });
 
             // Add 'active' class to the in-view section's link
             link.classList.add('active');
+
+            if (link.parentElement.classList.contains("sidebar-chapter-background")) {
+                link.parentElement.classList.add('active');
+            }
+
+            if (link.parentElement.querySelector(".subpoints")) {
+                link.parentElement.querySelector(".subpoints").classList.add('visible');
+                link.parentElement.querySelector(".subpoints").classList.add("active");
+                link.parentElement.querySelector(".dropdown-button").querySelectorAll('img').forEach(arrow => arrow.classList.add('rotate_button'));
+            }
+
+            if (link.classList.contains("subpoint")) {
+                link.parentElement.parentElement.classList.add("visible");
+                link.parentElement.parentElement.classList.add("active");
+                link.parentElement.parentElement.parentElement.classList.add("active");
+                link.parentElement.parentElement.parentElement.querySelector(".dropdown-button").querySelectorAll('img').forEach(arrow => arrow.classList.add('rotate_button'));
+            }
         }
      });
     });

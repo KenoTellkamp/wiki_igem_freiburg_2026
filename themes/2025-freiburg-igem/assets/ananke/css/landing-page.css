@@ -1,0 +1,110 @@
+.bold-text
+{
+    position:relative;
+    background-color: #edffff; 
+    font-size: 2.4vw;
+    font-weight: bold;
+    display:inline;
+    padding-left: 2vw;
+    padding-right: 2vw;
+}
+
+.box-title
+{
+    font-weight: bold; 
+    font-size: 2.4vw; 
+    margin: 0;
+    color: #911b29;
+    margin-top: 1vw;
+}
+
+.box-body-text
+{
+    margin: 0;
+    text-align: justify;
+    margin-bottom: 2.2vw;
+    font-size: 1.4vw;
+}
+
+.box-with-shadow-reduced-padding
+{
+    padding-top: 0;
+    padding-bottom: 0;
+    padding-left: 1.5vw;
+    padding-right: 0.5vw;
+    border-radius: 1.5vw;
+    background-color:#faefdb;
+    box-shadow: -0.65rem 0.5rem #fa907a;
+}
+
+.info-box::before
+{
+    position: absolute;
+    background-color: #edffff;
+    border-color: #a7dbd8;
+    border-radius: 1vw;
+    border-style: solid;
+    padding-left: 1vw;
+    padding-right: 1vw;
+    font-size: 1vw;
+    width: max-content;
+    font-weight: bold;
+    color: #30646d;
+}
+
+.vlr-info-c-terminal:hover::before
+{
+    left: 80%;
+    top: 25%;
+    content: "C-Terminal Cap";
+}
+
+.vlr-info-repeats:hover::before
+{
+    left:100%;
+    top: 15%;
+    content: "Leucine-rich repeats";
+}
+
+.vlr-info-n-terminal:hover::before
+{
+    left: 100%;
+    top: 40%;
+    content: "N-Terminal Cap";
+}
+
+.rb-info-c-terminal:hover::before
+{
+    left: 110%;
+    top: 25%;
+    content: "C-Terminal Cap";
+}
+
+.rb-info-repeats:hover::before
+{
+    left:100%;
+    top: 15%;
+    content: "Leucine-rich repeats";
+}
+
+.rb-info-n-terminal:hover::before
+{
+    left: 100%;
+    top: 40%;
+    content: "N-Terminal Cap";
+}
+
+.retron-info:hover::before
+{
+    left: 100%;
+    top: 52%;
+    content: "ssDNAs";
+}
+
+.read-more
+{
+    color: #911b29; 
+    text-align: center; 
+    font-weight: bold;
+    font-size: 2.4vw;
+}
