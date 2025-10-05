@@ -6,7 +6,7 @@
     <div id="three-container" style="width: 100vw; height: 90vh; position: relative; margin-bottom: -35vh; margin-top: -30vh">
       <script type="module">
         import { renderModel } from '/freiburg/js/test/render_repebody.js';
-        if (Math.random() < 0.9)
+        if (Math.random() < 1)
         {
           renderModel({ 
             modelPath:'https://static.igem.wiki/teams/5672/models/repebody-colored.glb', 
@@ -309,20 +309,20 @@
           You would like to know more?
         </div>
         <img style="position: absolute; right: 0; top: 95%; width: 15%" src="https://static.igem.wiki/teams/5672/homepage/larry-no-exclamation.svg">
-        <div style="position:absolute; left: 64%; top: 97%; width: 22%; height: 2.5%; display: grid; grid-template-rows: 25% 1fr 20%; align-items: center" class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow verdana">
+        <div style="position:absolute; left: 64%; top: 97%; width: 22%; height: 2.5%; display: grid; grid-template-rows: 25% 1fr 20%; align-items: center" class="nested-copy-line-height lh-copy tj f4 box-with-shadow verdana">
           <p class="box-title verdana" style="font-size: 2.4vw; text-align: center">TPD</p>
           <img style="position: relative; zoom: 45%; left: 15%" src="https://static.igem.wiki/teams/5672/homepage/read-more-tpd-new.svg">
-          <a style="color: #911b29; text-align: center; font-weight: bold">Read more here</a>
+          <a class="read-more">Read more here</a>
         </div>
-        <div style="position:absolute; left: 37%; top: 97%; width: 22%; height: 2.5%; display: grid; grid-template-rows: 25% 1fr 20%; align-items: center" class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow verdana">
+        <div style="position:absolute; left: 37%; top: 97%; width: 22%; height: 2.5%; display: grid; grid-template-rows: 25% 1fr 20%; align-items: center" class="nested-copy-line-height lh-copy tj f4 box-with-shadow verdana">
           <p class="box-title verdana" style="font-size: 2.4vw; text-align: center">Selection</p>
           <img style="position: relative; zoom: 45%; left: 15%" src="https://static.igem.wiki/teams/5672/homepage/read-more-selection.svg">
-          <a style="color: #911b29; text-align: center; font-weight: bold">Read more here</a>
+          <a class="read-more">Read more here</a>
         </div>
-        <div style="position:absolute; left: 10%; top: 97%; width: 22%; height: 2.5%; display: grid; grid-template-rows: 25% 1fr 20%; align-items: center" class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow verdana">
+        <div style="position:absolute; left: 10%; top: 97%; width: 22%; height: 2.5%; display: grid; grid-template-rows: 25% 1fr 20%; align-items: center" class="nested-copy-line-height lh-copy tj f4 box-with-shadow verdana">
           <p class="box-title verdana" style="font-size: 2.4vw; text-align: center">Repebodies</p>
           <img src="https://static.igem.wiki/teams/5672/homepage/read-more-repebodies.svg">
-          <a style="color: #911b29; text-align: center; font-weight: bold">Read more here</a>
+          <a class="read-more">Read more here</a>
         </div>
       </div>
       <canvas id="bezier-canvas" style="position:absolute; left: 0; top: 0; width: 100%; height: 100%; z-index: -1">
