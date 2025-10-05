@@ -1,7 +1,7 @@
    
 document.addEventListener('DOMContentLoaded', function() {   
 
-    let knots = [
+    /*let knots = [
         [0, 3], // defines the start point
         [5, 0], // defines offset of the previous point
         [0, 1],
@@ -56,6 +56,11 @@ document.addEventListener('DOMContentLoaded', function() {
         [65, 0],
         [0, 1.2],
         [-100, 0],
+    ];*/
+
+    let knots = [
+        [0, 0], // defines the start point
+        [100, 100], // defines offset of the previous point
     ];
 
     const canvas = document.getElementById('bezier-canvas');
