@@ -71,14 +71,14 @@ document.addEventListener('DOMContentLoaded', function() {
         // Resize canvas to fill window
         ctx.canvas.width = canvas.clientWidth * scaleFactor;
         ctx.canvas.height = canvas.clientHeight * scaleFactor;
-        let scaledKnots = knots.map((p) => [p[0] * ctx.canvas.width / 100, p[1] * ctx.canvas.height / 100]);
+        let scaledKnots = knots.map((p) => [p[0] * canvas.clientWidth * 1.02 / 100, p[1] * canvas.clientHeight * 1.003 / 100]);
 
         const canvasTop = canvas.getBoundingClientRect().top;
         const canvasHeight = canvas.getBoundingClientRect().height;
         const canvasScroll = (window.scrollY - canvasTop) / canvasHeight / 2;
 
         ctx.clearRect(0, 0, canvas.width, canvas.height);
-        const currentY = drawLine(ctx, scaledKnots, progress);
+        const currentY = drawLine(ctx, scaledKnots, 1);
         if (currentY < canvasScroll)
         { 
             progress += 0.001;
