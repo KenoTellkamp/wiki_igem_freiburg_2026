@@ -5,8 +5,8 @@
     font-size: 2.4vw;
     font-weight: bold;
     display:inline;
-    padding-left: 20px;
-    padding-right: 20px;
+    padding-left: 2vw;
+    padding-right: 2vw;
 }
 
 .box-title
@@ -15,24 +15,24 @@
     font-size: 3vw; 
     margin: 0;
     color: #911b29;
-    margin-top: 10px
+    margin-top: 1vw;
 }
 
 .box-body-text
 {
     margin: 0;
     text-align: justify;
-    margin-bottom: 25px;
+    margin-bottom: 2.2vw;
     font-size: 1.4vw;
 }
 
 .box-with-shadow-reduced-padding
 {
-    padding-top: 0px;
-    padding-bottom: 0px;
-    padding-left: 15px;
-    padding-right: 5px;
-    border-radius: 10px;
+    padding-top: 0;
+    padding-bottom: 0;
+    padding-left: 1.5vw;
+    padding-right: 0.5vw;
+    border-radius: 1.5vw;
     background-color:#faefdb;
     box-shadow: -0.65rem 0.5rem #fa907a;
 }
@@ -42,10 +42,10 @@
     position: absolute;
     background-color: #edffff;
     border-color: #a7dbd8;
-    border-radius: 10px;
+    border-radius: 1vw;
     border-style: solid;
-    padding-left: 10px;
-    padding-right: 10px;
+    padding-left: 1vw;
+    padding-right: 1vw;
     font-size: 1vw;
     width: max-content;
     font-weight: bold;
