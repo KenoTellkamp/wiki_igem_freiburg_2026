@@ -34,12 +34,10 @@ toc:
     text: "Selection"
     subpoints:
       - id: "h4-1"
-        text: <p>Magnetic <i>E. coli</i></p>
-      - id: "h4-2"
         text: "BACTH Assay"
-      - id: "h4-3"
+      - id: "h4-2"
         text: "BACTH Dot Blot"
-      - id: "h4-4"
+      - id: "h4-3"
         text: "BACTH Serial Dilutions"
   - id: "h5"
     text: "TPD"
@@ -184,22 +182,9 @@ toc:
 Early into the research about bacterial two hybrid systems, we started focusing on the [BACTH system](/freiburg/description/#h5-1). 
 The BACTH system is based on the adenylate cyclase of the pathogenic bacterium *Bordetella pertussis*. Normally, this enzyme catalyzes the formation of cAMP from ATP in human cells targeted by the bacterium<a class=”ref” href="#ref1">[1]</a>. However, this adenylate cyclase can be split into three parts, a haemolytic domain, which is not used in the BACTH system, the active site (T25 subunit) and a calmodulin binding site (T18 subunit). If the active site and the calmodulin binding site are brought in spatial proximity, the activity of the enzyme is restored. In the BACTH system, this is achieved by fusing interacting proteins to each subunit. If the subunits are able to interact, a bacterium without an endogenous adenylate cyclase can survive on minimal media with added maltose or lactose<a class=”ref” href="#ref2">[2]</a><a class=”ref” href="#ref3">[3]</a>. 
 Further information can be found in the [BACTH background](/freiburg/description/#h5-1) section of our description page. 
+ 
 
-
-### Magnetic *E. coli* {#h4-1}
-##### Aim
-  I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
-  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
-##### Experimental design
-  I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
-  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
-##### Results
-  I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
-  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
-##### Conclusion
-  I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
-
-### Qualitative BACTH assay using the unmodified-*Repebody* and the ssDNA-optimized-Repebody as well as mCherry as the target {#h4-2}
+### Qualitative BACTH assay using the unmodified-*Repebody* and the ssDNA-optimized-Repebody as well as mCherry as the target {#h4-1}
 
 ##### Aim
   We aimed to test whether the BACTH system is suitable for detecting interactions of a *Repebody* and its specific binding partner. Successful detection of the interaction between our *Repebodies* and mCherry would serve as a proof of concept. We aimed to find out if the size of the *Repebody* or the position of its binding site would hinder the interaction of the two adenylate cyclase subunits, thereby rendering the BACTH system non-functional. These factors also dictated our decisions in [plasmid design](/freiburg/plasmid-design/#). 
@@ -207,7 +192,9 @@ Further information can be found in the [BACTH background](/freiburg/description
   We tested both the unmodified-mCherry-binding-*Repebody* and the ssDNA-optimized-mCherry-binding-*Repebody* against mCherry as the target and eGFP as a negative control. We chose eGFP because of its similar size and structure to mCherry, while there is no interaction reported between the *Repebody* and eGFP<sup> <a class=”ref” href="#ref1">[1]</a></sup>. Due to time constraints, we decided to fuse the *Repebodies* exclusively to the T25 subunit, while mCherry and eGFP were fused to the T18 subunit. We did not expect different results when fusing the *Repebodies* to the T18 subunit and mCherry or eGFP to the T25 subunit. Nevertheless, these combinations could also be tested, to find the best one. 
 We tested the following combinations (henceforth the combinations are also be referred to by their sample abbreviation):
 
-**Tab. 1 All plasmids engineered for the BACTH assays.**
+<p id="table-caption">
+<strong>Table 1:</strong> All plasmids engineered for the BACTH assays.
+</p>
 <table>
 	<tr>
 		<th>plasmid 1</th>
@@ -471,6 +458,7 @@ We tested the following combinations (henceforth the combinations are also be re
 
 For the assay we followed the steps disclosed in Dr. Bouveret’s review <a class=”ref” href="#ref3">[3]</a>, a modified version provided by Dr. Wallner and the protocol of the Euromedex kit <a class=”ref” href="#ref4">[4]</a>:
 After co-transforming the plasmids into *E. coli* BTH101, we set up overnight cultures of multiple colonies and induced them with IPTG (0.5 mM). After approximately 18 hours of incubation at 30° C and shaking, 2 µl of the overnight culture were dropped onto M63/Maltose plates with X-Gal (40 µg/ml) and IPTG (0.5 mM). The samples were put on the same plates as their respective controls to ensure easier comparison between them. The plates were photographed after 24 and 48 hours of incubation at 30° C. 
+
 ##### Results
 After 24 hours of incubation, the positive control showed a clear and intense blue colour. Nine out of sixteen *Repebody*-mCherry combinations developed a light blue colour, while all *Repebody*-eGFP combinations as well as the other negative controls remained translucent. The blue colonies indicate the successful reconstitution of the adenylate cyclase activity and therefore, a functional interaction between the *Repebody* fused to T25 and target mCherry fused to T18 subunit. After 48 hours the blue colouring of the positive control and the *Repebody*–mCherry pairs intensified, while the controls remained translucent. This time-dependent intensification further supports the reliability of the interaction signal.
 
@@ -483,6 +471,10 @@ caption="Missing"
 >}}
 
 The results of the BACTH assay are summarized in table 2. 
+
+<p id="table-caption">
+<strong>Table 2:</strong> Results of the BACTH assays. It is likely that the first replicate of sample 10 got mixed up, due to the reaction tubes being mixed up.
+</p>
 
 <table>
 	<tr>
@@ -620,7 +612,7 @@ Although this experiment cannot prove a general applicability of the BACTH syste
 
 While these findings demonstrate that the BACTH system can successfully detect *Repebody*–target interactions, it was important to confirm that the negative results truly reflected a lack of binding, rather than potential issues with protein expression. To address this, we performed a dot blot assay to verify the expression of all fusion proteins and to validate the robustness of the BACTH system within our toolkit.
 
-### BACTH dot blot {#h4-3}
+### BACTH dot blot {#h4-2}
 ##### Aim
 The results from the BACTH assay suggest that the system is capable of selecting for *Repebodies* that bind a desired protein of interest. To strengthen this finding, we aimed to confirm these results by verifying the expression of all parts by a dot blot. This was crucial to ensure that negative BACTH results were not caused by a lack of protein expression. We especially wanted to show that eGFP as the negative control was expressed, as that could also be the reason for these construct combinations yielding negative results. A dot blot functions similar to the western blot, but without separating the proteins by size first. 
 
@@ -647,7 +639,7 @@ caption="Missing"
 The weaker signal observed in the eGFP samples is consistent with the known regulatory mechanism of the lac promoter, which is activated by cAMP produced upon adenylate cyclase reconstitution. Strong interactions, such as those between *Repebody* and mCherry, lead to higher cAMP levels, enhanced lac promoter activity, and consequently greater protein expression. Conversely, weaker or absent interactions, as seen in *Repebody*–eGFP pairs, result in lower cAMP production and reduced expression levels. This feedback can explain why the eGFP controls produce weaker signals despite confirmed protein expression.
 As expected the negative control without any tagged protein remains unmarked by the antibodies. Ideally we would have wanted to repeat that experiment also with construct combinations, that yielded a negative result in the BACTH essay and with decreased protein concentration of the positive control, to make the eGFP controls more visible. 
 
-### BACTH serial dilutions {#h4-4}
+### BACTH serial dilutions {#h4-3}
 ##### Aim
 After demonstrating that the BACTH system is able to detect the interaction between a *Repebody* and its target protein in a culture, where all bacteria express these two proteins, we wanted to see whether the system could also select single bacteria with a functional BACTH system from a larger culture of non-functional cells. 
 
@@ -658,8 +650,8 @@ We used the same construct combination and cultures as in the dot blot experimen
 The results of these experiments, shown in Table 3, were inconclusive. Around ⅔rds of the plates show blue colonies. Unexpectedly, many plates also had white colonies. Furthermore, some negative control plates showed blue colonies despite lacking positive interaction constructs. 
 
 
-<p class="table-caption">
-**Table 3:** LB replica plates, with X-Gal (40µg/ml), IPTG (0.5 mM), ampicillin (100 µg/ml) and kanamycin (25 µg/ml), of the serial dilution from selected construct combinations after approximately 18 hours of incubation at 30° C.
+<p id="table-caption">
+<strong>Table 3:</strong> LB replica plates, with X-Gal (40µg/ml), IPTG (0.5 mM), ampicillin (100 µg/ml) and kanamycin (25 µg/ml), of the serial dilution from selected construct combinations after approximately 18 hours of incubation at 30° C.
 </p>
 
 <table>
