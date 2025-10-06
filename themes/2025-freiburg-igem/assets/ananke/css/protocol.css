@@ -9,7 +9,9 @@
 
 .protocol-box-title {
     color: #30646d;
+    border-radius: 10px;
     background-color: #a7dbd8;
+    padding: 0.5rem;
 }
 
 .sub-points {

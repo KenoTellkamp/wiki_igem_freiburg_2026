@@ -481,205 +481,205 @@ We tested the following combinations (henceforth the combinations are also be re
     <th>sample type</th>
 	</tr>
 	<tr>
-		<td>pKNT25-unmodified-*Repebody*-6xHis</td>
+		<td>pKNT25-unmodified-<i>Repebody</i>-6xHis</td>
 		<td>pUT18-mCherry-HA</td>
 		<td>1</td>
 		<td>sample</td>
 	</tr>
   <tr>
-		<td>pKNT25-unmodified-*Repebody*-6xHis</td>
+		<td>pKNT25-unmodified-<i>Repebody</i>-6xHis</td>
 		<td>pUT18-eGFP-HA</td>
 		<td>1n</td>
 		<td>negative control</td>
 	</tr>
   <tr>
-		<td>pKNT25-unmodified-*Repebody*-6xHis</td>
+		<td>pKNT25-unmodified-<i>Repebody</i>-6xHis</td>
 		<td>pUT18C-mCherry-HA</td>
 		<td>2</td>
 		<td>sample</td>
 	</tr>
   <tr>
-		<td>pKNT25-unmodified-*Repebody*-6xHis</td>
+		<td>pKNT25-unmodified-<i>Repebody</i>-6xHis</td>
 		<td>pUT18C-eGFP-HA</td>
 		<td>2n</td>
 		<td>negative control</td>
 	</tr>
   <tr>
-		<td>pKNT25-unmodified-*Repebody*-6xHis-(GGS)3</td>
+		<td>pKNT25-unmodified-<i>Repebody</i>-6xHis-(GGS)3</td>
 		<td>pUT18-mCherry-HA-(GGS)3</td>
 		<td>3</td>
 		<td>sample</td>
 	</tr>
   <tr>
-		<td>pKNT25-unmodified-*Repebody*-6xHis-(GGS)3</td>
+		<td>pKNT25-unmodified-<i>Repebody</i>-6xHis-(GGS)3</td>
 		<td>pUT18-eGFP-HA-(GGS)3</td>
 		<td>3n</td>
 		<td>negative control</td>
 	</tr>
   <tr>
-		<td>pKNT25-unmodified-*Repebody*-6xHis-(GGS)3</td>
+		<td>pKNT25-unmodified-<i>Repebody</i>-6xHis-(GGS)3</td>
 		<td>pUT18C-mCherry-HA-(GGS)3</td>
 		<td>4</td>
 		<td>sample</td>
 	</tr>
   <tr>
-		<td>pKNT25-unmodified-*Repebody*-6xHis-(GGS)3</td>
+		<td>pKNT25-unmodified-<i>Repebody</i>-6xHis-(GGS)3</td>
 		<td>pUT18C-eGFP-HA-(GGS)3</td>
 		<td>4n</td>
 		<td>negative control</td>
 	</tr>
   <tr>
-		<td>pKT25-unmodified-*Repebody*-6xHis</td>
+		<td>pKT25-unmodified-<i>Repebody</i>-6xHis</td>
 		<td>pUT18-mCherry-HA</td>
 		<td>5</td>
 		<td>sample</td>
 	</tr>
   <tr>
-		<td>pKNT25-unmodified-*Repebody*-6xHis</td>
+		<td>pKNT25-unmodified-<i>Repebody</i>-6xHis</td>
 		<td>pUT18-eGFP-HA</td>
 		<td>5n</td>
 		<td>negative control</td>
 	</tr>
   <tr>
-		<td>pKT25-unmodified-*Repebody*-6xHis</td>
+		<td>pKT25-unmodified-<i>Repebody</i>-6xHis</td>
 		<td>pUT18C-mCherry-HA</td>
 		<td>6</td>
 		<td>sample</td>
 	</tr>
   <tr>
-		<td>pKNT25-unmodified-*Repebody*-6xHis</td>
+		<td>pKNT25-unmodified-<i>Repebody</i>-6xHis</td>
 		<td>pUT18C-eGFP-HA</td>
 		<td>6n</td>
 		<td>negative control</td>
 	</tr>
   <tr>
-		<td>pKT25-unmodified-*Repebody*-6xHis-(GGS)3</td>
+		<td>pKT25-unmodified-<i>Repebody</i>-6xHis-(GGS)3</td>
 		<td>pUT18-mCherry-HA-(GGS)3</td>
 		<td>7</td>
 		<td>sample</td>
 	</tr>
   <tr>
-		<td>pKNT25-unmodified-*Repebody*-6xHis-(GGS)3</td>
+		<td>pKNT25-unmodified-<i>Repebody</i>-6xHis-(GGS)3</td>
 		<td>pUT18-eGFP-HA-(GGS)3</td>
 		<td>7n</td>
 		<td>negative control</td>
 	</tr>
   <tr>
-		<td>pKT25-unmodified-*Repebody*-6xHis-(GGS)3</td>
+		<td>pKT25-unmodified-<i>Repebody</i>-6xHis-(GGS)3</td>
 		<td>pUT18C-mCherry-HA-(GGS)3</td>
 		<td>8</td>
 		<td>sample</td>
 	</tr>
   <tr>
-		<td>pKNT25-unmodified-*Repebody*-6xHis-(GGS)3</td>
+		<td>pKNT25-unmodified-<i>Repebody</i>-6xHis-(GGS)3</td>
 		<td>pUT18C-eGFP-HA-(GGS)3</td>
 		<td>8n</td>
 		<td>negative control</td>
 	</tr>
   <tr>
-		<td>pKNT25-ssDNA-optimized-*Repebody*-6xHis</td>
+		<td>pKNT25-ssDNA-optimized-<i>Repebody</i>-6xHis</td>
 		<td>pUT18-mCherry-HA</td>
 		<td>9</td>
 		<td>sample</td>
 	</tr>
   <tr>
-		<td>pKNT25-ssDNA-optimized-*Repebody*-6xHis</td>
+		<td>pKNT25-ssDNA-optimized-<i>Repebody</i>-6xHis</td>
 		<td>pUT18-eGFP-HA</td>
 		<td>9n</td>
 		<td>negative control</td>
 	</tr>
   <tr>
-		<td>pKNT25-ssDNA-optimized--*Repebody*-6xHis</td>
+		<td>pKNT25-ssDNA-optimized--<i>Repebody</i>-6xHis</td>
 		<td>pUT18C-mCherry-HA</td>
 		<td>10</td>
 		<td>sample</td>
 	</tr>
   <tr>
-		<td>pKNT25-ssDNA-optimized-*Repebody*-6xHis</td>
+		<td>pKNT25-ssDNA-optimized-<i>Repebody</i>-6xHis</td>
 		<td>pUT18C-eGFP-HA</td>
 		<td>10n</td>
 		<td>negative control</td>
 	</tr>
   <tr>
-		<td>pKNT25-ssDNA-optimized-*Repebody*-6xHis-(GGS)3</td>
+		<td>pKNT25-ssDNA-optimized-<i>Repebody</i>-6xHis-(GGS)3</td>
 		<td>pUT18-mCherry-HA-(GGS)3</td>
 		<td>11</td>
 		<td>sample</td>
 	</tr>
   <tr>
-		<td>pKNT25-ssDNA-optimized-*Repebody*-6xHis-(GGS)3</td>
+		<td>pKNT25-ssDNA-optimized-<i>Repebody</i>-6xHis-(GGS)3</td>
 		<td>pUT18-eGFP-HA-(GGS)3</td>
 		<td>11n</td>
 		<td>negative control</td>
 	</tr>
   <tr>
-		<td>pKNT25-ssDNA-optimized-*Repebody*-6xHis-(GGS)3</td>
+		<td>pKNT25-ssDNA-optimized-<i>Repebody</i>-6xHis-(GGS)3</td>
 		<td>pUT18C-mCherry-HA-(GGS)3</td>
 		<td>12</td>
 		<td>sample</td>
 	</tr>
   <tr>
-		<td>pKNT25-ssDNA-optimized-*Repebody*-6xHis-(GGS)3</td>
+		<td>pKNT25-ssDNA-optimized-<i>Repebody</i>-6xHis-(GGS)3</td>
 		<td>pUT18C-eGFP-HA-(GGS)3</td>
 		<td>12n</td>
 		<td>negative control</td>
 	</tr>
   <tr>
-		<td>pKT25-ssDNA-optimized-*Repebody*-6xHis</td>
+		<td>pKT25-ssDNA-optimized-<i>Repebody</i>-6xHis</td>
 		<td>pUT18-mCherry-HA</td>
 		<td>13</td>
 		<td>sample</td>
 	</tr>
   <tr>
-		<td>pKNT25-ssDNA-optimized-*Repebody*-6xHis</td>
+		<td>pKNT25-ssDNA-optimized-<i>Repebody</i>-6xHis</td>
 		<td>pUT18-eGFP-HA</td>
 		<td>13n</td>
 		<td>negative control</td>
 	</tr>
   <tr>
-		<td>pKT25-ssDNA-optimized-*Repebody*-6xHis</td>
+		<td>pKT25-ssDNA-optimized-<i>Repebody</i>-6xHis</td>
 		<td>pUT18C-mCherry-HA</td>
 		<td>14</td>
 		<td>sample</td>
 	</tr>
   <tr>
-		<td>pKNT25-ssDNA-optimized-*Repebody*-6xHis</td>
+		<td>pKNT25-ssDNA-optimized-<i>Repebody</i>-6xHis</td>
 		<td>pUT18C-eGFP-HA</td>
 		<td>14n</td>
 		<td>negative control</td>
 	</tr>
   <tr>
-		<td>pKT25-ssDNA-optimized-*Repebody*-6xHis-(GGS)3</td>
+		<td>pKT25-ssDNA-optimized-<i>Repebody</i>-6xHis-(GGS)3</td>
 		<td>pUT18-mCherry-HA-(GGS)3</td>
 		<td>15</td>
 		<td>sample</td>
 	</tr>
   <tr>
-		<td>pKNT25-ssDNA-optimized-*Repebody*-6xHis-(GGS)3</td>
+		<td>pKNT25-ssDNA-optimized-<i>Repebody</i>-6xHis-(GGS)3</td>
 		<td>pUT18-eGFP-HA-(GGS)3</td>
 		<td>15n</td>
 		<td>negative control</td>
 	</tr>
   <tr>
-		<td>pKT25-ssDNA-optimized-*Repebody*-6xHis-(GGS)3</td>
+		<td>pKT25-ssDNA-optimized-<i>Repebody</i>-6xHis-(GGS)3</td>
 		<td>pUT18C-mCherry-HA-(GGS)3</td>
 		<td>16</td>
 		<td>sample</td>
 	</tr>
   <tr>
-		<td>pKNT25-ssDNA-optimized-*Repebody*-6xHis-(GGS)3</td>
+		<td>pKNT25-ssDNA-optimized-<i>Repebody</i>-6xHis-(GGS)3</td>
 		<td>pUT18C-eGFP-HA-(GGS)3</td>
 		<td>16n</td>
 		<td>negative control</td>
 	</tr>
   <tr>
-		<td>pKNT25-unmodified-*Repebody*-6xHis</td>
+		<td>pKNT25-unmodified-<i>Repebody</i>-6xHis</td>
 		<td>pUT18</td>
 		<td>A</td>
 		<td>negative control</td>
 	</tr>
   <tr>
-		<td>pKT25-unmodified-*Repebody*-6xHis</td>
+		<td>pKT25-unmodified-<i>Repebody</i>-6xHis</td>
 		<td>pUT18</td>
 		<td>B</td>
 		<td>negative control</td>
@@ -709,13 +709,13 @@ We tested the following combinations (henceforth the combinations are also be re
 		<td>negative control</td>
 	</tr>
   <tr>
-		<td>pKNT25-ssDNA-optimized-*Repebody*-6xHis</td>
+		<td>pKNT25-ssDNA-optimized-<i>Repebody</i>-6xHis</td>
 		<td>pUT18</td>
 		<td>G</td>
 		<td>negative control</td>
 	</tr>
   <tr>
-		<td>pKT25-ssDNA-optimized-*Repebody*-6xHis</td>
+		<td>pKT25-ssDNA-optimized-<i>Repebody</i>-6xHis</td>
 		<td>pUT18</td>
 		<td>H</td>
 		<td>negative control</td>
