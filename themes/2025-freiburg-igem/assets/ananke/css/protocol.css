@@ -4,6 +4,7 @@
     margin-top: 2rem;
     background-color: #a7dbd8;
     border-radius: 10px;
+    padding-bottom: 0.9rem;
 }
 
 .protocol-box-title {
@@ -11,10 +12,14 @@
     background-color: #a7dbd8;
 }
 
+.sub-points {
+    padding-left: 0.7rem;
+    color:#30646d;
+}
+
 
 .protocol-wrapper {
     width: 100%;
-    padding: 0.5rem;
 }
 
 .protocol-container {
@@ -45,6 +50,7 @@
     background-color: transparent;
     display: flex;
     border-radius: 10px;
+    text-align: left;
 }
 
 .protocol-arrow {
