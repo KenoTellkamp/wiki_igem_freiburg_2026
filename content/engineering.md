@@ -162,7 +162,7 @@ The new constructs were cloned into the pET303 vector and expressed in *E. coli*
   {{< /eng-slide >}}
 
   {{< eng-slide stage="Test" >}}
-Binding assays using Co-NTA resin columns (specifically designed for the purification of recombinant proteins fused to the 6xHis) showed that EGFP-HA signal appeared in elution fractions only when co-loaded with GBP-His, confirming binding specificity. Western blotting using anti-HA and anti-His antibodies verified the identity of all detected proteins. The mutant mGBP variant failed to bind EGFP, as expected.
+Binding assays using Co-NTA resin columns (specifically designed for the purification of recombinant proteins fused to the 10xHis) showed that EGFP-HA signal appeared in elution fractions only when co-loaded with GBP-His, confirming binding specificity. Western blotting using anti-HA and anti-His antibodies verified the identity of all detected proteins. The mutant mGBP variant failed to bind EGFP, as expected.
 
 {{< figure 
 src="https://static.igem.wiki/teams/5672/figures/sds-page/gbp-wb-pulldown1.webp"
