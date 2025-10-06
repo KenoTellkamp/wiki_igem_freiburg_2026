@@ -63,7 +63,7 @@
 {
     left:100%;
     top: 15%;
-    content: "Leucine-rich repeats";
+    content: "Variable Leucine-rich repeats";
 }
 
 .vlr-info-n-terminal:hover::before
@@ -84,7 +84,7 @@
 {
     left:100%;
     top: 15%;
-    content: "Leucine-rich repeats";
+    content: "Variable Leucine-rich repeats";
 }
 
 .rb-info-n-terminal:hover::before
@@ -106,5 +106,5 @@
     color: #911b29; 
     text-align: center; 
     font-weight: bold;
-    font-size: 2.4vw;
+    font-size: 1.5vw;
 }

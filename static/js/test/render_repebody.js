@@ -87,7 +87,6 @@ export function renderModel({modelPath, containerID, animationFunc=(model, delta
             animationFunc(model, deltaTime, elapsedTime);
         }
         renderer.render(scene, camera);
-        renderer.setSize(window.innerWidth, container.clientHeight);
     }
     animate();
 

@@ -26,29 +26,29 @@ document.addEventListener('DOMContentLoaded', function() {
         [-55, 0],
         [0, 6],
         [50, 0],
-        [0, 3.5],
+        [0, 3.1],
         [-75, 0],
-        [0, 1.1],
+        [0, 1.5],
         [25, 0],
         [0, 5.7],
         [35, 0],
         [0, 1],
         [-55, 0],
-        [0, 5],
+        [0, 4.5],
         [70, 0],
-        [0, 2],
+        [0, 2.2],
         [-65, 0],
         [0, 5.6],
         [55, 0],
-        [0, 3.7],
+        [0, 3.75],
         [-50, 0],
-        [0, 6.6],
+        [0, 6.85],
         [50, 0],
         [0, 6],
-        [-70, 0],
-        [0, 3.3],
-        [70, 0],
-        [0, 8],
+        [-68, 0],
+        [0, 2.85],
+        [68, 0],
+        [0, 8.45],
         [15, 0],
         [0, 4.5],
         [-80, 0],
@@ -81,7 +81,7 @@ document.addEventListener('DOMContentLoaded', function() {
         const currentY = drawLineNew(ctx, scaledKnots, 1.17 * progress);
         if (currentY < canvasScroll)
         { 
-            progress += 0.003;
+            progress += 0.005;
         }
 
         requestAnimationFrame(everyFrame);

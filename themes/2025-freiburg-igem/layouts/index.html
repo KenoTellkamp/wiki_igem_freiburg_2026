@@ -3,13 +3,13 @@
 <div style="display: flex-column">
   <div style="background: white; z-index: -1; position: relative">
     <img style="position: relative; left: 50%; margin-left: -30%; width: 60%; margin-top: 3%" src="https://static.igem.wiki/teams/5672/homepage/higher-concave.svg">
-    <div id="three-container" style="width: 100vw; height: 90vh; position: relative; margin-bottom: -35vh; margin-top: -30vh">
+    <div id="three-container" style="width: 100vw; aspect-ratio: 16 / 9; position: relative; margin-bottom: -15%; margin-top: -20%">
       <script type="module">
         import { renderModel } from '/freiburg/js/test/render_repebody.js';
         if (Math.random() < 1)
         {
           renderModel({ 
-            modelPath:'https://static.igem.wiki/teams/5672/models/repebody-colored.glb', 
+            modelPath:'https://static.igem.wiki/teams/5672/models/repebody-colored-touchup.glb', 
             containerID: "three-container",
             animationFunc: (model, deltaTime, elapsedTime) => {
               //model.rotation.x += 1 * 2 * 3.1415 * deltaTime / 1000;
@@ -31,7 +31,7 @@
         }
       </script>
     </div>
-    <img class="divider-wave" src="https://static.igem.wiki/teams/5672/backgrounds/footer-lowamplitude.svg" alt="Dividing waves" style="position: relative; width: 100vw; margin-bottom: -40vh; z-index: -1"/>
+    <img class="divider-wave" src="https://static.igem.wiki/teams/5672/backgrounds/footer-lowamplitude.svg" alt="Dividing waves" style="position: relative; width: 100vw; margin-bottom: -20%; z-index: -1"/>
   </div>
   <div style="position: relative; width: 100%; display: grid; grid-template-columns: 10% 1fr 10%;">
     <img src="https://static.igem.wiki/teams/5672/backgrounds/rocks-left-side.svg" class="rock-background-left" style="z-index: 2; grid-column-start: 1"/>
@@ -79,13 +79,13 @@
           Antibody production is:
         </div>
         <img style="position: absolute; top: 10%; width: 20%; z-index: 1" src="https://static.igem.wiki/teams/5672/homepage/larry-exclamation.svg"/>
-        <div style="position:absolute; left: 40%; top: 9.7%; width: 50%; font-weight: bold" class="box-with-shadow-reduced-padding">
+        <div style="position:absolute; left: 40%; top: 9.9%; width: 50%; font-weight: bold" class="box-with-shadow-reduced-padding">
           <p class="box-title verdana" style="font-size: 2.4vw; margin: 0">expensive</p>
         </div>
-        <div style="position:absolute; left: 40%; top: 10.8%; width: 50%; font-weight: bold" class="box-with-shadow-reduced-padding">
+        <div style="position:absolute; left: 40%; top: 11%; width: 50%; font-weight: bold" class="box-with-shadow-reduced-padding">
           <p class="box-title verdana" style="font-size: 2.4vw; margin: 0">centralized in corporations</p>
         </div>
-        <div style="position:absolute; left: 40%; top: 11.9%; width: 50%; font-weight: bold" class="box-with-shadow-reduced-padding">
+        <div style="position:absolute; left: 40%; top: 12.1%; width: 50%; font-weight: bold" class="box-with-shadow-reduced-padding">
           <p class="box-title verdana" style="font-size: 2.4vw; margin: 0">dependent on animal use</p>
         </div>
         <div style="position: absolute; left: 12%; top: 13.5%; line-height: 1.6" class="verdana bold-text">
@@ -99,7 +99,7 @@
             use antibodies at all. Instead, their immune system
             relies on <b>Variable Lymphocyte Receptors (VLRs)</b>.<br>
             VLRs <b>function like antibodies</b>, but they are built
-            from repeating structural modules called <span style="color: #30646d; font-weight: bold">Leucine</span>-<span style="color: #5aaeae; font-weight: bold">Rich</span>
+            from repeating structural modules called variable <span style="color: #30646d; font-weight: bold">Leucine</span>-<span style="color: #5aaeae; font-weight: bold">Rich</span>
             <span style="color: #fa907a; font-weight: bold">Repeats</span> (<span style="color: #911b29; font-weight: bold">LRRs</span>). These repeats <b>determine
             the binding behavior</b> of the protein through
             changing the structure of the <b>Concave face</b> of
@@ -140,7 +140,7 @@
           <div class="info-box rb-info-repeats" style="position: absolute; grid-column-start: 2; top: 30%; left: 10%; width: 65%; height: 30%"></div>
           <div class="info-box rb-info-n-terminal" style="position: absolute; grid-column-start: 2; top: 60%; left: 0%; width: 65%; height: 35%"></div>
         </div>
-        <div style="position: absolute; left: 41%; top: 29%; text-align: end; padding: 0" class="verdana bold-text">
+        <div style="position: absolute; left: 40%; top:29.50%; text-align: end; padding: 0" class="verdana bold-text">
           How can we generate entirely new<br>
           binding proteins?
         </div>
@@ -163,7 +163,7 @@
             </ul>
           </p>
         </div>
-        <div style="position: absolute; left: 12.5%; top: 41.15%; text-align: end" class="verdana bold-text">
+        <div style="position: absolute; left: 12.5%; top: 40.8%; text-align: end" class="verdana bold-text">
           To close the circle, we use a clever bacterial tool
         </div>
         <div style="position:absolute; left: 25%; top: 42%; width: 60%" class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow verdana">
@@ -201,7 +201,7 @@
             <b>Learn more about our selection platforms</b>
           </p>
         </div>
-        <div style="position: absolute; left: 27%; top: 53.95%" class="verdana bold-text">
+        <div style="position: absolute; left: 27%; top: 53.5%" class="verdana bold-text">
           But we are more than an alternative
         </div>
         <div style="position:absolute; left: 10%; top: 55%; width: 70%" class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow verdana">
@@ -217,11 +217,11 @@
           </p>
           <img style="width: 100%" src="https://static.igem.wiki/teams/5672/homepage/tpd-explanation-no-repebody-background.svg"/>
         </div>
-        <div style="position: absolute; left: 27%; top: 61.55%" class="verdana bold-text">
+        <div style="position: absolute; left: 27%; top: 61.25%" class="verdana bold-text">
           A problem we encountered...
         </div>
         <img style="position: absolute; left: 0%; top: 62%; width: 20%; z-index: 1" src="https://static.igem.wiki/teams/5672/homepage/larry-exclamation.svg"/>
-        <div style="position:absolute; left: 35%; top: 62.3%; width: 50%; padding-bottom: 0" class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow verdana">
+        <div style="position:absolute; left: 35%; top: 62.2%; width: 50%; padding-bottom: 0" class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow verdana">
           <p class="box-body-text verdana">
             The <b>POI-Ligands</b> often consisted of:
             <ul>
@@ -230,7 +230,7 @@
             </ul>
           </p>
         </div>
-        <div style="position: absolute; left: 43%; top: 65.25%" class="verdana bold-text">
+        <div style="position: absolute; left: 43%; top: 65%" class="verdana bold-text">
           Our approach
         </div>
         <div style="position:absolute; left: 20%; top: 65.9%; width: 70%" class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow verdana">
@@ -253,35 +253,35 @@
         <div style="position:absolute; left: 10%; top: 75.5%; width: 80%" class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow verdana">
           <p class="box-title verdana">Our project <span style="color: #30646d">CONCAVE</span></p>
           <div style="display: grid; grid-template-columns: 20% 1fr; column-gap: 5%">
-            <img style="position: relative; grid-column-start: 1; top: 50%" src="https://static.igem.wiki/teams/5672/homepage/toolkit.svg"/>
-            <p class="box-body-text verdana" style="grid-column-start: 2">
+            <img style="position: relative; grid-column-start: 1; align-self: center" src="https://static.igem.wiki/teams/5672/homepage/toolkit.svg"/>
+            <span class="box-body-text verdana" style="grid-column-start: 2; margin-bottom: 0">
               We offer a <b>toolkit</b> for the <b>easy creation of repebodies with desired
               binding specificity</b> to be used as an antibody alternative, combined
               with an <b>application in targeted protein degradation</b>.<br>
               This will include:
-              <ul style="grid-column-start: 2">
+              <ul style="grid-column-start: 2; margin: 0">
                 <li style="font-size: 1.4vw"><b>specific strain</b> of E. Coli, applying the <b>retron system + selection</b></li>
                 <li style="font-size: 1.4vw">a <b>repebody sequence optimized for randomization</b></li>
                 <li style="font-size: 1.4vw">a <b>template degrader</b> construct for <b>Targeted Protein Degradation</b></li>
                 <li style="font-size: 1.4vw">pCDF-DuetIso</li>
               </ul>
-            </p>
+            </span>
           </div>
         </div>
-        <div style="position: absolute; left: 12%; top: 81.15%" class="verdana bold-text">
+        <div style="position: absolute; left: 12%; top: 80.7%" class="verdana bold-text">
           Applications of our Toolkit include...
         </div>
         <div style="position:absolute; left: 15%; top: 82%; width: 70%" class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow verdana">
-          <p class="box-title verdana">Our Toolkit</p>
-          <div style="display: grid; grid-template-columns: 30% 1fr 30%; grid-template-rows: 1fr 5% 50%; column-gap: 5%; margin-bottom: -16%;">
+          <p class="box-title verdana" style="text-align: center">Our Toolkit</p>
+          <div style="display: grid; grid-template-columns: 30% 1fr 30%; column-gap: 5%">
             <img style="grid-row: 1 / 2; grid-column: 1 / 4" src="https://static.igem.wiki/teams/5672/homepage/toolkit-applications.svg">
-            <p style="grid-column-start: 1; grid-row-start: 2; text-align: center" class="box-body-text verdana">
+            <span style="grid-column-start: 1; text-align: center; height: max-content; margin: 0" class="box-body-text verdana">
               a <b>powerful research
               tool</b> for studying
               protein interactions and
               cellular processes
-            </p>
-            <p style="grid-column-start: 2; grid-row-start: 3; text-align: center" class="box-body-text verdana">
+            </span>
+            <span style="grid-column-start: 2; text-align: center; height: max-content; margin: 0; margin-top: 10%" class="box-body-text verdana">
               <b>increase
               accessibility of
               advanced analytics</b>,
@@ -289,15 +289,15 @@
               diagnostics to detect
               and quantify <b>target
               proteins</b>
-            </p>
-            <p style="grid-column-start: 3; grid-row-start: 2; text-align: center" class="box-body-text verdana">
+            </span>
+            <span style="grid-column-start: 3; text-align: center; height: max-content; margin: 0" class="box-body-text verdana">
               aid in the <b>creation of
               new</b> and <b>innovative
               therapeutics</b> based
               on targeted protein
               degradation or
               modulations
-            </p>
+            </span>
           </div>
         </div>
         <div style="position:absolute; left: 20%; top: 93%; width: 65%" class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow verdana">
