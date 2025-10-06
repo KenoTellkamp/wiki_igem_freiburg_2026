@@ -2,10 +2,10 @@
     text-decoration: none;
 }
 
-table {
+/* table {
   border: 2px #a7dbd8 solid;
-  /*border-collapse: separate; */
-  /* border-spacing: 0; */
+  border-collapse: separate;
+  border-spacing: 0;
   border-radius: 10px;
   background-color: #edffff;
   padding: 8px;      
@@ -13,7 +13,74 @@ table {
 
 th, td {
   border: 2px #a7dbd8 solid;
-  /* border-collapse: collapse;    */
+  border-collapse: collapse;   
   background-color: #edffff;
   padding: 8px;      
+} */
+
+table {
+   width: 100%;
+  border: 4px #a7dbd8;
+  border-collapse: collapse;
+  border-radius: 10px;
+  background-color: #edffff;
+  overflow: hidden;
+  padding: 0.7rem;      
+}
+
+th, td {
+  border: 4px #a7dbd8 solid;
+  padding: 8px;      
+}
+
+th {
+  color:#30646d;
+}
+
+
+.partcollection{
+  background-color: #a7dbd8;
+  border-radius: 10px;
+  padding: 0.7rem;
+  width: 100%;
+}
+
+.partcollection-title {
+  color: #30646d;
+  background-color: #a7dbd8;
+  border-radius: 10px;
+  padding: 0.5rem;
+}
+
+.partcollection table {
+  width: 100%;
+  border: 10px #a7dbd8;
+  border-collapse: collapse;
+  border-radius: 10px;
+  background-color: #edffff;
+  overflow: hidden;
+  padding: 0.7rem;
+}
+
+.partcollection th, .partcollection td {
+  border: 4px #a7dbd8 solid;
+  padding: 8px;
+  text-align: left;
+}
+
+.partcollection th {
+  color:#30646d;
+  background-color: #5aaeae;
+}
+
+.partcollection th:first-child, .partcollection td:first-child {
+  border-left: none;
+}
+
+.partcollection th:last-child, .partcollection td:last-child {
+  border-right: none;
+}
+
+td{
+  overflow: hidden;
 }

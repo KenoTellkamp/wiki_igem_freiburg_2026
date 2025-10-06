@@ -56,39 +56,6 @@ code .hljs-keyword {
   margin: 0 auto; /* Center the container */
 }
 
-.partcollection{
-table {
-  width: 100%;
-  border-collapse: collapse;
-  overflow: hidden;
-}
-
-th, td {
-  border:#06d7fc 2px solid;
-  padding: 8px;
-  text-align: left;
-}
-
-th {
-  background-color: #06d7fc62;
-}
-
-tbody tr:hover {
-  background-color: #fff;
-}
-th:first-child, td:first-child {
-  border-left: none;
-}
-
-th:last-child, td:last-child {
-  border-right: none;
-}
-}
-
-td{
-  overflow: hidden;
-}
-
 .achievements-table{
   table {
     width: 100%;

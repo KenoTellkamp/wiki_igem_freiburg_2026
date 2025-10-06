@@ -15,7 +15,7 @@ toc:
 
 {{< part-collection
     id="h1"
-    name="Basic Parts">}}
+    title="Basic Parts">}}
     {{< part
         link = "https://parts.igem.org/Part:BBa_K3286004"
         id = "BBa_K3286004"
