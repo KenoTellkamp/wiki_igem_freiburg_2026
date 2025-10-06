@@ -8,8 +8,6 @@ leftRocks: true
 rightRocks: true
 headerTitle: true
 toc:
-  - id: "h1"
-    text: "Overview"
   - id: "h2"
     text: <p><i>Repebody</i> Characterization</p>
     subpoints:
@@ -49,8 +47,6 @@ toc:
   - id: "re"
     text: "References"  
 ---
-
-## Introduction/Overview {#h1}
 
 ## ssDNA optimized *Repebody* characterization {#h2}
 ### Expression {#h2-1}
