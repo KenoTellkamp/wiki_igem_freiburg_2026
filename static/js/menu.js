@@ -125,7 +125,10 @@ document.addEventListener("DOMContentLoaded", function() {
 
 // Smooth scrolling for references with class 'ref' to middle of screen (yes, it was copilot)
 document.addEventListener('DOMContentLoaded', function() {
-  document.querySelectorAll('a.ref').forEach(function(link) {
+  document.querySelectorAll('a.ref, a[href^="#"]').forEach(function(link) {
+    // Exclude links inside .sidebar-chapter-background
+    if (link.closest('.sidebar-chapter-background')) return;
+
     link.addEventListener('click', function(e) {
       const href = this.getAttribute('href');
       if (href && href.startsWith('#')) {
