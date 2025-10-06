@@ -237,19 +237,14 @@ toc:
 </div>
                         <button class="hp-exit-button" onclick="hidePopup()"></button>
                     </div>
-                    <div class="hp-popup-person-field">
-                        <img class="hp-popup-icon" src="https://static.igem.wiki/teams/5672/humanpractices/field-of-study-new.svg"/>
-                        <div class="hp-popup-person-info">
-                            <span class="hp-popup-info-type">Field of Study:</span>
-                            <strong>Test</strong>
-                        </div>
-                    </div> 
-                    <div class="hp-popup-person-research">
-                        <img class="hp-popup-icon" src="https://static.igem.wiki/teams/5672/humanpractices/research-new.svg"/>
-                        <div class="hp-popup-person-info">
-                            <span class="hp-popup-info-type">Research:</span>
-                            <strong>Test</strong>
-                        </div>
+                    <div class="hp-popup-name-button">
+                        <div class="hp-popup-person-field">
+                            <img class="hp-popup-icon" src="https://static.igem.wiki/teams/5672/humanpractices/info-icon-ihp-popup.svg"/>
+                            <div class="hp-popup-person-info">
+                                <strong>Institute of Biochemistry and Molecular Biology University of Freiburg</strong>
+                                <strong>Field of study: Cell Biology</strong>
+                            </div>
+                        </div> 
                     </div>
                 </div>
             </div>

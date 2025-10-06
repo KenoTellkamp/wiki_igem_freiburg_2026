@@ -248,13 +248,16 @@
 /* ihp popup person info divs */
 .hp-popup-person-field, .hp-popup-person-research {
     display: flex;
-    height: 25%;
+    border-radius: 20px;
+    border: 0.5rem solid #fa907a;
+    padding: 1rem;
+    
     /* margin-bottom: 2%; */ /* uncomment, if justify-between is removed, will put more margin on the bottom */
 }
 
 /* ihp popup person info icons */
 .hp-popup-icon {
-    width: 10%;
+    width: 8%;
 }
 
 /* ihp popup person info text */
