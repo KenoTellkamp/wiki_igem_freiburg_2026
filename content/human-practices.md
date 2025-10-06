@@ -195,7 +195,7 @@ toc:
         {{< hp-human-button firstname="Gabriel" name="Kalweit" X="29" Y="90.7" >}}
         {{< hp-human-button firstname="Eligio" name="Iannetti" X="63" Y="87.7" >}}
         {{< hp-human-button firstname="Richard" name="Schäfer" X="78.3" Y="89" >}}
-        <button class="sun-person" id="Boldt" style="left:97.7%; top:5%;" onclick="showPopup(Boldt)">
+        <button class="sun-person" style="left:97.7%; top:5%;" onclick='showPopup("Boldt")'>
             <div class="hp-button-text" style="margin-left: -3.5vw; width: 6vw">
                 Joachim<br>Boldt
             </div>
