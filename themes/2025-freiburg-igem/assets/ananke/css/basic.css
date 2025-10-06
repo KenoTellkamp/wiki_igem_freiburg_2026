@@ -86,7 +86,7 @@ td{
 }
 
 #table-caption {
-    font-size: clamp(0.75rem, 1.5vw, 1rem);
+    font-size: clamp(0.75rem, 1vw, 1rem);
     line-height: 1;
     margin-bottom: 0.5rem;
     margin-top: 2rem;
@@ -107,13 +107,13 @@ body{
 }
 
 p{
-  font-size: clamp(1rem, 2vw, 1.1rem);
+  font-size: clamp(0.9rem, 1.5vw, 1.1rem);
   line-height: 2;
   text-align: justify;
 }
 
 li{
-  font-size: clamp(1rem, 2vw, 1.1rem);
+  font-size: clamp(0.9rem, 1.5vw, 1.1rem);
 }
 
 h2 {
@@ -123,20 +123,58 @@ h2 {
     background-color:#fa907a;
     text-align: left;
     width: 100%;
-    font-size: clamp(1.5rem, 2.5vw, 2rem);
+    font-size: clamp(1.5rem, 2.5vw, 3rem);
     margin-top: 2px;
+    margin-bottom: 1rem;
     border-radius: 10px;
     padding: 0.4rem 0.5rem;
 }
 
-h3{
-  font-size:clamp(1.25rem, 1.75vw, 1.5rem);
-  color:black;
+h3 {
+    text-align:left;
+    font-weight:bold;
+    color:#911b29;
+    background-color:#fad5bc;
+    text-align: left;
+    width: 100%;
+    font-size: clamp(1.25rem, 2vw, 1.75rem);
+    margin-top: 2px;
+    margin-bottom: 1rem;
+    border-radius: 10px;
+    padding: 0.4rem 0.5rem;
+    border: 0.5rem #fa907a solid;
 }
 
-#table-caption {
-    font-size: clamp(0.75rem, 1.5vw, 1rem);
-    line-height: 1;
-    margin-bottom: 0.5rem;
-    margin-top: 2rem;
+h4 {
+    text-align:left;
+    font-weight:bold;
+    color:#5aaeae;
+    background-color:#a7dbd8;
+    text-align: left;
+    width: 100%;
+    font-size: clamp(1.25rem, 2vw, 1.75rem);
+    margin-top: 2px;
+    margin-bottom: 1rem;
+    border-radius: 10px;
+    padding: 0.4rem 0.5rem;
+}
+
+h5 {
+    text-align:left;
+    font-weight:bold;
+    color:#5aaeae;
+    background-color:#edffff;
+    text-align: left;
+    width: 100%;
+    font-size: clamp(1rem, 1.5vw, 1.25rem);
+    margin-top: 2px;
+    margin-bottom: 1rem;
+    border-radius: 10px;
+    padding: 0.4rem 0.2rem;
+    border: 0.5rem #a7dbd8 solid;
+}
+
+h6{
+  font-size:clamp(1.25rem, 1.75vw, 1.5rem);
+  color:black;
 }
