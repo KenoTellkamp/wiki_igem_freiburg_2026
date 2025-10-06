@@ -21,14 +21,15 @@
                 </div>
             </div>
             <div class="hp-popup-text">
-                <header class="hp-popup-text-header">Purpose</header>
+                <!-- <header class="hp-popup-text-header">Purpose</header>
                 <p>
                   {{ .Get "purpose" }}
                 </p>
                 <header class="hp-popup-text-header">Contribution</header>
                 <p>
                   {{ .Get "contribution" }}
-                </p>
+                </p> -->
+                {{ .Inner | markdownify }}
             </div>
         </div>
     </div>

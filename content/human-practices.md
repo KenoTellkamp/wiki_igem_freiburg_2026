@@ -202,8 +202,8 @@ toc:
         </button>
         {{< hp-sign-text text="TPD" rotation="-2.7" X="34.6" Y="23.55" link="" >}}
         {{< hp-sign-text text="Repebody" rotation="-2.7" X="49.2" Y="23.4" link="" >}}
-        {{< hp-sign-text-meetup text="Münster" rotation="-2.7" X="75" Y="25.3" link="" >}}
-        {{< hp-sign-text-meetup text="BFH" rotation="-2.7" X="93.65" Y="26.2" link="" >}}
+        {{< hp-sign-text-meetup text="Münster" rotation="-2.7" X="75" Y="25.3" link="Münster" >}}
+        {{< hp-sign-text-meetup text="BFH" rotation="-2.7" X="93.65" Y="26.2" link="BFH" >}}
         {{< hp-sign-text text="Selection" rotation="0" X="71.2" Y="38.4" link="" >}}
         {{< hp-sign-text text="Retrons" rotation="-5.36" X="52.4" Y="39.1" link="" >}}
         {{< hp-sign-text text="Mammalia" rotation="-6.36" X="20.2" Y="34.65" link="" >}}
@@ -230,19 +230,46 @@ toc:
 fullname="Nicole Gensch"
 src="https://static.igem.wiki/teams/5672/humanpractices/stare.webp"
 institute="Institute of Biochemistry and Molecular Biology University of Freiburg"
-field_of_study="Field of study: Cell Biology"
-purpose="Let's do a winter scene. Use your imagination, maybe there's a happy little tree... he lives right there. Just sorta stir it up, don't overdo -- just enough to bring it together. I'm lazy... I look for easy ways to do things. Begin laying in just some beautiful little highlights. We'll just sort of see what happens. The round brush is so fun, let's go back to that. Just make little X's, and we'll put in a happy little sky. Always keep the brush moving."
-contribution="Let's do a winter scene. Use your imagination, maybe there's a happy little tree... he lives right there. Just sorta stir it up, don't overdo -- just enough to bring it together. I'm lazy... I look for easy ways to do things. Begin laying in just some beautiful little highlights. We'll just sort of see what happens. The round brush is so fun, let's go back to that. Just make little X's, and we'll put in a happy little sky. Always keep the brush moving."
->}}
+field_of_study="Field of study: Cell Biology" >}}
+<header>Purpose</header>
+<p>
+    Let's do a winter scene. Use your imagination, maybe there's a happy little tree... he lives right there. Just sorta stir it up, don't overdo -- just enough to bring it together. I'm lazy... I look for easy ways to do things. Begin laying in just some beautiful little highlights. We'll just sort of see what happens. The round brush is so fun, let's go back to that. Just make little X's, and we'll put in a happy little sky. Always keep the brush moving.
+</p>
+<header>Contribution</header>
+<p>
+    Let's do a winter scene. Use your imagination, maybe there's a happy little tree... he lives right there. Just sorta stir it up, don't overdo -- just enough to bring it together. I'm lazy... I look for easy ways to do things. Begin laying in just some beautiful little highlights. We'll just sort of see what happens. The round brush is so fun, let's go back to that. Just make little X's, and we'll put in a happy little sky. Always keep the brush moving.
+</p>
+{{< /hp-popup >}}
 
 {{< hp-popup name="Jung"
 fullname="Nicole Gensch"
 src="https://static.igem.wiki/teams/5672/humanpractices/stare.webp"
 institute="Some university"
-field_of_study="Yes"
-purpose="Let's do a winter scene. Use your imagination, maybe there's a happy little tree... he lives right there. Just sorta stir it up, don't overdo -- just enough to bring it together. I'm lazy... I look for easy ways to do things. Begin laying in just some beautiful little highlights. We'll just sort of see what happens. The round brush is so fun, let's go back to that. Just make little X's, and we'll put in a happy little sky. Always keep the brush moving."
-contribution="Let's do a winter scene. Use your imagination, maybe there's a happy little tree... he lives right there. Just sorta stir it up, don't overdo -- just enough to bring it together. I'm lazy... I look for easy ways to do things. Begin laying in just some beautiful little highlights. We'll just sort of see what happens. The round brush is so fun, let's go back to that. Just make little X's, and we'll put in a happy little sky. Always keep the brush moving."
->}}
+field_of_study="Yes" >}}
+<header>Purpose</header>
+<p>
+    Let's do a winter scene. Use your imagination, maybe there's a happy little tree... he lives right there. Just sorta stir it up, don't overdo -- just enough to bring it together. I'm lazy... I look for easy ways to do things. Begin laying in just some beautiful little highlights. We'll just sort of see what happens. The round brush is so fun, let's go back to that. Just make little X's, and we'll put in a happy little sky. Always keep the brush moving.
+</p>
+<header>Contribution</header>
+<p>
+    Let's do a winter scene. Use your imagination, maybe there's a happy little tree... he lives right there. Just sorta stir it up, don't overdo -- just enough to bring it together. I'm lazy... I look for easy ways to do things. Begin laying in just some beautiful little highlights. We'll just sort of see what happens. The round brush is so fun, let's go back to that. Just make little X's, and we'll put in a happy little sky. Always keep the brush moving.
+</p>
+{{< /hp-popup >}}
+
+
+{{< hp-popup-meetup name="BFH"
+fullname="BFH" >}}
+<header>Purpose</header>
+<p>
+    Let's do a winter scene. Use your imagination, maybe there's a happy little tree... he lives right there. Just sorta stir it up, don't overdo -- just enough to bring it together. I'm lazy... I look for easy ways to do things. Begin laying in just some beautiful little highlights. We'll just sort of see what happens. The round brush is so fun, let's go back to that. Just make little X's, and we'll put in a happy little sky. Always keep the brush moving.
+</p>
+<header>Contribution</header>
+<p>
+    Let's do a winter scene. Use your imagination, maybe there's a happy little tree... he lives right there. Just sorta stir it up, don't overdo -- just enough to bring it together. I'm lazy... I look for easy ways to do things. Begin laying in just some beautiful little highlights. We'll just sort of see what happens. The round brush is so fun, let's go back to that. Just make little X's, and we'll put in a happy little sky. Always keep the brush moving.
+</p>
+{{< /hp-popup-meetup >}}
+
+
 
 <div class="db dn-ns" style="margin: 5%;">
     <div class="nested-copy-line-height lh-copy tj f4 nested-links w-100 box-with-shadow" id="jung-text">
