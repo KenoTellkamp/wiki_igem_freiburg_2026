@@ -84,3 +84,101 @@ th {
 td{
   overflow: hidden;
 }
+
+#table-caption {
+    font-size: clamp(0.75rem, 1.5vw, 1rem);
+    line-height: 1;
+    margin-bottom: 0.5rem;
+    margin-top: 2rem;
+}
+
+
+/* Default settings for texts ands stuff */
+@font-face {
+  font-family: 'Tilda';
+  src: url('https://tools.igem.org/uploads/teams/3879/fonts/tildasans-vf.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+}
+
+body{
+  font-family: Verdana, 'Tilda', sans-serif;
+  background-color: #edffff;
+}
+
+p{
+  font-size: clamp(1rem, 2vw, 1.1rem);
+  line-height: 2;
+  text-align: justify;
+}
+
+li{
+  font-size: clamp(1rem, 2vw, 1.1rem);
+}
+
+h2 {
+    text-align:left;
+    font-weight:bold;
+    color:#911b29;
+    background-color:#fa907a;
+    text-align: left;
+    width: 100%;
+    font-size: clamp(1.5rem, 2.5vw, 2rem);
+    margin-top: 2px;
+    border-radius: 10px;
+    padding: 0.4rem 0.5rem;
+}
+
+h3{
+  font-size:clamp(1.25rem, 1.75vw, 1.5rem);
+  color:black;
+}
+
+#table-caption {
+    font-size: clamp(0.75rem, 1.5vw, 1rem);
+    line-height: 1;
+    margin-bottom: 0.5rem;
+    margin-top: 2rem;
+}
+
+
+/* Default settings for texts ands stuff */
+@font-face {
+  font-family: 'Tilda';
+  src: url('https://tools.igem.org/uploads/teams/3879/fonts/tildasans-vf.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+}
+
+body{
+  font-family: Verdana, 'Tilda', sans-serif;
+  background-color: #edffff;
+}
+
+p{
+  font-size: clamp(1rem, 2vw, 1.1rem);
+  line-height: 2;
+  text-align: justify;
+}
+
+li{
+  font-size: clamp(1rem, 2vw, 1.1rem);
+}
+
+h2 {
+    text-align:left;
+    font-weight:bold;
+    color:#911b29;
+    background-color:#fa907a;
+    text-align: left;
+    width: 100%;
+    font-size: clamp(1.5rem, 2.5vw, 2rem);
+    margin-top: 2px;
+    border-radius: 10px;
+    padding: 0.4rem 0.5rem;
+}
+
+h3{
+  font-size:clamp(1.25rem, 1.75vw, 1.5rem);
+  color:black;
+}

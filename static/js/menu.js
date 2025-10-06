@@ -121,5 +121,28 @@ document.addEventListener("DOMContentLoaded", function() {
      });
     });
 });
+
+
+// Smooth scrolling for references with class 'ref' to middle of screen (yes, it was copilot)
+document.addEventListener('DOMContentLoaded', function() {
+  document.querySelectorAll('a.ref').forEach(function(link) {
+    link.addEventListener('click', function(e) {
+      const href = this.getAttribute('href');
+      if (href && href.startsWith('#')) {
+        let target = document.querySelector(href);
+        if (!target) {
+          // Try to find by name if id is not found
+          target = document.querySelector(`[name="${href.slice(1)}"]`);
+        }
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          // Optionally, update the URL hash:
+          history.replaceState(null, '', href);
+        }
+      }
+    });
+  });
+});
   
   
