@@ -12,14 +12,31 @@ js: protocols.js
 toc:
   - id: "h1"
     text: "Cloning"
+    subpoints:
+      - id: "h1-1"
+        text: <i>Repebody</i>
+      - id: "h1-2"
+        text: "Retron"
+      - id: "h1-3"
+        text: "Selection"
+      - id: "h1-4"
+        text: "TPD"
+  - id: "h2"
+    text: <i>Repebody</i>
+  - id: "h3"
+    text: "Retron"
+  - id: "h4"
+    text: "Selection"
+  - id: "h5"
+    text: "TPD"
+  - id: "h6"
+    text: "Mammalian Cells"
 ---
-Introduction
 
-
-{{< protocol title="Cloning" >}}
+{{< protocol title="Cloning" id="h1" >}}
 
 <!-- Repebody -->
-### Repebody {.sub-points}
+### *Repebody* {.sub-points #h1-1}
 {{< protocol-content 
 name="pET303-EGFP-HA" 
 button-id="pet303-egfp-ha-pig25" >}}
@@ -103,7 +120,7 @@ button-id="pcdf-duet-ssdna-repebody-6xhis-mcherry-ha" >}}
 
 
 <!-- Retron -->
-### Retron {.sub-points}
+### Retron {.sub-points #h1-2}
 {{< protocol-content 
 name="pMS366-ret-rb-rs-gb-single" 
 button-id="pms366-ret-rb-rs-gb-single" >}}
@@ -253,7 +270,7 @@ button-id="pcdfduet1-egfp-mcherry-cloning" >}}
 
 
 <!-- Selection -->
-### Selection {.sub-points}
+### Selection {.sub-points #h1-3}
 {{< protocol-content 
 name="pKNT25-unmodified-mCherry-binding Repebody-6xHis" 
 button-id="pknt25-unmodified-repebody-6xhis" >}}
@@ -384,7 +401,7 @@ button-id="put18c-mcherry-ha-ggs" >}}
 
 
 <!-- TPD -->
-### TPD {.sub-points}
+### TPD {.sub-points #h1-4}
 {{< protocol-content 
 name="pET303-p62-GGSGG-10xHis" 
 button-id="pet303-p62-ggsgg-10xhis" >}}
@@ -469,7 +486,7 @@ button-id="pcdna-rb-bfp-ha-a1e" >}}
 
 
 
-{{< protocol title="Repebody" >}}
+{{< protocol title="Repebody" id="h2" >}}
 
 {{< protocol-content 
 name="Test - unmod-repebody: expression and binding" 
@@ -590,7 +607,7 @@ button-id="ip-binding-assay-ssdna-repebody-and-unmodified-repebody-to-mcherry-an
 
 
 
-{{< protocol title="Retron" >}}
+{{< protocol title="Retron" id="h3" >}}
 
 {{< protocol-content 
 name="qPcr:pms366. determine ideal temperature" 
@@ -711,7 +728,7 @@ button-id="pcdfduetiso-repebody-expression-30-c" >}}
 
 
 
-{{< protocol title="Selection" >}}
+{{< protocol title="Selection" id="h4" >}}
 
 {{< protocol-content 
 name="BACTH - qualitative assay" 
@@ -743,7 +760,7 @@ button-id="bacth-serial-dilution-of-samples-6-14" >}}
 
 
 
-{{< protocol title="TPD" >}}
+{{< protocol title="TPD" id="h5" >}}
 
 {{< protocol-content 
 name="Pulldown: EGFP-GBP" 
@@ -784,7 +801,7 @@ button-id="2nd-attempt-at-pet303-a1e-linker-ha-pet303-p62-linker-10xhis-pulldown
 
 
 
-{{< protocol title="Mammalian Cells" >}}
+{{< protocol title="Mammalian Cells" id="h6" >}}
 
 {{< protocol-content 
 name="U2OS Transfection: p62-mCherry & EGFP" 
