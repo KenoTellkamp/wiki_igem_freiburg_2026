@@ -200,17 +200,17 @@ toc:
                 Joachim<br>Boldt
             </div>
         </button>
-        {{< hp-sign-text text="TPD" rotation="-2.7" X="34.6" Y="23.55" link="" >}}
-        {{< hp-sign-text text="Repebody" rotation="-2.7" X="49.2" Y="23.4" link="" >}}
+        {{< hp-sign-text text="TPD" rotation="-2.7" X="34.6" Y="23.55" link="/freiburg/description/#h6" >}}
+        {{< hp-sign-text text="Repebody" rotation="-2.7" X="49.2" Y="23.4" link="/freiburg/description/#h3" >}}
         {{< hp-sign-text-meetup text="Münster" rotation="-2.7" X="75" Y="25.3" link="Münster" >}}
         {{< hp-sign-text-meetup text="BFH" rotation="-2.7" X="93.65" Y="26.2" link="BFH" >}}
-        {{< hp-sign-text text="Selection" rotation="0" X="71.2" Y="38.4" link="" >}}
-        {{< hp-sign-text text="Retrons" rotation="-5.36" X="52.4" Y="39.1" link="" >}}
-        {{< hp-sign-text text="Mammalia" rotation="-6.36" X="20.2" Y="34.65" link="" >}}
-        {{< hp-sign-text text="Bacteria" rotation="10.9" X="31.6" Y="44.4" link="" >}}
-        {{< hp-sign-text text="BACTH" rotation="-4.18" X="65.35" Y="49.65" link="" >}}
-        {{< hp-sign-text text="Surface Display" rotation="1.92" X="82.7" Y="50.4" link="" >}}
-        <button class="hp-sign" style="left:6.2%; top:20.8%; transform: rotate(-1deg);" onclick="showPopup({{ .Get "link" }})">
+        {{< hp-sign-text text="Selection" rotation="0" X="71.2" Y="38.4" link="/freiburg/description/#h5" >}}
+        {{< hp-sign-text text="Retrons" rotation="-5.36" X="52.4" Y="39.1" link="/freiburg/description/#h4" >}}
+        {{< hp-sign-text text="Mammalia" rotation="-6.36" X="20.2" Y="34.65" link="/freiburg/results/#h5" >}}
+        {{< hp-sign-text text="Bacteria" rotation="10.9" X="31.6" Y="44.4" link="/freiburg/results/#h2" >}}
+        {{< hp-sign-text text="BACTH" rotation="-4.18" X="65.35" Y="49.65" link="/freiburg/results/#h4" >}}
+        {{< hp-sign-text text="Surface Display" rotation="1.92" X="82.7" Y="50.4" link="/freiburg/description/#h7" >}}
+        <button class="hp-sign" style="left:6.2%; top:20.8%; transform: rotate(-1deg);" onclick="showPopup("Faculty Day")">
             <svg viewBox="0 0 200 100" class="hp-sign-svg">
                 <path id="curve" d="
                 M 0,100 
