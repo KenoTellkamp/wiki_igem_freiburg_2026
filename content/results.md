@@ -49,6 +49,8 @@ toc:
 ---
 
 ## ssDNA optimized *Repebody* characterization {#h2}
+This page will encompass the results characterizing the expression and binding of the unmodified–Repebody and our derivative of it, the ssDNA-Repebody. Various different methods and experimental setups were used to analyze their behaviours with emphasis being put on reliable soluble expression in E.coli Bl21 (DE3) cells and binding specificity. 
+
 ### Expression {#h2-1}
 ##### Aim
 Determine optimal IPTG concentration and temperature for expression of ssDNA-*Repebody*, compare it to expression of unmodified-*Repebody* using E.coli Bl21 (DE3) cells.
