@@ -1,22 +1,22 @@
-<div class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow" style="width: 95%; margin-left: 5%">
-    <div style="display: grid; grid-template-columns: 100px 1fr 150px">
+<div class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow" style="width: 95%; margin-left: 5%; padding: 1%; padding-left: 0">
+    <div style="display: grid; grid-template-columns: 100px 1fr 150px; column-gap: 2%">
         <div style="grid-column-start: 1; position: relative">
-            <img src="https://static.igem.wiki/teams/5672/larrys/larry-peeking-right.svg" style="margin-left: -36px; margin-top: 15px; transform: scale(125%);"/>
-            <img src="https://static.igem.wiki/teams/5672/humanpractices/full-arrow-dark-red.svg" class="arrow-right" onclick="nextQuestion(this, {{ .Get "questions" }}, {{ .Get "answers" }})"/>
+            <img src="https://static.igem.wiki/teams/5672/larrys/larry-peeking-right.svg"/>
+            <img src="https://static.igem.wiki/teams/5672/membersintroduction/button.svg" style="position: absolute; left: 10%; bottom: 0px; transform: scaleX(-100%)" onclick="nextQuestion(this, {{ .Get "questions" }}, {{ .Get "answers" }})"/>
         </div>
-        <div style="grid-column-start: 2; margin-right: 35px" class="hp-content">
-            <div class="speech-bubble hp-question" style="margin-bottom: 5px; height: 30%">
+        <div style="grid-column-start: 2" class="hp-content">
+            <div class="speech-bubble hp-question" style="margin-bottom: 1%; height: 25%; background-color: #a7dbd8">
                 {{ index (split (.Get "questions") "/") 0 }}
-                <div class="arrow-up" style="transform: rotate(-90deg); left: -12px"></div>
+                <div class="arrow-up" style="transform: rotate(-90deg); left: -12px; top: 50%; border-bottom: 10px solid #a7dbd8"></div>
             </div>
-            <div class="speech-bubble hp-answer" style="height: 60%">
+            <div class="speech-bubble hp-answer" style="height: 67%">
                 {{ index (split (.Get "answers") "/") 0 }}
-                <div class="arrow-up" style="transform: rotate(90deg); right: -12px"></div>
+                <div class="arrow-up" style="transform: rotate(90deg); right: -12px; top: 25%"></div>
             </div>
         </div>
         <div style="grid-column-start: 3">
             <img src={{ .Get "src" }} style="border-radius: 50%"/>
-            <div class="tc" style="font-size: 25px">{{ .Get "Name" }}</div>
+            <div class="tc" style="font-size: 20px; font-weight: bold; color: #30646d">{{ .Get "Name" }}</div>
         </div>
     </div>
 </div>
