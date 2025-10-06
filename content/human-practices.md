@@ -173,44 +173,44 @@ toc:
 <div> <!-- class="dn db-ns"> -->
     <div class="image-container verdana">
         <img src="https://static.igem.wiki/teams/5672/humanpractices/ihp-background4.svg"></img>
-        {{< hp-human-button firstname="Manfred" name="Jung" X="28.8" Y="27.4" >}}
-        {{< hp-human-button firstname="Claudine" name="Kraft" X="39.5" Y="35.5" >}}
-        {{< hp-human-button firstname="Riccardo" name="Babic" X="21.6" Y="42" >}}
-        {{< hp-human-button firstname="Winfried" name="Römer" X="16.3" Y="51.3" >}}
-        {{< hp-human-button firstname="Ian" name="Ganley" X="7.5" Y="58.6" >}}
-        {{< hp-human-button firstname="Pitter" name="Huesgen" X="25" Y="49" >}}
-        {{< hp-human-button firstname="Maya" name="Dierig" X="19" Y="59.5" >}}
-        {{< hp-human-button firstname="Pavel" name="Salavei" X="35.7" Y="51.4" >}}
-        {{< hp-human-button firstname="Nicole" name="Gensch" X="45.4" Y="29.6" >}}
-        {{< hp-human-button firstname="Thomas" name="Boehm" X="55" Y="31.6" >}}
-        {{< hp-human-button firstname="Winfried" name="Römer" X="61" Y="35.5" >}}
-        {{< hp-human-button firstname="Hak-Sung" name="Kim" X="63.5" Y="27.4" >}}
-        {{< hp-human-button firstname="Leon-Samuel" name="Icking" X="69.5" Y="33.8" >}}
-        {{< hp-human-button firstname="Gonzalez" name="Delgado" X="45.3" Y="45" >}}
-        {{< hp-human-button firstname="Hans-Georg" name="Koch" X="82.3" Y="45.3" >}}
-        {{< hp-human-button firstname="Emanuelle" name="Bouveret" X="63.2" Y="56.7" >}}
-        {{< hp-human-button firstname="Leon-Samuel" name="Icking" X="83" Y="59.3" >}}
-        {{< hp-human-button firstname="Sebastian" name="S. Cocioba" X="76.4" Y="63.5" >}}
-        {{< hp-human-button firstname="Markus" name="Schwab" X="18.1" Y="88.7" >}}
-        {{< hp-human-button firstname="Gabriel" name="Kalweit" X="29" Y="90.7" >}}
-        {{< hp-human-button firstname="Eligio" name="Iannetti" X="63" Y="87.7" >}}
-        {{< hp-human-button firstname="Richard" name="Schäfer" X="78.3" Y="89" >}}
-        <button class="sun-person" id="Boldt" style="left:97.7%; top:5%;" onclick="showPopup()">
+        {{< hp-human-button firstname="Manfred" name="Jung" id="Jung" X="28.8" Y="27.4" >}}
+        {{< hp-human-button firstname="Claudine" name="Kraft" id="Kraft" X="39.5" Y="35.5" >}}
+        {{< hp-human-button firstname="Riccardo" name="Babic" id="Babic" X="21.6" Y="42" >}}
+        {{< hp-human-button firstname="Winfried" name="Römer" id="Römer" X="16.3" Y="51.3" >}}
+        {{< hp-human-button firstname="Ian" name="Ganley" id="Ganley" X="7.5" Y="58.6" >}}
+        {{< hp-human-button firstname="Pitter" name="Huesgen" id="Huesgen" X="25" Y="49" >}}
+        {{< hp-human-button firstname="Maya" name="Dierig" id="Dierig" X="19" Y="59.5" >}}
+        {{< hp-human-button firstname="Pavel" name="Salavei" id="Salavei" X="35.7" Y="51.4" >}}
+        {{< hp-human-button firstname="Nicole" name="Gensch" id="Gensch" X="45.4" Y="29.6" >}}
+        {{< hp-human-button firstname="Thomas" name="Boehm" id="Boehm" X="55" Y="31.6" >}}
+        {{< hp-human-button firstname="Winfried" name="Römer" id="Römer2" X="61" Y="35.5" >}}
+        {{< hp-human-button firstname="Hak-Sung" name="Kim" id="Kim" X="63.5" Y="27.4" >}}
+        {{< hp-human-button firstname="Leon-Samuel" name="Icking" id="Icking" X="69.5" Y="33.8" >}}
+        {{< hp-human-button firstname="Alejandro" name="Gonzáles-Delgado" id="Gonzáles-Delgado" X="45.3" Y="45" >}}
+        {{< hp-human-button firstname="Hans-Georg" name="Koch" id="Koch" X="82.3" Y="45.3" >}}
+        {{< hp-human-button firstname="Emanuelle" name="Bouveret" id="Bouveret" X="63.2" Y="56.7" >}}
+        {{< hp-human-button firstname="Leon-Samuel" name="Icking" id="Icking2" X="83" Y="59.3" >}}
+        {{< hp-human-button firstname="Sebastian" name="S. Cocioba" id="S. Cocioba" X="76.4" Y="63.5" >}}
+        {{< hp-human-button firstname="Markus" name="Schwab" id="Schwab" X="18.1" Y="88.7" >}}
+        {{< hp-human-button firstname="Gabriel" name="Kalweit" id="Kalweit" X="29" Y="90.7" >}}
+        {{< hp-human-button firstname="Eligio" name="Iannetti" id="Iannetti" X="63" Y="87.7" >}}
+        {{< hp-human-button firstname="Richard" name="Schäfer" id="Schäfer" X="78.3" Y="89" >}}
+        <button class="sun-person" style="left:97.7%; top:5%;" onclick='showPopup("Boldt")'>
             <div class="hp-button-text" style="margin-left: -3.5vw; width: 6vw">
                 Joachim<br>Boldt
             </div>
         </button>
         {{< hp-sign-text text="TPD" rotation="-2.7" X="34.6" Y="23.55" link="" >}}
         {{< hp-sign-text text="Repebody" rotation="-2.7" X="49.2" Y="23.4" link="" >}}
-        {{< hp-sign-text-meetup text="Münster" rotation="-2.7" X="75" Y="25.3" link="" >}}
-        {{< hp-sign-text-meetup text="BFH" rotation="-2.7" X="93.65" Y="26.2" link="" >}}
+        {{< hp-sign-text-meetup text="Münster" rotation="-2.7" X="75" Y="25.3" link="Münster" >}}
+        {{< hp-sign-text-meetup text="BFH" rotation="-2.7" X="93.65" Y="26.2" link="BFH" >}}
         {{< hp-sign-text text="Selection" rotation="0" X="71.2" Y="38.4" link="" >}}
         {{< hp-sign-text text="Retrons" rotation="-5.36" X="52.4" Y="39.1" link="" >}}
         {{< hp-sign-text text="Mammalia" rotation="-6.36" X="20.2" Y="34.65" link="" >}}
         {{< hp-sign-text text="Bacteria" rotation="10.9" X="31.6" Y="44.4" link="" >}}
         {{< hp-sign-text text="BACTH" rotation="-4.18" X="65.35" Y="49.65" link="" >}}
         {{< hp-sign-text text="Surface Display" rotation="1.92" X="82.7" Y="50.4" link="" >}}
-        <a class="hp-sign" style="left:6.2%; top:20.8%; transform: rotate(-1deg);" href="">
+        <button class="hp-sign" style="left:6.2%; top:20.8%; transform: rotate(-1deg);" onclick="showPopup({{ .Get "link" }})">
             <svg viewBox="0 0 200 100" class="hp-sign-svg">
                 <path id="curve" d="
                 M 0,100 
@@ -222,78 +222,56 @@ toc:
                 </textPath>
                 </text>
             </svg>
-        </a>
+        </button>
     </div>
     
-<div class="hp-popup-modal">
-        <div class="nested-copy-line-height nested-links box-with-shadow hp-popup-container" id="Gensch">
-            <div class="hp-popup-shareholder-header">
-                <img class="hp-popup-picture" src="https://static.igem.wiki/teams/5672/humanpractices/stare.webp"/>
-                <div class="flex flex-column justify-between">
-                    <div class="hp-popup-name-button">
-                        <div class="hp-popup-person-name" >
 
-## Name Name
-</div>
-                        <button class="hp-exit-button" onclick="hidePopup()"></button>
-                    </div>
-                    <div class="hp-popup-person-field">
-                        <img class="hp-popup-icon" src="https://static.igem.wiki/teams/5672/humanpractices/field-of-study-new.svg"/>
-                        <div class="hp-popup-person-info">
-                            <span class="hp-popup-info-type">Field of Study:</span>
-                            <strong>Test</strong>
-                        </div>
-                    </div> 
-                    <div class="hp-popup-person-research">
-                        <img class="hp-popup-icon" src="https://static.igem.wiki/teams/5672/humanpractices/research-new.svg"/>
-                        <div class="hp-popup-person-info">
-                            <span class="hp-popup-info-type">Research:</span>
-                            <strong>Test</strong>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="hp-popup-text">
-                <header class="hp-popup-text-header">Purpose</header>
-                <p>
-                  Let's do a winter scene. Use your imagination, maybe there's a happy little tree...
-  he lives right there. Just sorta stir it up, don't overdo -- just enough to bring 
-  it together. I'm lazy... I look for easy ways to do things. Begin laying in just
-  some beautiful little highlights. We'll just sort of see what happens. The round 
-  brush is so fun, let's go back to that. Just make little X's, and we'll put in a
-  happy little sky. Always keep the brush moving. 
-  I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
-  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
-  Let them all be individuals. We'll put some happy little leaves here and there. These things happen automatically.
-  All you have to do is just let them happen. Everyone wants to enjoy the good parts - but you have to build the framework first. 
-  Let's do that again. I'm gonna start with a little Alizarin crimson and a touch of Prussian blue. 
-  The very fact that you're aware of suffering is enough reason to be overjoyed that you're alive and can experience it. If you do too much it's going to lose its effectiveness. 
-  If you don't think every day is a good day - try missing a few. You'll see. In life you need colors. Fluff it up a little and hypnotize it. We can fix anything. Automatically, 
-  all of these beautiful, beautiful things will happen. There we go. Look at them little <a id="stickbug" href="https://www.youtube.com/watch?v=rsDTJpsjxgs"title=";)">rascals</a>.
-                </p>
-                <header class="hp-popup-text-header">Contribution</header>
-                <p>
-                  Let's do a winter scene. Use your imagination, maybe there's a happy little tree...
-  he lives right there. Just sorta stir it up, don't overdo -- just enough to bring 
-  it together. I'm lazy... I look for easy ways to do things. Begin laying in just
-  some beautiful little highlights. We'll just sort of see what happens. The round 
-  brush is so fun, let's go back to that. Just make little X's, and we'll put in a
-  happy little sky. Always keep the brush moving. 
-  I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
-  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
-  Let them all be individuals. We'll put some happy little leaves here and there. These things happen automatically.
-  All you have to do is just let them happen. Everyone wants to enjoy the good parts - but you have to build the framework first. 
-  Let's do that again. I'm gonna start with a little Alizarin crimson and a touch of Prussian blue. 
-  The very fact that you're aware of suffering is enough reason to be overjoyed that you're alive and can experience it. If you do too much it's going to lose its effectiveness. 
-  If you don't think every day is a good day - try missing a few. You'll see. In life you need colors. Fluff it up a little and hypnotize it. We can fix anything. Automatically, 
-  all of these beautiful, beautiful things will happen. There we go. Look at them little <a id="stickbug" href="https://www.youtube.com/watch?v=rsDTJpsjxgs"title=";)">rascals</a>.
-                </p>
-            </div>
-        </div>
-    </div>
-</div>
+{{< hp-popup name="Gensch"
+fullname="Nicole Gensch"
+src="https://static.igem.wiki/teams/5672/humanpractices/stare.webp"
+institute="Institute of Biochemistry and Molecular Biology University of Freiburg"
+field_of_study="Field of study: Cell Biology" >}}
+<header>Purpose</header>
+<p>
+    Let's do a winter scene. Use your imagination, maybe there's a happy little tree... he lives right there. Just sorta stir it up, don't overdo -- just enough to bring it together. I'm lazy... I look for easy ways to do things. Begin laying in just some beautiful little highlights. We'll just sort of see what happens. The round brush is so fun, let's go back to that. Just make little X's, and we'll put in a happy little sky. Always keep the brush moving.
+</p>
+<header>Contribution</header>
+<p>
+    Let's do a winter scene. Use your imagination, maybe there's a happy little tree... he lives right there. Just sorta stir it up, don't overdo -- just enough to bring it together. I'm lazy... I look for easy ways to do things. Begin laying in just some beautiful little highlights. We'll just sort of see what happens. The round brush is so fun, let's go back to that. Just make little X's, and we'll put in a happy little sky. Always keep the brush moving.
+</p>
+{{< /hp-popup >}}
 
-<div class="db dn-ns" style="margin: 5%;">
+{{< hp-popup name="Jung"
+fullname="Nicole Gensch"
+src="https://static.igem.wiki/teams/5672/humanpractices/stare.webp"
+institute="Some university"
+field_of_study="Yes" >}}
+<header>Purpose</header>
+<p>
+    Let's do a winter scene. Use your imagination, maybe there's a happy little tree... he lives right there. Just sorta stir it up, don't overdo -- just enough to bring it together. I'm lazy... I look for easy ways to do things. Begin laying in just some beautiful little highlights. We'll just sort of see what happens. The round brush is so fun, let's go back to that. Just make little X's, and we'll put in a happy little sky. Always keep the brush moving.
+</p>
+<header>Contribution</header>
+<p>
+    Let's do a winter scene. Use your imagination, maybe there's a happy little tree... he lives right there. Just sorta stir it up, don't overdo -- just enough to bring it together. I'm lazy... I look for easy ways to do things. Begin laying in just some beautiful little highlights. We'll just sort of see what happens. The round brush is so fun, let's go back to that. Just make little X's, and we'll put in a happy little sky. Always keep the brush moving.
+</p>
+{{< /hp-popup >}}
+
+
+{{< hp-popup-meetup name="BFH"
+fullname="BFH" >}}
+<header>Purpose</header>
+<p>
+    Let's do a winter scene. Use your imagination, maybe there's a happy little tree... he lives right there. Just sorta stir it up, don't overdo -- just enough to bring it together. I'm lazy... I look for easy ways to do things. Begin laying in just some beautiful little highlights. We'll just sort of see what happens. The round brush is so fun, let's go back to that. Just make little X's, and we'll put in a happy little sky. Always keep the brush moving.
+</p>
+<header>Contribution</header>
+<p>
+    Let's do a winter scene. Use your imagination, maybe there's a happy little tree... he lives right there. Just sorta stir it up, don't overdo -- just enough to bring it together. I'm lazy... I look for easy ways to do things. Begin laying in just some beautiful little highlights. We'll just sort of see what happens. The round brush is so fun, let's go back to that. Just make little X's, and we'll put in a happy little sky. Always keep the brush moving.
+</p>
+{{< /hp-popup-meetup >}}
+
+
+
+<div class="dn" style="margin: 5%;"> <!-- class="dn db-m" -->
     <div class="nested-copy-line-height lh-copy tj f4 nested-links w-100 box-with-shadow" id="jung-text">
         <h3>Prof. Dr. Manfred Jung</h3>
         Text about Jung here

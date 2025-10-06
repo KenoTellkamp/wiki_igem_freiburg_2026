@@ -157,6 +157,10 @@
     line-height: 1.05vw;
 }
 
+#Gonzáles-Delgado .hp-button-text {
+    margin-top: -5vw;
+}
+
 .hp-sign {
     cursor: pointer;
     border: none;
@@ -248,13 +252,16 @@
 /* ihp popup person info divs */
 .hp-popup-person-field, .hp-popup-person-research {
     display: flex;
-    height: 25%;
+    border-radius: 20px;
+    border: 0.5rem solid #fa907a;
+    padding: 1rem;
+    
     /* margin-bottom: 2%; */ /* uncomment, if justify-between is removed, will put more margin on the bottom */
 }
 
 /* ihp popup person info icons */
 .hp-popup-icon {
-    width: 10%;
+    width: 8%;
 }
 
 /* ihp popup person info text */
@@ -263,6 +270,7 @@
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    font-size: 1.2rem;
 }
 
 /* hp-popup person info title/type */
@@ -279,7 +287,7 @@
 }
 
 /* ihp popup text header */
-.hp-popup-text-header {
+.hp-popup-text header {
     font-size: 1.5rem;
     font-weight: bold;
     width: 100%;

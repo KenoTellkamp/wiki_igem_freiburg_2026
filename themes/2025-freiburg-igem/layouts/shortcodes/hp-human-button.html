@@ -1,4 +1,4 @@
-<button class="human-button" style="left:{{ .Get "X" }}%; top:{{ .Get "Y" }}%" onclick="showPopup({{ .Get "name" }})">
+<button id="{{ .Get "id" }}" class="human-button" style="left:{{ .Get "X" }}%; top:{{ .Get "Y" }}%" onclick="showPopup({{ .Get "id" }})">
     <div class="hp-button-text">
         {{ .Get "firstname" }}
         <br>

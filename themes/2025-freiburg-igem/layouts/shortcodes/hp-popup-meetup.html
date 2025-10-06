@@ -1,0 +1,24 @@
+<div class="hp-popup-modal" id="{{ .Get "name" }}">
+        <div class="nested-copy-line-height nested-links box-with-shadow hp-popup-container" id="{{ .Get "name" }}">
+            <div style="margin-bottom: 1%;">
+                <div class="hp-popup-name-button">
+                    <div class="hp-popup-person-name" >
+                        <h2>{{ .Get "fullname" }}</h2>
+                    </div>
+                    <button class="hp-exit-button" onclick="hidePopup()"></button>
+                </div>
+            </div>
+            <div class="hp-popup-text">
+                <!-- <header class="hp-popup-text-header">Purpose</header>
+                <p>
+                  {{ .Get "purpose" }}
+                </p>
+                <header class="hp-popup-text-header">Contribution</header>
+                <p>
+                  {{ .Get "contribution" }}
+                </p> -->
+                {{ .Inner | markdownify }}
+            </div>
+        </div>
+    </div>
+</div>
