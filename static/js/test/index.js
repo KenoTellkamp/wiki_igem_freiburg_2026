@@ -81,7 +81,7 @@ document.addEventListener('DOMContentLoaded', function() {
         const currentY = drawLineNew(ctx, scaledKnots, 1.17 * progress);
         if (currentY < canvasScroll)
         { 
-            progress += 0.005;
+            progress += 0.001;
         }
 
         requestAnimationFrame(everyFrame);
