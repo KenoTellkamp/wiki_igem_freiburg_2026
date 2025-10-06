@@ -16,13 +16,14 @@
     margin: 0;
     color: #911b29;
     margin-top: 1vw;
+    margin-bottom: 2vw;
 }
 
 .box-body-text
 {
     margin: 0;
     text-align: justify;
-    margin-bottom: 2.2vw;
+    margin-bottom: 2vw;
     font-size: 1.4vw;
 }
 
