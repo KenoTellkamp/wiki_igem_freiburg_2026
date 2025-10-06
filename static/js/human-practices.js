@@ -54,8 +54,8 @@ function setPopupSize()
 
 function showPopup(name)
 {
-    const popup = document.getElementById(name);
-    const modal = document.querySelector(".hp-popup-modal");
+    const popup = document.querySelector(`.hp-popup-container#${name}`);
+    const modal = document.querySelector(`.hp-popup-modal#${name}`);
 
     popup.style.display = "flex";
     modal.style.display = "flex";
