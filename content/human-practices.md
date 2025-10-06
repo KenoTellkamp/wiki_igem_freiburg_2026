@@ -173,28 +173,28 @@ toc:
 <div> <!-- class="dn db-ns"> -->
     <div class="image-container verdana">
         <img src="https://static.igem.wiki/teams/5672/humanpractices/ihp-background4.svg"></img>
-        {{< hp-human-button firstname="Manfred" name="Jung" X="28.8" Y="27.4" >}}
-        {{< hp-human-button firstname="Claudine" name="Kraft" X="39.5" Y="35.5" >}}
-        {{< hp-human-button firstname="Riccardo" name="Babic" X="21.6" Y="42" >}}
-        {{< hp-human-button firstname="Winfried" name="Römer" X="16.3" Y="51.3" >}}
-        {{< hp-human-button firstname="Ian" name="Ganley" X="7.5" Y="58.6" >}}
-        {{< hp-human-button firstname="Pitter" name="Huesgen" X="25" Y="49" >}}
-        {{< hp-human-button firstname="Maya" name="Dierig" X="19" Y="59.5" >}}
-        {{< hp-human-button firstname="Pavel" name="Salavei" X="35.7" Y="51.4" >}}
-        {{< hp-human-button firstname="Nicole" name="Gensch" X="45.4" Y="29.6" >}}
-        {{< hp-human-button firstname="Thomas" name="Boehm" X="55" Y="31.6" >}}
-        {{< hp-human-button firstname="Winfried" name="Römer" X="61" Y="35.5" >}}
-        {{< hp-human-button firstname="Hak-Sung" name="Kim" X="63.5" Y="27.4" >}}
-        {{< hp-human-button firstname="Leon-Samuel" name="Icking" X="69.5" Y="33.8" >}}
-        {{< hp-human-button firstname="Gonzalez" name="Delgado" X="45.3" Y="45" >}}
-        {{< hp-human-button firstname="Hans-Georg" name="Koch" X="82.3" Y="45.3" >}}
-        {{< hp-human-button firstname="Emanuelle" name="Bouveret" X="63.2" Y="56.7" >}}
-        {{< hp-human-button firstname="Leon-Samuel" name="Icking" X="83" Y="59.3" >}}
-        {{< hp-human-button firstname="Sebastian" name="S. Cocioba" X="76.4" Y="63.5" >}}
-        {{< hp-human-button firstname="Markus" name="Schwab" X="18.1" Y="88.7" >}}
-        {{< hp-human-button firstname="Gabriel" name="Kalweit" X="29" Y="90.7" >}}
-        {{< hp-human-button firstname="Eligio" name="Iannetti" X="63" Y="87.7" >}}
-        {{< hp-human-button firstname="Richard" name="Schäfer" X="78.3" Y="89" >}}
+        {{< hp-human-button firstname="Manfred" name="Jung" id="Jung" X="28.8" Y="27.4" >}}
+        {{< hp-human-button firstname="Claudine" name="Kraft" id="Kraft" X="39.5" Y="35.5" >}}
+        {{< hp-human-button firstname="Riccardo" name="Babic" id="Babic" X="21.6" Y="42" >}}
+        {{< hp-human-button firstname="Winfried" name="Römer" id="Römer" X="16.3" Y="51.3" >}}
+        {{< hp-human-button firstname="Ian" name="Ganley" id="Ganley" X="7.5" Y="58.6" >}}
+        {{< hp-human-button firstname="Pitter" name="Huesgen" id="Huesgen" X="25" Y="49" >}}
+        {{< hp-human-button firstname="Maya" name="Dierig" id="Dierig" X="19" Y="59.5" >}}
+        {{< hp-human-button firstname="Pavel" name="Salavei" id="Salavei" X="35.7" Y="51.4" >}}
+        {{< hp-human-button firstname="Nicole" name="Gensch" id="Gensch" X="45.4" Y="29.6" >}}
+        {{< hp-human-button firstname="Thomas" name="Boehm" id="Boehm" X="55" Y="31.6" >}}
+        {{< hp-human-button firstname="Winfried" name="Römer" id="Römer2" X="61" Y="35.5" >}}
+        {{< hp-human-button firstname="Hak-Sung" name="Kim" id="Kim" X="63.5" Y="27.4" >}}
+        {{< hp-human-button firstname="Leon-Samuel" name="Icking" id="Icking" X="69.5" Y="33.8" >}}
+        {{< hp-human-button firstname="Gonzalez" name="Delgado" id="Delgado" X="45.3" Y="45" >}}
+        {{< hp-human-button firstname="Hans-Georg" name="Koch" id="Koch" X="82.3" Y="45.3" >}}
+        {{< hp-human-button firstname="Emanuelle" name="Bouveret" id="Bouveret" X="63.2" Y="56.7" >}}
+        {{< hp-human-button firstname="Leon-Samuel" name="Icking" id="Icking2" X="83" Y="59.3" >}}
+        {{< hp-human-button firstname="Sebastian" name="S. Cocioba" id="S. Cocioba" X="76.4" Y="63.5" >}}
+        {{< hp-human-button firstname="Markus" name="Schwab" id="Schwab" X="18.1" Y="88.7" >}}
+        {{< hp-human-button firstname="Gabriel" name="Kalweit" id="Kalweit" X="29" Y="90.7" >}}
+        {{< hp-human-button firstname="Eligio" name="Iannetti" id="Iannetti" X="63" Y="87.7" >}}
+        {{< hp-human-button firstname="Richard" name="Schäfer" id="Schäfer" X="78.3" Y="89" >}}
         <button class="sun-person" style="left:97.7%; top:5%;" onclick='showPopup("Boldt")'>
             <div class="hp-button-text" style="margin-left: -3.5vw; width: 6vw">
                 Joachim<br>Boldt
@@ -210,7 +210,7 @@ toc:
         {{< hp-sign-text text="Bacteria" rotation="10.9" X="31.6" Y="44.4" link="" >}}
         {{< hp-sign-text text="BACTH" rotation="-4.18" X="65.35" Y="49.65" link="" >}}
         {{< hp-sign-text text="Surface Display" rotation="1.92" X="82.7" Y="50.4" link="" >}}
-        <a class="hp-sign" style="left:6.2%; top:20.8%; transform: rotate(-1deg);" href="">
+        <button class="hp-sign" style="left:6.2%; top:20.8%; transform: rotate(-1deg);" onclick="showPopup({{ .Get "link" }})">
             <svg viewBox="0 0 200 100" class="hp-sign-svg">
                 <path id="curve" d="
                 M 0,100 
@@ -222,7 +222,7 @@ toc:
                 </textPath>
                 </text>
             </svg>
-        </a>
+        </button>
     </div>
     
 
