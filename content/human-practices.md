@@ -186,7 +186,7 @@ toc:
         {{< hp-human-button firstname="Winfried" name="Römer" id="Römer2" X="61" Y="35.5" >}}
         {{< hp-human-button firstname="Hak-Sung" name="Kim" id="Kim" X="63.5" Y="27.4" >}}
         {{< hp-human-button firstname="Leon-Samuel" name="Icking" id="Icking" X="69.5" Y="33.8" >}}
-        {{< hp-human-button firstname="Gonzalez" name="Delgado" id="Delgado" X="45.3" Y="45" >}}
+        {{< hp-human-button firstname="Alejandro" name="Gonzáles-Delgado" id="Gonzáles-Delgado" X="45.3" Y="45" >}}
         {{< hp-human-button firstname="Hans-Georg" name="Koch" id="Koch" X="82.3" Y="45.3" >}}
         {{< hp-human-button firstname="Emanuelle" name="Bouveret" id="Bouveret" X="63.2" Y="56.7" >}}
         {{< hp-human-button firstname="Leon-Samuel" name="Icking" id="Icking2" X="83" Y="59.3" >}}

@@ -157,6 +157,10 @@
     line-height: 1.05vw;
 }
 
+#Gonzáles-Delgado .hp-button-text {
+    margin-top: -5vw;
+}
+
 .hp-sign {
     cursor: pointer;
     border: none;
