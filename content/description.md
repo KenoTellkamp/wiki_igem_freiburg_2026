@@ -190,13 +190,13 @@ toc:
     <li>A terminal variable LRR (LRRVe), a connecting peptide (CP), and a C-terminal LRR (LRRCT).</li>
     <li>A tail region that mediates membrane anchoring and multimerization of VLRs in the immune response.</li>
   </ul>
-
+<br>
   {{< figure 
-  src="https://static.igem.wiki/teams/5672/figures/sds-page/gbp-commassie-eng-cycle.webp" 
-  alt="GBP coomassie staining" 
-  caption="Figure 1: SDS-PAGE and Coomassie staining of indicated samples following IMAC assay. Negative controls (lane 3 to 5) show signals for the GST-fusion proteins." 
+  src="https://static.igem.wiki/teams/5672/figures/repebody/lrrvs-verdana.svg" 
+  alt="Basic structure of a VLR protein" 
+  caption="**Figure 1:** Basic structure of a VLR protein." 
   width="100%">}}
-
+<br>
   VLRs fold into a crescent shape, with the concave antigen-binding surface presenting the variable amino acids in the LRRVs <sup><a class=”ref” href="#ref2">[2]</a></sup>. A peptide loop from the LRRCT region extends over the antigen-binding surface and can further influence binding specificity <a class=”ref” href="#ref5">[5,6]</a>.
 
 
