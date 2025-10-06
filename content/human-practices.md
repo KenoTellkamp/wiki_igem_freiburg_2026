@@ -195,7 +195,7 @@ toc:
         {{< hp-human-button firstname="Gabriel" name="Kalweit" X="29" Y="90.7" >}}
         {{< hp-human-button firstname="Eligio" name="Iannetti" X="63" Y="87.7" >}}
         {{< hp-human-button firstname="Richard" name="Schäfer" X="78.3" Y="89" >}}
-        <button class="sun-person" id="Boldt" style="left:97.7%; top:5%;" onclick="showPopup()">
+        <button class="sun-person" id="Boldt" style="left:97.7%; top:5%;" onclick="showPopup(Boldt)">
             <div class="hp-button-text" style="margin-left: -3.5vw; width: 6vw">
                 Joachim<br>Boldt
             </div>
@@ -271,7 +271,7 @@ fullname="BFH" >}}
 
 
 
-<div class="db dn-ns" style="margin: 5%;">
+<div class="dn db-m" style="margin: 5%;">
     <div class="nested-copy-line-height lh-copy tj f4 nested-links w-100 box-with-shadow" id="jung-text">
         <h3>Prof. Dr. Manfred Jung</h3>
         Text about Jung here
