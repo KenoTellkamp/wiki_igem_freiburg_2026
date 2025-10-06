@@ -64,12 +64,14 @@ function showPopup(name)
 function hidePopup()
 {
     const popups = document.querySelectorAll(".hp-popup-container");
-    const modal = document.querySelector(".hp-popup-modal");
+    const modal = document.querySelectorAll(".hp-popup-modal");
 
     popups.forEach(popup => {
         popup.style.display = "none";
     });
-    modal.style.display = "none";
+    modal.forEach(modal => {
+      modal.style.display = "none";
+    });
 }
 
 function updateArrow() {
