@@ -16,7 +16,13 @@
         </div>
         <div style="grid-column-start: 3; position: relative">
             <img src="https://static.igem.wiki/teams/5672/larrys/larry-peeking-right.svg" style="transform: scaleX(-100%)"/>
-            <img src="https://static.igem.wiki/teams/5672/membersintroduction/button.svg" style="position: absolute; right: 10%; bottom: 0px" onclick="nextQuestion(this, {{ .Get "questions" }}, {{ .Get "answers" }})"/>
+            <img id="button-{{ index (split (.Get "Name") " ") 0 }}" src="https://static.igem.wiki/teams/5672/membersintroduction/button.svg" style="position: absolute; right: 10%; bottom: 0px" onclick="nextQuestion(this, {{ .Get "questions" }}, {{ .Get "answers" }})"/>
         </div>
     </div>
+    <script type="module">
+        console.log("loading page for {{ index (split (.Get "Name") " ") 0 }}");
+        let button = document.getElementById("button-{{ index (split (.Get "Name") " ") 0 }}");
+        button.index = -1;
+        nextQuestion(button, {{ .Get "questions" }}, {{ .Get "answers" }});
+    </script>
 </div>
