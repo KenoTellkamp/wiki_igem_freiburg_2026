@@ -313,29 +313,6 @@ field_of_study="" >}}
 </p>
 {{< /hp-popup >}}
 
-{{< hp-popup name="Jung"
-fullname="Manfred Jung"
-src=""
-institute=""
-field_of_study="" >}}
-<header>Purpose</header>
-<p>
-    
-</p>
-<header>Key takeaway</header>
-<p>
-    
-</p>
-<header>Contribution</header>
-<p>
-    
-</p>
-<header>Implementation</header>
-<p>
-    
-</p>
-{{< /hp-popup >}}
-
 {{< hp-popup name="Babic"
 fullname="Riccardo Babic"
 src=""
