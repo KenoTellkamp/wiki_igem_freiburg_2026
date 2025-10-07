@@ -13,48 +13,48 @@ toc:
   - id: "h1"
     text: "Overview"
   - id: "h2"
-    text: "Implementation"
-    subpoints:
-      - id: "h2-1"
-        text: "The Idea"
-      - id: "h2-2"
-        text: "Progress"
-      - id: "h2-3"
-        text: "Unfinished Business"
-  - id: "h3"
     text: <i>Repebodies</i>
     subpoints:
-      - id: "h3-1"
+      - id: "h2-1"
         text: "Structure"
-      - id: "h3-2"
+      - id: "h2-2"
         text: "Nature's diversity"
-      - id: "h3-3"
+      - id: "h2-3"
         text: "Application"
-      - id: "h3-4"
+      - id: "h2-4"
         text: <i>Repebodies</i>
-  - id: "h4"
+  - id: "h3"
     text: "Retrons"
     subpoints:
-      - id: "h4-1"
+      - id: "h3-1"
         text: "ssDNA Recombination"
-      - id: "h4-2"
+      - id: "h3-2"
         text: "Rationale"
-      - id: "h4-3"
+      - id: "h3-3"
         text: "Our Design"
-      - id: "h4-4"
+      - id: "h3-4"
         text: "Conclusion"
-  - id: "h5"
+  - id: "h4"
     text: "Selection"
     subpoints:
-      - id: "h5-1"
+      - id: "h4-1"
         text: "BACTH"
-      - id: "h5-2"
+      - id: "h4-2"
         text: "Cell Surface"
-  - id: "h6"
+  - id: "h5"
     text: "TPD"
     subpoints:
-      - id: "h6-1"
+      - id: "h5-1"
         text: ""
+  - id: "h6"
+    text: "Implementation"
+    subpoints:
+      - id: "h6-1"
+        text: "The Idea"
+      - id: "h6-2"
+        text: "Progress"
+      - id: "h6-3"
+        text: "Unfinished Business"
   - id: "h7"
     text: "Outlook"
     subpoints:
@@ -73,117 +73,21 @@ toc:
 ---
 
 ## Concave - evolutionizing protein targeting and degradation {#h1}
-  I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
-  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
-  Let them all be individuals. We'll put some happy little leaves here and there. These things happen automatically.
-  All you have to do is just let them happen. Everyone wants to enjoy the good parts - but you have to build the framework first. 
-  Let's do that again. I'm gonna start with a little Alizarin crimson and a touch of Prussian blue. 
-  The very fact that you're aware of suffering is enough reason to be overjoyed that you're alive and can experience it. If you do too much it's going to lose its effectiveness. 
-  If you don't think every day is a good day - try missing a few. You'll see. In life you need colors. Fluff it up a little and hypnotize it. We can fix anything. Automatically, 
-  all of these beautiful, beautiful things will happen. There we go. Look at them little <a id="stickbug" href="https://www.youtube.com/watch?v=rsDTJpsjxgs"title=";)">rascals</a>.
-  <br>
-  <br>
-  Let's do a winter scene. Use your imagination, maybe there's a happy little tree...
-  he lives right there. Just sorta stir it up, don't overdo -- just enough to bring 
-  it together. I'm lazy... I look for easy ways to do things. Begin laying in just
-  some beautiful little highlights. We'll just sort of see what happens. The round 
-  brush is so fun, let's go back to that. Just make little X's, and we'll put in a
-  happy little sky. Always keep the brush moving. 
-  I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
-  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
-  Let them all be individuals. We'll put some happy little leaves here and there. These things happen automatically.
-  All you have to do is just let them happen. Everyone wants to enjoy the good parts - but you have to build the framework first. 
-  Let's do that again. I'm gonna start with a little Alizarin crimson and a touch of Prussian blue. 
-  The very fact that you're aware of suffering is enough reason to be overjoyed that you're alive and can experience it. If you do too much it's going to lose its effectiveness. 
-  If you don't think every day is a good day - try missing a few. You'll see. In life you need colors. Fluff it up a little and hypnotize it. We can fix anything. Automatically, 
-  all of these beautiful, beautiful things will happen. There we go. Look at them little <a id="stickbug" href="https://www.youtube.com/watch?v=rsDTJpsjxgs"title=";)">rascals</a>.
-  
-## Implementation  {#h2}
-### The idea {#h2-1}
-  I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
-  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
-  Let them all be individuals. We'll put some happy little leaves here and there. These things happen automatically.
-  All you have to do is just let them happen. Everyone wants to enjoy the good parts - but you have to build the framework first. 
-  Let's do that again. I'm gonna start with a little Alizarin crimson and a touch of Prussian blue. 
-  The very fact that you're aware of suffering is enough reason to be overjoyed that you're alive and can experience it. If you do too much it's going to lose its effectiveness. 
-  If you don't think every day is a good day - try missing a few. You'll see. In life you need colors. Fluff it up a little and hypnotize it. We can fix anything. Automatically, 
-  all of these beautiful, beautiful things will happen. There we go. Look at them little <a id="stickbug" href="https://www.youtube.com/watch?v=rsDTJpsjxgs"title=";)">rascals</a>.
-  <br>
-  <br>
-  Let's do a winter scene. Use your imagination, maybe there's a happy little tree...
-  he lives right there. Just sorta stir it up, don't overdo -- just enough to bring 
-  it together. I'm lazy... I look for easy ways to do things. Begin laying in just
-  some beautiful little highlights. We'll just sort of see what happens. The round 
-  brush is so fun, let's go back to that. Just make little X's, and we'll put in a
-  happy little sky. Always keep the brush moving. 
-  I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
-  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
-  Let them all be individuals. We'll put some happy little leaves here and there. These things happen automatically.
-  All you have to do is just let them happen. Everyone wants to enjoy the good parts - but you have to build the framework first. 
-  Let's do that again. I'm gonna start with a little Alizarin crimson and a touch of Prussian blue. 
-  The very fact that you're aware of suffering is enough reason to be overjoyed that you're alive and can experience it. If you do too much it's going to lose its effectiveness. 
-  If you don't think every day is a good day - try missing a few. You'll see. In life you need colors. Fluff it up a little and hypnotize it. We can fix anything. Automatically, 
-  all of these beautiful, beautiful things will happen. There we go. Look at them little <a id="stickbug" href="https://www.youtube.com/watch?v=rsDTJpsjxgs"title=";)">rascals</a>.
+  Antibodies are among the most important tools not only for protein analytics, but also diagnostics and therapeutics. Antibodies evolved to be highly efficient and specific protein detectors and binders, playing an important role in the immune system of many vertebrates<a class=”ref” href="#overview-ref1">[1]</a>. 
+  Yet antibody development suffers from multiple problems. It is not only expensive and time consuming<a class=”ref” href="#overview-ref2">[2]</a>, but also dependent on the use of animals<a class=”ref” href="#overview-ref3">[3]</a><a class=”ref” href="#overview-ref4">[4]</a>, which is why researchers have to rely on third parties for development. Furthermore, antibody based analytics, diagnostics and therapies struggle with targeting conserved mammalian proteins <a class=”ref” href="#overview-ref5">[5]</a>. A new universal protein binder could be the solution to many of these problems. 
 
-### Where we are at. {#h2-2}
-  I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
-  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
-  Let them all be individuals. We'll put some happy little leaves here and there. These things happen automatically.
-  All you have to do is just let them happen. Everyone wants to enjoy the good parts - but you have to build the framework first. 
-  Let's do that again. I'm gonna start with a little Alizarin crimson and a touch of Prussian blue. 
-  The very fact that you're aware of suffering is enough reason to be overjoyed that you're alive and can experience it. If you do too much it's going to lose its effectiveness. 
-  If you don't think every day is a good day - try missing a few. You'll see. In life you need colors. Fluff it up a little and hypnotize it. We can fix anything. Automatically, 
-  all of these beautiful, beautiful things will happen. There we go. Look at them little <a id="stickbug" href="https://www.youtube.com/watch?v=rsDTJpsjxgs"title=";)">rascals</a>.
-  <br>
-  <br>
-  Let's do a winter scene. Use your imagination, maybe there's a happy little tree...
-  he lives right there. Just sorta stir it up, don't overdo -- just enough to bring 
-  it together. I'm lazy... I look for easy ways to do things. Begin laying in just
-  some beautiful little highlights. We'll just sort of see what happens. The round 
-  brush is so fun, let's go back to that. Just make little X's, and we'll put in a
-  happy little sky. Always keep the brush moving. 
-  I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
-  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
-  Let them all be individuals. We'll put some happy little leaves here and there. These things happen automatically.
-  All you have to do is just let them happen. Everyone wants to enjoy the good parts - but you have to build the framework first. 
-  Let's do that again. I'm gonna start with a little Alizarin crimson and a touch of Prussian blue. 
-  The very fact that you're aware of suffering is enough reason to be overjoyed that you're alive and can experience it. If you do too much it's going to lose its effectiveness. 
-  If you don't think every day is a good day - try missing a few. You'll see. In life you need colors. Fluff it up a little and hypnotize it. We can fix anything. Automatically, 
-  all of these beautiful, beautiful things will happen. There we go. Look at them little <a id="stickbug" href="https://www.youtube.com/watch?v=rsDTJpsjxgs"title=";)">rascals</a>.
+  This is where *Repebodies* come into play. 
+  Like antibodies, *Repebodies* are capable of detecting and binding specific proteins of interest (POI). *Repebodies* are derived from the antibody equivalent in jawless fish (‘*Agnatha*’), and ideal for expression in *E. coli*, greatly simplifying their production <a class=”ref” href="#overview-ref6">[6]</a>. However, *Repebody* development is based on rational design and similar approaches, making it cost and time intensive. These challenges are  only exacerbated by their compared novelty.
+  With Concave we are working on a new way to dynamically create a vast library of variable *Repebodies*. Without any manual intervention, the system will also select for the *Repebody* best suited to the desired application. 
+  Additionally, we are exploring the possibility of applying *Repebodies* in targeted protein degradation (TPD). TPD uses a cell's own degradation machinery to degrade a specific protein <a class=”ref” href="#overview-ref7">[7]</a>. It is a potent method to determine a protein's function in an organism or possibly even to combat disease.
 
-### What’s missing? {#h2-3}
-  I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
-  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
-  Let them all be individuals. We'll put some happy little leaves here and there. These things happen automatically.
-  All you have to do is just let them happen. Everyone wants to enjoy the good parts - but you have to build the framework first. 
-  Let's do that again. I'm gonna start with a little Alizarin crimson and a touch of Prussian blue. 
-  The very fact that you're aware of suffering is enough reason to be overjoyed that you're alive and can experience it. If you do too much it's going to lose its effectiveness. 
-  If you don't think every day is a good day - try missing a few. You'll see. In life you need colors. Fluff it up a little and hypnotize it. We can fix anything. Automatically, 
-  all of these beautiful, beautiful things will happen. There we go. Look at them little <a id="stickbug" href="https://www.youtube.com/watch?v=rsDTJpsjxgs"title=";)">rascals</a>.
-  <br>
-  <br>
-  Let's do a winter scene. Use your imagination, maybe there's a happy little tree...
-  he lives right there. Just sorta stir it up, don't overdo -- just enough to bring 
-  it together. I'm lazy... I look for easy ways to do things. Begin laying in just
-  some beautiful little highlights. We'll just sort of see what happens. The round 
-  brush is so fun, let's go back to that. Just make little X's, and we'll put in a
-  happy little sky. Always keep the brush moving. 
-  I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
-  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
-  Let them all be individuals. We'll put some happy little leaves here and there. These things happen automatically.
-  All you have to do is just let them happen. Everyone wants to enjoy the good parts - but you have to build the framework first. 
-  Let's do that again. I'm gonna start with a little Alizarin crimson and a touch of Prussian blue. 
-  The very fact that you're aware of suffering is enough reason to be overjoyed that you're alive and can experience it. If you do too much it's going to lose its effectiveness. 
-  If you don't think every day is a good day - try missing a few. You'll see. In life you need colors. Fluff it up a little and hypnotize it. We can fix anything. Automatically, 
-  all of these beautiful, beautiful things will happen. There we go. Look at them little <a id="stickbug" href="https://www.youtube.com/watch?v=rsDTJpsjxgs"title=";)">rascals</a>.
+  In the following sections we will explore the theoretical background of every part employed in the Concave system, how we imagine the toolbox to work, and how far we have come with our research. Furthermore, we will give an overview over potential applications of *Repebodies*.
 
-    
+## *Repebodies* {#h2}
+  Variable lymphocyte receptors (VLRs) play an essential role in the adaptive immune system of jawless vertebrates. VLRs are proteins with variable sequences that recognize and bind to antigens during the adaptive immune response. Each lymphocyte cell expresses one unique  VLR sequence, formed by gene rearrangement during cell maturation. These proteins are the evolutionary counterpart to antibodies and T-cell receptors <a class="ref" href="#repebodies-ref1">[1,</a><a class="ref" href="#repebodies-ref2">2]</a>.
 
-## *Repebodies* {#h3}
-  Variable lymphocyte receptors (VLRs) play an essential role in the adaptive immune system of jawless vertebrates. VLRs are proteins with variable sequences that recognize and bind to antigens during the adaptive immune response. Each lymphocyte cell expresses one unique  VLR sequence, formed by gene rearrangement during cell maturation. These proteins are the evolutionary counterpart to antibodies and T-cell receptors <a class="ref" href="#ref1">[1,</a><a class="ref" href="#ref2">2]</a>.
-
-  ### Structure of VLRs {#h3-1}
-  VLRs are built from repeating units called leucine-rich repeats (LRRs). These are modular motifs commonly found in proteins that mediate protein-protein interactions <a class="ref" href="#ref3">[3]</a>. The VLR structure (Figure 1) typically includes <a class="ref" href="#ref4">[4]</a>:
+  ### Structure of VLRs {#h2-1}
+  VLRs are built from repeating units called leucine-rich repeats (LRRs). These are modular motifs commonly found in proteins that mediate protein-protein interactions <a class="ref" href="#repebodies-ref3">[3]</a>. The VLR structure (Figure 1) typically includes <a class="ref" href="#repebodies-ref4">[4]</a>:
   <ul>
     <li>An N-terminal LRR (LRRNT) and a first non-variable LRR (LRR1).</li>
     <li>A variable number of variable LRRs (LRRVs), which determine antigen-binding specificity.</li>
@@ -196,39 +100,37 @@ toc:
   alt="Basic structure of a VLR protein" 
   caption="**Figure 1:** Typical structure of VLR proteins. N-terminus on the left, C-terminus on the right. Variable leucine rich repeats (LRRVs) colored in light blue, yellow and orange. Dots in the middle of the LRRVs represent the variable number of LRRVs that can appear in the protein structure.">}}
 
-  VLRs fold into a crescent shape, with the concave antigen-binding surface presenting the variable amino acids in the LRRVs <a class="ref" href="#ref2">[2]</a>. A peptide loop from the LRRCT region extends over the antigen-binding surface and can further influence binding specificity <a class="ref" href="#ref5">[5,</a><a class="ref" href="#ref6">6]</a>.
+  VLRs fold into a crescent shape, with the concave antigen-binding surface presenting the variable amino acids in the LRRVs <a class="ref" href="#repebodies-ref2">[2]</a>. A peptide loop from the LRRCT region extends over the antigen-binding surface and can further influence binding specificity <a class="ref" href="#repebodies-ref5">[5,</a><a class="ref" href="#repebodies-ref6">6]</a>.
 
-{{< figure
-src=""
-alt="2D-projection of VLR 3D-structure"
-caption="**Figure 2:** 2D-projection of VLR 3D-structure. N-terminus on the left, C-terminus on the right. Variable leucine rich repeats (LRRVs) colored in light blue, yellow, red and orange. Adapted from PDB: 3G39">}}
+  {{< figure
+  src=""
+  alt="2D-projection of VLR 3D-structure"
+  caption="**Figure 2:** 2D-projection of VLR 3D-structure. N-terminus on the left, C-terminus on the right. Variable leucine rich repeats (LRRVs) colored in light blue, yellow, red and orange. Adapted from PDB: 3G39">}}
 
-  ### VLR diversity {#h3-2}
-  Unlike antibodies, which are created through V(D)J (Variable-Diversity-Joining) recombination by combining gene fragments <a class="ref" href="#ref7">[7]</a>, VLRs achieve diversity through a different type of gene rearrangement. VLRs are expressed from just a single gene that is flanked by many cassette sequences, which encode variable LRRs. Each cassette can consist of one or multiple LRRVs of different amino acid composition. During development of the immune cell a random array of these cassettes is copied into the incomplete germ-line VLR gene, creating a vast pool of diverse antigen-binding receptors in a process similar to gene conversion or copy choice <a class="ref" href="#ref8">[8,</a><a class="ref" href="#ref9">9,</a><a class="ref" href="#ref10">10]</a>.
+  ### VLR diversity {#h2-2}
+  Unlike antibodies, which are created through V(D)J (Variable-Diversity-Joining) recombination by combining gene fragments <a class="ref" href="#repebodies-ref7">[7]</a>, VLRs achieve diversity through a different type of gene rearrangement. VLRs are expressed from just a single gene that is flanked by many cassette sequences, which encode variable LRRs. Each cassette can consist of one or multiple LRRVs of different amino acid composition. During development of the immune cell a random array of these cassettes is copied into the incomplete germ-line VLR gene, creating a vast pool of diverse antigen-binding receptors in a process similar to gene conversion or copy choice <a class="ref" href="#repebodies-ref8">[8,</a><a class="ref" href="#repebodies-ref9">9,</a><a class="ref" href="#repebodies-ref10">10]</a>.
 
-  ### Why VLRs are interesting {#h3-3}
-  VLRs represent a promising  alternative to antibodies in research and diagnostics. The significant difference in structure and composition between VLRs and antibodies leads to substantial changes in their binding affinity to targets. Since VLRs originated in evolutionarily distant animals, they recognize molecular structures that antibodies often cannot <a class="ref" href="#ref4">[4,</a><a class="ref" href="#ref11">11]</a>. For example, they can bind conserved mammalian proteins or complex sugar patterns (glycan structures) that antibodies do not usually attack due to immune tolerance mechanisms in mammals <a class="ref" href="#ref12">[12]</a>. This makes them a valuable alternative binding scaffold. Novel VLRs can also be discovered via immunization of jawless vertebrates, analogous to the selection of novel antibodies <a class="ref" href="#ref11">[11]</a>. The soluble monomeric form of a VLR, without the multimerizing tail, can then be applied in research in the same manner as antibodies.
+  ### Why VLRs are interesting {#h2-3}
+  VLRs represent a promising  alternative to antibodies in research and diagnostics. The significant difference in structure and composition between VLRs and antibodies leads to substantial changes in their binding affinity to targets. Since VLRs originated in evolutionarily distant animals, they recognize molecular structures that antibodies often cannot <a class="ref" href="#repebodies-ref4">[4,</a><a class="ref" href="#repebodies-ref11">11]</a>. For example, they can bind conserved mammalian proteins or complex sugar patterns (glycan structures) that antibodies do not usually attack due to immune tolerance mechanisms in mammals <a class="ref" href="#repebodies-ref12">[12]</a>. This makes them a valuable alternative binding scaffold. Novel VLRs can also be discovered via immunization of jawless vertebrates, analogous to the selection of novel antibodies <a class="ref" href="#repebodies-ref11">[11]</a>. The soluble monomeric form of a VLR, without the multimerizing tail, can then be applied in research in the same manner as antibodies.
 
-  ### Why you should use *Repebodies* {#h3-4}
-  For widespread use, proteins like VLRs or antibodies ideally need to be expressed in simple, scalable systems such as *Escherichia coli*. However, both proteins suffer from low yields and frequent misfolding when expressed in bacteria, which limits large-scale applications <a class="ref" href="#ref13">[13]</a>.
+  ### Why you should use *Repebodies* {#h2-4}
+  For widespread use, proteins like VLRs or antibodies ideally need to be expressed in simple, scalable systems such as *Escherichia coli*. However, both proteins suffer from low yields and frequent misfolding when expressed in bacteria, which limits large-scale applications <a class="ref" href="#repebodies-ref13">[13]</a>.
 
-  To solve this problem, Lee, Sang-Chul et al. developed *Repebodies*, synthetic protein inspired by the VLR scaffold but optimized for bacterial expression <a class="ref" href="#ref14">[14]</a>. A LRRV consensus sequence was generated from published sequences on the UniProt and the NCBI database to create a template scaffold. The N-terminal part of the VLR template was replaced with a segment from another naturally occurring LRR protein, Internalin B from *Listeria monocytogenes* <a class="ref" href="#ref15">[15]</a>. In particular, the LRRNT as well as LRR1 and one of the LRRVs were exchanged. This modification lead to an increase in solubility, proper folding and higher yields, when expressed in *E. coli*. *Repebodies* keep the diversity and specificity of VLRs, while being easier and cheaper to produce.
+  To solve this problem, Lee, Sang-Chul et al. developed *Repebodies*, synthetic protein inspired by the VLR scaffold but optimized for bacterial expression <a class="ref" href="#repebodies-ref14">[14]</a>. A LRRV consensus sequence was generated from published sequences on the UniProt and the NCBI database to create a template scaffold. The N-terminal part of the VLR template was replaced with a segment from another naturally occurring LRR protein, Internalin B from *Listeria monocytogenes* <a class="ref" href="#repebodies-ref15">[15]</a>. In particular, the LRRNT as well as LRR1 and one of the LRRVs were exchanged. This modification lead to an increase in solubility, proper folding and higher yields, when expressed in *E. coli*. *Repebodies* keep the diversity and specificity of VLRs, while being easier and cheaper to produce.
 
   {{< figure
   src=""
   alt="2D-projection of *Repebody* 3D-structure"
   caption="**Figure 3:** 2D-projection of *Repebody* 3D-structure. N-terminus on the left, C-terminus on the right. Variable leucine rich repeats (LRRVs) colored in light blue, yellow, red and orange. Adapted from PDB: 6HTF">}}
 
-  New *Repebodies* are created by introducing variability into the LRR regions through  degenerate codons, which are codons that include one or more random bases. This results in  codons that encode different amino acids, depending on which bases are introduced. By incorporating this into the *Repebody* nucleotide sequence during gene synthesis, random amino acids are introduced at the variable sites in the LRRVs. The resulting randomized *Repebody* library can then be screened (often using phage display) to select a *Repebody* that binds to the protein of interest (POI) <a class="ref" href="#ref14">[14]</a>. Once selected, this *Repebody* can be fused to functional domains or with different effector proteins. This enables the use in assays, as one would use an antibody, e.g. with an attached alkaline phosphatase for use in ELISA <a class="ref" href="#ref16">[16]</a>.
+  New *Repebodies* are created by introducing variability into the LRR regions through  degenerate codons, which are codons that include one or more random bases. This results in  codons that encode different amino acids, depending on which bases are introduced. By incorporating this into the *Repebody* nucleotide sequence during gene synthesis, random amino acids are introduced at the variable sites in the LRRVs. The resulting randomized *Repebody* library can then be screened (often using phage display) to select a *Repebody* that binds to the protein of interest (POI) <a class="ref" href="#repebodies-ref14">[14]</a>. Once selected, this *Repebody* can be fused to functional domains or with different effector proteins. This enables the use in assays, as one would use an antibody, e.g. with an attached alkaline phosphatase for use in ELISA <a class="ref" href="#repebodies-ref16">[16]</a>.
 
   *Repebodies* already have an advantage over antibodies in the design of novel binders for targets, by being animal-independent. Expression in *E. coli* also vastly simplifies production and purification. However, the diversity generated by artificial mutagenesis and selection is still limited in comparison to the diversity of naturally animal-generated VLRs and antibodies. Thus, while already promising, *Repebody* development has room for improvement in both diversity generation and selection throughput.
 
   In our project, we focused on improving these limitations. We employed an *in vivo* LRRV mutation system by applying [retron-based mutagenesis](/freiburg/description/#h4) inside living cells to enhance diversity generation. To accelerate binder discovery, we use a [high throughput selection system](/freiburg/description/#h5). 
   Finally, to demonstrate the practical value of our engineered *Repebodies*, we applied them in [standard lab assays](/freiburg/results/#h2) and extended their application to targeted protein [degradation in mammalian cells](/freiburg/description/#6).
 
-
-
-## Retrons {#h4}
+## Retrons {#h3}
   I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
   Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
   Let them all be individuals. We'll put some happy little leaves here and there. These things happen automatically.
@@ -238,7 +140,7 @@ caption="**Figure 2:** 2D-projection of VLR 3D-structure. N-terminus on the left
   If you don't think every day is a good day - try missing a few. You'll see. In life you need colors. Fluff it up a little and hypnotize it. We can fix anything. Automatically, 
   all of these beautiful, beautiful things will happen. There we go. Look at them little <a id="stickbug" href="https://www.youtube.com/watch?v=rsDTJpsjxgs"title=";)">rascals</a>.
 
-### *Repebodies* and ssDNA recombination {#h4-1}
+### *Repebodies* and ssDNA recombination {#h3-1}
   I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
   Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
   Let them all be individuals. We'll put some happy little leaves here and there. These things happen automatically.
@@ -248,7 +150,7 @@ caption="**Figure 2:** 2D-projection of VLR 3D-structure. N-terminus on the left
   If you don't think every day is a good day - try missing a few. You'll see. In life you need colors. Fluff it up a little and hypnotize it. We can fix anything. Automatically, 
   all of these beautiful, beautiful things will happen. There we go. Look at them little <a id="stickbug" href="https://www.youtube.com/watch?v=rsDTJpsjxgs"title=";)">rascals</a>.
 
-### The rationale for retrons {#h4-2}
+### The rationale for retrons {#h3-2}
   I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
   Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
   Let them all be individuals. We'll put some happy little leaves here and there. These things happen automatically.
@@ -258,7 +160,7 @@ caption="**Figure 2:** 2D-projection of VLR 3D-structure. N-terminus on the left
   If you don't think every day is a good day - try missing a few. You'll see. In life you need colors. Fluff it up a little and hypnotize it. We can fix anything. Automatically, 
   all of these beautiful, beautiful things will happen. There we go. Look at them little <a id="stickbug" href="https://www.youtube.com/watch?v=rsDTJpsjxgs"title=";)">rascals</a>.
 
-### Designing our retron system {#h4-3}
+### Designing our retron system {#h3-3}
   I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
   Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
   Let them all be individuals. We'll put some happy little leaves here and there. These things happen automatically.
@@ -268,7 +170,7 @@ caption="**Figure 2:** 2D-projection of VLR 3D-structure. N-terminus on the left
   If you don't think every day is a good day - try missing a few. You'll see. In life you need colors. Fluff it up a little and hypnotize it. We can fix anything. Automatically, 
   all of these beautiful, beautiful things will happen. There we go. Look at them little <a id="stickbug" href="https://www.youtube.com/watch?v=rsDTJpsjxgs"title=";)">rascals</a>.
 
-### Conclusion - Why retrons matter for our project {#h4-4}
+### Conclusion - Why retrons matter for our project {#3-4}
   I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
   Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
   Let them all be individuals. We'll put some happy little leaves here and there. These things happen automatically.
@@ -279,37 +181,37 @@ caption="**Figure 2:** 2D-projection of VLR 3D-structure. N-terminus on the left
   all of these beautiful, beautiful things will happen. There we go. Look at them little <a id="stickbug" href="https://www.youtube.com/watch?v=rsDTJpsjxgs"title=";)">rascals</a>.
 
 
-## Selection {#h5}
-### BACTH {#h5-1}
-  The Bacterial Adenylate Cyclase Two Hybrid (BACTH) system was developed in 1998 by Karimova et al. <a class=”ref” href="#ref17">[17]</a>. It is based on the reconstitution of the activity of a split adenylate cyclase and is used to detect protein-protein interactions. The BACTH system is capable of detecting the interaction between two cytoplasmic or inner membrane bound proteins <a class=”ref” href="#ref18">[18]</a>. 
+## Selection {#h4}
+### BACTH {#h4-1}
+  The Bacterial Adenylate Cyclase Two Hybrid (BACTH) system was developed in 1998 by Karimova et al. <a class=”ref” href="#selection-ref1">[17]</a>. It is based on the reconstitution of the activity of a split adenylate cyclase and is used to detect protein-protein interactions. The BACTH system is capable of detecting the interaction between two cytoplasmic or inner membrane bound proteins <a class=”ref” href="#selection-ref2">[18]</a>. 
 
-  Adenylate cyclase catalyses the conversion of ATP to cyclic AMP (cAMP), an important second messenger not only in bacteria, but also in mammalian cells <a class=”ref” href="#ref19">[19]</a>. The BACTH system uses parts of the adenylate cyclase toxin from the bacterium *Bordetella pertussis*. In its natural context, after being secreted by *B. pertussis*, the toxin invades the mammalian host cell through a tunnel-forming hemolytic domain at its C-terminus. In the host, it binds to the mammalian protein calmodulin. The resulting conformational changes activate the catalytic properties of the adenylate cyclase. This leads to elevated intracellular cAMP levels in the invaded cell and disrupts many cellular signaling pathways <a class=”ref” href="#ref20">[20]</a>. 
+  Adenylate cyclase catalyses the conversion of ATP to cyclic AMP (cAMP), an important second messenger not only in bacteria, but also in mammalian cells <a class=”ref” href="#selection-ref3">[19]</a>. The BACTH system uses parts of the adenylate cyclase toxin from the bacterium *Bordetella pertussis*. In its natural context, after being secreted by *B. pertussis*, the toxin invades the mammalian host cell through a tunnel-forming hemolytic domain at its C-terminus. In the host, it binds to the mammalian protein calmodulin. The resulting conformational changes activate the catalytic properties of the adenylate cyclase. This leads to elevated intracellular cAMP levels in the invaded cell and disrupts many cellular signaling pathways <a class=”ref” href="#selection-ref4">[20]</a>. 
 
-  The BACTH system uses only the catalytic domain and the calmodulin-binding site of the adenylate cyclase. The hemolytic domain of the toxin is excluded. It was discovered that the catalytic and calmodulin binding sites, also called T25 and T18 respectfully, can be separated into two inactive subunits, inactivating the adenylate cyclase. If both subunits are put in close proximity the enzymatic activity is restored. The BACTH system takes advantage of this by fusing the two subunits to proteins of interest. If the proteins, also called ‘prey’ and ‘bait’, interact, functional complementation occurs and the adenylate cyclase synthesizes cAMP from ATP <a class=”ref” href="#ref18">[18]</a>.
+  The BACTH system uses only the catalytic domain and the calmodulin-binding site of the adenylate cyclase. The hemolytic domain of the toxin is excluded. It was discovered that the catalytic and calmodulin binding sites, also called T25 and T18 respectfully, can be separated into two inactive subunits, inactivating the adenylate cyclase. If both subunits are put in close proximity the enzymatic activity is restored. The BACTH system takes advantage of this by fusing the two subunits to proteins of interest. If the proteins, also called ‘prey’ and ‘bait’, interact, functional complementation occurs and the adenylate cyclase synthesizes cAMP from ATP <a class=”ref” href="#selection-ref2">[18]</a>.
 
-  In *E. coli*, cAMP can bind to the cAMP receptor protein (CRP), also known as catabolite activator protein (CAP). The cAMP-CRP complex can bind to specific DNA sequences and act as a transcription activator <a class=”ref” href="#ref19">[19]</a>. Among other processes the cAMP-CRP complex can also activate the lactose and maltose operons, allowing for these sugars to be metabolized <a class=”ref” href="#ref18">[18]</a>. Therefore, one can monitor protein-protein interactions by assessing the ability of engineered E. coli cells, lacking their native adenylate cyclase, to metabolize sugars such as lactose or maltose.
+  In *E. coli*, cAMP can bind to the cAMP receptor protein (CRP), also known as catabolite activator protein (CAP). The cAMP-CRP complex can bind to specific DNA sequences and act as a transcription activator <a class=”ref” href="#selection-ref3">[19]</a>. Among other processes the cAMP-CRP complex can also activate the lactose and maltose operons, allowing for these sugars to be metabolized <a class=”ref” href="#selection-ref2">[18]</a>. Therefore, one can monitor protein-protein interactions by assessing the ability of engineered E. coli cells, lacking their native adenylate cyclase, to metabolize sugars such as lactose or maltose.
 
-#### Protein interaction - reporter gene activation {#h5-1-1}
-  In order to test whether two proteins interact, they are each fused to one of the subunits. These fusion proteins are introduced into an *E. coli* strain that lacks its endogenous adenylate cyclase. Such bacteria are unable to use lactose or maltose as an energy source, since cAMP is needed to express the necessary genes. If the proteins fused to the adenylate cyclase subunits interact, cAMP is produced, enabling the expression of proteins under control of the lactose or maltose operon. Different readout assays can be used to detect the activation of these operons <a class=”ref” href="#ref18">[18]</a>. 
+#### Protein interaction - reporter gene activation {#h4-1-1}
+  In order to test whether two proteins interact, they are each fused to one of the subunits. These fusion proteins are introduced into an *E. coli* strain that lacks its endogenous adenylate cyclase. Such bacteria are unable to use lactose or maltose as an energy source, since cAMP is needed to express the necessary genes. If the proteins fused to the adenylate cyclase subunits interact, cAMP is produced, enabling the expression of proteins under control of the lactose or maltose operon. Different readout assays can be used to detect the activation of these operons <a class=”ref” href="#selection-ref2">[18]</a>. 
 
 
-#### Colony agar assays {#h5-1-2}
-  The bacteria can be grown on MacConkey agar. MacConkey agar contains the pH-indicator neutral-red, which can detect pH-changes, caused by acidic byproducts of the lactose metabolism <a class=”ref” href="#ref21">[21]</a>. Pink-colored colonies indicate cAMP production and therefore that the proteins fused to the adenylate cyclase subunits are interacting, while off-white colonies suggest the opposite <a class=”ref” href="#ref18">[18]</a><a class=”ref” href="#ref21">[21]</a>. 
-  An alternative to MacConkey agar is X-Gal. X-Gal can be cleaved by the beta-galactosidase, encoded by the lac-operon, into galactose and 4-chloro-3-bromoindigo <a class=”ref” href="#ref22">[22]</a>, which can self-dimerize to form a blue dye. Blue colonies indicate an interaction between the pro
+#### Colony agar assays {#h4-1-2}
+  The bacteria can be grown on MacConkey agar. MacConkey agar contains the pH-indicator neutral-red, which can detect pH-changes, caused by acidic byproducts of the lactose metabolism <a class=”ref” href="#selection-ref5">[21]</a>. Pink-colored colonies indicate cAMP production and therefore that the proteins fused to the adenylate cyclase subunits are interacting, while off-white colonies suggest the opposite <a class=”ref” href="#selection-ref2">[18]</a><a class=”ref” href="#reselection-ref5f21">[21]</a>. 
+  An alternative to MacConkey agar is X-Gal. X-Gal can be cleaved by the beta-galactosidase, encoded by the lac-operon, into galactose and 4-chloro-3-bromoindigo <a class=”ref” href="#selection-ref6">[22]</a>, which can self-dimerize to form a blue dye. Blue colonies indicate an interaction between the pro
 
-#### Growth-based assays {#h5-1-3}
-  Another readout confirming targeted protein interaction is the activation of the lactose or maltose operon. When bacteria are grown on minimal M63 agar supplemented only with lactose or maltose, survival depends on restored adenylate cyclase activity. If the fusion proteins interact, cAMP production enables operon expression, which allows the cells to metabolize the sugar and grow. In contrast, bacteria expressing non-interacting fusion proteins fail to generate cAMP and cannot survive under these conditions <a class=”ref” href="#ref18">[18]</a>.
+#### Growth-based assays {#h4-1-3}
+  Another readout confirming targeted protein interaction is the activation of the lactose or maltose operon. When bacteria are grown on minimal M63 agar supplemented only with lactose or maltose, survival depends on restored adenylate cyclase activity. If the fusion proteins interact, cAMP production enables operon expression, which allows the cells to metabolize the sugar and grow. In contrast, bacteria expressing non-interacting fusion proteins fail to generate cAMP and cannot survive under these conditions <a class=”ref” href="#selection-ref2">[18]</a>.
 
-#### Conclusion {#h5-1-4}
+#### Conclusion {#h4-1-4}
   For the Concave toolbox we need a reliable and high-throughput selection system, capable of screening large libraries of various *Repebodies*, for the one with the desired target protein. This system would also need to function in life bacteria, as this would make sequencing of the selected *Repebody* significantly easier.
   The BACTH system might be suitable to be applied in the Concave toolbox. It functions *in vivo*, which means that the *Repebodies* in selected clones can easily be sequenced and produced. A growth based assay could especially be well suited to select single functional *Repebody*-target combinations from a large library. Finally it may also be possible to adapt it to be high-throughput, using simple automation solutions. 
   Because of these characteristics, we decided to test the BACTH system on its applicability in at the Concave toolbox (see <a href=”/freiburg/results/”>results</a><a href=”/freiburg/engineering/”>engineering cycle</a> pages).
 
-### Cell-Surface presentation {#h5-2}
-#### Magnetic selection {#h5-2-1}
-  We are developing the magnetic selection system based on a publication by Aubrey et al. <a class=”ref” href="#ref23">[23]</a> The magnetic *E.coli* cells were designed by overexpressing a fusion construct of mCherry and ferritin. 
-  Ferritin from Pyroccocus Furiosus is a homo-24-meric protein central to iron storage. Ferritins exist in all domains of life and are mainly used to prevent hydroxyl radical formation by shielding the iron from hydrogen peroxide and storing it in the less reactive Fe(III) form <a class=”ref” href="#ref25">[25]</a>. The subunits assemble into a hollow spherical structure, the center of which is used to store a ferrihydrite-like mineral core <a class=”ref” href="#ref24">[24]</a>. Each subunit contains an active centre which can oxidize Fe2+ to Fe3+, using oxygen as the electron acceptor.
-  By fusing each of the ferritin subunits to mCherry and overexpressing the resulting construct, the proteins aggregate and begin to degrade, leading to the formation of magnetic iron oxide inclusion bodies. <a class=”ref” href="#ref23">[23]</a><br>
+### Cell-Surface presentation {#h4-2}
+#### Magnetic selection {#h4-2-1}
+  We are developing the magnetic selection system based on a publication by Aubrey et al. <a class=”ref” href="#selection-ref7">[23]</a> The magnetic *E.coli* cells were designed by overexpressing a fusion construct of mCherry and ferritin. 
+  Ferritin from Pyroccocus Furiosus is a homo-24-meric protein central to iron storage. Ferritins exist in all domains of life and are mainly used to prevent hydroxyl radical formation by shielding the iron from hydrogen peroxide and storing it in the less reactive Fe(III) form <a class=”ref” href="#selection-ref9">[25]</a>. The subunits assemble into a hollow spherical structure, the center of which is used to store a ferrihydrite-like mineral core <a class=”ref” href="#selection-ref8">[24]</a>. Each subunit contains an active centre which can oxidize Fe2+ to Fe3+, using oxygen as the electron acceptor.
+  By fusing each of the ferritin subunits to mCherry and overexpressing the resulting construct, the proteins aggregate and begin to degrade, leading to the formation of magnetic iron oxide inclusion bodies. <a class=”ref” href="#selection-ref7">[23]</a><br>
   {{< figure 
   src="https://static.igem.wiki/teams/5672/figures/surfacepresentation/ferritin1.svg" 
   alt="Basic structure of a VLR protein" 
@@ -328,16 +230,43 @@ caption="**Figure 2:** 2D-projection of VLR 3D-structure. N-terminus on the left
   The *Repebody* presenting strain is then further selected from the mixture using antibiotic resistance. To select the optimal antigen-binding *Repebody*, we further assess  single colonies with our previously established assays. 
 
 
-#### Cellulose-Gel selection {#h5-2-2}
+#### Cellulose-Gel selection {#h4-2-2}
   Developed in correspondence with Sebastian Cocioba, we planned this system as an alternative to magnetic selection in case the magnetic force exerted on the bacteria was too weak to efficiently separate them. 
   In this system, the target antigen is fused to a [cellulose binding domain (CBD)](https://parts.igem.org/Part:BBa_K4380000) from *Clostridium Thermocellum*, which then binds it to the fibres of a cellulose gel. 
-  This cellulose gel can be produced from dissolved and reprecipitated cellulose from Schweizer’s reagent (tetraammine copper(II) hydroxide) <a class=”ref” href="#ref26">[26]</a>
+  This cellulose gel can be produced from dissolved and reprecipitated cellulose from Schweizer’s reagent (tetraammine copper(II) hydroxide) <a class=”ref” href="#selection-ref10">[26]</a>
   . After thorough washing, the gel can be treated with the CBD-target fusion construct and used as the stationary phase in cell chromatography, where the cells use the Repebody presented on their surface to bind to the gel.
   This method has the added advantage over magnetic selection, that the selection isn’t just qualitative. In this method, the stronger the binding strength, the slower the bacteria move through the column, meaning that later fractions bind stronger to the target antigen than previous fractions.
 
 
-## Targeted protein degradation {#h6}
+## Targeted protein degradation {#h5}
 No text here yet
+
+  
+## Implementation  {#h6}
+### The idea {#h6-1}
+  Now the question stands: What do we envision Concave to be?
+  Concave is supposed to be an evolution of conventional antibodies. We intend it to be a reliable alternative to antibodies that is not only more ethical and sustainable, but also allows researchers access to a cheaper and more accessible protein binder, with their desired specifications. The Concave toolbox is supposed to also allow smaller companies and academic labs to develop their own *Repebodies*. For that application it would need to incorporate every part needed:
+
+  1. The toolbox needs a custom *E. coli* strain with all required mutations. This is not limited to mutations in the genome, to enable the functionality of the mutation and selection system, but also an integrated *Repebody*, for ease of selection, although this is not strictly necessary.  
+  2. The ssDNA-optimized-*Repebody* gene itself, ideally included in the strains genome. The *Repebody* can alternatively be located on a high copy plasmid in order to create the largest library possible. However, this would make selection more difficult and is more suitable for well equipped labs. 
+  3. Plasmids with multiple retron cassettes, for the production of the mutating ssDNAs. Multiple plasmids with retrons cassettes, causing different types of mutations (e.g. a cassette that mostly encodes for hydrophilic amino acids), can be included. 
+  4. All parts of the selection system, that would be required in addition to the custom strain. This could include a second custom strain or additional plasmids.
+
+  The Concave toolbox could either be used by research labs to create their own custom *Repebodies*, or by companies specialised on developing a vast array of different *Repebodies*. 
+  We also wanted to test a pre-existing application using *Repebodies*, targeted protein degradation (TPD). This approach involves using a molecule possessing an affinity for a target and for proteins involved in protein degradation. The basic principle is that this bispecific-molecule would connect a target to the degradation machinery of a cell, causing it to selectively be degraded <a class=”ref” href="#overview-ref7">[7]</a>. We intended to employ this principle by using the *Repebody* as the component of the bispecific molecule binding the target, mCherry.
+
+
+### Where we are at. {#h6-2}
+  We managed to assemble the mCherry-binding-*Repebody* ([BBa_25X0LA8K](https://registry.igem.org/parts/bba-25x0la8k)), as well as a *Repebody*, which is optimized to be mutated by single-stranded DNA pieces ([BBa_25IQCJ3B](https://registry.igem.org/parts/bba-25iqcj3b)). We have proven both *Repebodies* to be capable of specifically binding mCherry, while not interacting with eGFP. 
+  We managed to replicate the mutation of a section of DNA using the retron system, confirming their functionality.
+  We also explored different selection systems. In the case of the BACTH system, we showed that it is capable of detecting the interaction between a Repebody and its specific target. 
+  On the TPD side, we have successfully shown expression of our target proteins and the degrader construct containing the *Repebody* in mammalian cells (HeLa and U2OS). For a more detailed breakdown of our results have a look at our [results page](/freiburg/results). Visit our [engineering success](/freiburg/engineering) page to see how we got our results. 
+
+### What’s missing? {#h6-3}
+  We managed to lay the foundation for a complete toolbox that allows for the creation, selection and application of *Repebodies*. We have proven the functionality of *Repebodies* and showed the basic functions of the mutation and selection systems. The Concave toolbox however is not finished yet. Critical components are still missing. The implementation of the *Repebody*, mutation and selection system were impossible, due to the time constraints we experienced. We would also need to characterize the mutation of the *Repebodies* further, to give more solid predictions on how large the potential library would be and how long it would take to develop a custom *Repebody*. Furthermore, the selection systems would need optimization and refinement. They were not tested in conjunction with the mutation system, so we couldn’t explore their limitations.
+  All parts would need to be assembled into a system of plasmids, including the *Repebody* and at least parts of the selection system on an integrative plasmid, to guarantee only one Repebody species per bacterial cell. Finally an *E. coli* strain with all necessary mutations, required by the mutation and selection system (e.g. cya<sup>-</sup>, recJ<sup>-</sup>, exoI<sup>-</sup>) needs to be engineered. 
+  Unfortunately we fell short of confirming degradation using the *Repebody*, as the complex nature of mammalian cell expression and behaviour has resulted in several experimental challenges that must be addressed through iterative refinements regarding the design and execution of the experiments.
+  Only if all these parts are successfully built and functional, the Concave toolbox can be considered finished. 
 
 
 
@@ -375,56 +304,69 @@ No text here yet
 
 ## References {#re}
 
-<!-- Repebodies -->
-[1] <a class=”ref” name="ref1"></a> Alder, M. N., Rogozin, I. B., Iyer, L. M., Glazko, G. V., Cooper, M. D., & Pancer, Z. (2005). Diversity and Function of Adaptive Immune Receptors in a Jawless Vertebrate. Science, 310(5756), 1970–1973. https://doi.org/10.1126/science.1119420
+[1] <a class=”ref” name="overview-ref1"></a> Palma, J., Tokarz-Deptuła, B., Deptuła, J., & Deptuła, W. (2018). Natural antibodies – facts known and unknown. *Central European Journal of Immunology, 43*(4), 466–475. [https://doi.org/10.5114/ceji.2018.81354](https://doi.org/10.5114/ceji.2018.81354)
 
-[2] <a class=”ref” name="ref2"></a> Herrin, B. R., Alder, M. N., Roux, K. H., Sina, C., Ehrhardt, G. R. A., Boydston, J. A., Turnbough, C. L., & Cooper, M. D. (2008). Structure and specificity of lamprey monoclonal antibodies. Proceedings of the National Academy of Sciences, 105(6), 2040–2045. https://doi.org/10.1073/pnas.0711619105
+[2] <a class=”ref” name="overview-ref2"></a> Fraunhofer-Gesellschaft. (2021, February). *Top speed antibody development*. Fraunhofer. [https://www.fraunhofer.de/en/press/research-news/2021/february-2021/top-speed-antibody-development.html](https://www.fraunhofer.de/en/press/research-news/2021/february-2021/top-speed-antibody-development.html)
 
-[3] <a class=”ref” name="ref3"></a> Bella, J., Hindle, K. L., McEwan, P. A., & Lovell, S. C. (2008). The leucine-rich repeat structure. Cellular and Molecular Life Sciences, 65(15), 2307–2333. https://doi.org/10.1007/s00018-008-8019-0
+[3] <a class=”ref” name="overview-ref3"></a> Roche. (n.d.). *Antibody development: From discovery to therapeutic application*. Roche. [https://www.roche.com/stories/antibody-development](https://www.roche.com/stories/antibody-development)
 
-[4] <a class=”ref” name="ref4"></a> Waters, E. A., & Shusta, E. V. (2018). The variable lymphocyte receptor as an antibody alternative. Current Opinion in Biotechnology, 52, 74–79. https://doi.org/10.1016/j.copbio.2018.02.016
+[4] <a class=”ref” name="overview-ref4"></a> MBL. (n.d.). *Antibody development technology: Strengths of MBL*. MBL.[https://www.mblbio.com/e/company/strengths/antibody_development_technology02.html](https://www.mblbio.com/e/company/strengths/antibody_development_technology02.html)
 
-[5] <a class=”ref” name="ref5"></a> Han, B. W., Herrin, B. R., Cooper, M. D., & Wilson, I. A. (2008). Antigen Recognition by Variable Lymphocyte Receptors. Science, 321(5897), 1834–1837. https://doi.org/10.1126/science.1162484
+[5] <a class=”ref” name="overview-ref5"></a> Zhou, Y., Zhang, Y., & Xu, W. (2023). Antibody engineering for infectious diseases: Advances and prospects. *mAbs, 15*(1), 2273018. https://doi.org/10.1080/19420862.2023.2273018
 
-[6] <a class=”ref” name="ref6"></a> Velikovsky, C. A., Deng, L., Tasumi, S., Iyer, L. M., Kerzic, M. C., Aravind, L., Pancer, Z., & Mariuzza, R. A. (2009). Structure of a lamprey variable lymphocyte receptor in complex with a protein antigen. Nature Structural & Molecular Biology, 16(7), 725–730. https://doi.org/10.1038/nsmb.1619
+[6] <a class=”ref” name="overview-ref6"></a> Lee, S.-C., Park, K., Han, J., Lee, J.-J., Kim, H. J., Hong, S., Heu, W., Kim, Y. J., Ha, J.-S., Lee, S.-G., Cheong, H.-K., Jeon, Y. H., Kim, D., & Kim, H.-S. (2012). Design of a binding scaffold based on variable lymphocyte receptors of jawless vertebrates by module engineering. *Proceedings of the National Academy of Sciences of the United States of America, 109*(9), 3299–3304. https://doi.org/10.1073/pnas.1113193109
 
-[7] <a class=”ref” name="ref7"></a> Bassing, C. H., Swat, W., & Alt, F. W. (2002). The Mechanism and Regulation of Chromosomal V(D)J Recombination. Cell, 109(2), S45–S55. https://doi.org/10.1016/S0092-8674(02)00675-X
+[7] <a class=”ref” name="overview-ref7"></a>Zhao, L., Zhao, J., Zhong, K., Tong, A., & Jia, D. (2022). Targeted protein degradation: Mechanisms, strategies and application. Signal Transduction and Targeted Therapy, 7, 113. https://doi.org/10.1038/s41392-022-00966-4
 
-[8] <a class=”ref” name="ref8"></a> Nagawa, F., Kishishita, N., Shimizu, K., Hirose, S., Miyoshi, M., Nezu, J., Nishimura, T., Nishizumi, H., Takahashi, Y., Hashimoto, S., Takeuchi, M., Miyajima, A., Takemori, T., Otsuka, A. J., & Sakano, H. (2007). Antigen-receptor genes of the agnathan lamprey are assembled by a process involving copy choice. Nature Immunology, 8(2), 206–213. https://doi.org/10.1038/ni1419
+[1] <a class=”ref” name="repebodies-ref1"></a> Alder, M. N., Rogozin, I. B., Iyer, L. M., Glazko, G. V., Cooper, M. D., & Pancer, Z. (2005). Diversity and Function of Adaptive Immune Receptors in a Jawless Vertebrate. Science, 310(5756), 1970–1973. https://doi.org/10.1126/science.1119420
 
-[9] <a class=”ref” name="ref9"></a> Boehm, T., McCurley, N., Sutoh, Y., Schorpp, M., Kasahara, M., & Cooper, M. D. (2012). VLR-based adaptive immunity. Annual Review of Immunology, 30, 203–220. https://doi.org/10.1146/annurev-immunol-020711-075038
+[2] <a class=”ref” name="repebodies-ref2"></a> Herrin, B. R., Alder, M. N., Roux, K. H., Sina, C., Ehrhardt, G. R. A., Boydston, J. A., Turnbough, C. L., & Cooper, M. D. (2008). Structure and specificity of lamprey monoclonal antibodies. Proceedings of the National Academy of Sciences, 105(6), 2040–2045. https://doi.org/10.1073/pnas.0711619105
 
-[10] <a class=”ref” name="ref10"></a> Das, S., Boehm, T., Holland, S. J., Rast, J. P., Fontenla-Iglesias, F., Morimoto, R., Valadez, J. G., Heimroth, R. D., Hirano, M., & Cooper, M. D. (2023). Evolution of two distinct variable lymphocyte receptors in lampreys: VLRD and VLRE. Cell Reports, 42(8), 112933. https://doi.org/10.1016/j.celrep.2023.112933
+[3] <a class=”ref” name="repebodies-ref3"></a> Bella, J., Hindle, K. L., McEwan, P. A., & Lovell, S. C. (2008). The leucine-rich repeat structure. Cellular and Molecular Life Sciences, 65(15), 2307–2333. https://doi.org/10.1007/s00018-008-8019-0
 
-[11] <a class=”ref” name="ref11"></a> Bela-ong, D. B., Kim, J., Thompson, K. D., & Jung, T. S. (2024). Leveraging the biotechnological promise of the hagfish variable lymphocyte receptors: Tools for aquatic microbial diseases. Fish & Shellfish Immunology, 150, 109565. https://doi.org/10.1016/j.fsi.2024.109565
+[4] <a class=”ref” name="repebodies-ref4"></a> Waters, E. A., & Shusta, E. V. (2018). The variable lymphocyte receptor as an antibody alternative. Current Opinion in Biotechnology, 52, 74–79. https://doi.org/10.1016/j.copbio.2018.02.016
 
-[12] <a class=”ref” name="ref12"></a> McKitrick, T. R., Goth, C. K., Rosenberg, C. S., Nakahara, H., Heimburg-Molinaro, J., McQuillan, A. M., Falco, R., Rivers, N. J., Herrin, B. R., Cooper, M. D., & Cummings, R. D. (2020). Development of smart anti-glycan reagents using immunized lampreys. Communications Biology, 3(1), 91. https://doi.org/10.1038/s42003-020-0819-2
+[5] <a class=”ref” name="repebodies-ref5"></a> Han, B. W., Herrin, B. R., Cooper, M. D., & Wilson, I. A. (2008). Antigen Recognition by Variable Lymphocyte Receptors. Science, 321(5897), 1834–1837. https://doi.org/10.1126/science.1162484
 
-[13] <a class=”ref” name="ref13"></a> Appelt, E. A., Thoden, J. B., Dancy, C., Bachmeier, H. D., Gehrke, S. A., Staffenson, M. A., Rayment, I., Katt, M. E., Holden, H. M., & Shusta, E. V. (2025). A method for facile production of variable lymphocyte receptors using SHuffle Escherichia coli. Biotechnology Progress, 41(3), e3530. https://doi.org/10.1002/btpr.3530
+[6] <a class=”ref” name="repebodies-ref6"></a> Velikovsky, C. A., Deng, L., Tasumi, S., Iyer, L. M., Kerzic, M. C., Aravind, L., Pancer, Z., & Mariuzza, R. A. (2009). Structure of a lamprey variable lymphocyte receptor in complex with a protein antigen. Nature Structural & Molecular Biology, 16(7), 725–730. https://doi.org/10.1038/nsmb.1619
 
-[14] <a class=”ref” name="ref14"></a> Lee, S.-C., Park, K., Han, J., Lee, J., Kim, H. J., Hong, S., Heu, W., Kim, Y. J., Ha, J.-S., Lee, S.-G., Cheong, H.-K., Jeon, Y. H., Kim, D., & Kim, H.-S. (2012). Design of a binding scaffold based on variable lymphocyte receptors of jawless vertebrates by module engineering. Proceedings of the National Academy of Sciences, 109(9), 3299–3304. https://doi.org/10.1073/pnas.1113193109
+[7] <a class=”ref” name="repebodies-ref7"></a> Bassing, C. H., Swat, W., & Alt, F. W. (2002). The Mechanism and Regulation of Chromosomal V(D)J Recombination. Cell, 109(2), S45–S55. https://doi.org/10.1016/S0092-8674(02)00675-X
 
-[15] <a class=”ref” name="ref15"></a> Marino, M., Braun, L., Cossart, P., & Ghosh, P. (1999). Structure of the InlB Leucine-Rich Repeats, a Domain that Triggers Host Cell Invasion by the Bacterial Pathogen L. monocytogenes. Molecular Cell, 4(6), 1063–1072. https://doi.org/10.1016/S1097-2765(00)80234-8
+[8] <a class=”ref” name="repebodies-ref8"></a> Nagawa, F., Kishishita, N., Shimizu, K., Hirose, S., Miyoshi, M., Nezu, J., Nishimura, T., Nishizumi, H., Takahashi, Y., Hashimoto, S., Takeuchi, M., Miyajima, A., Takemori, T., Otsuka, A. J., & Sakano, H. (2007). Antigen-receptor genes of the agnathan lamprey are assembled by a process involving copy choice. Nature Immunology, 8(2), 206–213. https://doi.org/10.1038/ni1419
 
-[16] <a class=”ref” name="ref16"></a> Seo, H.-D., Lee, J., Kim, Y. J., Hantschel, O., Lee, S.-G., & Kim, H.-S. (2017). Alkaline phosphatase-fused *Repebody* as a new format of immuno-reagent for an immunoassay. Analytica Chimica Acta, 950, 184–191. https://doi.org/10.1016/j.aca.2016.11.013
+[9] <a class=”ref” name="repebodies-ref9"></a> Boehm, T., McCurley, N., Sutoh, Y., Schorpp, M., Kasahara, M., & Cooper, M. D. (2012). VLR-based adaptive immunity. Annual Review of Immunology, 30, 203–220. https://doi.org/10.1146/annurev-immunol-020711-075038
 
-[17] <a class=”ref” name="ref17"></a> Karimova, G., Pidoux, J., Ullmann, A., & Ladant, D. (1998). A bacterial two-hybrid system based on a reconstituted signal transduction pathway. Proceedings of the National Academy of Sciences, 95(10), 5752–5756. https://doi.org/10.1073/pnas.95.10.5752
+[10] <a class=”ref” name="repebodies-ref10"></a> Das, S., Boehm, T., Holland, S. J., Rast, J. P., Fontenla-Iglesias, F., Morimoto, R., Valadez, J. G., Heimroth, R. D., Hirano, M., & Cooper, M. D. (2023). Evolution of two distinct variable lymphocyte receptors in lampreys: VLRD and VLRE. Cell Reports, 42(8), 112933. https://doi.org/10.1016/j.celrep.2023.112933
 
-[18] <a class=”ref” name="ref18"></a> Battesti, A., & Bouveret, E. (2012). The bacterial two-hybrid system based on adenylate cyclase reconstitution in Escherichia coli. Methods, 58(4), 325–334. https://doi.org/10.1016/j.ymeth.2012.07.018 
+[11] <a class=”ref” name="repebodies-ref11"></a> Bela-ong, D. B., Kim, J., Thompson, K. D., & Jung, T. S. (2024). Leveraging the biotechnological promise of the hagfish variable lymphocyte receptors: Tools for aquatic microbial diseases. Fish & Shellfish Immunology, 150, 109565. https://doi.org/10.1016/j.fsi.2024.109565
 
-[19] <a class=”ref” name="ref19"></a> Gancedo, J. (2013). Biological roles of cAMP: variations on a theme in the different kingdoms of life. Biological Reviews, 88(3), 645-668. https://doi.org/10.1111/brv.12020
+[12] <a class=”ref” name="repebodies-ref12"></a> McKitrick, T. R., Goth, C. K., Rosenberg, C. S., Nakahara, H., Heimburg-Molinaro, J., McQuillan, A. M., Falco, R., Rivers, N. J., Herrin, B. R., Cooper, M. D., & Cummings, R. D. (2020). Development of smart anti-glycan reagents using immunized lampreys. Communications Biology, 3(1), 91. https://doi.org/10.1038/s42003-020-0819-2
 
-[20] <a class=”ref” name="ref20"></a> Carbonetti, N. H. (2010). Pertussis toxin and adenylate cyclase toxin: Key virulence factors of Bordetella pertussis and cell biology tools. Future Microbiology, 5(3), 455–469. https://doi.org/10.2217/fmb.09.133
+[13] <a class=”ref” name="repebodies-ref13"></a> Appelt, E. A., Thoden, J. B., Dancy, C., Bachmeier, H. D., Gehrke, S. A., Staffenson, M. A., Rayment, I., Katt, M. E., Holden, H. M., & Shusta, E. V. (2025). A method for facile production of variable lymphocyte receptors using SHuffle Escherichia coli. Biotechnology Progress, 41(3), e3530. https://doi.org/10.1002/btpr.3530
 
-[21] <a class=”ref” name="ref21"></a> Jung, B., & Hoilat, G. J. (2022). MacConkey Medium. In StatPearls. StatPearls Publishing. https://www.ncbi.nlm.nih.gov/books/NBK557394/
+[14] <a class=”ref” name="repebodies-ref14"></a> Lee, S.-C., Park, K., Han, J., Lee, J., Kim, H. J., Hong, S., Heu, W., Kim, Y. J., Ha, J.-S., Lee, S.-G., Cheong, H.-K., Jeon, Y. H., Kim, D., & Kim, H.-S. (2012). Design of a binding scaffold based on variable lymphocyte receptors of jawless vertebrates by module engineering. Proceedings of the National Academy of Sciences, 109(9), 3299–3304. https://doi.org/10.1073/pnas.1113193109
 
-[22] <a class=”ref” name="ref22"></a> X-Gal 1 g | Buy Online | Thermo ScientificTM | thermofisher.com. (n.d.). https://www.thermofisher.com/order/catalog/product/de/en/R0404
+[15] <a class=”ref” name="repebodies-ref15"></a> Marino, M., Braun, L., Cossart, P., & Ghosh, P. (1999). Structure of the InlB Leucine-Rich Repeats, a Domain that Triggers Host Cell Invasion by the Bacterial Pathogen L. monocytogenes. Molecular Cell, 4(6), 1063–1072. https://doi.org/10.1016/S1097-2765(00)80234-8
 
-[23] <a class=”ref” name="ref23"></a> Mary Aubry, Wei-An Wang, Yohan Guyodo, Eugénia Delacou, Jean-Michel Guigner, Olivier Espeli, Alice Lebreton, François Guyot, and Zoher Gueroui. Engineering E. coli for Magnetic Control and the Spatial Localization of Functions. ACS Synthetic Biology 2020 9 (11), 3030-3041. https://doi.org/10.1021/acssynbio.0c00286 
+[16] <a class=”ref” name="repebodies-ref16"></a> Seo, H.-D., Lee, J., Kim, Y. J., Hantschel, O., Lee, S.-G., & Kim, H.-S. (2017). Alkaline phosphatase-fused *Repebody* as a new format of immuno-reagent for an immunoassay. Analytica Chimica Acta, 950, 184–191. https://doi.org/10.1016/j.aca.2016.11.013
 
-[24] <a class=”ref” name="ref24"></a> Honarmand Ebrahimi, K., Hagedoorn, PL., Jongejan, J.A. et al. Catalysis of iron core formation in Pyrococcus furiosus ferritin. J Biol Inorg Chem 14, 1265–1274 (2009). https://doi.org/10.1007/s00775-009-0571-z
+[17] <a class=”ref” name="selection-ref1"></a> Karimova, G., Pidoux, J., Ullmann, A., & Ladant, D. (1998). A bacterial two-hybrid system based on a reconstituted signal transduction pathway. Proceedings of the National Academy of Sciences, 95(10), 5752–5756. https://doi.org/10.1073/pnas.95.10.5752
 
-[25] <a class=”ref” name="ref25"></a> Bai, L., Xie, T., Hu, Q. et al. Genome-wide comparison of ferritin family from Archaea, Bacteria, Eukarya, and Viruses: its distribution, characteristic motif, and phylogenetic relationship. Sci Nat 102, 64 (2015). https://doi.org/10.1007/s00114-015-1314-3
+[18] <a class=”ref” name="selection-ref2"></a> Battesti, A., & Bouveret, E. (2012). The bacterial two-hybrid system based on adenylate cyclase reconstitution in Escherichia coli. Methods, 58(4), 325–334. https://doi.org/10.1016/j.ymeth.2012.07.018 
 
-[26] <a class=”ref” name="ref26"></a> Yasmin J. Dias, Alexander Kolbasov, Suman Sinha-Ray, Behnam Pourdeyhimi, Alexander L. Yarin. Theoretical and experimental study of dissolution mechanism of cellulose. Journal of Molecular Liquids, Volume 312, 2020, 113450, ISSN 0167-7322, https://doi.org/10.1016/j.molliq.2020.113450.
+[19] <a class=”ref” name="selection-ref3"></a> Gancedo, J. (2013). Biological roles of cAMP: variations on a theme in the different kingdoms of life. Biological Reviews, 88(3), 645-668. https://doi.org/10.1111/brv.12020
+
+[20] <a class=”ref” name="selection-ref4"></a> Carbonetti, N. H. (2010). Pertussis toxin and adenylate cyclase toxin: Key virulence factors of Bordetella pertussis and cell biology tools. Future Microbiology, 5(3), 455–469. https://doi.org/10.2217/fmb.09.133
+
+[21] <a class=”ref” name="selection-ref5"></a> Jung, B., & Hoilat, G. J. (2022). MacConkey Medium. In StatPearls. StatPearls Publishing. https://www.ncbi.nlm.nih.gov/books/NBK557394/
+
+[22] <a class=”ref” name="selection-ref6"></a> X-Gal 1 g | Buy Online | Thermo ScientificTM | thermofisher.com. (n.d.). https://www.thermofisher.com/order/catalog/product/de/en/R0404
+
+[23] <a class=”ref” name="selection-ref7"></a> Mary Aubry, Wei-An Wang, Yohan Guyodo, Eugénia Delacou, Jean-Michel Guigner, Olivier Espeli, Alice Lebreton, François Guyot, and Zoher Gueroui. Engineering E. coli for Magnetic Control and the Spatial Localization of Functions. ACS Synthetic Biology 2020 9 (11), 3030-3041. https://doi.org/10.1021/acssynbio.0c00286 
+
+[24] <a class=”ref” name="selection-ref8"></a> Honarmand Ebrahimi, K., Hagedoorn, PL., Jongejan, J.A. et al. Catalysis of iron core formation in Pyrococcus furiosus ferritin. J Biol Inorg Chem 14, 1265–1274 (2009). https://doi.org/10.1007/s00775-009-0571-z
+
+[25] <a class=”ref” name="selection-ref9"></a> Bai, L., Xie, T., Hu, Q. et al. Genome-wide comparison of ferritin family from Archaea, Bacteria, Eukarya, and Viruses: its distribution, characteristic motif, and phylogenetic relationship. Sci Nat 102, 64 (2015). https://doi.org/10.1007/s00114-015-1314-3
+
+[26] <a class=”ref” name="selection-ref10"></a> Yasmin J. Dias, Alexander Kolbasov, Suman Sinha-Ray, Behnam Pourdeyhimi, Alexander L. Yarin. Theoretical and experimental study of dissolution mechanism of cellulose. Journal of Molecular Liquids, Volume 312, 2020, 113450, ISSN 0167-7322, https://doi.org/10.1016/j.molliq.2020.113450.
 
