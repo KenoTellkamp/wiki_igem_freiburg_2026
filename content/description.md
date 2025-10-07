@@ -20,7 +20,7 @@ toc:
       - id: "h1-2"
         text: "Progress"
       - id: "h2-3"
-        text: "Unfinished Buisness"
+        text: "Unfinished Business"
   - id: "h3"
     text: <i>Repebodies</i>
     subpoints:
