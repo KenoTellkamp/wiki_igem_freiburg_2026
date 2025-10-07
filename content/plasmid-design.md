@@ -86,11 +86,11 @@ This plasmid is missing one link
   img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp" 
   Plasmid-name="pMS366"
   href="../" >}}
-  In order to test the retron recombineering system against our gene of interest, we engineered a pMS366 derivative containing retron ncRNAs that target the Repebody’s repeat region. This allows us to exchange one repeat variant with another. Here, we introduced two different ncRNA sequences, each of which causes a mutation in the repeats and thereby generating  different *Repebody* variants. This particular setup is intended to demonstrate a key feature of our approach: the ability to introduce substantial variability into the *Repebody* by inserting a variable number of ncRNAs. With this we can create a vast library of possible *Repebodies*.  
+  In order to test the retron recombineering system against our gene of interest, we engineered a pMS366 derivative containing retron ncRNAs that target the *Repebody*'s repeat region. This allows us to exchange one repeat variant with another. Here, we introduced two different ncRNA sequences, each of which causes a mutation in the repeats and thereby generating  different *Repebody* variants. This particular setup is intended to demonstrate a key feature of our approach: the ability to introduce substantial variability into the *Repebody* by inserting a variable number of ncRNAs. With this we can create a vast library of possible *Repebodies*.  
   {{< /pd-carousel-item>}}
 {{< /plasmid-design >}}
 
-## Repebody
+## *Repebody*
 
 {{< plasmid-design >}}
   This plasmid is missing some links

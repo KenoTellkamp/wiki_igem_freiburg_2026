@@ -270,7 +270,7 @@ button-id="pcdfduet1-egfp-mcherry-cloning" >}}
 <!-- Selection -->
 ### Selection {.sub-points #h1-3}
 {{< protocol-content 
-name="pKNT25-unmodified-mCherry-binding Repebody-6xHis" 
+name="pKNT25-unmodified-mCherry-binding *Repebody*-6xHis" 
 button-id="pknt25-unmodified-repebody-6xhis" >}}
 {{< pdf name="cloning/2025-08-18-pknt25-unmodified-repebody-6xhis">}}
 
@@ -278,7 +278,7 @@ button-id="pknt25-unmodified-repebody-6xhis" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="pKNT25-unmodified-mCherry-binding Repebody-6xHis-GGS" 
+name="pKNT25-unmodified-mCherry-binding *Repebody*-6xHis-GGS" 
 button-id="pknt25-unmodified-repebody-6xhis-ggs" >}}
 {{< pdf name="cloning/2025-09-13-pknt25-unmodified-repebody-6xhis-ggs">}}
 
@@ -286,7 +286,7 @@ button-id="pknt25-unmodified-repebody-6xhis-ggs" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="pKNT25-ssDNA-optimized-mCherry-binding Repebody-6xHis" 
+name="pKNT25-ssDNA-optimized-mCherry-binding *Repebody*-6xHis" 
 button-id="pknt25-ssdna-optimized-repebody-6xhis" >}}
 {{< pdf name="cloning/2025-09-13-pknt25-ssdna-optimized-repebody-6xhis">}}
 
@@ -294,7 +294,7 @@ button-id="pknt25-ssdna-optimized-repebody-6xhis" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="pKNT25-ssDNA-optimized-mCherry-binding Repebody-6xHis-GGS" 
+name="pKNT25-ssDNA-optimized-mCherry-binding *Repebody*-6xHis-GGS" 
 button-id="pknt25-ssdna-optimized-repebody-6xhis-ggs" >}}
 {{< pdf name="cloning/2025-09-13-pknt25-ssdna-optimized-repebody-6xhis-ggs">}}
 
@@ -302,7 +302,7 @@ button-id="pknt25-ssdna-optimized-repebody-6xhis-ggs" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="pKT25-unmodified-mCherry-binding Repebody-6xHis" 
+name="pKT25-unmodified-mCherry-binding *Repebody*-6xHis" 
 button-id="pkt25-unmodified-repebody-6xhis" >}}
 {{< pdf name="cloning/2025-09-13-pkt25-unmodified-repebody-6xhis">}}
 
@@ -310,7 +310,7 @@ button-id="pkt25-unmodified-repebody-6xhis" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="pKT25-unmodified-mCherry-binding Repebody-6xHis-GGS" 
+name="pKT25-unmodified-mCherry-binding *Repebody*-6xHis-GGS" 
 button-id="pkt25-unmodified-repebody-6xhis-ggs" >}}
 {{< pdf name="cloning/2025-08-12-pkt25-unmodified-repebody-6xhis-ggs">}}
 
@@ -318,7 +318,7 @@ button-id="pkt25-unmodified-repebody-6xhis-ggs" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="pKT25-ssDNA-optimized-mCherry-binding Repebody-6xHis" 
+name="pKT25-ssDNA-optimized-mCherry-binding *Repebody*-6xHis" 
 button-id="pkt25-ssdna-optimized-repebody-6xhis" >}}
 {{< pdf name="cloning/2025-09-13-pkt25-ssdna-optimized-repebody-6xhis">}}
 
@@ -326,7 +326,7 @@ button-id="pkt25-ssdna-optimized-repebody-6xhis" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="pKT25-ssDNA-optimized-mCherry-binding Repebody-6xHis-GGS" 
+name="pKT25-ssDNA-optimized-mCherry-binding *Repebody*-6xHis-GGS" 
 button-id="pkt25-ssdna-optimized-repebody-6xhis-ggs" >}}
 {{< pdf name="cloning/pkt25-ssdna-optimized-repebody-6xhis-ggs">}}
 
@@ -575,7 +575,7 @@ button-id="western-blot-for-mcherry-ha-and-egfp-ha-lysate-sample-2" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="IP- Binding assay: Unmodified Repebody to mCherry & EGFP" 
+name="IP- Binding assay: Unmodified *Repebody* to mCherry & EGFP" 
 button-id="ip-binding-assay-unmodified-repebody-to-mcherry-and-egfp" >}}
 {{< pdf name="repebody/2025-09-22-ip-binding-assay-unmodified-repebody-to-mcherry-and-egfp">}}
 
@@ -583,7 +583,7 @@ button-id="ip-binding-assay-unmodified-repebody-to-mcherry-and-egfp" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="IP- Binding assay: Unmodified Repebody to mCherry & EGFP (2)" 
+name="IP- Binding assay: Unmodified *Repebody* to mCherry & EGFP (2)" 
 button-id="ip-binding-assay-unmodified-repebody-to-mcherry-and-egfp" >}}
 {{< pdf name="repebody/2025-09-30-ip-binding-assay-unmodified-repebody-to-mcherry-and-egfp-2">}}
 
@@ -591,7 +591,7 @@ button-id="ip-binding-assay-unmodified-repebody-to-mcherry-and-egfp" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="IP- Binding assay: ssDNA Repebody & Unmodified Repebody to mCherry & EGFP" 
+name="IP- Binding assay: ssDNA *Repebody* & Unmodified *Repebody* to mCherry & EGFP" 
 button-id="ip-binding-assay-ssdna-repebody-and-unmodified-repebody-to-mcherry-and-egfp" >}}
 {{< pdf name="repebody/2025-09-30-ip-binding-assay-ssdna-repebody-and-unmodified-repebody-to-mcherry-and-egfp">}}
 
@@ -941,7 +941,7 @@ button-id="microscopy-single-transfection-degraders" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="FACS/WB: Repebody degradation + EBSS" 
+name="FACS/WB: *Repebody* degradation + EBSS" 
 button-id="facswb-repebody-degradation-ebss" >}}
 {{< pdf name="mammaliancells/2025-09-18-facswb-repebody-degradation-ebss">}}
 
