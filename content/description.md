@@ -102,10 +102,10 @@ toc:
 
   VLRs fold into a crescent shape, with the concave antigen-binding surface presenting the variable amino acids in the LRRVs <a class="ref" href="#repebodies-ref2">[2]</a>. A peptide loop from the LRRCT region extends over the antigen-binding surface and can further influence binding specificity <a class="ref" href="#repebodies-ref5">[5,</a><a class="ref" href="#repebodies-ref6">6]</a>.
 
-  {{< figure
-  src=""
+ {{< figure
+  src="https://static.igem.wiki/teams/5672/figures/repebody/horizontalvlrs.svg"
   alt="2D-projection of VLR 3D-structure"
-  caption="**Figure 2:** 2D-projection of VLR 3D-structure. N-terminus on the left, C-terminus on the right. Variable leucine rich repeats (LRRVs) colored in light blue, yellow, red and orange. Adapted from PDB: 3G39">}}
+  caption="**Figure 2:** 2D-projection of VLR 3D-structure. N-terminus on the left, C-terminus on the right. Variable leucine rich repeats (LRRVs) colored in light blue, yellow and orange. Adapted from PDB: 5UFC">}}
 
   ### VLR diversity {#h2-2}
   Unlike antibodies, which are created through V(D)J (Variable-Diversity-Joining) recombination by combining gene fragments <a class="ref" href="#repebodies-ref7">[7]</a>, VLRs achieve diversity through a different type of gene rearrangement. VLRs are expressed from just a single gene that is flanked by many cassette sequences, which encode variable LRRs. Each cassette can consist of one or multiple LRRVs of different amino acid composition. During development of the immune cell a random array of these cassettes is copied into the incomplete germ-line VLR gene, creating a vast pool of diverse antigen-binding receptors in a process similar to gene conversion or copy choice <a class="ref" href="#repebodies-ref8">[8,</a><a class="ref" href="#repebodies-ref9">9,</a><a class="ref" href="#repebodies-ref10">10]</a>.
