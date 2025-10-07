@@ -281,55 +281,52 @@ caption="**Figure 2:** 2D-projection of VLR 3D-structure. N-terminus on the left
 
 ## Selection {#h5}
 ### BACTH {#h5-1}
-  I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
-  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
-  Let them all be individuals. We'll put some happy little leaves here and there. These things happen automatically.
-  All you have to do is just let them happen. Everyone wants to enjoy the good parts - but you have to build the framework first. 
-  Let's do that again. I'm gonna start with a little Alizarin crimson and a touch of Prussian blue. 
-  The very fact that you're aware of suffering is enough reason to be overjoyed that you're alive and can experience it. If you do too much it's going to lose its effectiveness. 
-  If you don't think every day is a good day - try missing a few. You'll see. In life you need colors. Fluff it up a little and hypnotize it. We can fix anything. Automatically, 
-  all of these beautiful, beautiful things will happen. There we go. Look at them little <a id="stickbug" href="https://www.youtube.com/watch?v=rsDTJpsjxgs"title=";)">rascals</a>.
+  The Bacterial Adenylate Cyclase Two Hybrid (BACTH) system was developed in 1998 by Karimova et al. <a class=”ref” href="#ref17">[17]</a>. It is based on the reconstitution of the activity of a split adenylate cyclase and is used to detect protein-protein interactions. The BACTH system is capable of detecting the interaction between two cytoplasmic or inner membrane bound proteins <a class=”ref” href="#ref18">[18]</a>. 
+
+  Adenylate cyclase catalyses the conversion of ATP to cyclic AMP (cAMP), an important second messenger not only in bacteria, but also in mammalian cells <a class=”ref” href="#ref19">[19]</a>. The BACTH system uses parts of the adenylate cyclase toxin from the bacterium *Bordetella pertussis*. In its natural context, after being secreted by *B. pertussis*, the toxin invades the mammalian host cell through a tunnel-forming hemolytic domain at its C-terminus. In the host, it binds to the mammalian protein calmodulin. The resulting conformational changes activate the catalytic properties of the adenylate cyclase. This leads to elevated intracellular cAMP levels in the invaded cell and disrupts many cellular signaling pathways <a class=”ref” href="#ref20">[20]</a>. 
+
+  The BACTH system uses only the catalytic domain and the calmodulin-binding site of the adenylate cyclase. The hemolytic domain of the toxin is excluded. It was discovered that the catalytic and calmodulin binding sites, also called T25 and T18 respectfully, can be separated into two inactive subunits, inactivating the adenylate cyclase. If both subunits are put in close proximity the enzymatic activity is restored. The BACTH system takes advantage of this by fusing the two subunits to proteins of interest. If the proteins, also called ‘prey’ and ‘bait’, interact, functional complementation occurs and the adenylate cyclase synthesizes cAMP from ATP <a class=”ref” href="#ref18">[18]</a>.
+
+  In *E. coli*, cAMP can bind to the cAMP receptor protein (CRP), also known as catabolite activator protein (CAP). The cAMP-CRP complex can bind to specific DNA sequences and act as a transcription activator <a class=”ref” href="#ref19">[19]</a>. Among other processes the cAMP-CRP complex can also activate the lactose and maltose operons, allowing for these sugars to be metabolized <a class=”ref” href="#ref18">[18]</a>. Therefore, one can monitor protein-protein interactions by assessing the ability of engineered E. coli cells, lacking their native adenylate cyclase, to metabolize sugars such as lactose or maltose.
 
 #### Protein interaction - reporter gene activation {#h5-1-1}
-  I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
-  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
-  Let them all be individuals. We'll put some happy little leaves here and there. These things happen automatically.
-  All you have to do is just let them happen. Everyone wants to enjoy the good parts - but you have to build the framework first. 
-  Let's do that again. I'm gonna start with a little Alizarin crimson and a touch of Prussian blue. 
-  The very fact that you're aware of suffering is enough reason to be overjoyed that you're alive and can experience it. If you do too much it's going to lose its effectiveness. 
-  If you don't think every day is a good day - try missing a few. You'll see. In life you need colors. Fluff it up a little and hypnotize it. We can fix anything. Automatically, 
-  all of these beautiful, beautiful things will happen. There we go. Look at them little <a id="stickbug" href="https://www.youtube.com/watch?v=rsDTJpsjxgs"title=";)">rascals</a>.
+  In order to test whether two proteins interact, they are each fused to one of the subunits. These fusion proteins are introduced into an *E. coli* strain that lacks its endogenous adenylate cyclase. Such bacteria are unable to use lactose or maltose as an energy source, since cAMP is needed to express the necessary genes. If the proteins fused to the adenylate cyclase subunits interact, cAMP is produced, enabling the expression of proteins under control of the lactose or maltose operon. Different readout assays can be used to detect the activation of these operons <a class=”ref” href="#ref18">[18]</a>. 
+
 
 #### Colony agar assays {#h5-1-2}
-  I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
-  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
-  Let them all be individuals. We'll put some happy little leaves here and there. These things happen automatically.
-  All you have to do is just let them happen. Everyone wants to enjoy the good parts - but you have to build the framework first. 
-  Let's do that again. I'm gonna start with a little Alizarin crimson and a touch of Prussian blue. 
-  The very fact that you're aware of suffering is enough reason to be overjoyed that you're alive and can experience it. If you do too much it's going to lose its effectiveness. 
-  If you don't think every day is a good day - try missing a few. You'll see. In life you need colors. Fluff it up a little and hypnotize it. We can fix anything. Automatically, 
-  all of these beautiful, beautiful things will happen. There we go. Look at them little <a id="stickbug" href="https://www.youtube.com/watch?v=rsDTJpsjxgs"title=";)">rascals</a>.
+  The bacteria can be grown on MacConkey agar. MacConkey agar contains the pH-indicator neutral-red, which can detect pH-changes, caused by acidic byproducts of the lactose metabolism <a class=”ref” href="#ref21">[21]</a>. Pink-colored colonies indicate cAMP production and therefore that the proteins fused to the adenylate cyclase subunits are interacting, while off-white colonies suggest the opposite <a class=”ref” href="#ref18">[18]</a><a class=”ref” href="#ref21">[21]</a>. 
+  An alternative to MacConkey agar is X-Gal. X-Gal can be cleaved by the beta-galactosidase, encoded by the lac-operon, into galactose and 4-chloro-3-bromoindigo <a class=”ref” href="#ref22">[22]</a>, which can self-dimerize to form a blue dye. Blue colonies indicate an interaction between the pro
 
 #### Growth-based assays {#h5-1-3}
-  I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
-  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
-  Let them all be individuals. We'll put some happy little leaves here and there. These things happen automatically.
-  All you have to do is just let them happen. Everyone wants to enjoy the good parts - but you have to build the framework first. 
-  Let's do that again. I'm gonna start with a little Alizarin crimson and a touch of Prussian blue. 
-  The very fact that you're aware of suffering is enough reason to be overjoyed that you're alive and can experience it. If you do too much it's going to lose its effectiveness. 
-  If you don't think every day is a good day - try missing a few. You'll see. In life you need colors. Fluff it up a little and hypnotize it. We can fix anything. Automatically, 
-  all of these beautiful, beautiful things will happen. There we go. Look at them little <a id="stickbug" href="https://www.youtube.com/watch?v=rsDTJpsjxgs"title=";)">rascals</a>.
+  Another readout confirming targeted protein interaction is the activation of the lactose or maltose operon. When bacteria are grown on minimal M63 agar supplemented only with lactose or maltose, survival depends on restored adenylate cyclase activity. If the fusion proteins interact, cAMP production enables operon expression, which allows the cells to metabolize the sugar and grow. In contrast, bacteria expressing non-interacting fusion proteins fail to generate cAMP and cannot survive under these conditions <a class=”ref” href="#ref18">[18]</a>.
+
+#### Conclusion {#h5-1-4}
+  For the Concave toolbox we need a reliable and high-throughput selection system, capable of screening large libraries of various *Repebodies*, for the one with the desired target protein. This system would also need to function in life bacteria, as this would make sequencing of the selected *Repebody* significantly easier.
+  The BACTH system might be suitable to be applied in the Concave toolbox. It functions *in vivo*, which means that the *Repebodies* in selected clones can easily be sequenced and produced. A growth based assay could especially be well suited to select single functional *Repebody*-target combinations from a large library. Finally it may also be possible to adapt it to be high-throughput, using simple automation solutions. 
+  Because of these characteristics, we decided to test the BACTH system on its applicability in at the Concave toolbox (see <a href=”/freiburg/results/”>results</a><a href=”/freiburg/engineering/”>engineering cycle</a> pages).
 
 ### Cell-Surface presentation {#5-2}
 #### Magnetic selection {#h5-2-1}
-  I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
-  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
-  Let them all be individuals. We'll put some happy little leaves here and there. These things happen automatically.
-  All you have to do is just let them happen. Everyone wants to enjoy the good parts - but you have to build the framework first. 
-  Let's do that again. I'm gonna start with a little Alizarin crimson and a touch of Prussian blue. 
-  The very fact that you're aware of suffering is enough reason to be overjoyed that you're alive and can experience it. If you do too much it's going to lose its effectiveness. 
-  If you don't think every day is a good day - try missing a few. You'll see. In life you need colors. Fluff it up a little and hypnotize it. We can fix anything. Automatically, 
-  all of these beautiful, beautiful things will happen. There we go. Look at them little <a id="stickbug" href="https://www.youtube.com/watch?v=rsDTJpsjxgs"title=";)">rascals</a>.
+  We are developing the magnetic selection system based on a publication by Aubrey et al. <a class=”ref” href="#ref23">[23]</a> The magnetic *E.coli* cells were designed by overexpressing a fusion construct of mCherry and ferritin. 
+  Ferritin from Pyroccocus Furiosus is a homo-24-meric protein central to iron storage. Ferritins exist in all domains of life and are mainly used to prevent hydroxyl radical formation by shielding the iron from hydrogen peroxide and storing it in the less reactive Fe(III) form <a class=”ref” href="#ref25">[25]</a>. The subunits assemble into a hollow spherical structure, the center of which is used to store a ferrihydrite-like mineral core <a class=”ref” href="#ref24">[24]</a>. Each subunit contains an active centre which can oxidize Fe2+ to Fe3+, using oxygen as the electron acceptor.
+  By fusing each of the ferritin subunits to mCherry and overexpressing the resulting construct, the proteins aggregate and begin to degrade, leading to the formation of magnetic iron oxide inclusion bodies. <a class=”ref” href="#ref23">[23]</a><br>
+  {{< figure 
+  src="missing" 
+  alt="Basic structure of a VLR protein" 
+  caption="**Fig. X-1**: Magnetic particle being pulled on by a magnet.">}}
+  To implement a novel selection approach we plan to modify the magnetic *E. coli* described in this article by attaching the target antigen on their surface via a SpyTag/SpyCatcher-system. In turn, another strain of bacteria, expressing our randomized *Repebodies* on their surface, would be able to bind the target antigen, depending on their *Repebodies* binding affinity (see Fig. X below). 
+  {{< figure 
+  src="missing" 
+  alt="Basic structure of a VLR protein" 
+  caption="**Figure X**: Only some of the *Repebodies* can bind the protein of interest (POI) attached to the magnetic bacteria">}}
+  A mixture of magnetic bacteria presenting the target antigen and bacteria with a functional *Repebody* can then be pulled out of the culture using a magnet.
+  {{< figure 
+  src="missing" 
+  alt="Basic structure of a VLR protein" 
+  caption="**Figure X+1**: Magnetic bacteria with attached *Repebody*-presenting bacteria forming a pellet under the influence of a magnetic field."
+  >}}
+  The *Repebody* presenting strain is then further selected from the mixture using antibiotic resistance. To select the optimal antigen-binding *Repebody*, we further assess  single colonies with our previously established assays. 
+
 
 #### Cellulose-Gel selection {#h5-2-2}
   I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
@@ -412,4 +409,22 @@ No text here yet
 [15] <a class=”ref” name="ref15"></a> Marino, M., Braun, L., Cossart, P., & Ghosh, P. (1999). Structure of the InlB Leucine-Rich Repeats, a Domain that Triggers Host Cell Invasion by the Bacterial Pathogen L. monocytogenes. Molecular Cell, 4(6), 1063–1072. https://doi.org/10.1016/S1097-2765(00)80234-8
 
 [16] <a class=”ref” name="ref16"></a> Seo, H.-D., Lee, J., Kim, Y. J., Hantschel, O., Lee, S.-G., & Kim, H.-S. (2017). Alkaline phosphatase-fused *Repebody* as a new format of immuno-reagent for an immunoassay. Analytica Chimica Acta, 950, 184–191. https://doi.org/10.1016/j.aca.2016.11.013
+
+[17] <a class=”ref” name="ref17"></a> Karimova, G., Pidoux, J., Ullmann, A., & Ladant, D. (1998). A bacterial two-hybrid system based on a reconstituted signal transduction pathway. Proceedings of the National Academy of Sciences, 95(10), 5752–5756. https://doi.org/10.1073/pnas.95.10.5752
+
+[18] <a class=”ref” name="ref18"></a> Battesti, A., & Bouveret, E. (2012). The bacterial two-hybrid system based on adenylate cyclase reconstitution in Escherichia coli. Methods, 58(4), 325–334. https://doi.org/10.1016/j.ymeth.2012.07.018 
+
+[19] <a class=”ref” name="ref19"></a> Gancedo, J. (2013). Biological roles of cAMP: variations on a theme in the different kingdoms of life. Biological Reviews, 88(3), 645-668. https://doi.org/10.1111/brv.12020
+
+[20] <a class=”ref” name="ref20"></a> Carbonetti, N. H. (2010). Pertussis toxin and adenylate cyclase toxin: Key virulence factors of Bordetella pertussis and cell biology tools. Future Microbiology, 5(3), 455–469. https://doi.org/10.2217/fmb.09.133
+
+[21] <a class=”ref” name="ref21"></a> Jung, B., & Hoilat, G. J. (2022). MacConkey Medium. In StatPearls. StatPearls Publishing. https://www.ncbi.nlm.nih.gov/books/NBK557394/
+
+[22] <a class=”ref” name="ref22"></a> X-Gal 1 g | Buy Online | Thermo ScientificTM | thermofisher.com. (n.d.). https://www.thermofisher.com/order/catalog/product/de/en/R0404
+
+[23] <a class=”ref” name="ref23"></a> Mary Aubry, Wei-An Wang, Yohan Guyodo, Eugénia Delacou, Jean-Michel Guigner, Olivier Espeli, Alice Lebreton, François Guyot, and Zoher Gueroui. Engineering E. coli for Magnetic Control and the Spatial Localization of Functions. ACS Synthetic Biology 2020 9 (11), 3030-3041. https://doi.org/10.1021/acssynbio.0c00286 
+
+[24] <a class=”ref” name="ref24"></a> Honarmand Ebrahimi, K., Hagedoorn, PL., Jongejan, J.A. et al. Catalysis of iron core formation in Pyrococcus furiosus ferritin. J Biol Inorg Chem 14, 1265–1274 (2009). https://doi.org/10.1007/s00775-009-0571-z
+
+[25] <a class=”ref” name="ref25"></a> Bai, L., Xie, T., Hu, Q. et al. Genome-wide comparison of ferritin family from Archaea, Bacteria, Eukarya, and Viruses: its distribution, characteristic motif, and phylogenetic relationship. Sci Nat 102, 64 (2015). https://doi.org/10.1007/s00114-015-1314-3
 
