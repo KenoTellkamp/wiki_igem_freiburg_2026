@@ -17,6 +17,9 @@ toc:
 js: "plasmid-design.js"
 ---
 
+<span style="font-size: 5vh">MAKE SURE ALL PLASMID NAMES ARE pIG-NUMBERS AND LINK TO THE PLASMID LIST!!!</span>
+
+
 ## Retrons
 
 {{< plasmid-design >}}
@@ -130,6 +133,62 @@ This plasmid is missing one link
   {{< /pd-carousel-item>}}
 {{< /plasmid-design >}}
 
+
+## Selection
+
+{{< plasmid-design >}}
+  This plasmid is missing some links
+  {{< pd-carousel-item  
+  Title="pKNT25 Backbone"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pKNT25"
+  href="../" >}}
+  The first part of the two-hybrid system consists of a *Repebody*-carrying plasmid. For those we used two slightly different backbones, shown here and on the next slide. The pKNT25 backbone has a wild-type lac promoter and no terminator. Besides the p15A origin of replication, originating from the natural *E. coli* plasmid p15A and generating a medium number of replications, it carries a neomycin resistance gene (neoR), controlled by an nptII promoter.  The resistance gene also works against kanamycin, because both of the antibiotics belong to the aminoglycosides. Therefore, in this instance, their structural differences are negligible, allowing us to use kanamycin as a way to verify successful cloning and as experimental validation in the laboratory. Additionally, the plasmid encodes for the T25 subunit, which is a fragment of the *Bordetella pertussis* adenylate cyclase toxin (CyaA). As shown in the picture on the left, on this backbone, the MCS is on the N-terminal side of the T25 subunit.
+  {{< /pd-carousel-item>}}
+
+  {{< pd-carousel-item  
+  Title="pKT25 Backbone"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pKT25"
+  href="../" >}}
+  The pKT25 backbone is very similar to pKNT25. The main difference is that the MCS is now on the C-terminal side of the T25 subunit. Both *Repebodies* (the unmodified mCherry-binding and the ssDNA-optimized mCherry-binding variant) were cloned individually into the multiple cloning sites of the *Repebody* plasmids. They both have a His-Tag for experimental validation via [dot-blot](/freiburg/results/#h4-2). For each combination, we additionally cloned a plasmid with a GGS-linker between the fusion protein and the T25-subunit. This was done to increase the flexibility of the *Repebody*, resulting in 8 different constructs. Four constructs with pKNT25 as backbone, and four with pKT25.
+  {{< /pd-carousel-item>}}
+
+  {{< pd-carousel-item  
+  Title="Plasmid"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pKNT25 - ssDNA-optimized-mCherry-binding Repebody - 6xHis - GGS"
+  href="../" >}}
+  The pKNT25 - ssDNA-optimized-mCherry-binding *Repebody* - 6xHis - GGS plasmid is one of the before-mentioned constructs. Here, it serves as an example to show all the different features. The ssDNA-optimized-mCherry-binding *Repebody* with a His-Tag, cloned into the backbone on the N-terminal side of the T25 subunit. In between you can see the GGS-linker.
+  {{< /pd-carousel-item>}}
+{{< /plasmid-design >}}
+
+{{< plasmid-design >}}
+  This plasmid is missing some links
+  {{< pd-carousel-item  
+  Title="pUT18 Backbone"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pUT18"
+  href="../" >}}
+  The first part of the two-hybrid system consists of an mCherry-carrying plasmid. The set-up is very similar to how we cloned the *Repebody* plasmids. Again, we used two slightly different backbones, shown here and on the next slide, with an example plasmid on the third slide. The pUT18 backbone has a wild-type lac promoter and no terminator. It contains the high-copy number origin of replication ColE1 and an ampicillin resistance gene (ampR) controlled by an amp promoter, used to verify cloning and validate our experiments.  This plasmid encodes for the T18 subunit, which is the other fragment of CyaA. As shown in the picture on the left, on this backbone, the MCS is on the N-terminal side of the T18 subunit.
+  {{< /pd-carousel-item>}}
+
+  {{< pd-carousel-item  
+  Title="pUT18C Backbone"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pUT18C"
+  href="../" >}}
+  As with the *Repebody* plasmids, the main difference between the pUT18 and pUT18C backbones is the position of the fusion protein relative to the respective subunit. Here, the MCS is on the C-terminal side of T18. We cloned both mCherry and eGFP individually into the multiple cloning sites of the two plasmids. The mCherry is to be bound by the mCherry-binding *Repebody*, enabling the two CyaA fragments to interact, and the eGFP serves as a negative control. They both have an HA-Tag for experimental validation via [dot-blot](/freiburg/results/#h4-2). For each combination, we additionally cloned a plasmid with a GGS-linker between the fusion protein and the T18-subunit. This was done to increase the flexibility of the fluorescent protein and assess whether it impacts the interaction between the CyaA subunits, resulting in 8 different constructs. Four constructs with pUT18 as backbone, and four with pUT18C.
+  {{< /pd-carousel-item>}}
+
+  {{< pd-carousel-item  
+  Title="Plasmid"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pUT18C - mCherry - HA - GGS"
+  href="../" >}}
+  The pUT18C - mCherry - HA - GGS plasmid is one of the before-mentioned constructs. Here, it serves as an example to show all the different features. mCherry with an HA-Tag, cloned into the backbone on the C-terminal side of the T18 subunit. In between you can see the GGS-linker.
+  {{< /pd-carousel-item>}}
+{{< /plasmid-design >}}
 
 ## Ref {#h3}
 <div class="f5"> 
