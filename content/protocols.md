@@ -95,7 +95,7 @@ button-id="qualitative-assay" >}}
 {{< protocol-content 
 name="BACTH - Dot-blot" 
 button-id="dot-blot" >}}
-{{< pdf name="bacth/general/dot-blot">}}
+{{< pdf name="bacth/general/doot-blot">}}
 
 {{< /pdf >}}
 {{< /protocol-content >}}
