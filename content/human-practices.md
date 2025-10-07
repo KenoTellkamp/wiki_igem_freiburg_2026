@@ -819,7 +819,7 @@ fullname="University Freiburg Biology Faculty Day and Summer Symposium" >}}
 
 
 
-<div class="dn" style="margin: 5%;"> <!-- class="dn db-m" -->
+<div class="dn" style="margin: 5%;"> <!-- class="db dn-ns" -->
     <div class="nested-copy-line-height lh-copy tj f4 nested-links w-100 box-with-shadow" id="jung-text">
         <h3>Prof. Dr. Manfred Jung</h3>
         Text about Jung here
