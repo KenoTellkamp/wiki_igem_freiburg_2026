@@ -42,13 +42,14 @@ toc:
 ---
 
 ## Introduction {#h1}
-  The goal of our project is to develop a modular and scalable toolkit utilizing *Repebodies* in *E. coli* as an alternative to antibodies, thereby improving accessibility and expanding therapeutic applications. Antibodies are indispensable tools in immunity, diagnostics, and research. However, significant limitations remain in high production costs, lengthy development timelines, and challenges in large-scale manufacturing. These restrict broader accessibility and commercial viability, especially for smaller research groups. Moreover, issues of efficacy and adverse effects remain significant barriers to therapeutic application <a class=”ref” href="#ref1">[1]</a><a class=”ref” href="#ref2">[2]</a>.
+  The goal of our project is to develop a modular and scalable toolkit utilizing *Repebodies* in *E. coli* as an alternative to antibodies, thereby improving accessibility and expanding therapeutic applications. Antibodies are indispensable tools in immunity, diagnostics, and research. However, significant limitations remain in high production costs, lengthy development timelines, and challenges in large-scale manufacturing. These restrict broader accessibility and commercial viability, especially for smaller research groups. <a class=”ref” href="#ref1">[1]</a><a class=”ref” href="#ref2">[2]</a>.
 
   To address these challenges, we propose *Repebodies* as an alternative scaffold. Using the retron system, we generate mutations within the leucine rich repeat domains to enhance specificity and sensitivity while maintaining modularity. 
   To systematically optimize this platform, we structure our work into three engineering cycles: 
+
 <ul>
-<li>Repebody design and Retron mutagenesis</li>
-<li>Binding assay</li>
+<li>Binding assays and Repebody characterization</li>
+<li>Retrons</li>
 <li>Selection</li>
 </ul>
 
