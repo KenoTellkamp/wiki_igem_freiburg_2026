@@ -49,11 +49,11 @@ toc:
 ---
 
 ## ssDNA optimized *Repebody* characterization {#h2}
-This page will encompass the results characterizing the expression and binding of the unmodified–Repebody and our derivative of it, the ssDNA-Repebody. Various different methods and experimental setups were used to analyze their behaviours with emphasis being put on reliable soluble expression in E.coli Bl21 (DE3) cells and binding specificity. 
+This page will encompass the results characterizing the expression and binding of the unmodified–Repebody and our derivative of it, the ssDNA-Repebody. Various different methods and experimental setups were used to analyze their behaviours with emphasis being put on reliable soluble expression in *E. coli* Bl21 (DE3) cells and binding specificity. 
 
 ### Expression {#h2-1}
 ##### Aim
-Determine optimal IPTG concentration and temperature for expression of ssDNA-*Repebody*, compare it to expression of unmodified-*Repebody* using E.coli Bl21 (DE3) cells.
+Determine optimal IPTG concentration and temperature for expression of ssDNA-*Repebody*, compare it to expression of unmodified-*Repebody* using *E. coli* Bl21 (DE3) cells.
 *Repebody* was cloned into the plasmid backbones pET303 and pCDF-DuetIso.
 
 ##### Experimental design
@@ -69,8 +69,8 @@ We performed semi-quantitative densitometric analysis of the band intensities us
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/sds-page/pet303-srb-testexp-soluble.webp"
-alt="Western blot of soluble fraction of ssDNA-*Repebody* expressed in E. coli BL21 (DE3) cells."
-caption="**Figure 1:** Western blot of soluble fraction of ssDNA-*Repebody* expressed in E. coli BL21 (DE3) cells. Anti-RNA-polymerase was used as loading control (top), and the detection of the *Repebody* was performed with an anti-His antibody."
+alt="Western blot of soluble fraction of ssDNA-*Repebody* expressed in *E. coli* BL21 (DE3) cells."
+caption="**Figure 1:** Western blot of soluble fraction of ssDNA-*Repebody* expressed in *E. coli* BL21 (DE3) cells. Anti-RNA-polymerase was used as loading control (top), and the detection of the *Repebody* was performed with an anti-His antibody."
 >}}
 
 {{< figure
@@ -94,8 +94,8 @@ These are the values most relevant for expressing large amounts of proteins, wit
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/sds-page/pet303-srb-testexp-pellet.webp"
-alt="Western blot of insoluble fraction of ssDNA-*Repebody* expressed in E. coli BL21 (DE3) cells."
-caption="**Figure 4:** Western blot of insoluble fraction of ssDNA-*Repebody* expressed in E. coli BL21 (DE3) cells. The detection of the *Repebody* was performed with an anti-His antibody."
+alt="Western blot of insoluble fraction of ssDNA-*Repebody* expressed in *E. coli* BL21 (DE3) cells."
+caption="**Figure 4:** Western blot of insoluble fraction of ssDNA-*Repebody* expressed in *E. coli* BL21 (DE3) cells. The detection of the *Repebody* was performed with an anti-His antibody."
 >}}
 
 ###### Comparison of ssDNA-*Repebody* to unmodified-*Repebody*
@@ -107,8 +107,8 @@ This indicates that the ssDNA modification did not substantially alter the expre
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/sds-page/pet303-srb-urb-testexp-soluble.webp"
-alt="Western blot of soluble fraction of ssDNA-*Repebody* and  unmod-*Repebody* expressed in E. coli BL21 (DE3) cells."
-caption="**Figure 5:** Western blot of soluble fraction of ssDNA-*Repebody* and  unmod-*Repebody* expressed in E. coli BL21 (DE3) cells. Detection was performed with an anti-His antibody."
+alt="Western blot of soluble fraction of ssDNA-*Repebody* and  unmod-*Repebody* expressed in *E. coli* BL21 (DE3) cells."
+caption="**Figure 5:** Western blot of soluble fraction of ssDNA-*Repebody* and  unmod-*Repebody* expressed in *E. coli* BL21 (DE3) cells. Detection was performed with an anti-His antibody."
 >}}
 
 ###### Expression in pCDF-DuetIso backbone
@@ -142,7 +142,7 @@ caption="**Figure 8:** Western blot of insoluble fraction of ssDNA-*Repebody* ex
 Overall, western blotting confirmed consistent cytosolic expression of both *Repebody* variants in pET303 vector and also ssDNA-*Repebody*  in pCDF-DuetIso vector, allowing further characterization and protein purification.
 
 ##### Conclusion
-The results demonstrate successful optimization of *Repebody* expression in E. coli BL21 (DE3) for both variants in the pET303 vector, as well as for the ssDNA-*Repebody* in pCDF-DuetIso vector. No major differences in protein expression or solubility were observed at 18°C or 25°C or at the various tested IPTG concentrations. Regarding the values used for expression of large culture volume, the ssDNA-*Repebody* in pET303 (Figure 1) was initially evaluated based on rough band size, resulting in picking 25°C / 0.4 mM as the optimal condition. Later, thorough investigation via densitometric (FIJI) evaluation shows minor differences in protein amounts, revealing that 25°C / 0.1 mM should have optimally been picked (Figure 3).
+The results demonstrate successful optimization of *Repebody* expression in *E. coli* BL21 (DE3) for both variants in the pET303 vector, as well as for the ssDNA-*Repebody* in pCDF-DuetIso vector. No major differences in protein expression or solubility were observed at 18°C or 25°C or at the various tested IPTG concentrations. Regarding the values used for expression of large culture volume, the ssDNA-*Repebody* in pET303 (Figure 1) was initially evaluated based on rough band size, resulting in picking 25°C / 0.4 mM as the optimal condition. Later, thorough investigation via densitometric (FIJI) evaluation shows minor differences in protein amounts, revealing that 25°C / 0.1 mM should have optimally been picked (Figure 3).
 
 Western blot analyses confirmed that the *Repebody* was predominantly present in the soluble fraction, which indicates that it was properly folded and that aggregation was reduced under these conditions.
 A comparison with the unmodified *Repebody* revealed no significant differences in soluble expression levels, suggesting that the ssDNA modification does not impair protein expression or solubility. These findings confirms that the engineered modification is compatible with the *E. coli* expression system.
@@ -228,7 +228,7 @@ As these values differ by only ~2%, and mCherry and EGFP have almost the same mo
 Quantitatively compare the affinities of the ssDNA-*Repebody* binding to mCherry and EGFP, respectively.
 
 ##### Experimental design
-This experiment will be using the concentrations of mCherry-HA and EGFP-HA to attempt a quantitative evaluation of the relative binding affinity of the *Repebody*. The basic experimental setup is comparable to the pulldown with co-expressed samples. Here, the three proteins used for this binding assay were expressed individually in E.coli BL21 (DE3) cells with the plasmids pIG25-110, pIG25-111 and pIG25-108, as described in <!-- link to plasmid design page -->. In total, eight different input conditions were prepared to test binding across a range of target protein concentrations. The inputs were adjusted to give a final volume of 120 µl with PBS. Inputs 1-6 were designed to have increasing amounts of protein for the *Repebody* to bind to, whereas inputs 7 and 8 served as negative controls to assess the background binding of HA-tagged proteins to the Ni-NTA resin.
+This experiment will be using the concentrations of mCherry-HA and EGFP-HA to attempt a quantitative evaluation of the relative binding affinity of the *Repebody*. The basic experimental setup is comparable to the pulldown with co-expressed samples. Here, the three proteins used for this binding assay were expressed individually in *E. coli* BL21 (DE3) cells with the plasmids pIG25-110, pIG25-111 and pIG25-108, as described in <!-- link to plasmid design page -->. In total, eight different input conditions were prepared to test binding across a range of target protein concentrations. The inputs were adjusted to give a final volume of 120 µl with PBS. Inputs 1-6 were designed to have increasing amounts of protein for the *Repebody* to bind to, whereas inputs 7 and 8 served as negative controls to assess the background binding of HA-tagged proteins to the Ni-NTA resin.
 
 ##### Results
 Western blotting was used to analyze the elution and flow-through fraction for His- and HA-tagged proteins, respectively (Figure 13). Anti-His staining confirmed the presence of the *Repebody* in the elution fractions across all samples.
@@ -354,11 +354,11 @@ The standard Western Blot relies on antibodies to specifically detect proteins a
 Our project aims to explore *Repebodies* as an alternative to antibodies. *Repebodies* can be produced recombinantly in *E. coli*, far easier and also without the use of animals.
 
 In order to test the potential of the *Repebody* to replace standard antibodies for methods like Western blotting, we performed a Far Western blot. 
-Having established the binding of the *Repebody* to mCherry, this modification to the standard western blot was intended as a proof-of-concept for using *Repebodies* in protein detection workflows. In our case, we use Repebodies instead of a primary antibody for target recognition. As our *Repebody* is labeled with a His-tag, it can then be detected with an anti-His antibody, which in turn are recognized by a standard anti-mouse-HRP-antibody, fused to a horseradish peroxidase for imaging via chemiluminescence. This detection sandwich, consisting of *Repebody* that binds the target protein, an anti-His antibody that binds the *Repebody*, and a secondary antibody that binds the anti-His antibody, serves as a proof of concept for the potential applications of the *Repebody* in a staple method of molecular biology, the western blot.
+Having established the binding of the *Repebody* to mCherry, this modification to the standard western blot was intended as a proof-of-concept for using *Repebodies* in protein detection workflows. In our case, we use *Repebodyies* instead of a primary antibody for target recognition. As our *Repebody* is labeled with a His-tag, it can then be detected with an anti-His antibody, which in turn are recognized by a standard anti-mouse-HRP-antibody, fused to a horseradish peroxidase for imaging via chemiluminescence. This detection sandwich, consisting of *Repebody* that binds the target protein, an anti-His antibody that binds the *Repebody*, and a secondary antibody that binds the anti-His antibody, serves as a proof of concept for the potential applications of the *Repebody* in a staple method of molecular biology, the western blot.
 
 ##### Experimental design
 The target proteins immobilized on the membrane were mCherry-HA and EGFP-HA from clarified lysates. The lysates were prepared following expression in *E. coli* BL21 (DE3) cells harboring the plasmids pIG25-110 and pIG25-111, respectively, as described in <!-- link to protocol […] -->. After expression, the cells were sonicated and centrifuged to obtain clarified lysates.
-The ssDNA-*Repebody* was expressed in E. coli BL21 (DE3) cells using the plasmid pIG25-108 under optimized conditions (Figure 1; 25 °C, 0.4 mM IPTG, 16 h). The protein was purified via Ni-NTA spin column chromatography, and the elution fraction was used to prepare the blotting solution (PBS containing 3% BSA, 0.1% Tween 20, and 0.1% sodium azide) at a final protein concentration of approximately 1.1 mg/mL.
+The ssDNA-*Repebody* was expressed in *E. coli* BL21 (DE3) cells using the plasmid pIG25-108 under optimized conditions (Figure 1; 25 °C, 0.4 mM IPTG, 16 h). The protein was purified via Ni-NTA spin column chromatography, and the elution fraction was used to prepare the blotting solution (PBS containing 3% BSA, 0.1% Tween 20, and 0.1% sodium azide) at a final protein concentration of approximately 1.1 mg/mL.
 
 ##### Results
 ###### Experiment 1
@@ -425,11 +425,11 @@ caption="**Figure 33 (native samples):** (A) Far-western blot using the *Repebod
 >}}
 
 ##### Conclusion
-The far-western blot experiments demonstrate that a single Ni-NTA purification step produces a *Repebody* preparation suitable for use as a functional blotting reagent when expressed in E. coli BL21 (DE3) cells. The purified *Repebody* remained stable and active at least 1.5 weeks across multiple applications. Interestingly, native EGFP was detected despite pulldown and gel-filtration assays showing little to no interaction, suggesting that the extended incubation time used in the far-western blot (3 h) may permit accumulation of weak or transient binding. While the *Repebody* displays high affinity for mCherry, weak residual affinity for EGFP could account for this observation.
+The far-western blot experiments demonstrate that a single Ni-NTA purification step produces a *Repebody* preparation suitable for use as a functional blotting reagent when expressed in *E. coli* BL21 (DE3) cells. The purified *Repebody* remained stable and active at least 1.5 weeks across multiple applications. Interestingly, native EGFP was detected despite pulldown and gel-filtration assays showing little to no interaction, suggesting that the extended incubation time used in the far-western blot (3 h) may permit accumulation of weak or transient binding. While the *Repebody* displays high affinity for mCherry, weak residual affinity for EGFP could account for this observation.
 
 Future work should include quantitative determination of *Repebody* affinities toward mCherry, EGFP, and mTagBFP2 using kinetic methods such as fluorescence polarization or biolayer interferometry. Engineering approaches could further enhance applicability, for example by fusing the *Repebody* to an antibody constant region recognized by existing secondary antibodies or directly to horseradish peroxidase to enable single-step detection.
 
-Overall, ssDNA- and unmodified *Repebody* variants were successfully expressed and purified in soluble form from E. coli. Pulldown, gel-filtration, and far-western blot assays consistently verified specific target recognition, highlighting the potential of Repebodies as versatile, antibody-mimetic protein binders with broad biotechnological relevance.
+Overall, ssDNA- and unmodified *Repebody* variants were successfully expressed and purified in soluble form from *E. coli*. Pulldown, gel-filtration, and far-western blot assays consistently verified specific target recognition, highlighting the potential of *Repebodies* as versatile, antibody-mimetic protein binders with broad biotechnological relevance.
 
 ## Retrons {#h3}
 ### pCDFDuetIso {#h3-1}

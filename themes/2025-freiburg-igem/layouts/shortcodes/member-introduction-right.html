@@ -1,11 +1,11 @@
 <div class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow" style="width: 95%; margin-left: 5%; padding: 1%; padding-left: 0">
-    <div style="display: grid; grid-template-columns: 100px 1fr 150px; column-gap: 2%">
+    <div style="display: grid; grid-template-columns: 100px 1fr 150px; column-gap: 2%; height: 40vh">
         <div style="grid-column-start: 1; position: relative">
             <img src="https://static.igem.wiki/teams/5672/larrys/larry-peeking-right.svg"/>
-            <img id="button-{{ index (split (.Get "Name") " ") 0 }}" src="https://static.igem.wiki/teams/5672/membersintroduction/button.svg" style="position: absolute; left: 10%; bottom: 0px; transform: scaleX(-100%)" onclick="nextQuestion(this, {{ .Get "questions" }}, {{ .Get "answers" }})"/>
+            <img id="button-{{ index (split (.Get "Name") " ") 1 }}" src="https://static.igem.wiki/teams/5672/membersintroduction/button.svg" style="position: absolute; left: 10%; bottom: 0px; transform: scaleX(-100%)" onclick="nextQuestion(this, {{ .Get "questions" }}, {{ .Get "answers" }})"/>
         </div>
         <div style="grid-column-start: 2" class="hp-content">
-            <div class="speech-bubble hp-question" style="margin-bottom: 1%; height: 25%; background-color: #a7dbd8">
+            <div class="speech-bubble hp-question" style="margin-top: 0.5%; margin-bottom: 1%; height: 25%; background-color: #a7dbd8">
                 {{ index (split (.Get "questions") "/") 0 }}
                 <div class="arrow-up" style="transform: rotate(-90deg); left: -12px; top: 50%; border-bottom: 10px solid #a7dbd8"></div>
             </div>
@@ -20,8 +20,7 @@
         </div>
     </div>
     <script type="module">
-        console.log("loading page for {{ index (split (.Get "Name") " ") 0 }}");
-        let button = document.getElementById("button-{{ index (split (.Get "Name") " ") 0 }}");
+        let button = document.getElementById("button-{{ index (split (.Get "Name") " ") 1 }}");
         button.index = -1;
         nextQuestion(button, {{ .Get "questions" }}, {{ .Get "answers" }});
     </script>

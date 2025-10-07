@@ -48,12 +48,12 @@ toc:
   To systematically optimize this platform, we structure our work into three engineering cycles: 
 
 <ul>
-<li>Binding assays and Repebody characterization</li>
+<li>Binding assays and *Repebody* characterization</li>
 <li>Retrons</li>
 <li>Selection</li>
 </ul>
 
-Each cycle followed the design–build–test–learn framework, allowing us to iterate, troubleshoot, and integrate insights from one stage into the next. As we moved through several cycles, we continuously improved our constructs and methods, building a foundation for Repebodies to serve as a practical alternative to monoclonal antibodies.
+Each cycle followed the design–build–test–learn framework, allowing us to iterate, troubleshoot, and integrate insights from one stage into the next. As we moved through several cycles, we continuously improved our constructs and methods, building a foundation for *Repebodies* to serve as a practical alternative to monoclonal antibodies.
 
 ##  Project cycle {#h2}
 {{< eng-slider-container title="Concave">}}
@@ -65,7 +65,7 @@ Each cycle followed the design–build–test–learn framework, allowing us to 
     {{< /eng-slide >}}    
     {{< eng-slide stage="Build">}}
   We created two versions of the mCherry-binding-*Repebody*:
-  The unmodified-mCherry-binding-*Repebody*, with an *E.coli* codon-optimized version of the original sequence.
+  The unmodified-mCherry-binding-*Repebody*, with an *E. coli* codon-optimized version of the original sequence.
   The ssDNA-optimized-mCherry-binding-*Repebody*, which was specifically built to function with the retron mutation system. 
   We decided to use EGFP as a negative control for all our experiments, because it has a very similar size and structure to mCherry, and no interactions between EGFP and the mCherry-binding-*Repebody* have been reported <a class=”ref” href="#ref3">[3]</a>. The *Repebodies* were tagged with a 6xHis-tag and mCherry and EGFP with an HA-tag, to facilitate experiments such as pulldowns and Western blot. 
 
@@ -104,7 +104,7 @@ We began our binding studies by focusing on the GFP-binding protein (GBP), a wel
   {{< /eng-slide >}}
 
   {{< eng-slide stage="Build" >}}
-  Proteins were expressed in *E.coli* BL21 (DE3) cells. After growing and harvesting the cells, we lysed them by sonication to release the proteins. We collected the soluble fraction by centrifugation and loaded them onto Ni-NTA affinity columns, which selectively pull down His-tagged proteins. By combining EGFP-6xHis with the GBP fusion proteins and controls during the binding step, we set up the system to directly test if GBP would co-purify with EGFP through specific binding interactions. The negative controls were used to verify whether a mutated version of GBP could still bind EGFP and if EGFP could bind GST or mTagBFP2.
+  Proteins were expressed in *E. coli* BL21 (DE3) cells. After growing and harvesting the cells, we lysed them by sonication to release the proteins. We collected the soluble fraction by centrifugation and loaded them onto Ni-NTA affinity columns, which selectively pull down His-tagged proteins. By combining EGFP-6xHis with the GBP fusion proteins and controls during the binding step, we set up the system to directly test if GBP would co-purify with EGFP through specific binding interactions. The negative controls were used to verify whether a mutated version of GBP could still bind EGFP and if EGFP could bind GST or mTagBFP2.
 
   {{< /eng-slide >}}
 
@@ -138,7 +138,7 @@ We began our binding studies by focusing on the GFP-binding protein (GBP), a wel
 
   {{< eng-slide stage="Build" >}}
 
-  GBP and mGBP were cloned into the pET303 vector, both being labeled only with a His-tag (pIG25-123 and pIG25-124). EGFP was also cloned into this vector with a HA-tag for detection via western blotting (pIG25-111). These plasmids were then expressed again in *E.coli* BL21 (DE3) cells, after which the soluble fraction was collected via sonication and centrifugation. 
+  GBP and mGBP were cloned into the pET303 vector, both being labeled only with a His-tag (pIG25-123 and pIG25-124). EGFP was also cloned into this vector with a HA-tag for detection via western blotting (pIG25-111). These plasmids were then expressed again in *E. coli* BL21 (DE3) cells, after which the soluble fraction was collected via sonication and centrifugation. 
 
   {{< /eng-slide >}}
 
@@ -173,7 +173,7 @@ We began our binding studies by focusing on the GFP-binding protein (GBP), a wel
 
   {{< /eng-slide >}}
   {{< eng-slide stage="Build" >}}
-  The unmodified *Repebody* was cloned into the pET303 backbone which conveniently includes a His-tag behind its multiple cloning site, allowing for easy expression of His-tagged proteins. The plasmid used for expression of His-tagged mCherry was supplied to us by the Signaling Factory and Robotics (Uni Freiburg, CIBSS BIOSS). Both of them were expressed in *E.coli* BL21 (DE3) cells, with the *Repebody* being expressed at the following conditions: 30°C / 3 h and 16°C / 24 h. IPTG concentrations for induction were either 0.25 or 0.5 mM, resulting in a total of 4 expression conditions.
+  The unmodified *Repebody* was cloned into the pET303 backbone which conveniently includes a His-tag behind its multiple cloning site, allowing for easy expression of His-tagged proteins. The plasmid used for expression of His-tagged mCherry was supplied to us by the Signaling Factory and Robotics (Uni Freiburg, CIBSS BIOSS). Both of them were expressed in *E. coli* BL21 (DE3) cells, with the *Repebody* being expressed at the following conditions: 30°C / 3 h and 16°C / 24 h. IPTG concentrations for induction were either 0.25 or 0.5 mM, resulting in a total of 4 expression conditions.
 
   {{< /eng-slide >}}
   {{< eng-slide stage="Test" >}}
@@ -182,7 +182,7 @@ We began our binding studies by focusing on the GFP-binding protein (GBP), a wel
   {{< figure
   src=""
   alt="Missing"
-  caption="**Figure 1:** Coomassie staining of purified mCherry-TEV-10xHis and Repebody expressed at the following conditions: 30°C / 3 h and 16°C / 24 h. IPTG concentrations for induction were either 0.25 or 0.5 mM, resulting in a total of 4 expression conditions. The concentrations of all fractions were measured with a NanoDrop, the *Repebody* with the highest concentration was used for the gel filtrations."
+  caption="**Figure 1:** Coomassie staining of purified mCherry-TEV-10xHis and *Repebody* expressed at the following conditions: 30°C / 3 h and 16°C / 24 h. IPTG concentrations for induction were either 0.25 or 0.5 mM, resulting in a total of 4 expression conditions. The concentrations of all fractions were measured with a NanoDrop, the *Repebody* with the highest concentration was used for the gel filtrations."
   >}}
 
   First, the *Repebody* and mCherry were run separately to observe their individual behavior in the column (Figures 1 and 2). Subsequently, they were run through the column together in order to detect a shift in the molecular weight resulting from heterodimer formation (Figure 3).
@@ -219,7 +219,7 @@ We began our binding studies by focusing on the GFP-binding protein (GBP), a wel
   {{< eng-slide stage="Design" >}}
   To improve the result quality, the next experiment was designed to saturate mCherry with the *Repebody*. Additionally, we wanted to have large volumes of highly pure samples to obtain clearer images of the shift in molecular weight.
 
-  This required extensive purification of large amounts of proteins. To achieve this, the expression of the *Repebody* in the pET303 backbone was optimized under variable conditions to identify those producing the most soluble protein. Verification was done via semi-quantitative western blotting. The intention was to create large volumes of *repebody* to combine with fluorescent proteins mCherry, EGFP, mTagBFP2 in a 2:1 ratio to fully saturate them.
+  This required extensive purification of large amounts of proteins. To achieve this, the expression of the *Repebody* in the pET303 backbone was optimized under variable conditions to identify those producing the most soluble protein. Verification was done via semi-quantitative western blotting. The intention was to create large volumes of *Repebody* to combine with fluorescent proteins mCherry, EGFP, mTagBFP2 in a 2:1 ratio to fully saturate them.
 
   {{< /eng-slide >}}
   {{< eng-slide stage="Build" >}}
@@ -244,13 +244,13 @@ We began our binding studies by focusing on the GFP-binding protein (GBP), a wel
   {{< eng-slide stage="Test" >}}
   With large volumes of highly pure samples, the *Repebody* variants could be analyzed for their binding behavior and specificity by co-loading them in a 2:1 ratio with the fluorescent proteins mCherry, EGFP and mTagBFP2, respectively. 
 
-  The entire mCherry peak shifted toward a higher molecular weight when combined with each of the Repebody variants, whereas neither EGFP nor mTagBFP2 exhibited the same behavior (Figure 7).
+  The entire mCherry peak shifted toward a higher molecular weight when combined with each of the *Repebody* variants, whereas neither EGFP nor mTagBFP2 exhibited the same behavior (Figure 7).
 
 
   {{< figure
   src=""
   alt="Missing"
-  caption="**Figure 7:** Overlay of gel filtration chromatograms recorded at the emission maxima of fluorescent proteins. The black trace represents fluorescent protein alone, while the coloured trace shows the mixture of Repebody variant and fluorescent protein (2:1 molar ratio). Only the mixture with mCherry exhibits an earlier elution peak, indicating complex formation. "
+  caption="**Figure 7:** Overlay of gel filtration chromatograms recorded at the emission maxima of fluorescent proteins. The black trace represents fluorescent protein alone, while the coloured trace shows the mixture of *Repebody* variant and fluorescent protein (2:1 molar ratio). Only the mixture with mCherry exhibits an earlier elution peak, indicating complex formation. "
   >}}
 
 
@@ -287,11 +287,11 @@ We began our binding studies by focusing on the GFP-binding protein (GBP), a wel
 
   {{< /eng-slide >}}
   {{< eng-slide stage="Test" >}}
-  After loading the soluble fractions onto the Ni-NTA resin, washing away unspecific binding and collecting the bait and prey proteins, the samples were analyzed by Western blotting. This revealed mCherry-HA bands when expressed with each Repebody variant (Figures 1 and 2), indicating the interaction to not only be specific to mCherry, but also detectable via a pulldown assay.
+  After loading the soluble fractions onto the Ni-NTA resin, washing away unspecific binding and collecting the bait and prey proteins, the samples were analyzed by Western blotting. This revealed mCherry-HA bands when expressed with each *Repebody* variant (Figures 1 and 2), indicating the interaction to not only be specific to mCherry, but also detectable via a pulldown assay.
 
   {{< figure
   src="https://static.igem.wiki/teams/5672/figures/sds-page/coexp-pulldown.webp"
-  alt="Western blot of Repebody and mCherry or EGFP coexpression pulldown"
+  alt="Western blot of *Repebody* and mCherry or EGFP coexpression pulldown"
   caption="Figure 1: Western blot of elution fraction after a pulldown using a Ni-NTA spin column. The input cell lysates were diluted 1/10 before loading them onto the column, and the elution fractions were analyzed directly via SDS-PAGE and western blot."
 >}}
 
@@ -317,7 +317,7 @@ We began our binding studies by focusing on the GFP-binding protein (GBP), a wel
 
   {{< /eng-slide >}}
   {{< eng-slide stage="Test" >}}
-  We performed a pulldown exposing the ssDNA-*Repebody* to equal amounts of moles for mCherry and EGFP, analyzing how much EGFP was detected after washing. Western blot of pulldown elution fractions revealed that the affinity towards mCherry was much higher than to EGFP. This is evident from the anti-HA staining of the elution fractions in lane 6 containing *Repebody* and EGFP compared to lane 8 with the same amount of EGFP alone. The stronger band in lane 6 indicates some interaction between the Repebody and EGFP. However, this interpretation would be more convincing if the negative control (lane 8) showed  no EGFP-HA signal, suggesting any signal coming from the lanes with combined EGFP and Repebody results from binding. To account for the background signal in the control, one would need to subtract the band intensity of lane 8 from lane 6 to determine the extent of interaction. This approach is far more error-prone, especially when the difference in band intensity is marginal.
+  We performed a pulldown exposing the ssDNA-*Repebody* to equal amounts of moles for mCherry and EGFP, analyzing how much EGFP was detected after washing. Western blot of pulldown elution fractions revealed that the affinity towards mCherry was much higher than to EGFP. This is evident from the anti-HA staining of the elution fractions in lane 6 containing *Repebody* and EGFP compared to lane 8 with the same amount of EGFP alone. The stronger band in lane 6 indicates some interaction between the *Repebody* and EGFP. However, this interpretation would be more convincing if the negative control (lane 8) showed  no EGFP-HA signal, suggesting any signal coming from the lanes with combined EGFP and *Repebody* results from binding. To account for the background signal in the control, one would need to subtract the band intensity of lane 8 from lane 6 to determine the extent of interaction. This approach is far more error-prone, especially when the difference in band intensity is marginal.
 
 
   {{< figure
@@ -332,7 +332,7 @@ We began our binding studies by focusing on the GFP-binding protein (GBP), a wel
 
   Despite these constraints, our results provided valuable insight into the selective, but not entirely exclusive, binding of the*Repebod* to mCherry compared to similar fluorescent proteins. Encouragingly, we also found that the*Repebody`*-mCherry interaction is consistently detectable across multiple independent assay types.
 
-  To complement the biochemical binding data and advance toward practical applications, we performed a [Far Western Blot](/freiburg/engineering/#4-4) to evaluate the ability of the Repebody to specifically recognize mCherry immobilized on membranes.
+  To complement the biochemical binding data and advance toward practical applications, we performed a [Far Western Blot](/freiburg/engineering/#4-4) to evaluate the ability of the *Repebody* to specifically recognize mCherry immobilized on membranes.
 
   {{< /eng-slide >}}
 {{< /eng-slider-container >}}
@@ -342,7 +342,7 @@ We began our binding studies by focusing on the GFP-binding protein (GBP), a wel
 
 {{< eng-slider-container title="Far western blot" >}}
   {{< eng-slide stage="Design" >}}
-  Unlike standard Western blotting that uses antibodies, this experiment explored the use of *Repebodies* as the primary detection probes. The mCherry-HA target protein was immobilized on a membrane and incubated with the ssDNA-*Repebody*, after which it was detected using anti-His and HRP-conjugated secondary antibodies. This setup served as a proof-of-concept for applying Repebodies in this fundamental molecular biology technique.
+  Unlike standard Western blotting that uses antibodies, this experiment explored the use of *Repebodies* as the primary detection probes. The mCherry-HA target protein was immobilized on a membrane and incubated with the ssDNA-*Repebody*, after which it was detected using anti-His and HRP-conjugated secondary antibodies. This setup served as a proof-of-concept for applying *Repebodies* in this fundamental molecular biology technique.
 
   {{< /eng-slide >}}
   {{< eng-slide stage="Build" >}}
@@ -418,15 +418,44 @@ caption="**Figure 2:** Cell lysates of native (A) and denatured (B) mCherry-HA a
 {{< eng-slider-container title="BACTH" >}}
 
 {{< eng-slide stage="Design" >}}
+The [BACTH system](/freiburg/description/#h5-1) is an already established method to test if two proteins of choice interact with each other. Additionally, it is capable of screening large libraries *in vivo*. The BACTH system relies on a split adenylate cyclase composed of  two subunits called T25 and T18. There are multiple plasmids available on the market, which contain these subunits. We decided on using those included in the BACTH kit from [Euromedex](https://shopresearch.euromedex.com/document/FTPDF/EUK001.pdf).
+The Euromedex BACTH kit contains two plasmids with the T25 subunit and an N-terminal or C-terminal multiple cloning site (MCS). The same is also true for the T18 subunit. Additionally, the kit includes positive control plasmids with a leucine zipper fused to the subunits, and an adenylate cyclase deficient strain. The Euromedex kit was recommended to us by Dr. Chris van der Does and Dr. Thomas Wallner from the faculty of biology at the university of Freiburg.
+
 {{< /eng-slide >}}
 
 {{< eng-slide stage="Build" >}}
+We used the plasmids provided in the BACTH kit from Euromedex. We decided to perform the assay with both our unmodified-mCherry-binding-*Repebody* and our ssDNA-optimized-mCherry-binding-*Repebody*. After some deliberation, we decided to clone these *Repebodies* only into the plasmids containing the T25 subunits. As the targets of our *Repebody* that would be cloned into the T18 containing plasmids, we chose mCherry and eGFP. We hoped to prove the functionality of the BACTH system with the *Repebodies* and mCherry and used eGFP as a negative control. We also decided to label the *Repebodies* with a 6xHis-tag and mCherry and eGFP with an HA-tag, to make further experiments such as expression verification simpler. We decided to insert a (GGS)3 linker in between the subunits and the proteins of interest.
+The cloning was done in *E. coli* DH10b and DH5&alpha. For the assay, we used *E. coli* BTH101, the adenylate cyclase deficient strain from the Euromedex BACTH kit.
+
 {{< /eng-slide >}}
 
 {{< eng-slide stage="Test" >}}
+We followed a slightly modified protocol as detailed in Dr. Bouveret’s review <a class=”ref” href="#ref3">[3]</a>, Dr. Wallner's BACTH protocol and the protocol part of Euromedex’s BACTH kit. The only difference from these protocols is that we didn’t let the transformation plates incubate for 48 hours but 24 hours. 
+The [results](/freiburg/results/#h4) show that the BACTH selection system is capable of detecting an interaction between the *Repebodies* and mCherry, but not eGFP. To confirm these results, we verified the expression of the constructs in two functional combinations, by performing a dot blot. It showed that the *Repebodies*, mCherry and eGFP were correctly expressed. 
 {{< /eng-slide >}}
 
 {{< eng-slide stage="Learn" >}}
+Our results show the capacity of the BACTH selection system to detect the interaction of both *Repebodies* and mCherry. It also proves that the *Repebodies* are selective enough to differentiate between the similar structure of eGFP and mCherry. 
+Surprisingly, some constructs seemed to function with ssDNA-optimized-*Repebody*, but not with the unoptimized one. The reason for this phenomenon remains unclear. A possible explanation might be that certain fusion proteins were not  expressed  or that the induction of the lac promoter was ineffective. However, at this point in the project we didn’t have enough time to explore these issues further. 
+We instead focused on testing and characterizing the BACTH system further. The selection system in the Concave toolbox needs to be able to filter out single bacterial cells, with a functional *Repebody*, from a large colony of nonfunctional ones. We wanted to check if the BACTH system is able to fulfill these requirements. 
+{{< /eng-slide >}}
+
+{{< eng-slide stage="Design" >}}
+After confirming the BACTH systems basic functionality with *Repebodies*, we now could confirm its applicability in the Concave toolbox. We decided to perform a serial dilution experiment with two functional *Repebody*-mCherry combination to test if it is able to filter out a small amount of bacterial cells containing a functional *Repebody*-target pair, from a large mixed colony. If the BACTH system was to be applied in the Concave toolkit.
+In theory the experiment should function by plating the mixed culture onto minimal media plates with maltose and IPTG. Bacteria, which have a functional *Repebody*-target combination, thereby making them able to use maltose as an energy source, should survive on these plates. Bacteria with a nonfunctional *Repebody* or interaction should die, since they have no source of energy.
+{{< /eng-slide >}}
+
+{{< eng-slide stage="Build" >}}
+We diluted the functional *Repebody*-mCherry combinations with their respective eGFP negative controls to simulate a small number of functional *Repebodies* in a culture of nonfunctional *Repebodies*. We also diluted the positive control from the BACTH kit with the negative control. 
+On minimal media plates bacteria colonies are invisible, so they are transferred on an LB plate after a few days of incubation. On LB plates the colonies should then grow to visible size. X-Gal and IPTG can also be used to additionally colour them blue. 
+{{< /eng-slide >}}
+
+{{< eng-slide stage="Test" >}}
+The experiment was performed as described. The minimal media plates were left to incubate at 30° C for almost 60 hours. The colonies were transferred onto LB plates with IPTG and X-Gal using autoclaved cotton velvet and a custom build rig. Remarkably, a lot of the LB plates showed a mix of blue and white colonies, while some only had white colonies growing on them. 
+{{< /eng-slide >}}
+
+{{< eng-slide stage="Learn" >}}
+The results from the experiments are inconclusive. Theoretically, all colonies growing on the LB-plates should be blue. Since also white colonies can be seen and blue colonies are also visible on the negative control plates, it is likely the transfer didn’t work properly. A possibility is that the velvet was contaminated. This, however, is unlikely since it would have been contaminated with adenylate cyclase deficient strains resistant against ampicillin and kanamycin and bacteria with a functional adenylate cyclase also resistant against ampicillin and kanamycin. We would need to characterize the bacteria on the plate further and repeat the experiment to find the reason for the results. Due to a lack of time we couldn’t perform these experiments. It remains unknown, if the BACTH system fulfills all requirements needed to be used in the Concave toolbox. The BACTH engineering cycle thereby remains unclosed. 
 {{< /eng-slide >}}
 
 
@@ -436,3 +465,5 @@ caption="**Figure 2:** Cell lysates of native (A) and denatured (B) mCherry-HA a
 [1] <a class=”ref” name="ref1"></a> McDonnell, S., Floyd Principe, R., Soares Zamprognio, M., & Whelan, J. (2023). Challenges and Emerging Technologies in Biomanufacturing of Monoclonal Antibodies (mAbs). IntechOpen. https://doi.org/10.5772/intechopen.108565
 
 [2] <a class=”ref” name="ref2"></a> Justin K.H. Liu, The history of monoclonal antibody development – Progress, remaining challenges and future innovations,Annals of Medicine and Surgery,Volume 3, Issue 4,2014, Pages 113-116,ISSN 2049-0801, https://doi.org/10.1016/j.amsu.2014.09.00
+
+[3] <a class=”ref” name="ref1"></a> Battesti, A., & Bouveret, E. (2012). The bacterial two-hybrid system based on adenylate cyclase reconstitution in Escherichia coli. *Methods, 58*(4), 325–334. 
