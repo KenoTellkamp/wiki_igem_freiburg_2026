@@ -42,7 +42,7 @@ Polyclonal Antibodies originate from multiple B-cell clones and recognize severa
  
 The production of Monoclonal Antibodies, in contrast, derives from a single B-cell and exhibits remarkable specificity by binding to one specific epitope on the target antigen.  Animals such as mice, rabbits, rats, hamsters, chickens, guinea pigs or goats are immunized through a series of injections over several weeks, and test bleeds are performed in order to assess immune response. The best responding animals are further boosted twice and their cells are then harvested for hybridoma fusion. In this step, antibody-producing B cells are fused with immortalized myeloma cells in vitro, creating a cell line able to produce antibodies indefinitely. This process takes around 6 months to be completed.
 
-As raised by the “EU Reference Laboratory for alternatives to animal testing (EURL ECVAM) Recommendation on Non-Animal-Derived antibodies”, the current production of both monoclonal and polyclonal antibodies, still heavily relies on animal immunization, and is associated with sophisticated laboratory infrastructure and considerable costs <a class="ref" href="ref103">[3]</a>. This situation led us to rethink antibody technologies and develop alternatives guided by three core values: Animal Welfare, Decentralized Bioeconomy and Open Science. 
+As raised by the *EU Reference Laboratory for alternatives to animal testing (EURL ECVAM) Recommendation on Non-Animal-Derived antibodies*, the current production of both monoclonal and polyclonal antibodies, still heavily relies on animal immunization, and is associated with sophisticated laboratory infrastructure and considerable costs <a class="ref" href="ref103">[3]</a>. This situation led us to rethink antibody technologies and develop alternatives guided by three core values: Animal Welfare, Decentralized Bioeconomy and Open Science. 
 
 </div>
 
@@ -56,15 +56,15 @@ As raised by the “EU Reference Laboratory for alternatives to animal testing (
     <div class="hp-value-text">
 
 ## Animal welfare
-Despite the emergence of promising in vitro Technologies, there is a striking contrast between guidelines and reality. The EU Directive 2010/63/EU on the protection of animals used for scientific purposes states that animal-based methods and technologies should not be employed when non-animal alternatives capable of producing equivalent results are available <a class="ref" href="ref104">[4]</a>. However, fully animal-free alternatives for certain applications, such as antibody production, are not yet available to replace animal-based methods. Consequently, according to the Deutsches Zentrum zum Schutz von Versuchstieren (Bf3R) (German centre for the protection of laboratory animals), 35930 animals were used in monoclonal and polyclonal antibody production in Germany in 2023 alone <a class="ref" href="ref105">[5]</a>. 
+Despite the emergence of promising in vitro Technologies, there is a striking contrast between guidelines and reality. The *EU Directive 2010/63/EU on the protection of animals used for scientific purposes* states that animal-based methods and technologies should not be employed when non-animal alternatives capable of producing equivalent results are available <a class="ref" href="ref104">[4]</a>. However, fully animal-free alternatives for certain applications, such as antibody production, are not yet available to replace animal-based methods. Consequently, according to the *Deutsches Zentrum zum Schutz von Versuchstieren* (*Bf3R*) (*German centre for the protection of laboratory animals*), 35930 animals were used in monoclonal and polyclonal antibody production in Germany in 2023 alone <a class="ref" href="ref105">[5]</a>. 
  
-To reflect on this issue, we have reached out to Jana Wilken, spokesperson for “Tierversuche Verstehen” (Understanding Animal testing). She provided us with statistical numbers and emphasized that the debate on animal testing goes far beyond the traditional Three Rs (Replacement, Reduction, and Refinement). Transparency is crucial, as animals used in science are often forgotten and remain invisible to end-users who simply purchase reagents. She further made us reflect that while alternatives must always be pursued, scientists should also make sure that, when animals are used, their dignity and welfare is safeguarded. 
+To reflect on this issue, we have reached out to Jana Wilken, spokesperson for *Tierversuche Verstehen* (*Understanding Animal testing*). She provided us with statistical numbers and emphasized that the debate on animal testing goes far beyond the traditional Three Rs (Replacement, Reduction, and Refinement). Transparency is crucial, as animals used in science are often forgotten and remain invisible to end-users who simply purchase reagents. She further made us reflect that while alternatives must always be pursued, scientists should also make sure that, when animals are used, their dignity and welfare is safeguarded. 
 
 <strong class="hp-value-strong">More about Jana Wilken</strong>
 
 <div class="flex">
 
-Jana Wilken is a science communicator and spokesperson for Tierversuche Verstehen, an organization that provides transparent and accessible information about the use of animals in research in Germany. Through her work, she seeks to build dialogue between researchers and society, promote efforts to reduce animal use, and ensure that those animals essential to research are treated with fairness and care.
+Jana Wilken is a science communicator and spokesperson for *Tierversuche Verstehen*, an organization that provides transparent and accessible information about the use of animals in research in Germany. Through her work, she seeks to build dialogue between researchers and society, promote efforts to reduce animal use, and ensure that those animals essential to research are treated with fairness and care.
 
 <img class="hp-value-image" src="https://static.igem.wiki/teams/5672/humanpractices/pictures/jana-wilken.webp" alt="Picture of Jana Wilken">
 </div>
@@ -81,14 +81,14 @@ Jana Wilken is a science communicator and spokesperson for Tierversuche Verstehe
 
 ## Bioeconomy
 The production of antibodies is currently highly centralized and relies heavily on large companies with specialized infrastructure. This dependency limits the autonomy of individual researchers and institutions, as they cannot produce novel antibodies themselves and must instead rely on ordering them from external providers. 
-In conversation with Prof. Dr. Joachin Boldt, it became clear that we must always think about the challenges in biology on a global scale, particularly through the bioethical principle of Global Justice. As described by Dr. Joseph Millium and Dr. Ezekiel J. Emanuel in their book Global Justice and Bioethics, fairness and equity in distributing the benefits and burdens in biological research are essential.
+In conversation with Prof. Dr. Joachin Boldt, it became clear that we must always think about the challenges in biology on a global scale, particularly through the bioethical principle of *Global Justice*. As described by Dr. Joseph Millium and Dr. Ezekiel J. Emanuel in their book *Global Justice and Bioethics*, fairness and equity in distributing the benefits and burdens in biological research are essential.
 The centralization of antibody production in companies reinforces the inequality in the scientific landscape, as only laboratories with sufficient investment can afford to order the needed antibodies. Since discovery in research is linked to the available technologies, the centralization of resources feeds a cycle of inequality that limits global scientific practice. 
 
 <strong class="hp-value-strong">More about Joachim Boldt</strong>
 
 <div class="flex">
 
-Joachim Boldt is a bioethicist at the University of Freiburg whose work explores the ethical dimensions of synthetic biology. He invited us to reflect about the values of bioethics, especially Global Justice, and had a major influence in our project.
+Joachim Boldt is a bioethicist at the University of Freiburg whose work explores the ethical dimensions of synthetic biology. He invited us to reflect about the values of bioethics, especially *Global Justice*, and had a major influence in our project.
 
 <img class="hp-value-image" src="https://static.igem.wiki/teams/5672/humanpractices/pictures/joachimboldt.webp" alt="Picture of Joachim Boldt">
 </div>
@@ -104,7 +104,7 @@ Joachim Boldt is a bioethicist at the University of Freiburg whose work explores
     <div class="hp-value-text">
 
 ## Open Science
-To explore the value of Open Science, we spoke with Sebastian Cocioba, a strong advocate of democratizing knowledge through the sharing of tools, protocols, and transparent communication. Thus, it became clear to us as a team that Open Science goes beyond making tools accessible, but also about promoting collaboration. Guided by this principle, we envisioned the outcome of our Project as a toolkit that would allow researchers to create custom binding molecules for their protein of interest directly in their own lab without depending on large companies or even on us, as developers. However, we recognize that the independence we aim to provide also entails the responsibility of ensuring safe and ethical application of our toolkit by end-users. The considerations surrounding potential risks and oversight are discussed further on our Safety page.
+To explore the value of Open Science, we spoke with Sebastian Cocioba, a strong advocate of democratizing knowledge through the sharing of tools, protocols, and transparent communication. Thus, it became clear to us that Open Science goes beyond making tools accessible, but also about promoting collaboration. Guided by this principle, we envisioned the outcome of our Project as a toolkit that would allow researchers to create custom binding molecules for their protein of interest directly in their own lab without depending on large companies or even on us, as developers. However, we recognize that the independence we aim to provide also entails the responsibility of ensuring safe and ethical application of our toolkit by end-users. The considerations surrounding potential risks and oversight are discussed further on our Safety page.
 
 <strong class="hp-value-strong">More about Sebastian S. Cocioba</strong>
 
@@ -198,7 +198,7 @@ To show how our project has been shaped by dialogue and diverse perspectives, we
             </div>
         </button>
         {{< hp-sign-text text="TPD" rotation="-2.7" X="34.6" Y="23.55" link="/freiburg/description/#h6" >}}
-        {{< hp-sign-text text="<i>Repebody</i>" rotation="-2.7" X="49.2" Y="23.4" link="/freiburg/description/#h3" >}}
+        {{< hp-sign-text text=Repebody rotation="-2.7" X="49.2" Y="23.4" link="/freiburg/description/#h3" >}}
         {{< hp-sign-text-meetup text="Münster" rotation="-2.7" X="75" Y="25.3" link="Münster" >}}
         {{< hp-sign-text-meetup text="BFH" rotation="-2.7" X="93.65" Y="26.2" link="BFH" >}}
         {{< hp-sign-text text="Selection" rotation="0" X="71.2" Y="38.4" link="/freiburg/description/#h5" >}}
@@ -259,7 +259,7 @@ Developing *Repebodies* with **improved biocompatibility**, integrating **comput
 
 {{< hp-popup name="Gensch"
 fullname=" Dr. Nicole Gensch"
-src="https://static.igem.wiki/teams/5672/humanpractices/stare.webp"
+src="https://static.igem.wiki/teams/5672/membersintroduction/memberpictures/nicole-g.webp"
 institute="Signalling Factory, CIBSS, Albert-Ludwigs-Universität Freiburg"
 field_of_study="Biotechnology" >}}
 <header>Purpose</header>
@@ -282,7 +282,7 @@ field_of_study="Biotechnology" >}}
 
 {{< hp-popup name="Jung"
 fullname="Prof. Dr. Manfred Jung"
-src=""
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/manfredjung.webp"
 institute="Institut für Pharmazeutische Wissenschaften - Albert-Ludwigs-Universität Freiburg"
 field_of_study="Chemical Epigenetics" >}}
 <header>Purpose</header>
@@ -351,7 +351,7 @@ field_of_study="" >}}
 
 {{< hp-popup name="Babic"
 fullname="Riccardo Babic"
-src=""
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/riccardobabic.webp"
 institute="PhD Student at the Kraft Lab, Institute of Biochemistry and Molecular Biology University of Freiburg "
 field_of_study="Cell Biology" >}}
 <header class="hp-ihp-multi-interact">First Interaction</header>
@@ -413,8 +413,8 @@ field_of_study="Cell Biology" >}}
 {{< /hp-popup >}}
 
 {{< hp-popup name="Römer"
-fullname="Prof. Dr. Winfried Römer "
-src=""
+fullname="Prof. Dr. Winfried Römer"
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/winfriedro-mer.webp"
 institute="Department of Synthetic Biology of Signalling Processes, Faculty of Biology,  University of Freiburg"
 field_of_study="Synthetic Biology of Signalling Processes" >}}
 <header>Purpose</header>
@@ -437,7 +437,7 @@ field_of_study="Synthetic Biology of Signalling Processes" >}}
 
 {{< hp-popup name="Ganley"
 fullname="Prof. Dr. Ian Ganley"
-src=""
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/ianganley.webp"
 institute="School of Life Sciences, University of Dundee"
 field_of_study="Cellular Homeostasis" >}}
 <header>Purpose</header>
@@ -461,7 +461,7 @@ field_of_study="Cellular Homeostasis" >}}
 
 {{< hp-popup name="Huesgen"
 fullname="Prof. Dr. Pitter Huesgen"
-src=""
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/pitterhuesgen.webp"
 institute="Faculty of Biology, University of Freiburg"
 field_of_study="Biochemie und Funktionelle Proteomanalyse" >}}
 <header>Purpose</header>
@@ -474,7 +474,7 @@ field_of_study="Biochemie und Funktionelle Proteomanalyse" >}}
 </p>
 <header>Contribution</header>
 <p>
-    First, we introduced Prof. Dr. Pitter Huesgen to our project. He showed great interest in repebodies and noted that it would be an interesting alternative for novel antibodies, especially for labs who work with less-researched proteins or non-conventional model organisms, as they face limitations finding a suitable antibody with few options available for them. Among the many applications <i>Repebodies<i> could have, he also added that Co-IP could be one of them. We presented our initial concept for expression of the degrader and target constructs: inducible degrader and constitutive target. When doing co-transfections, we should test different ratios of the degrader construct to the target construct, he recommended. He also had some other suggestions on our plasmid design, such as including an internal ribosome entry site (IRES) sequence. Additionally, he remarked that one of our first experiments should test if the expression of the targets alone is working in mammalian cells. Next, we talked about the possibility of using Co-IP to verify that our degrader construct is binding to their targets as expected. Prof. Dr. Pitter Huesgen offered to provide us with the materials we would need for the Co-IP, as well as the Western Blot, including primary and secondary antibodies and magnetic beads. He referred us to Maya Dierig, a PhD student who was also present in the initial meeting, to coordinate with her.
+    First, we introduced Prof. Dr. Pitter Huesgen to our project. He showed great interest in repebodies and noted that it would be an interesting alternative for novel antibodies, especially for labs who work with less-researched proteins or non-conventional model organisms, as they face limitations finding a suitable antibody with few options available for them. Among the many applications <i>Repebodies</i> could have, he also added that Co-IP could be one of them. We presented our initial concept for expression of the degrader and target constructs: inducible degrader and constitutive target. When doing co-transfections, we should test different ratios of the degrader construct to the target construct, he recommended. He also had some other suggestions on our plasmid design, such as including an internal ribosome entry site (IRES) sequence. Additionally, he remarked that one of our first experiments should test if the expression of the targets alone is working in mammalian cells. Next, we talked about the possibility of using Co-IP to verify that our degrader construct is binding to their targets as expected. Prof. Dr. Pitter Huesgen offered to provide us with the materials we would need for the Co-IP, as well as the Western Blot, including primary and secondary antibodies and magnetic beads. He referred us to Maya Dierig, a PhD student who was also present in the initial meeting, to coordinate with her.
 </p>
 <header>Implementation</header>
 <p>
@@ -507,7 +507,7 @@ field_of_study="Biochemistry and Functional Proteomics" >}}
 {{< /hp-popup >}}
 
 {{< hp-popup name="Salavei"
-fullname="Dr. Pavel Salave"
+fullname="Dr. Pavel Salavei"
 src=""
 institute="Signalling Factory, CIBSS, Albert-Ludwigs-Universität Freiburg"
 field_of_study="Biochemistry" >}}
@@ -554,7 +554,7 @@ field_of_study="Immunology" >}}
 
 {{< hp-popup name="Römer2"
 fullname="Prof. Dr. Winfried Römer"
-src=""
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/winfriedro-mer.webp"
 institute="Department of Synthetic Biology of Signalling Processes, Faculty of Biology,  University of Freiburg "
 field_of_study="Synthetic Biology of Signalling Processes" >}}
 <header>Purpose</header>
@@ -607,7 +607,7 @@ field_of_study="Biochemical Engineering" >}}
 
 {{< hp-popup name="Icking"
 fullname="Leon-Samuel Icking"
-src=""
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/leon-samuelicking.webp"
 institute="Kalmbach Lab, University of Neuchtâtel"
 field_of_study="Plant Molecular Physiology" >}}
 <header>Purpose</header>
@@ -631,7 +631,7 @@ field_of_study="Plant Molecular Physiology" >}}
 
 {{< hp-popup name="Gonzáles-Delgado"
 fullname="Dr. Alejandro Gonzáles-Delgado"
-src=""
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/alejandrogonzalesdelgado.webp"
 institute="Gladstone institutes"
 field_of_study="Molecular Microbiology" >}}
 <header class="hp-ihp-multi-interact">First Interaction</header>
@@ -703,7 +703,7 @@ field_of_study="Biochemistry and Molecular Biology" >}}
 
 {{< hp-popup name="Bouveret"
 fullname="Dr. Emmanuelle Bouveret"
-src=""
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/emmanuellebouveret.webp"
 institute="Institut de Microbiologie de la Méditerranée, French National Centre for Scientific Research"
 field_of_study="Microbiology and Molecular Biology" >}}
 <header>Purpose</header>
@@ -742,7 +742,7 @@ After testing the BACTH assay, we contacted Dr. Emmanuelle Bouveret to ask her i
 
 {{< hp-popup name="Icking2"
 fullname="Leon-Samuel Icking"
-src=""
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/leon-samuelicking.webp"
 institute="Kalmbach Lab, University of Neuchtâtel"
 field_of_study="Plant Molecular Physiology" >}}
 <header>Purpose</header>
@@ -877,7 +877,7 @@ field_of_study="Drug discovery" >}}
 
 {{< hp-popup name="Schäfer"
 fullname="Prof. Dr. Richard Schäfer"
-src=""
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/richardschaefer.webp"
 institute="Institut für Transfusionsmedizin und Gentherapie, Universitätsklinikum Freiburg"
 field_of_study="Transfusion Medicine and Internal Medicine" >}}
 <header>Purpose</header>
