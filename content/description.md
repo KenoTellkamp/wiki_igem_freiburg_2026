@@ -311,17 +311,17 @@ caption="**Figure 2:** 2D-projection of VLR 3D-structure. N-terminus on the left
   Ferritin from Pyroccocus Furiosus is a homo-24-meric protein central to iron storage. Ferritins exist in all domains of life and are mainly used to prevent hydroxyl radical formation by shielding the iron from hydrogen peroxide and storing it in the less reactive Fe(III) form <a class=”ref” href="#ref25">[25]</a>. The subunits assemble into a hollow spherical structure, the center of which is used to store a ferrihydrite-like mineral core <a class=”ref” href="#ref24">[24]</a>. Each subunit contains an active centre which can oxidize Fe2+ to Fe3+, using oxygen as the electron acceptor.
   By fusing each of the ferritin subunits to mCherry and overexpressing the resulting construct, the proteins aggregate and begin to degrade, leading to the formation of magnetic iron oxide inclusion bodies. <a class=”ref” href="#ref23">[23]</a><br>
   {{< figure 
-  src="missing" 
+  src="https://static.igem.wiki/teams/5672/figures/surfacepresentation/ferritin1.svg" 
   alt="Basic structure of a VLR protein" 
   caption="**Fig. X-1**: Magnetic particle being pulled on by a magnet.">}}
   To implement a novel selection approach we plan to modify the magnetic *E. coli* described in this article by attaching the target antigen on their surface via a SpyTag/SpyCatcher-system. In turn, another strain of bacteria, expressing our randomized *Repebodies* on their surface, would be able to bind the target antigen, depending on their *Repebodies* binding affinity (see Fig. X below). 
   {{< figure 
-  src="missing" 
+  src="https://static.igem.wiki/teams/5672/figures/surfacepresentation/surface-display.svg" 
   alt="Basic structure of a VLR protein" 
   caption="**Figure X**: Only some of the *Repebodies* can bind the protein of interest (POI) attached to the magnetic bacteria">}}
   A mixture of magnetic bacteria presenting the target antigen and bacteria with a functional *Repebody* can then be pulled out of the culture using a magnet.
   {{< figure 
-  src="missing" 
+  src="https://static.igem.wiki/teams/5672/figures/surfacepresentation/ferritin2.svg" 
   alt="Basic structure of a VLR protein" 
   caption="**Figure X+1**: Magnetic bacteria with attached *Repebody*-presenting bacteria forming a pellet under the influence of a magnetic field."
   >}}
@@ -329,14 +329,12 @@ caption="**Figure 2:** 2D-projection of VLR 3D-structure. N-terminus on the left
 
 
 #### Cellulose-Gel selection {#h5-2-2}
-  I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
-  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
-  Let them all be individuals. We'll put some happy little leaves here and there. These things happen automatically.
-  All you have to do is just let them happen. Everyone wants to enjoy the good parts - but you have to build the framework first. 
-  Let's do that again. I'm gonna start with a little Alizarin crimson and a touch of Prussian blue. 
-  The very fact that you're aware of suffering is enough reason to be overjoyed that you're alive and can experience it. If you do too much it's going to lose its effectiveness. 
-  If you don't think every day is a good day - try missing a few. You'll see. In life you need colors. Fluff it up a little and hypnotize it. We can fix anything. Automatically, 
-  all of these beautiful, beautiful things will happen. There we go. Look at them little <a id="stickbug" href="https://www.youtube.com/watch?v=rsDTJpsjxgs"title=";)">rascals</a>.
+  Developed in correspondence with Sebastian Cocioba, we planned this system as an alternative to magnetic selection in case the magnetic force exerted on the bacteria was too weak to efficiently separate them. 
+  In this system, the target antigen is fused to a [cellulose binding domain (CBD)](https://parts.igem.org/Part:BBa_K4380000) from *Clostridium Thermocellum*, which then binds it to the fibres of a cellulose gel. 
+  This cellulose gel can be produced from dissolved and reprecipitated cellulose from Schweizer’s reagent (tetraammine copper(II) hydroxide) <a class=”ref” href="#ref26">[26]</a>
+  . After thorough washing, the gel can be treated with the CBD-target fusion construct and used as the stationary phase in cell chromatography, where the cells use the Repebody presented on their surface to bind to the gel.
+  This method has the added advantage over magnetic selection, that the selection isn’t just qualitative. In this method, the stronger the binding strength, the slower the bacteria move through the column, meaning that later fractions bind stronger to the target antigen than previous fractions.
+
 
 ## Targeted protein degradation {#h6}
 No text here yet
@@ -427,4 +425,6 @@ No text here yet
 [24] <a class=”ref” name="ref24"></a> Honarmand Ebrahimi, K., Hagedoorn, PL., Jongejan, J.A. et al. Catalysis of iron core formation in Pyrococcus furiosus ferritin. J Biol Inorg Chem 14, 1265–1274 (2009). https://doi.org/10.1007/s00775-009-0571-z
 
 [25] <a class=”ref” name="ref25"></a> Bai, L., Xie, T., Hu, Q. et al. Genome-wide comparison of ferritin family from Archaea, Bacteria, Eukarya, and Viruses: its distribution, characteristic motif, and phylogenetic relationship. Sci Nat 102, 64 (2015). https://doi.org/10.1007/s00114-015-1314-3
+
+[26] <a class=”ref” name="ref26"></a> Yasmin J. Dias, Alexander Kolbasov, Suman Sinha-Ray, Behnam Pourdeyhimi, Alexander L. Yarin. Theoretical and experimental study of dissolution mechanism of cellulose. Journal of Molecular Liquids, Volume 312, 2020, 113450, ISSN 0167-7322, https://doi.org/10.1016/j.molliq.2020.113450.
 
