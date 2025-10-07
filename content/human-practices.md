@@ -176,7 +176,7 @@ toc:
 ## Introduction
 
 <p>
-Science thrives through collaboration - it is built by a community, not in isolation.
+<strong>Science thrives through collaboration - it is built by a community, not in isolation.</strong>
 
 Every new discovery is shaped not only by data and experiments, but also by the people who question, challenge, and inspire us. Feedback and criticism are fundamental to the scientific process. They allow us to broaden our vision and identify blindspots, therefore improving our work and that of the entire scientific community.
 
