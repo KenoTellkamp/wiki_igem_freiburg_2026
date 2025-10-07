@@ -314,6 +314,11 @@
   border: 3px solid transparent;
 }
 
+.hp-ihp-multi-interact {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
 @media (max-width: 1250px) {
     .hp-grid {
         grid-template-columns: 1fr; /* Only one column (main content) */
