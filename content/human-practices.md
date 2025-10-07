@@ -259,7 +259,7 @@ Developing *Repebodies* with **improved biocompatibility**, integrating **comput
 
 {{< hp-popup name="Gensch"
 fullname=" Dr. Nicole Gensch"
-src="https://static.igem.wiki/teams/5672/humanpractices/stare.webp"
+src="https://static.igem.wiki/teams/5672/membersintroduction/memberpictures/nicole-g.webp"
 institute="Signalling Factory, CIBSS, Albert-Ludwigs-Universität Freiburg"
 field_of_study="Biotechnology" >}}
 <header>Purpose</header>
@@ -282,7 +282,7 @@ field_of_study="Biotechnology" >}}
 
 {{< hp-popup name="Jung"
 fullname="Prof. Dr. Manfred Jung"
-src=""
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/manfredjung.webp"
 institute="Institut für Pharmazeutische Wissenschaften - Albert-Ludwigs-Universität Freiburg"
 field_of_study="Chemical Epigenetics" >}}
 <header>Purpose</header>
@@ -351,7 +351,7 @@ field_of_study="" >}}
 
 {{< hp-popup name="Babic"
 fullname="Riccardo Babic"
-src=""
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/riccardobabic.webp"
 institute="PhD Student at the Kraft Lab, Institute of Biochemistry and Molecular Biology University of Freiburg "
 field_of_study="Cell Biology" >}}
 <header class="hp-ihp-multi-interact">First Interaction</header>
@@ -413,8 +413,8 @@ field_of_study="Cell Biology" >}}
 {{< /hp-popup >}}
 
 {{< hp-popup name="Römer"
-fullname="Prof. Dr. Winfried Römer "
-src=""
+fullname="Prof. Dr. Winfried Römer"
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/winfriedro-mer.webp"
 institute="Department of Synthetic Biology of Signalling Processes, Faculty of Biology,  University of Freiburg"
 field_of_study="Synthetic Biology of Signalling Processes" >}}
 <header>Purpose</header>
@@ -437,7 +437,7 @@ field_of_study="Synthetic Biology of Signalling Processes" >}}
 
 {{< hp-popup name="Ganley"
 fullname="Prof. Dr. Ian Ganley"
-src=""
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/ianganley.webp"
 institute="School of Life Sciences, University of Dundee"
 field_of_study="Cellular Homeostasis" >}}
 <header>Purpose</header>
@@ -461,7 +461,7 @@ field_of_study="Cellular Homeostasis" >}}
 
 {{< hp-popup name="Huesgen"
 fullname="Prof. Dr. Pitter Huesgen"
-src=""
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/pitterhuesgen.webp"
 institute="Faculty of Biology, University of Freiburg"
 field_of_study="Biochemie und Funktionelle Proteomanalyse" >}}
 <header>Purpose</header>
@@ -474,7 +474,7 @@ field_of_study="Biochemie und Funktionelle Proteomanalyse" >}}
 </p>
 <header>Contribution</header>
 <p>
-    First, we introduced Prof. Dr. Pitter Huesgen to our project. He showed great interest in repebodies and noted that it would be an interesting alternative for novel antibodies, especially for labs who work with less-researched proteins or non-conventional model organisms, as they face limitations finding a suitable antibody with few options available for them. Among the many applications <i>Repebodies<i> could have, he also added that Co-IP could be one of them. We presented our initial concept for expression of the degrader and target constructs: inducible degrader and constitutive target. When doing co-transfections, we should test different ratios of the degrader construct to the target construct, he recommended. He also had some other suggestions on our plasmid design, such as including an internal ribosome entry site (IRES) sequence. Additionally, he remarked that one of our first experiments should test if the expression of the targets alone is working in mammalian cells. Next, we talked about the possibility of using Co-IP to verify that our degrader construct is binding to their targets as expected. Prof. Dr. Pitter Huesgen offered to provide us with the materials we would need for the Co-IP, as well as the Western Blot, including primary and secondary antibodies and magnetic beads. He referred us to Maya Dierig, a PhD student who was also present in the initial meeting, to coordinate with her.
+    First, we introduced Prof. Dr. Pitter Huesgen to our project. He showed great interest in repebodies and noted that it would be an interesting alternative for novel antibodies, especially for labs who work with less-researched proteins or non-conventional model organisms, as they face limitations finding a suitable antibody with few options available for them. Among the many applications <i>Repebodies</i> could have, he also added that Co-IP could be one of them. We presented our initial concept for expression of the degrader and target constructs: inducible degrader and constitutive target. When doing co-transfections, we should test different ratios of the degrader construct to the target construct, he recommended. He also had some other suggestions on our plasmid design, such as including an internal ribosome entry site (IRES) sequence. Additionally, he remarked that one of our first experiments should test if the expression of the targets alone is working in mammalian cells. Next, we talked about the possibility of using Co-IP to verify that our degrader construct is binding to their targets as expected. Prof. Dr. Pitter Huesgen offered to provide us with the materials we would need for the Co-IP, as well as the Western Blot, including primary and secondary antibodies and magnetic beads. He referred us to Maya Dierig, a PhD student who was also present in the initial meeting, to coordinate with her.
 </p>
 <header>Implementation</header>
 <p>
@@ -507,7 +507,7 @@ field_of_study="Biochemistry and Functional Proteomics" >}}
 {{< /hp-popup >}}
 
 {{< hp-popup name="Salavei"
-fullname="Dr. Pavel Salave"
+fullname="Dr. Pavel Salavei"
 src=""
 institute="Signalling Factory, CIBSS, Albert-Ludwigs-Universität Freiburg"
 field_of_study="Biochemistry" >}}
@@ -554,7 +554,7 @@ field_of_study="Immunology" >}}
 
 {{< hp-popup name="Römer2"
 fullname="Prof. Dr. Winfried Römer"
-src=""
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/winfriedro-mer.webp"
 institute="Department of Synthetic Biology of Signalling Processes, Faculty of Biology,  University of Freiburg "
 field_of_study="Synthetic Biology of Signalling Processes" >}}
 <header>Purpose</header>
@@ -607,7 +607,7 @@ field_of_study="Biochemical Engineering" >}}
 
 {{< hp-popup name="Icking"
 fullname="Leon-Samuel Icking"
-src=""
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/leon-samuelicking.webp"
 institute="Kalmbach Lab, University of Neuchtâtel"
 field_of_study="Plant Molecular Physiology" >}}
 <header>Purpose</header>
@@ -631,7 +631,7 @@ field_of_study="Plant Molecular Physiology" >}}
 
 {{< hp-popup name="Gonzáles-Delgado"
 fullname="Dr. Alejandro Gonzáles-Delgado"
-src=""
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/alejandrogonzalesdelgado.webp"
 institute="Gladstone institutes"
 field_of_study="Molecular Microbiology" >}}
 <header class="hp-ihp-multi-interact">First Interaction</header>
@@ -703,7 +703,7 @@ field_of_study="Biochemistry and Molecular Biology" >}}
 
 {{< hp-popup name="Bouveret"
 fullname="Dr. Emmanuelle Bouveret"
-src=""
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/emmanuellebouveret.webp"
 institute="Institut de Microbiologie de la Méditerranée, French National Centre for Scientific Research"
 field_of_study="Microbiology and Molecular Biology" >}}
 <header>Purpose</header>
@@ -742,7 +742,7 @@ After testing the BACTH assay, we contacted Dr. Emmanuelle Bouveret to ask her i
 
 {{< hp-popup name="Icking2"
 fullname="Leon-Samuel Icking"
-src=""
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/leon-samuelicking.webp"
 institute="Kalmbach Lab, University of Neuchtâtel"
 field_of_study="Plant Molecular Physiology" >}}
 <header>Purpose</header>
@@ -877,7 +877,7 @@ field_of_study="Drug discovery" >}}
 
 {{< hp-popup name="Schäfer"
 fullname="Prof. Dr. Richard Schäfer"
-src=""
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/richardschaefer.webp"
 institute="Institut für Transfusionsmedizin und Gentherapie, Universitätsklinikum Freiburg"
 field_of_study="Transfusion Medicine and Internal Medicine" >}}
 <header>Purpose</header>
