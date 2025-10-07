@@ -2,7 +2,7 @@
     <div style="display: grid; grid-template-columns: 100px 1fr 200px; column-gap: 3%; height: 43vh">
         <div style="grid-column-start: 1; position: relative">
             <img src="https://static.igem.wiki/teams/5672/larrys/larry-peeking-right.svg" style="transform: scaleX(110%); position: relative; left: 4%"/>
-            <img id="button-{{ index (split (.Get "Name") " ") 1 }}" src="https://static.igem.wiki/teams/5672/membersintroduction/button.svg" style="position: absolute; left: 20%; bottom: 6.5%; transform: scale(150%)" onclick="nextQuestion(this, {{ .Get "questions" }}, {{ .Get "answers" }})"/>
+            <img id="button-{{ index (split (.Get "Name") " ") 1 }}" src="https://static.igem.wiki/teams/5672/membersintroduction/button.svg" style="position: absolute; left: 20%; bottom: 6.5%; transform: scale(-150%)" onclick="nextQuestion(this, {{ .Get "questions" }}, {{ .Get "answers" }})"/>
         </div>
         <div style="grid-column-start: 2" class="hp-content">
             <div class="speech-bubble hp-question" style="margin-top: 0.5%; margin-bottom: 1%; height: 17%; background-color: #a7dbd8; padding-left: 1%; padding-right: 1%">
@@ -14,7 +14,7 @@
                 <div class="arrow-up" style="transform: rotate(-90deg); left: -12px; top: 25%"></div>
             </div>
         </div>
-        <div style="grid-column-start: 3">
+        <div style="grid-column-start: 3; margin-right: 9%">
             <div style="overflow: hidden; border-radius: 50%; aspect-ratio: 1 / 1">
                 <img src={{ .Get "src" }} style="transform: scale({{ .Get "Zoom" }})"/>
             </div>
