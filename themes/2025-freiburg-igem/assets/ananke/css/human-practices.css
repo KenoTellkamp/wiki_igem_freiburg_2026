@@ -21,6 +21,10 @@
     border-radius: 10px;
 }
 
+.hp-value-strong {
+    color: #911b29;
+}
+
 /* hp sidebar changes from standard sidebar */
 .hp-grid #sidebar {
    margin-left: 2vw;

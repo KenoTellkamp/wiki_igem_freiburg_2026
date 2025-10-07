@@ -34,11 +34,11 @@ Antibodies are indispensable tools in research, being widely used in antigen-bin
  
 It is important to examine how the commercially available antibodies are produced in order to understand the flaws of current systems and why alternative approaches are necessary. First, we must differentiate between monoclonal and polyclonal antibodies, as they diverge both in their production and applications for end-users <a class="ref" href="ref101">[1]</a>.
 
-<strong style="color: #911b29;">Custom polyclonal Antibodies (pAbs)</strong>
+<strong class="hp-value-strong">Custom polyclonal Antibodies (pAbs)</strong>
  
 Polyclonal Antibodies originate from multiple B-cell clones and recognize several epitopes on a single target antigen. For their production, animals such as rabbits, guinea pigs, rats, mice, goats, or chickens are immunized with a given antigen for several weeks. The resulting serum contains a heterogenous mixture of immunoglobulins. After the immunization protocol is completed, samples are sent to end-users, who can decide whether to continue immunization by extending the protocol, collect terminal bleeds, or terminate the project without further action. As the production of polyclonal antibodies results in a finite supply, larger animals are preferred, as they yield greater serum volume <a class="ref" href="ref102">[2]</a>.
 
-<strong style="color: #911b29;">Custom Monoclonal Antibodies (mAbs)</strong>
+<strong class="hp-value-strong">Custom Monoclonal Antibodies (mAbs)</strong>
  
 The production of Monoclonal Antibodies, in contrast, derives from a single B-cell and exhibits remarkable specificity by binding to one specific epitope on the target antigen.  Animals such as mice, rabbits, rats, hamsters, chickens, guinea pigs or goats are immunized through a series of injections over several weeks, and test bleeds are performed in order to assess immune response. The best responding animals are further boosted twice and their cells are then harvested for hybridoma fusion. In this step, antibody-producing B cells are fused with immortalized myeloma cells in vitro, creating a cell line able to produce antibodies indefinitely. This process takes around 6 months to be completed.
 
@@ -60,11 +60,13 @@ Despite the emergence of promising in vitro Technologies, there is a striking co
  
 To reflect on this issue, we have reached out to Jana Wilken, spokesperson for “Tierversuche Verstehen” (Understanding Animal testing). She provided us with statistical numbers and emphasized that the debate on animal testing goes far beyond the traditional Three Rs (Replacement, Reduction, and Refinement). Transparency is crucial, as animals used in science are often forgotten and remain invisible to end-users who simply purchase reagents. She further made us reflect that while alternatives must always be pursued, scientists should also make sure that, when animals are used, their dignity and welfare is safeguarded. 
 
+<strong class="hp-value-strong">More about Jana Wilken</strong>
+
 <div class="flex">
 
-Jana Wilken is a science communicator and spokesperson for Tierversuche Verstehen, an organization that provides transparent and accessible information about the use of animals in research in Germany. Through her work, she seeks to build dialogue between researchers and society, promote efforts to reduce animal use, and ensure that those animals essential to research are treated with fairness and care. 
+Jana Wilken is a science communicator and spokesperson for Tierversuche Verstehen, an organization that provides transparent and accessible information about the use of animals in research in Germany. Through her work, she seeks to build dialogue between researchers and society, promote efforts to reduce animal use, and ensure that those animals essential to research are treated with fairness and care.
 
-<img class="hp-value-image" src="https://static.igem.wiki/teams/5672/humanpractices/pictures/joachimboldt.webp" alt="">
+<img class="hp-value-image" src="https://static.igem.wiki/teams/5672/humanpractices/pictures/jana-wilken.webp" alt="Picture of Jana Wilken">
 </div>
 
 </div>
@@ -82,6 +84,15 @@ The production of antibodies is currently highly centralized and relies heavily 
 In conversation with Prof. Dr. Joachin Boldt, it became clear that we must always think about the challenges in biology on a global scale, particularly through the bioethical principle of Global Justice. As described by Dr. Joseph Millium and Dr. Ezekiel J. Emanuel in their book Global Justice and Bioethics, fairness and equity in distributing the benefits and burdens in biological research are essential.
 The centralization of antibody production in companies reinforces the inequality in the scientific landscape, as only laboratories with sufficient investment can afford to order the needed antibodies. Since discovery in research is linked to the available technologies, the centralization of resources feeds a cycle of inequality that limits global scientific practice. 
 
+<strong class="hp-value-strong">More about Joachim Boldt</strong>
+
+<div class="flex">
+
+Joachim Boldt is a bioethicist at the University of Freiburg whose work explores the ethical dimensions of synthetic biology. He invited us to reflect about the values of bioethics, especially Global Justice, and had a major influence in our project.
+
+<img class="hp-value-image" src="https://static.igem.wiki/teams/5672/humanpractices/pictures/joachimboldt.webp" alt="Picture of Joachim Boldt">
+</div>
+
 </div>
 </div>
 
@@ -94,6 +105,15 @@ The centralization of antibody production in companies reinforces the inequality
 
 ## Open Science
 To explore the value of Open Science, we spoke with Sebastian Cocioba, a strong advocate of democratizing knowledge through the sharing of tools, protocols, and transparent communication. Thus, it became clear to us as a team that Open Science goes beyond making tools accessible, but also about promoting collaboration. Guided by this principle, we envisioned the outcome of our Project as a toolkit that would allow researchers to create custom binding molecules for their protein of interest directly in their own lab without depending on large companies or even on us, as developers. However, we recognize that the independence we aim to provide also entails the responsibility of ensuring safe and ethical application of our toolkit by end-users. The considerations surrounding potential risks and oversight are discussed further on our Safety page.
+
+<strong class="hp-value-strong">More about Sebastian S. Cocioba</strong>
+
+<div class="flex">
+
+Sebastian S. Cocioba describes himself as an independent researcher and a self-taught amateur biologist focused on plant biotechnology. He is deeply committed to democratizing scientific knowledge by contributing to the creation of open-source tools and protocols. He runs Binomica Labs, a non-profit focused on collaborative science, aiming to lower the barriers to entry for aspiring researchers. 
+
+<img class="hp-value-image" src="https://static.igem.wiki/teams/5672/humanpractices/pictures/sebastians-cocioba.webp" alt="Picture of Sebastian S. Cocioba">
+</div>
 
 </div>
 </div>
