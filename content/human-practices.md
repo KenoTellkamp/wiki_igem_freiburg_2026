@@ -168,7 +168,25 @@ toc:
   </svg>
 </div>
 
+<div class="hp-ihp-intro-area">
 <h1 id="ihp" class="hp-ihp-title">Integrated Human Practices</h1>
+
+<div class="nested-copy-line-height tj nested-links box-with-shadow">
+
+## Introduction
+
+<p>
+Science thrives through collaboration - it is built by a community, not in isolation.
+
+Every new discovery is shaped not only by data and experiments, but also by the people who question, challenge, and inspire us. Feedback and criticism are fundamental to the scientific process. They allow us to broaden our vision and identify blindspots, therefore improving our work and that of the entire scientific community.
+
+A central goal of our project is to make science more accessible, and we see our toolkit as one step toward that vision. However, this can only be realized through ongoing dialogue and open communication. Integrating the perspectives of a diverse group of people, ranging from researchers in well-equipped labs to those working with limited resources has guided us to understand how to design a toolkit that is not only scientifically innovative, but is also able to provide help where it is needed. Integrated Human Practices is not a single step in our workflow, it is the continuous dialogue that drives us forward. Every discussion, whether with researchers, professors, non-profit organizations or broader communities, opens up new questions and possibilities.
+
+To show how our project has been shaped by dialogue and diverse perspectives, we have created a visual map of our Integrated Human Practices. Think of it as a river: it begins with the broad flow of ideas and feedback, which then branches into different streams, each representing a distinct part of our project. These streams carry insights, reflections, and adjustments, ultimately merging to become CONCAVE, our project.
+</p>
+
+</div>
+</div>
 
 <div> <!-- class="dn db-ns"> -->
     <div class="image-container verdana">
@@ -227,9 +245,9 @@ toc:
     
 
 {{< hp-popup name="Gensch"
-fullname="Nicole Gensch"
+fullname=" Dr. Nicole Gensch"
 src="https://static.igem.wiki/teams/5672/humanpractices/stare.webp"
-institute="Institute of Biochemistry and Molecular Biology University of Freiburg"
+institute="Signalling Factory, CIBSS, Albert-Ludwigs-Universität Freiburg"
 field_of_study="Field of study: Cell Biology" >}}
 <header>Purpose</header>
 <p>
@@ -250,25 +268,25 @@ field_of_study="Field of study: Cell Biology" >}}
 {{< /hp-popup >}}
 
 {{< hp-popup name="Jung"
-fullname="Manfred Jung"
+fullname="Prof. Dr. Manfred Jung"
 src=""
-institute=""
-field_of_study="" >}}
+institute="Institut für Pharmazeutische Wissenschaften - Albert-Ludwigs-Universität Freiburg"
+field_of_study="Chemical Epigenetics" >}}
 <header>Purpose</header>
 <p>
-    
+    In the initial phase of defining our project, we contacted Prof. Dr. Manfred Jung, an expert in chemical epigenetics, since his research group's focus involves inhibitor synthesis and assay development. We reached out to him to gain a broader understanding of Targeted Protein Degradation (TPD) technologies and discuss potential project ideas involving chimeric molecules designed to degrade aggregated proteins in the context of neurodegenerative diseases.
 </p>
 <header>Key takeaway</header>
 <p>
-    
+    Development of a new targeting chimeric molecule for degrading protein aggregations involved in disease is not feasible in the scope of an iGEM project. However, we could explore different TPD approaches that do not require synthesis of a new chimeric molecule. We should contact Prof. Dr. Claudine Kraft, an autophagy expert.
 </p>
 <header>Contribution</header>
 <p>
-    
+    Prof. Dr. Manfred Jung explained that TPD technologies are based on chimeric molecules specifically designed to target a protein of interest (POI) and induce its degradation. To develop a new targeting chimera, we would need to focus on a known protein with a well-characterized ligand and binding site. Designing and synthesizing a molecule is very complicated as it requires special equipment as well as expertise in handling it. In Prof. Jung's experience, it can take months to find a proper linker with an optimal length and address the stability issues and activity. Creating a new targeting chimera for a protein involved in disease is therefore not feasible as an iGEM project. However, we could explore alternative TPD technologies that do not require novel chemical synthesis but instead involve tagging the POI with a degradation tag like HaloTAG or dTAG. This approach could serve as a proof of concept and be linked with autophagy as a novel application. However, he explained these technologies could be less efficient because the POI is not directly marked for degradation. The POI gets fused to the TAG and then the TAG is degraded, along with the POI. We further asked him about AutoTAC, a TPD technology that was used to degrade alpha-Synuclein in Parkinson's disease on mice. Prof. Dr. Manfred Jung mentioned that such approaches are often being commercialized by various companies and advised investigating related patents and further publications. He recommended that we reach out to Prof. Dr. Claudine Kraft, who specializes in autophagy research.
 </p>
 <header>Implementation</header>
 <p>
-    
+    We discarded the idea of synthesizing a targeting chimera since it is highly complex and appears to be high risk. As a result we started thinking about a targeting chimera which could be synthesized by the cell itself. We contacted Prof. Dr. Claudine Kraft and set up a first meeting.
 </p>
 {{< /hp-popup >}}
 
@@ -321,138 +339,179 @@ field_of_study="" >}}
 {{< hp-popup name="Babic"
 fullname="Riccardo Babic"
 src=""
-institute=""
-field_of_study="" >}}
+institute="PhD Student at the Kraft Lab, Institute of Biochemistry and Molecular Biology University of Freiburg "
+field_of_study="Cell Biology" >}}
 <header>Purpose</header>
 <p>
-    
+    Following our discussions on Targeted Protein Degradation with Prof. Claudine Kraft, she introduced us to Riccardo Babic to provide guidance, materials, and support for the practical design of our degradation experiments.
 </p>
 <header>Key takeaway</header>
 <p>
-    
+    Riccardo Babic introduced us to EBSS (Earle’s Balanced Salt Solution) for inducing bulk autophagy and Bafilomycin A1 to inhibit lysosomal degradation. He also provided us with U2OS TRex cells and demonstrated proper cell culture techniques.
 </p>
 <header>Contribution</header>
 <p>
-    
+    Riccardo Babic guided us in planning our degradation experiments and defining appropriate readouts. For microscopy, he highlighted that quenching of EGFP relative to mCherry is a well-established method to measure degradation. However, he noted that this technique is typically performed in live-cell imaging rather than confocal microscopy. He recommended contacting Prof. Dr. Ian Ganley, who established this readout, to clarify how to adapt it for confocal microscopy, as fixation methods could affect fluorophore quenching. Additionally, Riccardo Babic provided EBSS for autophagy induction and Bafilomycin A1 as a negative control to inhibit lysosomal acidification. He also supplied us with U2OS TRex cells from the Kraft AG and demonstrated a cell passage to show proper culturing techniques.
 </p>
 <header>Implementation</header>
 <p>
-    
+    Based on his guidance, we began culturing U2OS TRex cells and designed experiments incorporating EBSS-induced autophagy and Bafilomycin A1 treatment. We also contacted Prof. Dr. Ian Ganley to optimize our microscopy readouts for confocal imaging.
+</p>
+<header>Meeting 2</header>
+<header>Purpose</header>
+<p>
+    We reached out to Riccardo Babaic again to discuss the use of the Tet-On system in U2OS TRex cells, when transiently transfecting the constructs.
+</p>
+<header>Key takeaway</header>
+<p>
+    Riccardo Babic explained that using the Tet-On system in U2OS TRex cells while transiently transfecting both target and degrader constructs in different backbones would likely result in significant leakiness, making precise expression control unreliable. 
+</p>
+<header>Contribution</header>
+<p>
+    Initially, we planned to clone degraders into the pRB10 backbone and targets into pcDNA3.1, with pRB10 providing inducible expression and pcDNA3.1 constitutive expression. Our plan was to transiently transfect both constructs into U2OS TRex cells. However, when adding doxycycline, a tetracycline derivative, the Tet-ON system of TRex cells would induce degrader expression. Regarding this, Riccardo Babic advised that this setup would likely perform poorly under transient transfection. 
+</p>
+<header>Implementation</header>
+<p>
+    Considering Riccardo’s feedback, as well as challenges with cloning our degrader constructs into pRB10 and culturing TRex cells, we decided to abandon the Tet-On-based design and clone all constructs into the pcDNA3.1 backbone. 
+</p>
+<header>Meeting 3</header>
+<header>Purpose</header>
+<p>
+    We contacted Riccardo Babic to review results from Western Blot, Flow Cytometry, and microscopy experiments, and receive feedback on how we could improve experimental design and data presentation.
+</p>
+<header>Key takeaway</header>
+<p>
+    Riccardo Babic noted that our results were inconclusive for demonstrating degradation. He emphasized the importance of clear and effective data presentation, even when outcomes are unexpected. For that, he demonstrated relevant features in ImageJ and provided examples from published studies illustrating effective data visualization. He also identified key experimental steps that could be optimized. 
+</p>
+<header>Contribution</header>
+<p>
+    Regarding our degradation results, he explained that weak differences in degradation of the targets after 2 hours of starvation were likely due to insufficient autophagy induction. To enhance the effect, he recommended combining EBSS with rapamycin, as they act through complementary mechanisms: EBSS induces autophagy via nutrient starvation, while rapamycin inhibits mTOR, a protein with a key role in suppressing autophagy. 
+    Additionally, Riccardo Babic guided us on how to present our results by encouraging us to prepare accessible and inclusive data. He then suggested a color-blind-friendly palette that would avoid red and green tones to improve interpretability of our final microscopy results. 
+</p>
+<header>Implementation</header>
+<p>
+    Following his advice, we standardized the microscopy color scheme to magenta, yellow, and cyan for consistency, improved visual contrast, and color-blind accessibility.
+</p>
+<header>Outlook</header>
+<p>
+    Although rapamycin was not used in our experiments, Riccardo’s feedback provided us with a broader understanding of the limitations of our experimental design. These insights are discussed in the context of our degradation experiments.
 </p>
 {{< /hp-popup >}}
 
 {{< hp-popup name="Römer"
-fullname="Winfried Römer"
+fullname="Prof. Dr. Winfried Römer "
 src=""
-institute=""
-field_of_study="" >}}
+institute="Department of Synthetic Biology of Signalling Processes, Faculty of Biology,  University of Freiburg"
+field_of_study="Synthetic Biology of Signalling Processes" >}}
 <header>Purpose</header>
 <p>
-    
+    When first transfecting our constructs in U2OS cells using polyethylenimine (PEI), we encountered very low transfection efficiency. This would be a problem particularly for Flow Cytometry and Western Blot, where our degradation readouts depend on a high number of cells co-expressing the degrader and target constructs. Thus, we arranged a meeting with Prof. Dr. Winfried Römer to discuss whether the most efficient solution would be to switch our transfection reagent from PEI to Lipofectamine. Since this transfection method change would not only be more expensive, but also involve additional waiting time for delivery, we looked for an expert opinion whether Lipofectamines could provide the improvement we were looking for.
 </p>
 <header>Key takeaway</header>
 <p>
-    
+    The discussion revealed that switching to more expensive transfection techniques would not necessarily guarantee a better transfection efficiency. Instead, Prof. Dr. Winfried Römer emphasized that an optimization of existing protocols and, most importantly, a thoughtful selection of cell lines used for the planned experiments would be a more productive way of dealing with the problems we were facing. 
 </p>
 <header>Contribution</header>
 <p>
-    
+    Prof. Dr. Winfried Römer’s input led us to rethink our experimental design. He highlighted that selecting an appropriate cell line is a critical step in experimental planning. While U2OS cells are highly suitable for microscopy due to their size, they might not be the best choice for other applications. If a big population of transfected cells is required for an experiment, cells that present a better transfection efficiency should be rather used. Therefore, it is reasonable to employ different cell lines for different readouts.
 </p>
 <header>Implementation</header>
 <p>
-    
+    Based on this consultation, we have decided to employ HeLa cells for Flow Cytometry and Western Blot, hoping to ensure sufficient expression levels for the detection of degradation. For microscopy we continued using U2OS cells, where the morphological characteristics of those cells would be advantageous when looking at how our constructs localize. 
 </p>
 {{< /hp-popup >}}
 
 {{< hp-popup name="Ganley"
-fullname="Ian Ganley"
+fullname="Prof. Dr. Ian Ganley"
 src=""
-institute=""
-field_of_study="" >}}
+institute="School of Life Sciences, University of Dundee"
+field_of_study="Cellular Homeostasis" >}}
 <header>Purpose</header>
 <p>
-    
+    When first expressing our Fis1 target constructs, we did not see localization onto the outer mitochondrial membrane as expected. We reached out to Prof. Ganley, a mitophagy expert and developer of mitoQC, a method to monitor the selective autophagy of mitochondria.
+    We were unsure if these constructs were also compatible to be expressed on mammalian cell lines, as Prof. Dr. Ian Ganley’s group focused on developing a mouse reporter line. Additionally, we also wanted to ensure the compatibility of this degradation readout with paraformaldehyde (PFA) fixation, since we did not have the possibility to do live-cell imaging.
 </p>
 <header>Key takeaway</header>
 <p>
-    
+    The mitoQC method is compatible with fixation. Prof. Dr. Ian Ganley and his colleagues have developed multiple cell lines, in both U2OS and HeLa cells, that stably expressed the EGFP-mCherry-FIS construct. Using a stable cell line expressing the target construct is a more elegant and reliable solution to apply the mito-QC method.
 </p>
 <header>Contribution</header>
 <p>
-    
+    We introduced our iGEM project to Prof. Dr. Ian Ganley, explaining the idea of ultimately developing a *Repebody* toolkit to generate a bispecific LRR-nanobody degrader that targets proteins to the lysosome, leading to degradation. Prof. Dr. Ian Ganley was enthusiastic about our project and confirmed that he and his research group have stable cell lines in both U2OS and HeLa cells which stably express the fusion construct. He recommended stable expression (e.g. via retroviral transduction) or lowering our DNA amount for transient expression to avoid over-expression and mislocalization. Regarding the fixation with PFA, he mentioned that the method is indeed compatible with fixed samples. However, he warned that the pH of the fixative solution must not be higher than pH 7.0, since higher pH can lead to an increase of the pH in the lysosomal environment and dequench GFP fluorescence, which could give a false negative result.
 </p>
 <header>Implementation</header>
 <p>
-    
+    We verified the pH level of our PFA solution and discovered it was pH 7.4, which could then interfere with the degradation readout. As a result, we optimized our fixation protocol by adjusting the pH level of our fixative, PFA, with KH2PO4 to be lower than 7, to avoid the GFP fluorescence to be dequenched, even after formation of the autophagolysosome and prevent a false-negative result. While this change did help us to get good images of the target constructs, due to time constraints, we did not manage to analyze mitophagy using mito-QC.
 </p>
 {{< /hp-popup >}}
 
 {{< hp-popup name="Huesgen"
-fullname="Pitter Huesgen"
+fullname="Prof. Dr. Pitter Huesgen"
 src=""
-institute=""
-field_of_study="" >}}
+institute="Faculty of Biology, University of Freiburg"
+field_of_study="Biochemie und Funktionelle Proteomanalyse" >}}
 <header>Purpose</header>
 <p>
-    
+    After conducting several preliminary experiments to test the binding of our degrader construct to both the POI and the autophagy initiator in *E. coli*, we wondered how we could test this in mammalian cells as well. We reached out to Prof. Dr. Pitter Huesgen, an expert in Biochemistry and Functional Proteomics to ask him about Co-Immunoprecipitation (Co-IP), a method to measure protein-protein interactions. 
 </p>
 <header>Key takeaway</header>
 <p>
-    
+    *Repebodies* represent not only an alternative to conventional antibodies used in research, but they can also be useful for researchers who study less-researched proteins or non-model organisms, as they often struggle to find suitable novel antibodies that bind to their POIs. We should conduct a Co-IP to test the intracellular binding of our *Repebody* to mCherry, as well as A1E to p62 in mammalian cells.
 </p>
 <header>Contribution</header>
 <p>
-    
+    First, we introduced Prof. Dr. Pitter Huesgen to our project. He showed great interest in repebodies and noted that it would be an interesting alternative for novel antibodies, especially for labs who work with less-researched proteins or non-conventional model organisms, as they face limitations finding a suitable antibody with few options available for them. Among the many applications *Repebodies* could have, he also added that Co-IP could be one of them. We presented our initial concept for expression of the degrader and target constructs: inducible degrader and constitutive target. When doing co-transfections, we should test different ratios of the degrader construct to the target construct, he recommended. He also had some other suggestions on our plasmid design, such as including an internal ribosome entry site (IRES) sequence. Additionally, he remarked that one of our first experiments should test if the expression of the targets alone is working in mammalian cells. Next, we talked about the possibility of using Co-IP to verify that our degrader construct is binding to their targets as expected. Prof. Dr. Pitter Huesgen offered to provide us with the materials we would need for the Co-IP, as well as the Western Blot, including primary and secondary antibodies and magnetic beads. He referred us to Maya Dierig, a PhD student who was also present in the initial meeting, to coordinate with her.
 </p>
 <header>Implementation</header>
 <p>
-    
+    Although we did not manage to conduct this due to time constraints and issues with cell culture, we did plan experiments to test both the intracellular binding of A1E to p62, as well as the *Repebody* to mCherry.  
 </p>
 {{< /hp-popup >}}
 
 {{< hp-popup name="Dierig"
 fullname="Maya Dierig"
 src=""
-institute=""
-field_of_study="" >}}
+institute="Faculty of Biology, University of Freiburg"
+field_of_study="Biochemistry and Functional Proteomics" >}}
 <header>Purpose</header>
 <p>
-    
+    After the meeting with Prof. Dr. Pitter Huesgen (link to his entry), he suggested we reach out to PhD student Maya, who could help us with the Co-IP protocol and has also previously worked with p62.
 </p>
 <header>Key takeaway</header>
 <p>
-    
+    Maya Dierig recommended using anti-HA magnetic beads to pull on the HA-Tag of the *Repebody* construct, then blot against the targets either with anti-mCherry or anti-GFP.
 </p>
 <header>Contribution</header>
 <p>
-    
+    Maya was first intrigued by us wanting to target this protein to induce autophagy. She asked us if we wanted to use western blot or mass spectrometry as a read out, we explained to her that western blot would be our method of choice. She sent us her cell lysis and Co-IP protocol and also encouraged us to look up the manufacturer’s recommended protocol, as she optimized her protocol to fit her project. Next, we asked her if when testing A1E-p62 binding, we should blot for endogenous p62 or if we should co-transfect p62-mCherry along with our degrader construct. She suggested we try both, but that transfecting p62-mCherry could be the first attempt. We could then increase the expression of endogenous p62 via starvation treatment and then test the binding of A1E to endogenous p62 and compare this result with our previous experiment. We inquired whether we should pull on the fluorescent targets or our degrader construct with the magnetic beads. Per her suggestion, a more elegant solution would be to pull on the HA-Tag of our degrader construct and then blot against the targets using either anti-GFP or anti-mCherry primary antibodies. She sent us a list of everything we would need and offered to provide us with any antibodies or beads we did not have in our lab.
 </p>
 <header>Implementation</header>
 <p>
-    
+    We implemented her feedback on our cell lysis protocol  and optimized the experimental design by adding controls. We received the magnetic beads, primary and secondary antibodies, as well as a magnetic rack for Co-IP. Although we did not manage to conduct the Co-IP due to time constraints, we implemented Maya’s feedback in the planning phases of the experiment.
+
 </p>
 {{< /hp-popup >}}
 
 {{< hp-popup name="Salavei"
-fullname="Pavel Salavei"
+fullname="Dr. Pavel Salave"
 src=""
-institute=""
-field_of_study="" >}}
+institute="Signalling Factory, CIBSS, Albert-Ludwigs-Universität Freiburg"
+field_of_study="Biochemistry" >}}
 <header>Purpose</header>
 <p>
-    
+    To properly design and imply the experiments that characterize our construct-*Repebodies*, we consulted Dr. Pavel Salavei, our secondary PI. He’s an expert in protein expression, purification and flow cytometry. We’ve consulted him about protein expression and detection, binding assay, and flow cytometry for mammalian cells. 
 </p>
 <header>Key takeaway</header>
 <p>
-    
+    Dr. Pavel Salavei provided us with guidance in our engineering cycle for binding assay, including protein expression, extraction and purification. He also suggested optimized protocol for the western blot and the far western blot. Dr. Pavel Salavei shared his insights regarding quantitative expression analysis and conducted gel filtrations needed for our experiment. Additionally, he offered substantial input on buffer preparation, handling and storage to ensure consistency, as well as instructing us in flow cytometry.
 </p>
 <header>Contribution</header>
 <p>
-    
+    To increase the efficiency of our pulldown assays, Dr. Pavel Salavei suggested using  Ni-NTA columns and Co-NTA chromatography. When we encountered the issue with unspecific background bindings on western blot images, he recommended increasing the Tween-20 concentration in the TBST buffer and washing time. Additionally, he proposed to use PBST rather than TBST for preparing the primary antibody dilution. Furthermore, Dr. Pavel Salavei supported us with the design of our *Repebodies* far western blot experiment for the binding assays. Dr. Pavel Salavei highlighted the importance of proper normalization in sample preparation to ensure quantitative and comparable results. In addition, he helped us optimize the preparation of SDS-PAGE gels by recommending to double the amount of TEMED being used to speed up polymerization and reduce leakage. He conducted all of the gel filtrations needed for our experiments, which would not have been possible without him. Finally, he supported our team members in the analysis of our data produced by our experiments.
 </p>
 <header>Implementation</header>
 <p>
-    
+    We implemented his feedback into our engineering cycle throughout our project. We switched from Anti-HA beads to His-column and applied the optimized protocols of the SDS-PAGE gel preparation and western blot procedure for clearer results. These reduced leakage and decreased the amount of unspecific binding in the background. For each experiment, we properly normalized the samples and set different controls to ensure quantitative and accurate results, as Dr. Pavel Salavei advised.
 </p>
 {{< /hp-popup >}}
 
@@ -480,25 +539,25 @@ field_of_study="" >}}
 {{< /hp-popup >}}
 
 {{< hp-popup name="Römer2"
-fullname="Winfried Römer"
+fullname="Prof. Dr. Winfried Römer"
 src=""
-institute=""
-field_of_study="" >}}
+institute="Department of Synthetic Biology of Signalling Processes, Faculty of Biology,  University of Freiburg "
+field_of_study="Synthetic Biology of Signalling Processes" >}}
 <header>Purpose</header>
 <p>
-    
+    Soon after agreeing on our project idea, we met with Prof. Dr. Winfried Römer to discuss our first steps. As he already provided support to previous iGEM teams, we wanted to present him with our idea, and see if he saw any hurdles or had other useful insights. 
 </p>
 <header>Key takeaway</header>
 <p>
-    
+    We could potentially use O-GlcNAc, to create glycolised proteins in *E. coli*. These proteins could be used to test the ability of *Repebodies* to detect and bind glyco-motivs. 
 </p>
 <header>Contribution</header>
 <p>
-    
+    Prof. Dr. Winfried Römer gave us two ideas on how we could test if *Repebodies* also detect and bind glyco-motifs. The first one involves buying glycolipids, but since these are expensive and time consuming to create, he advised against using these. Instead, he proposed that O-GlcNAc, a post-translational glycosylation pathway, could be an alternative. However, we would need to conduct further research to investigate the presence of O-GlcNAc in bacteria. We also talked about possible problems, which could appear using O-GlcNAc, namely that such glyco-patterns are not recognized by *Repebodies*. He also offered us that his group could help us model the interaction of *Repebodies* and sugars. Finally, he remarked that if *Repebodies* are able to detect specific glyco-motives that may be useful for targeting cancerous human cells.  
 </p>
 <header>Implementation</header>
 <p>
-    
+    After evaluating the scale of the project, we decided not to test the ability of *Repebodies* to detect specific glyco-motives. Instead, we wanted to focus on the binding of un-glycosylised proteins, since those are easier to produce in *E. coli* and therefore making it easier to prove the interaction  Especially Prof. Dr. Winfried Römer's last remark, that *Repebodies* might help targeting cancer cells is an interesting new application of *Repebodies* and our project. 
 </p>
 {{< /hp-popup >}}
 
@@ -573,10 +632,10 @@ field_of_study="" >}}
 {{< /hp-popup >}}
 
 {{< hp-popup name="Koch"
-fullname="Hans-Georg Koch"
+fullname="Prof. Dr. Hans-Georg Koch"
 src=""
-institute=""
-field_of_study="" >}}
+institute="Institute for Biochemistry and Molecular Biology"
+field_of_study="Biochemistry and Molecular Biology" >}}
 <header>Purpose</header>
 <p>
     
@@ -644,115 +703,124 @@ field_of_study="" >}}
 {{< hp-popup name="S. Cocioba"
 fullname="Sebastian S. Cocioba"
 src=""
-institute=""
-field_of_study="" >}}
+institute="Independent Researcher at Binomica Labs"
+field_of_study="Plant Engineering" >}}
 <header>Purpose</header>
 <p>
-    
+   We reached out to Sebastian Cocioba to learn more about open science and to discuss the affordability of our toolbox as an open-source solution. Particularly, we sought his feedback on the implementation of the magnetic selection system and a potential alternative. 
 </p>
 <header>Key takeaway</header>
 <p>
-    
+    Our kit should consist of affordable and accessible materials - ideally, all components can be acquired separately. Since the magnetic force on the bacteria might be too weak to achieve high-throughput selection, he proposed using a permanent magnet attached to a servo motor. Additionally, Sebastian Cocioba recommended the usage of cellulose gel as a viable alternative. 
 </p>
 <header>Contribution</header>
 <p>
-    
+    Sebastian explained that a simple electromagnet can be built from a spool of magnet wire (thinly insulated copper wire for electromagnets) and an electrophoresis power source. He warned us that the power source is powerful enough to deliver shocks to humans, especially on wet skin. Thus, the power supply should only be activated when nobody is touching the circuit. Since lab gloves are easily punctured by wires, they don’t offer reliable protection. As an alternative to an electromagnet, Sebastian suggested a permanent magnet attached to a servo motor. By adjusting the distance between the magnet and the bacteria, the exerted magnetic force can be controlled. Servo motors don’t require high voltage, so shock risks are substantially reduced, but they require special control circuits, which might increase material costs. Another approach developed with Sebastian would involve the use of cellulose gel. Here, the antigen can be bound to the cellulose fibres through a cellulose-binding-domain (CBD). The gel can then be used in cell chromatography to separate and select bacteria expressing the correct variant of our protein of interest (POI). By including a TEV-cleavage-site between the CBD and antigen, the cells can easily be cleaved off the cellulose fibres again.
 </p>
 <header>Implementation</header>
 <p>
-    
+    We decided on using a permanent magnet instead of building a custom electromagnet due to safety concerns and ease of use. The cellulose-based selection mechanism was researched, but not practically implemented.
 </p>
 {{< /hp-popup >}}
 
 {{< hp-popup name="Schwab"
-fullname="Markus Schwab"
+fullname="Dr. Markus Schwab"
 src=""
-institute=""
-field_of_study="" >}}
+institute="Campus Technologies Freiburg GmbH"
+field_of_study="Biochemistry and Cell Biology" >}}
 <header>Purpose</header>
 <p>
-    
+    One of our main goals with our project is promoting open access to our product. In order to be able to guarantee that, we decided to look into patenting our project, so no one else could restrict access through a patent. We asked Dr. Markus Schwab, a patent consultant for the University working at Campus Technologies Freiburg GmbH with a background in molecular biology, whether it would make sense to patent our project and what that would involve.
 </p>
 <header>Key takeaway</header>
 <p>
-    
+    We were informed that it would be difficult to patent our project, since we already disclosed its contents to the public. However, this also means that other people or organizations should not be able to patent the project and restrict access.
 </p>
 <header>Contribution</header>
 <p>
-    
+    Dr. Markus Schwab welcomed the fact that we considered the possibility of patenting our project, in whole or in part. To start, the project has to be inventive and new – it is not immediately apparent from the presentation whether our project is inventive in nature, this has to be worked out with a lawyer. He inquired whether the project has an industrial application and if parts of our projects were described or shared with the public, since the latter can interfere with patenting. If we want to patent our project through the University, it has to be registered at the patent office, which will forward your request to a lawyer. In order to register a patent, we would need to fill out an invention disclosure and have it signed by our project manager. The registration has to take place before publication – in our case the Grand Jamboree, since a publication usually excludes the possibility of a patent. Additionally, a description of our invention should be provided, e.g. our presentation. Concrete measurements and results are necessary, in our case this would be the mutation rate. The patent application should not be shared by email unencrypted, however we could alternatively send it via internal mail. The university has to inform us whether they will accept our request in a span of 4 months. We could also patent parts of our project independent from the university, the patent can also be transmitted to the university later. In his opinion, the registration is still possible before the Grand Jamboree, and encourages us to hand in a patent application and submit a presentation and posters as a description of the invention and to help the patent office in understanding our project.
 </p>
 <header>Outlook</header>
 <p>
-    
+    We looked at the patent application, however it appeared to be much more complicated than expected. This, combined with the fact that we were running out of time, led us to reconsider our options. As Dr. Markus Schwab had informed us that public availability of our material is an exclusion criterion for a patent, we decided to release our research and development results into the public without a patent.
 </p>
 {{< /hp-popup >}}
 
 {{< hp-popup name="Kalweit"
-fullname="Gabriel Kalweit"
+fullname="Dr. Gabriel Kalweit"
 src=""
-institute=""
-field_of_study="" >}}
+institute="Institute of Computer Science, University of Freiburg"
+field_of_study="Computer Science and Machine Learning" >}}
 <header>Purpose</header>
 <p>
-    
+    At the BFH Meet-Up, we were questioned about our decision not to support our wetlab experiments and design with an AI modelling tool, as many of the other teams do. So we reached out to Dr. Gabriel Kalweit, mentioned by Roland Mertelsmann of the BioThera Mertelsmann foundation, to explore the potential of AI tools to identify and optimize binding sequences of the *Repebody*.
 </p>
 <header>Key takeaway</header>
 <p>
-    
+    It is feasible to integrate AI into our project. Utilizing it to generate or optimize binding sequences represents an effective strategy to skip the in-vivo mutation process. However, the resulting model would be applicable only to one specific target, which in our case, would be the red fluorescent protein mCherry.
 </p>
 <header>Contribution</header>
 <p>
-    
+    It is feasible to integrate AI into our project. Utilizing it to generate or optimize binding sequences represents an effective strategy to skip the in-vivo mutation process. However, the resulting model would be applicable only to one specific target, which in our case, would be the red fluorescent protein mCherry.
+    <ol>
+        <li>The first approach builds on datasets of existing complex structures, similar to the *Repebody*, using *RF Diffusion* as a way to generate sequences based on structural information.</li>
+        <li>The second approach is presumably better suited to our project, because it does not requirea database. Instead, the idea is to use *RosETTAFold* to create a physical model through combinations of fixed sequence blocks. To then optimize the generated sequences, and to weed out major errors, we would put them through a forward folding process using *AlphaFold*. </li>
+    </ol>
 </p>
 <header>Outlook</header>
 <p>
-    
+    By implementing this AI pipeline, we could generate *Repebody*-diversity more efficiently. Instead of creating random variants and subsequently selecting promising candidates, the AI could directly propose viable sequences, which could then be synthesized and experimentally validated, for instance through our selection system, BACTH. In the scope of our project, we were not able to try either of these methods but wanted to show the potential of implementing AI in our project nonetheless.
 </p>
 {{< /hp-popup >}}
 
 {{< hp-popup name="Iannetti"
-fullname="Eligo Iannetti"
+fullname="Dr. Eligio Iannetti"
 src=""
-institute=""
-field_of_study="" >}}
+institute="Twist Bioscience"
+field_of_study="Drug discovery" >}}
 <header>Purpose</header>
 <p>
-    
+    We got in touch with our contact at Twist Bioscience to gather information about the industrial antibody development, in order to compare conventional methods to our *Repebody* diversification. He referred us to Dr. Eligio Iannetti, business development manager - EMEA antibody development services with Twist Bioscience. 
 </p>
 <header>Key takeaway</header>
 <p>
-    
+    Dr. Iannetti explained the antibody development workflow, which includes a multi-step humanization process and immunogenicity assessment. He also emphasized the importance of evaluating key properties of the final product, such as shelf life, aggregation tendency, and melting temperature.
 </p>
 <header>Contribution</header>
 <p>
-    
+    Dr. Eligio Iannetti told us that at Twist newly developed antibodies to be used in humans go through a multi-stepped humanization process. First, an in silico humanization is performed. According to Dr. Eligio Iannetti, a humanization rate of at least 80% is needed for antibodies to be used in humans. After that, multiple variants are created and screened for their binding affinities. Following production, the immunogenicity is tested by measuring the expression of cytokines. He also mentioned that we should also think of the implication a production of *Repebodies* on a large scale might have. For example we would have to check if the *Repebodies* would self accumulate and measure their melting temperature to estimate their shelf life.
+
 </p>
 <header>Outlook</header>
 <p>
-    
+    Dr. Eligio Iannetti gave us valuable insights into the processes of antibody development that would also have to be considered in *Repebody* development. Since we are working within the limited time frame of an iGEM project, we didn’t manage to implement any of the principles we learned from Dr. Iannetti into our procedures. Nevertheless, he helped us with comparing our solution to conventional antibody development. 
+
 </p>
 {{< /hp-popup >}}
 
 {{< hp-popup name="Schäfer"
-fullname="Richard Schäfer"
+fullname="Prof. Dr. Richard Schäfer"
 src=""
-institute=""
-field_of_study="" >}}
+institute="Institut für Transfusionsmedizin und Gentherapie, Universitätsklinikum Freiburg"
+field_of_study="Transfusion Medicine and Internal Medicine" >}}
 <header>Purpose</header>
 <p>
-    
+    We contacted Prof. Dr. Richard Schäfer, deputy director of the institute for transfusion medicine and gene therapy at the Universitätsklinikum Freiburg, to gain insights about protein humanization and explore ideas for additional applications of *Repebodies* in medicine. 
 </p>
 <header>Key takeaway</header>
 <p>
-    
+    Although Prof. Dr. Richard Schäfer does not specialize in protein humanization, he explained that modifying the amino acid sequence and glycosylation patterns can increase the similarity of the POI to human proteins. He suggested contacting experts on human LRR-containing proteins. A different approach he proposed is to express the *Repebodies* in mammalian cell lines. Prof. Dr. Richard Schäfer also shared plenty of possible applications for *Repebodies* in diagnostics and therapeutics like using them as a clotting agent or to combat cancer.
 </p>
 <header>Contribution</header>
 <p>
-    
+    Prof. Dr. Richard Schäfer told us to contact experts on human proteins, which are at least slightly similar to *Repebodies*. Especially experts on proteins with LRRs, such as Toll-like receptors, could help us further. He also suggested producing the *Repebody* in human cell lines, such as myeloma cell lines, to for example enable glycosylation. We could also screen individual parts of the *Repebody* for their respective immunogenicity. He also proposed to cleave off immunogenic parts, for example by including TEV-sites. Prof. Dr. Richard Schäfer had multiple ideas on how *Repebodies* could be used as a diagnostic or therapeutic tool. One possibility might be to convert them to activators by fusing an activator domain to them. In this way they could function as receptors able to start signal cascades, leading to diverse outcomes and application opportunities. Another idea he had was using *Repebodies* as a clotting agent, by enabling them to accumulate, if bleeding occurs. 
+
+    Prof. Dr. Richard Schäfer suggested that *Repebodies* could possibly be used to detect solid tumors. They could be well suited for that application due to their small size and specific detection abilities. *Repebodies* might be used to inhibit the growth of cancerous tumors or be used as a marker that recruits the body's immune cells, which in turn kill the transformed cell. He mentioned that a cancer therapy using *Repebodies* could be considerably cheaper than comparable methods, such as CAR-T-cell therapy. Prof. Dr. Richard Schäfer told us to contact experts in cancer research in order to determine the exact way *Repebodies* could influence diagnostics and therapeutics. 
+
 </p>
 <header>Outlook</header>
 <p>
-    
+    Prof. Dr. Richard Schäfer gave us a lot of valuable insights into the applicability of *Repebodies*. He stated that they show great promise in therapeutics and could also be applied in diagnostics in the future.  In addition, he highlighted how variable and cheap protein binders could benefit medicine. *Repebodies* could serve as receptors, clotting agents or could possibly even help to combat different types of cancer. Considering the scope of an iGEM project, we couldn’t explore the many possible applications of *Repebodies* further, though they make our Concave toolbox all the more critical for future researchers and patients. 
 </p>
 {{< /hp-popup >}}
 
@@ -761,11 +829,11 @@ field_of_study="" >}}
 fullname="BFH European Meetup" >}}
 <header>Purpose</header>
 <p>
-    
+    Our advisors strongly recommended to participate in the BFH meetup in Frankfurt, since it is one of the biggest iGEM meetups each year. We took this as an opportunity to connect to other iGEM teams, as well as gather insight into other projects and gather feedback on our own.
 </p>
 <header>Key takeaway</header>
 <p>
-    
+    Since our project is rather complicated, we should focus on making our project easier to understand and elaborate on the impact our project has on the world. We received many questions regarding AI and whether we have considered an appropriate selection system.
 </p>
 <header>Contribution</header>
 <p>
@@ -781,19 +849,19 @@ fullname="BFH European Meetup" >}}
 fullname="Münster Meetup" >}}
 <header>Purpose</header>
 <p>
-    
+    Following the BFH meetup in Frankfurt, we wanted to attend another meetup to gather more feedback about the presentation of our project and learn how we could further improve our toolkit. We went to the Münster-meetup to present our ideas to fellow iGEM teams and to get valuable insights, from them and other attending experts. 
 </p>
 <header>Key takeaway</header>
 <p>
-    
+    The most numerous feedback we got was to thoroughly compare antibodies with *Repebodies*. We should not only consider chemical differences, but also the different development pipelines. 
 </p>
 <header>Contribution</header>
 <p>
-    
+    The Judges present at the Münster-meetup suggested to describe what makes our antibody alternative better than the original. They recommended comparing them not only regarding chemical and biological properties, but also in terms of ease of development, especially concerning money and time investment, as well as the scalability of this system. Additionally, we were told to focus more on how we would offer our toolbox to our target audience. 
 </p>
 <header>Implementation</header>
 <p>
-    
+    Following the advice of the judges, we contacted multiple companies involved in antibody development or production. We asked them how antibody development works and what challenges that process poses. However, only one company was ready to meet with us and could only partially answer some of our questions. We also tried looking for information regarding antibody development on company websites. Finally, we also thought in depth about what we would need to include in the CONCAVE toolbox, to provide a comprehensive and complete system.
 </p>
 {{< /hp-popup-meetup >}}
 
@@ -801,19 +869,19 @@ fullname="Münster Meetup" >}}
 fullname="University Freiburg Biology Faculty Day and Summer Symposium" >}}
 <header>Purpose</header>
 <p>
-    
+    As part of our university’s biological faculty day, we were offered to hold a presentation about our project and received feedback from the attendees, including the faculty’s professors. Afterward, we had the opportunity to speak directly with the professors and faculty researchers about possible improvements to our project.
 </p>
 <header>Key takeaway</header>
 <p>
-    
+    We found out that the BACTH system, which we wanted to test as the selection system for the CONCAVE toolbox, is already established in two groups at the faculty of biology. 
 </p>
 <header>Contribution</header>
 <p>
-    
+    We had the opportunity to present our project to the attendees, allowing us to practice speaking before an audience and receiving feedback. We were able to gain new insights from the audience about how to present our results. After our presentation was over, we spoke  to many professors and researchers who were interested in our approach to generating *Repebodies*. In a discussion with Dr. Chris van der Does, he told us to reach out to Dr. Thomas Wallner with regards to BACTH, since they had collaborated on that topic before. Dr. Thomas Wallner agreed to support us with an optimized BACTH protocol, as well as supplying us with some material for the assay. Dr. Chris van der Does also supplied us with materials needed for the BACTH system. 
 </p>
 <header>Implementation</header>
 <p>
-    
+    Thanks to contributions from Dr. Wallner and Dr. van der Does, we successfully tested the BACTH system with our *Repebody*.
 </p>
 {{< /hp-popup-meetup >}}
 

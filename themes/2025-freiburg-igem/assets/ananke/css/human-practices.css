@@ -91,6 +91,14 @@
 
 /* --- IHP STUFF --- */
 
+/* container for IHP intro text */
+.hp-ihp-intro-area {
+    width: 80%; 
+    margin-left: auto; 
+    margin-right: 4vw; 
+    margin-top: 2rem;
+}
+
 /* ihp title */
 .hp-ihp-title {
     margin-top: 4rem;
@@ -98,6 +106,8 @@
     font-size: 3rem;
     text-align: center;
     color: #30646d;
+    background-color:#a7dbd8;
+    border-radius: 10px;
 }
 
 .image-container {
@@ -311,5 +321,11 @@
 
     .hp-grid .sidebar {
         display: none; /* Hide the sidebar and left background */
+    }
+
+    .hp-ihp-intro-area {
+    margin-left: 2vw;
+    margin-right: 2vw; 
+    width: auto;
     }
 }
