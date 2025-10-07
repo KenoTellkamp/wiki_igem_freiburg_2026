@@ -9,6 +9,18 @@
     background-color: #edffff;
 }
 
+.hp-value-title-whatever {
+    text-align:left;
+    font-weight:bold;
+    color:#911b29;
+    text-align: left;
+    width: 100%;
+    font-size: clamp(1.25rem, 2vw, 1.75rem);
+    margin-top: 2px;
+    margin-bottom: 1rem;
+    border-radius: 10px;
+}
+
 /* hp sidebar changes from standard sidebar */
 .hp-grid #sidebar {
    margin-left: 2vw;
@@ -76,6 +88,12 @@
 }
 .hp-value-container:hover .hp-value-text {
     opacity: 1;
+}
+
+.hp-value-image {
+    height: 30vh;
+    width: auto;
+    margin: 1rem;
 }
 
 #arrow-start {

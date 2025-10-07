@@ -30,15 +30,15 @@ toc:
 
 Antibodies are indispensable tools in research, being widely used in antigen-binding assays such as Western Blot, ELISA, Immunoprecipitation, and Flow Cytometry due to their high specificity and binding affinity to target molecules. However, precisely because they are considered so crucial and irreplaceable, the ethically complex and resource-intensive manufacturing processes behind the production of novel antibodies are often overlooked by those who have the privilege to access them. 
 
-##### How are commercially available custom antibodies made?
+<header class="hp-value-title-whatever">How are commercially available custom antibodies made?</header>
  
 It is important to examine how the commercially available antibodies are produced in order to understand the flaws of current systems and why alternative approaches are necessary. First, we must differentiate between monoclonal and polyclonal antibodies, as they diverge both in their production and applications for end-users <a class="ref" href="ref101">[1]</a>.
 
-**Custom polyclonal Antibodies (pAbs)**
+<strong style="color: #911b29;">Custom polyclonal Antibodies (pAbs)</strong>
  
 Polyclonal Antibodies originate from multiple B-cell clones and recognize several epitopes on a single target antigen. For their production, animals such as rabbits, guinea pigs, rats, mice, goats, or chickens are immunized with a given antigen for several weeks. The resulting serum contains a heterogenous mixture of immunoglobulins. After the immunization protocol is completed, samples are sent to end-users, who can decide whether to continue immunization by extending the protocol, collect terminal bleeds, or terminate the project without further action. As the production of polyclonal antibodies results in a finite supply, larger animals are preferred, as they yield greater serum volume <a class="ref" href="ref102">[2]</a>.
 
-**Custom Monoclonal Antibodies (mAbs)**
+<strong style="color: #911b29;">Custom Monoclonal Antibodies (mAbs)</strong>
  
 The production of Monoclonal Antibodies, in contrast, derives from a single B-cell and exhibits remarkable specificity by binding to one specific epitope on the target antigen.  Animals such as mice, rabbits, rats, hamsters, chickens, guinea pigs or goats are immunized through a series of injections over several weeks, and test bleeds are performed in order to assess immune response. The best responding animals are further boosted twice and their cells are then harvested for hybridoma fusion. In this step, antibody-producing B cells are fused with immortalized myeloma cells in vitro, creating a cell line able to produce antibodies indefinitely. This process takes around 6 months to be completed.
 
@@ -59,6 +59,14 @@ As raised by the “EU Reference Laboratory for alternatives to animal testing (
 Despite the emergence of promising in vitro Technologies, there is a striking contrast between guidelines and reality. The EU Directive 2010/63/EU on the protection of animals used for scientific purposes states that animal-based methods and technologies should not be employed when non-animal alternatives capable of producing equivalent results are available <a class="ref" href="ref104">[4]</a>. However, fully animal-free alternatives for certain applications, such as antibody production, are not yet available to replace animal-based methods. Consequently, according to the Deutsches Zentrum zum Schutz von Versuchstieren (Bf3R) (German centre for the protection of laboratory animals), 35930 animals were used in monoclonal and polyclonal antibody production in Germany in 2023 alone <a class="ref" href="ref105">[5]</a>. 
  
 To reflect on this issue, we have reached out to Jana Wilken, spokesperson for “Tierversuche Verstehen” (Understanding Animal testing). She provided us with statistical numbers and emphasized that the debate on animal testing goes far beyond the traditional Three Rs (Replacement, Reduction, and Refinement). Transparency is crucial, as animals used in science are often forgotten and remain invisible to end-users who simply purchase reagents. She further made us reflect that while alternatives must always be pursued, scientists should also make sure that, when animals are used, their dignity and welfare is safeguarded. 
+
+<div class="flex">
+
+Jana Wilken is a science communicator and spokesperson for Tierversuche Verstehen, an organization that provides transparent and accessible information about the use of animals in research in Germany. Through her work, she seeks to build dialogue between researchers and society, promote efforts to reduce animal use, and ensure that those animals essential to research are treated with fairness and care. 
+
+<img class="hp-value-image" src="https://static.igem.wiki/teams/5672/humanpractices/pictures/joachimboldt.webp" alt="">
+</div>
+
 </div>
 </div>
 
@@ -216,11 +224,12 @@ Developing *Repebodies* with **improved biocompatibility**, integrating **comput
 
 [2] <a class="ref" name="ref102"></a>
 
-[3] <a class="ref" name="ref103"></a>
+[3] <a class="ref" name="ref103"></a>Barroso, J., Halder, M., & Whelan, M. (2020). EURL ECVAM recommendation on non-animal-derived antibodies (EUR 30185 EN). Publications Office of the European Union. https://doi.org/10.2760/80554 
 
-[4] <a class="ref" name="ref104"></a>
+[4] <a class="ref" name="ref104"></a>European Parliament & Council of the European Union. (2010, September 22). Directive 2010/63/EU on the protection of animals used for scientific purposes (OJ L 276, pp. 33–79). https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2010:276:0033:0079:en:PDF 
 
-[5] <a class="ref" name="ref105"></a>
+[5] <a class="ref" name="ref105"></a>Deutsches Zentrum zum Schutz von Versuchstieren (Bf3R). (2023). Zahlen 2023 – Tabelle 14: Anzahl der Tiere in der Routineproduktion. In Versuchstierzahlen 2023. https://www.bf3r.de/angebote/versuchstierzahlen/versuchstierzahlen-2023/ 
+
 
 
 
