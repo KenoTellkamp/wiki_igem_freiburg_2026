@@ -90,7 +90,7 @@ The centralization of antibody production in companies reinforces the inequality
 
 Joachim Boldt is a bioethicist at the University of Freiburg whose work explores the ethical dimensions of synthetic biology. He invited us to reflect about the values of bioethics, especially *Global Justice*, and had a major influence in our project.
 
-<img class="hp-value-image" src="https://static.igem.wiki/teams/5672/humanpractices/pictures/joachimboldt.webp" alt="Picture of Joachim Boldt">
+<img class="hp-value-image" src="https://static.igem.wiki/teams/5672/humanpractices/pictures/joachim-boldt.webp" alt="Picture of Joachim Boldt">
 </div>
 
 </div>
@@ -259,7 +259,7 @@ Developing *Repebodies* with **improved biocompatibility**, integrating **comput
 
 {{< hp-popup name="Gensch"
 fullname=" Dr. Nicole Gensch"
-src="https://static.igem.wiki/teams/5672/membersintroduction/memberpictures/nicole-g.webp"
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/nicole-gensch.webp"
 institute="Signalling Factory, CIBSS, Albert-Ludwigs-Universität Freiburg"
 field_of_study="Biotechnology" >}}
 <header>Purpose</header>
@@ -282,7 +282,7 @@ field_of_study="Biotechnology" >}}
 
 {{< hp-popup name="Jung"
 fullname="Prof. Dr. Manfred Jung"
-src="https://static.igem.wiki/teams/5672/humanpractices/pictures/manfredjung.webp"
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/manfred-jung.webp"
 institute="Institut für Pharmazeutische Wissenschaften - Albert-Ludwigs-Universität Freiburg"
 field_of_study="Chemical Epigenetics" >}}
 <header>Purpose</header>
@@ -305,7 +305,7 @@ field_of_study="Chemical Epigenetics" >}}
 
 {{< hp-popup name="Boldt"
 fullname="PD Dr. Joachim Boldt"
-src=""
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/joachim-boldt.webp"
 institute="University of Freiburg"
 field_of_study="Ethics of Molecular Technologies" >}}
 <header>Purpose</header>
@@ -327,31 +327,85 @@ field_of_study="Ethics of Molecular Technologies" >}}
 {{< /hp-popup >}}
 
 {{< hp-popup name="Kraft"
-fullname="Claudine Kraft"
-src=""
-institute=""
-field_of_study="" >}}
+fullname="Prof. Dr. Claudine Kraft"
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/claudine-kraft.webp"
+institute="Institute for Biochemistry and Molecular Biology, University of Freiburg"
+field_of_study="Molecular mechanisms of autophagy" >}}
+<header class="hp-ihp-multi-interact">First Interaction</header>
 <header>Purpose</header>
 <p>
-    
+    After talking to Prof. Dr. Manfred Jung (link to his entry), he recommended contacting Prof. Claudine Kraft. Her research focuses on autophagy, the cellular waste disposal system in yeast and mammalian cells. Initially, we had the idea of using targeted protein degradation (TPD) to take advantage of the cell‘s own degradation machinery, with the ultimate goal of degrading proteins involved in disease, such as viral proteins or aggregated proteins. 
+    We wanted to learn more about the lysosomal protein degradation system, specifically autophagy. We looked into AbTAC, a TPD approach that uses antibodies instead of a chemical linker. This inspired a new idea to use a single chain antibody binding to the POI and then a degradation sequence, also known as “degron”, to pull POI into the degradation system. When discussing this idea with the team, it was suggested that a novel thing would be to use nanobodies instead of synthetic molecules.
 </p>
 <header>Key takeaway</header>
 <p>
-    
+    Prof. Dr. Claudine Kraft clarified that using a degradation sequence is not enough to initiate autophagy, and recommended focusing on targeting autophagy initiator factors, such as p62 or LC3. Our degrader construct could bind a fluorescent protein, for example GFP binding protein (GBP), an anti-GFP nanobody, which Prof. Kraft’s group could provide us with.
+    She shared publications from her research group, from which we could take inspiration for some methods and approaches to study autophagy. Ideally, the degrader construct should be an inducible construct, while the target should be expressed constitutively.
 </p>
 <header>Contribution</header>
 <p>
-    
+    Prof. Dr. Claudine Kraft was intrigued about our project and had a lot of input. She first asked us about the iGEM competition and the timeframe of the project. To our “degron” idea, Prof. Dr. Claudine Kraft said it is most likely not possible to trigger lysosomal degradation system only with a short sequence, but rather proteins such as LC3 Interacting Region (LIR), p62, Ulk1, which play a role in initiating degradation. She explained there are different types of autophagy targeting different cellular components, for example mitophagy, which selectively degrades mitochondria. We mentioned that we wanted to use a single chain antibody to bind to the POI. She suggested using GFP binding protein (GBP), an anti-GFP nanobody, which she could provide. She explained that we could initially focus on degrading GFP as a proof of principle, to show that this degradation system works. When discussing possible experiments and which methods we could apply, she showed us three recent publications from her lab. Here she presented different methods used in the autophagy field and suggested we could adapt some of them to show degradation with our construct. 
+    One particular readout she described was “mKeima”. A fluorescent protein used to assess autophagy, either via FACS or confocal microscopy. She explained the mechanism of this method: mKeima has an emission wavelength of 440 nm at a neutral pH. When in an acidic environment, such as that of the lysosome, its excitation wavelength changes to far-red at 590 nm, giving an indication that degradation is taking place <a class=”ref” href="#ref8">[1]</a>. The topic of possible model organisms also came up. Prof. Dr. Claudine Kraft explained that most autophagy research is conducted on yeast, as their degradation system translates almost 1:1 to mammals. However, she also mentioned the possibility of working with mammalian cells, where she recommended us to use U2OS cells. She explained that there are autophagy factors that exist only in mammalian cells, such as p62 - if we wanted to focus on that factor specifically, we should use mammalian cells as our model organism. Finally we designed different possible degradation constructs together with Prof. Dr. Claudine Kraft. In general, she emphasized that ideally, the degradation construct should be expressed via an inducible system, while the target should be expressed constitutively. We agreed to discuss the points mentioned in this meeting with the team, and come back with more ideas for a future meeting.
 </p>
 <header>Implementation</header>
 <p>
-    
+    The meeting with Prof. Dr. Claudine Kraft encouraged us to look for a novel project idea concerning TPD involving lysosomal degradation as well as specific degradation initiators instead of a degradation sequence.
+</p>
+<header class="hp-ihp-multi-interact">Second Interaction</header>
+<header>Purpose</header>
+<p>
+    After incorporating Prof. Dr. Claudine Kraft’s first feedback, we envisioned a bifunctional construct that binds on one side to an autophagy factor and to the POI (e.g. a fluorescent protein). Learning about the role of aggregated proteins in disease, we thought of designing a system that could easily degrade these aggregates, as a novel treatment for e.g. neurodegenerative diseases. In general, we wanted to discuss our new ideas with Prof. Dr. Claudine Kraft again to hear her feedback and insights. Additionally, we wanted to discuss a recent publication in which the authors used the autophagy factor LC3B to target proteins to the lysosomal degradation machinery <a class=”ref” href="#ref4">[2]</a>.
+</p>
+<header>Key takeaway</header>
+<p>
+    Prof. Dr. Claudine Kraft helped us realize one of our initial ideas had already been explored in a recent publication, which motivated us to look for something even more novel. We chose to focus autophagy adaptor protein p62 rather than LC3, since p62 acts earlier on the autophagy pathways and interacts with LC3 downstream.
+</p>
+<header>Contribution</header>
+<p>
+    Prof. Dr. Claudine Kraft noted that although this publication <a class=”ref” href="#ref4">[2]</a> had already proven our idea, it could serve as an inspiration for methods and approaches we could use to test a new concept. An idea that arose during the conversation was to target proteins to the autophagy machinery via p62 instead of LC3, since p62 acts upstream and earlier than LC3. Together, we explored different ideas for a novel project idea. We also discussed possible methods to observe degradation, she presented a method her research group used in a recent publication <a class=”ref” href="#ref44">[3]</a>. As the discussion progressed, Prof. Dr. Claudine Kraft introduced a method her group had recently published for monitoring protein degradation of aggregated proteins. This method involves using µNS-GFP to create fluorescent aggregate, its degradation can be then measured via FACS or microscopy. Another option to detect degradation of aggregated targets would be to  select naturally aggregating proteins as proteins of interest (POIs) and fuse a fluorophore to them enabling detection via FACS or microscopy. Finally, we asked Prof. Dr. Claudine Kraft what were the advantages and disadvantages of the two model organisms under considerations: yeast and mammalian cell lines. She explained that yeast yields faster results, as it requires considerably less time to culture compared to mammalian cells, which generally grow more slowly. However, she recommended using mammalian cells, if targeting autophagy adaptor protein p62 was the plan, as this autophagy factor cannot be expressed in yeast. Finally, Prof. Dr. Claudine Kraft recommended us to use U2OS cells, which in her experience have a practical morphology for microscopy.
+</p>
+<header>Implementation</header>
+<p>
+    We decided to focus on targeting autophagy factor p62, rather than LC3 or other autophagy proteins. As a result, we decided to model our work in mammalian cells. Following Prof. Dr. Claudine Kraft’s recommendation, we decided on using U2OS cells as a model organism.
+</p>
+<header class="hp-ihp-multi-interact">Third Interaction</header>
+<header>Purpose</header>
+<p>
+    Further literature research revealed that, once again, an idea we had was already described in the literature. Before the meeting, we found a publication <a class=”ref” href="#ref5">[4]</a> which had developed the idea incorporating a p62-binding nanobody as a way to target proteins to autophagy. It was around this time that the <i>Repebody</i> idea was coming along as well, leading to the idea of combining both topics: TPD and VLRs. The idea would be to target proteins to the autophagy machinery with a <i>Repebody</i> as the POI ligand instead of a nanobody. We arranged a meeting with Prof. Dr. Claudine Kraft again to present her this combined idea and to hear her thoughts about the autophagy side of the project.
+</p>
+<header>Key takeaway</header>
+<p>
+    Using <i>Repebodies</i> for TPD with autophagy would be a novel approach. She suggested focusing on mitophagy, the degradation of mitochondria, along with the degradation of soluble targets, using the mitoQC method to measure mitophagy. To verify whether the mCherry binding <i>Repebody</i> can be expressed in mammalian cells, we should use protein-tags and fluorescent proteins in our <i>Repebody</i> construct.
+</p>
+<header>Contribution</header>
+<p>
+    In a recent publication, scientists developed a targeted protein degradation approach by using p62 to initiate autophagy and degrade proteins with different properties <a class=”ref” href="#ref5">[4]</a>.  They developed and tested three different p62-nanobody variants. Prof. Dr. Claudine Kraft encouraged us to take inspiration from the publication we found and find one aspect to optimize or research further. Regarding cloning strategies: we evaluated different expression systems and cloning approaches including: using a biscistronic (two-directional) plasmid, creating a stable cell line for the target using a Flip-In system, and using one plasmid with one promoter for both constructs, with P2A in the middle to separate them. However the latter option could lead to unwanted fusion constructs being expressed. Regarding how the target construct would look like, Prof. Dr. Claudine Kraft mentioned the mKeima assay once again, however she mentioned this would limit us to only FACS as a readout, because the mKeima fluorescence could overlap with that of GFP. She then suggested using a mCherry monomer fused to GFP, as this would be better for microscopy. As she explained, this method involves having a GFP-mCherry fusion protein. As the target is brought into the lysosome for degradation, this acid environment quenches the fluorescence of GFP, we could then analyze the rate of degradation by looking at the ratio of GFP- and mCherry-fluorescence. There are different types of autophagy, including aggrephagy (degradation of aggregated targets) and mitophagy (degradation of mitochondria). If we want to explore if our construct is also able to conduct mitophagy, we could add a localization sequence to the GFP-mCherry fusion. Fis1 localizes proteins to the outer mitochondrial membrane, which is an already established method <a class=”ref” href="#ref7">[5]</a>. She showed us a pre-print of a publication which used this method to develop an anti p62-nanobody and use it to degrade soluble and mitochondrial targets <a class=”ref” href="#ref77">[6]</a>. She mentioned that we could first test degradation with a GBP construct as a proof of principle and replace it with a <i>Repebody</i> to compare the degradation and binding efficiencies later on. Regarding <i>Repebodies</i>, Prof. Dr. Kraft was curious to know if they had been expressed in mammalian cells before. As we were unsure about this, she recommended we add a protein-tag to the <i>Repebody</i> construct, as well as a fluorescent protein to verify its expression. Finally, we agreed to stay in contact and create a list of the materials we would need from her lab. Prof. Dr. Claudine Kraft also referred us to Riccardo Babic, a PhD student from her lab to discuss further experiments and protocols.
+</p>
+<header>Implementation</header>
+<p>
+    Following up on Prof. Dr. Claudine Kraft’s advice, we added an HA-Tag, as well as a blue fluorescent protein (BFP) to our degrader constructs. We decided against using mKeima, since its fluorescence could overlap with that of GFP. Instead, we chose an mCherry-EGFP construct to quantify degradation. Finally, we reached out to Riccardo Babic to discuss the practical design of our degradation experiments.
+</p>
+
+
+<header>References</header>
+<p>
+[1] <a class=”ref” name="ref8"></a>Takayuki Shima, Monami Ogura, Ruriko Matsuda, Shuhei Nakamura, Natsuko Jin, Tamotsu Yoshimori, Akiko Kuma; The TMEM192-mKeima probe specifically assays lysophagy and reveals its initial steps. J Cell Biol 4 December 2023; 222 (12): e202204048. <a href="https://doi.org/10.1083/jcb.202204048">https://doi.org/10.1083/jcb.202204048</a>
+
+[2] <a class=”ref” name="ref4"></a> He, H., Zhou, C., & Chen, X. (2023). ATNC: Versatile Nanobody Chimeras for Autophagic Degradation of Intracellular Unligandable and Undruggable Proteins. Journal of the American Chemical Society, 145(45), 24785–24795. <a href="https://doi.org/10.1021/jacs.3c08843">https://doi.org/10.1021/jacs.3c08843</a>
+
+[3] <a class=”ref” name="ref5"></a> Licheva, M., Pflaum, J., Babic, R. et al. Phase separation of initiation hubs on cargo is a trigger switch for selective autophagy. Nat Cell Biol 27, 283–297 (2025). <a href="https://doi.org/10.1038/s41556-024-01572-y">https://doi.org/10.1038/s41556-024-01572-y</a>
+
+[4] <a class=”ref” name="ref6"></a> Jia, W., Li, W., Li, Z., & Li, P. (2024). An all-in-one targeted protein degradation platform guided by degradation condensates-bridging bi-specific nanobodies. Cell Research, 34(5), 389–392. <a href="https://doi.org/10.1038/s41422-024-00942-3">https://doi.org/10.1038/s41422-024-00942-3</a>
+
+[5] <a class=”ref” name="ref7"></a> McWilliams, T. G., Prescott, A. R., Allen, G. F. G., Tamjar, J., Munson, M. J., Thomson, C., Muqit, M. M. K., & Ganley, I. G. (2016). Mito -QC illuminates mitophagy and mitochondrial architecture in vivo. Journal of Cell Biology, 214(3), 333–345. <a href="https://doi.org/10.1083/jcb.201603039">https://doi.org/10.1083/jcb.201603039</a>
+
+[6] <a class=”ref” name="ref77"></a> Thiel, Z., Marcellin, D., Manneville, C., Goretzki, B., Egger, L., Maher, R., Siccardi, N., Sansig, G., Torres, L., Probst, A., Müller, C. S., George, N., Vogel, M., Sinterhauf, S., Lavoisier, A., Choi, J.-Y., Forcellino, L., Hauck, P., Be, C., … Nyfeler, B. (2024). Development of a p62 biodegrader for autophagy targeted degradation. Synthetic Biology. <a href="https://doi.org/10.1101/2024.11.19.624312">https://doi.org/10.1101/2024.11.19.624312</a>
 </p>
 {{< /hp-popup >}}
 
 {{< hp-popup name="Babic"
 fullname="Riccardo Babic"
-src="https://static.igem.wiki/teams/5672/humanpractices/pictures/riccardobabic.webp"
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/riccardo-babic.webp"
 institute="PhD Student at the Kraft Lab, Institute of Biochemistry and Molecular Biology University of Freiburg "
 field_of_study="Cell Biology" >}}
 <header class="hp-ihp-multi-interact">First Interaction</header>
@@ -414,7 +468,7 @@ field_of_study="Cell Biology" >}}
 
 {{< hp-popup name="Römer"
 fullname="Prof. Dr. Winfried Römer"
-src="https://static.igem.wiki/teams/5672/humanpractices/pictures/winfriedro-mer.webp"
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/winfried-ro-mer.webp"
 institute="Department of Synthetic Biology of Signalling Processes, Faculty of Biology,  University of Freiburg"
 field_of_study="Synthetic Biology of Signalling Processes" >}}
 <header>Purpose</header>
@@ -437,7 +491,7 @@ field_of_study="Synthetic Biology of Signalling Processes" >}}
 
 {{< hp-popup name="Ganley"
 fullname="Prof. Dr. Ian Ganley"
-src="https://static.igem.wiki/teams/5672/humanpractices/pictures/ianganley.webp"
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/ian-ganley.webp"
 institute="School of Life Sciences, University of Dundee"
 field_of_study="Cellular Homeostasis" >}}
 <header>Purpose</header>
@@ -461,7 +515,7 @@ field_of_study="Cellular Homeostasis" >}}
 
 {{< hp-popup name="Huesgen"
 fullname="Prof. Dr. Pitter Huesgen"
-src="https://static.igem.wiki/teams/5672/humanpractices/pictures/pitterhuesgen.webp"
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/pitter-huesgen.webp"
 institute="Faculty of Biology, University of Freiburg"
 field_of_study="Biochemie und Funktionelle Proteomanalyse" >}}
 <header>Purpose</header>
@@ -484,12 +538,12 @@ field_of_study="Biochemie und Funktionelle Proteomanalyse" >}}
 
 {{< hp-popup name="Dierig"
 fullname="Maya Dierig"
-src=""
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/maya-dierig.webp"
 institute="Faculty of Biology, University of Freiburg"
 field_of_study="Biochemistry and Functional Proteomics" >}}
 <header>Purpose</header>
 <p>
-    After the meeting with Prof. Dr. Pitter Huesgen (link to his entry), he suggested we reach out to PhD student Maya, who could help us with the Co-IP protocol and has also previously worked with p62.
+    After the meeting with Prof. Dr. Pitter Huesgen, he suggested we reach out to PhD student Maya, who could help us with the Co-IP protocol and has also previously worked with p62.
 </p>
 <header>Key takeaway</header>
 <p>
@@ -508,7 +562,7 @@ field_of_study="Biochemistry and Functional Proteomics" >}}
 
 {{< hp-popup name="Salavei"
 fullname="Dr. Pavel Salavei"
-src=""
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/pavel.webp"
 institute="Signalling Factory, CIBSS, Albert-Ludwigs-Universität Freiburg"
 field_of_study="Biochemistry" >}}
 <header>Purpose</header>
@@ -531,7 +585,7 @@ field_of_study="Biochemistry" >}}
 
 {{< hp-popup name="Boehm"
 fullname="Prof. Dr. Thomas Boehm"
-src=""
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/thomas-boehm.webp"
 institute="Max-Planck Institut Institute of Biology Tübingen"
 field_of_study="Immunology" >}}
 <header>Purpose</header>
@@ -554,7 +608,7 @@ field_of_study="Immunology" >}}
 
 {{< hp-popup name="Römer2"
 fullname="Prof. Dr. Winfried Römer"
-src="https://static.igem.wiki/teams/5672/humanpractices/pictures/winfriedro-mer.webp"
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/winfried-ro-mer.webp"
 institute="Department of Synthetic Biology of Signalling Processes, Faculty of Biology,  University of Freiburg "
 field_of_study="Synthetic Biology of Signalling Processes" >}}
 <header>Purpose</header>
@@ -577,7 +631,7 @@ field_of_study="Synthetic Biology of Signalling Processes" >}}
 
 {{< hp-popup name="Kim"
 fullname="Prof. Emer. Dr. Hak-Sung Kim"
-src=""
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/anonymous-ihp.svg"
 institute="Department of life sciences, Korea Advanced Institute of Science and Technology (KAIST)"
 field_of_study="Biochemical Engineering" >}}
 <header>Purpose</header>
@@ -607,7 +661,7 @@ field_of_study="Biochemical Engineering" >}}
 
 {{< hp-popup name="Icking"
 fullname="Leon-Samuel Icking"
-src="https://static.igem.wiki/teams/5672/humanpractices/pictures/leon-samuelicking.webp"
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/leon-samuel-icking.webp"
 institute="Kalmbach Lab, University of Neuchtâtel"
 field_of_study="Plant Molecular Physiology" >}}
 <header>Purpose</header>
@@ -631,7 +685,7 @@ field_of_study="Plant Molecular Physiology" >}}
 
 {{< hp-popup name="Gonzáles-Delgado"
 fullname="Dr. Alejandro Gonzáles-Delgado"
-src="https://static.igem.wiki/teams/5672/humanpractices/pictures/alejandrogonzalesdelgado.webp"
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/alejandrogonzales-delgado.webp"
 institute="Gladstone institutes"
 field_of_study="Molecular Microbiology" >}}
 <header class="hp-ihp-multi-interact">First Interaction</header>
@@ -676,7 +730,7 @@ field_of_study="Molecular Microbiology" >}}
 
 {{< hp-popup name="Koch"
 fullname="Prof. Dr. Hans-Georg Koch"
-src=""
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/anonymous-ihp.svg"
 institute="Institute for Biochemistry and Molecular Biology"
 field_of_study="Biochemistry and Molecular Biology" >}}
 <header>Purpose</header>
@@ -742,7 +796,7 @@ After testing the BACTH assay, we contacted Dr. Emmanuelle Bouveret to ask her i
 
 {{< hp-popup name="Icking2"
 fullname="Leon-Samuel Icking"
-src="https://static.igem.wiki/teams/5672/humanpractices/pictures/leon-samuelicking.webp"
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/leon-samuel-icking.webp"
 institute="Kalmbach Lab, University of Neuchtâtel"
 field_of_study="Plant Molecular Physiology" >}}
 <header>Purpose</header>
@@ -800,7 +854,7 @@ field_of_study="Plant Engineering" >}}
 
 {{< hp-popup name="Schwab"
 fullname="Dr. Markus Schwab"
-src=""
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/anonymous-ihp.svg"
 institute="Campus Technologies Freiburg GmbH"
 field_of_study="Biochemistry and Cell Biology" >}}
 <header>Purpose</header>
@@ -823,7 +877,7 @@ field_of_study="Biochemistry and Cell Biology" >}}
 
 {{< hp-popup name="Kalweit"
 fullname="Dr. Gabriel Kalweit"
-src=""
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/gabriel-kalweit.webp"
 institute="Institute of Computer Science, University of Freiburg"
 field_of_study="Computer Science and Machine Learning" >}}
 <header>Purpose</header>
@@ -852,7 +906,7 @@ field_of_study="Computer Science and Machine Learning" >}}
 
 {{< hp-popup name="Iannetti"
 fullname="Dr. Eligio Iannetti"
-src=""
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/eligio-ianetti.webp"
 institute="Twist Bioscience"
 field_of_study="Drug discovery" >}}
 <header>Purpose</header>
@@ -877,7 +931,7 @@ field_of_study="Drug discovery" >}}
 
 {{< hp-popup name="Schäfer"
 fullname="Prof. Dr. Richard Schäfer"
-src="https://static.igem.wiki/teams/5672/humanpractices/pictures/richardschaefer.webp"
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/richard-schaefer.webp"
 institute="Institut für Transfusionsmedizin und Gentherapie, Universitätsklinikum Freiburg"
 field_of_study="Transfusion Medicine and Internal Medicine" >}}
 <header>Purpose</header>
