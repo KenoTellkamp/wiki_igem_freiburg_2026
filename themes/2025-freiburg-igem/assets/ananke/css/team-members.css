@@ -1,8 +1,8 @@
 .speech-bubble {
   position: relative;
   background: #edffff; 
-  border-radius: 5px; 
-  padding: 5px;
+  border-radius: 1vh; 
+  padding: 1vh;
 }
 
 .arrow-up {
