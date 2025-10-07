@@ -12,11 +12,16 @@
     border-radius: 10px;
     background-color: #a7dbd8;
     padding: 0.5rem;
+    font-weight: 700;
+    font-size: clamp(1.5rem, 2.5vw, 3rem);
+    text-align: left;
+    width: 100%;
 }
 
 .sub-points {
     padding-left: 0.7rem;
     color:#30646d;
+    font-size: clamp(1.25rem, 1.5vw, 1.5rem);
 }
 
 
@@ -53,6 +58,7 @@
     display: flex;
     border-radius: 10px;
     text-align: left;
+    font-size: clamp(0.9rem, 1vw, 1rem);
 }
 
 .protocol-arrow {

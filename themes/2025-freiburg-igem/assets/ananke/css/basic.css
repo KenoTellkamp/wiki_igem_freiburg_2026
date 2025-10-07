@@ -116,7 +116,7 @@ li{
   font-size: clamp(0.9rem, 1.5vw, 1.1rem);
 }
 
-h2 {
+h2:not(.protocol-box-title) {
     text-align:left;
     font-weight:bold;
     color:#911b29;
@@ -130,7 +130,7 @@ h2 {
     padding: 0.4rem 0.5rem;
 }
 
-h3:not(.slide-container-title, .eng-cycle-title) {
+h3:not(.slide-container-title, .eng-cycle-title, .sub-points, .protocol-name) {
     text-align:left;
     font-weight:bold;
     color:#911b29;
