@@ -200,17 +200,17 @@ toc:
                 Joachim<br>Boldt
             </div>
         </button>
-        {{< hp-sign-text text="TPD" rotation="-2.7" X="34.6" Y="23.55" link="" >}}
-        {{< hp-sign-text text="Repebody" rotation="-2.7" X="49.2" Y="23.4" link="" >}}
+        {{< hp-sign-text text="TPD" rotation="-2.7" X="34.6" Y="23.55" link="/freiburg/description/#h6" >}}
+        {{< hp-sign-text text="Repebody" rotation="-2.7" X="49.2" Y="23.4" link="/freiburg/description/#h3" >}}
         {{< hp-sign-text-meetup text="Münster" rotation="-2.7" X="75" Y="25.3" link="Münster" >}}
         {{< hp-sign-text-meetup text="BFH" rotation="-2.7" X="93.65" Y="26.2" link="BFH" >}}
-        {{< hp-sign-text text="Selection" rotation="0" X="71.2" Y="38.4" link="" >}}
-        {{< hp-sign-text text="Retrons" rotation="-5.36" X="52.4" Y="39.1" link="" >}}
-        {{< hp-sign-text text="Mammalia" rotation="-6.36" X="20.2" Y="34.65" link="" >}}
-        {{< hp-sign-text text="Bacteria" rotation="10.9" X="31.6" Y="44.4" link="" >}}
-        {{< hp-sign-text text="BACTH" rotation="-4.18" X="65.35" Y="49.65" link="" >}}
-        {{< hp-sign-text text="Surface Display" rotation="1.92" X="82.7" Y="50.4" link="" >}}
-        <button class="hp-sign" style="left:6.2%; top:20.8%; transform: rotate(-1deg);" onclick="showPopup({{ .Get "link" }})">
+        {{< hp-sign-text text="Selection" rotation="0" X="71.2" Y="38.4" link="/freiburg/description/#h5" >}}
+        {{< hp-sign-text text="Retrons" rotation="-5.36" X="52.4" Y="39.1" link="/freiburg/description/#h4" >}}
+        {{< hp-sign-text text="Mammalia" rotation="-6.36" X="20.2" Y="34.65" link="/freiburg/results/#h5" >}}
+        {{< hp-sign-text text="Bacteria" rotation="10.9" X="31.6" Y="44.4" link="/freiburg/results/#h2" >}}
+        {{< hp-sign-text text="BACTH" rotation="-4.18" X="65.35" Y="49.65" link="/freiburg/results/#h4" >}}
+        {{< hp-sign-text text="Surface Display" rotation="1.92" X="82.7" Y="50.4" link="/freiburg/description/#h7" >}}
+        <button class="hp-sign" style="left:6.2%; top:20.8%; transform: rotate(-1deg);" onclick="showPopup("Faculty Day")">
             <svg viewBox="0 0 200 100" class="hp-sign-svg">
                 <path id="curve" d="
                 M 0,100 
@@ -235,37 +235,585 @@ field_of_study="Field of study: Cell Biology" >}}
 <p>
     Let's do a winter scene. Use your imagination, maybe there's a happy little tree... he lives right there. Just sorta stir it up, don't overdo -- just enough to bring it together. I'm lazy... I look for easy ways to do things. Begin laying in just some beautiful little highlights. We'll just sort of see what happens. The round brush is so fun, let's go back to that. Just make little X's, and we'll put in a happy little sky. Always keep the brush moving.
 </p>
+<header>Key takeaway</header>
+<p>
+    Let's do a winter scene. Use your imagination, maybe there's a happy little tree... he lives right there. Just sorta stir it up, don't overdo -- just enough to bring it together. I'm lazy... I look for easy ways to do things. Begin laying in just some beautiful little highlights. We'll just sort of see what happens. The round brush is so fun, let's go back to that. Just make little X's, and we'll put in a happy little sky. Always keep the brush moving.
+</p>
 <header>Contribution</header>
+<p>
+    Let's do a winter scene. Use your imagination, maybe there's a happy little tree... he lives right there. Just sorta stir it up, don't overdo -- just enough to bring it together. I'm lazy... I look for easy ways to do things. Begin laying in just some beautiful little highlights. We'll just sort of see what happens. The round brush is so fun, let's go back to that. Just make little X's, and we'll put in a happy little sky. Always keep the brush moving.
+</p>
+<header>Implementation</header>
 <p>
     Let's do a winter scene. Use your imagination, maybe there's a happy little tree... he lives right there. Just sorta stir it up, don't overdo -- just enough to bring it together. I'm lazy... I look for easy ways to do things. Begin laying in just some beautiful little highlights. We'll just sort of see what happens. The round brush is so fun, let's go back to that. Just make little X's, and we'll put in a happy little sky. Always keep the brush moving.
 </p>
 {{< /hp-popup >}}
 
 {{< hp-popup name="Jung"
-fullname="Nicole Gensch"
-src="https://static.igem.wiki/teams/5672/humanpractices/stare.webp"
-institute="Some university"
-field_of_study="Yes" >}}
+fullname="Manfred Jung"
+src=""
+institute=""
+field_of_study="" >}}
 <header>Purpose</header>
 <p>
-    Let's do a winter scene. Use your imagination, maybe there's a happy little tree... he lives right there. Just sorta stir it up, don't overdo -- just enough to bring it together. I'm lazy... I look for easy ways to do things. Begin laying in just some beautiful little highlights. We'll just sort of see what happens. The round brush is so fun, let's go back to that. Just make little X's, and we'll put in a happy little sky. Always keep the brush moving.
+    
+</p>
+<header>Key takeaway</header>
+<p>
+    
 </p>
 <header>Contribution</header>
 <p>
-    Let's do a winter scene. Use your imagination, maybe there's a happy little tree... he lives right there. Just sorta stir it up, don't overdo -- just enough to bring it together. I'm lazy... I look for easy ways to do things. Begin laying in just some beautiful little highlights. We'll just sort of see what happens. The round brush is so fun, let's go back to that. Just make little X's, and we'll put in a happy little sky. Always keep the brush moving.
+    
+</p>
+<header>Implementation</header>
+<p>
+    
+</p>
+{{< /hp-popup >}}
+
+{{< hp-popup name="Kraft"
+fullname="Claudine Kraft"
+src=""
+institute=""
+field_of_study="" >}}
+<header>Purpose</header>
+<p>
+    
+</p>
+<header>Key takeaway</header>
+<p>
+    
+</p>
+<header>Contribution</header>
+<p>
+    
+</p>
+<header>Implementation</header>
+<p>
+    
+</p>
+{{< /hp-popup >}}
+
+{{< hp-popup name="Jung"
+fullname="Manfred Jung"
+src=""
+institute=""
+field_of_study="" >}}
+<header>Purpose</header>
+<p>
+    
+</p>
+<header>Key takeaway</header>
+<p>
+    
+</p>
+<header>Contribution</header>
+<p>
+    
+</p>
+<header>Implementation</header>
+<p>
+    
+</p>
+{{< /hp-popup >}}
+
+{{< hp-popup name="Babic"
+fullname="Riccardo Babic"
+src=""
+institute=""
+field_of_study="" >}}
+<header>Purpose</header>
+<p>
+    
+</p>
+<header>Key takeaway</header>
+<p>
+    
+</p>
+<header>Contribution</header>
+<p>
+    
+</p>
+<header>Implementation</header>
+<p>
+    
+</p>
+{{< /hp-popup >}}
+
+{{< hp-popup name="Römer"
+fullname="Winfried Römer"
+src=""
+institute=""
+field_of_study="" >}}
+<header>Purpose</header>
+<p>
+    
+</p>
+<header>Key takeaway</header>
+<p>
+    
+</p>
+<header>Contribution</header>
+<p>
+    
+</p>
+<header>Implementation</header>
+<p>
+    
+</p>
+{{< /hp-popup >}}
+
+{{< hp-popup name="Ganley"
+fullname="Ian Ganley"
+src=""
+institute=""
+field_of_study="" >}}
+<header>Purpose</header>
+<p>
+    
+</p>
+<header>Key takeaway</header>
+<p>
+    
+</p>
+<header>Contribution</header>
+<p>
+    
+</p>
+<header>Implementation</header>
+<p>
+    
+</p>
+{{< /hp-popup >}}
+
+{{< hp-popup name="Huesgen"
+fullname="Pitter Huesgen"
+src=""
+institute=""
+field_of_study="" >}}
+<header>Purpose</header>
+<p>
+    
+</p>
+<header>Key takeaway</header>
+<p>
+    
+</p>
+<header>Contribution</header>
+<p>
+    
+</p>
+<header>Implementation</header>
+<p>
+    
+</p>
+{{< /hp-popup >}}
+
+{{< hp-popup name="Dierig"
+fullname="Maya Dierig"
+src=""
+institute=""
+field_of_study="" >}}
+<header>Purpose</header>
+<p>
+    
+</p>
+<header>Key takeaway</header>
+<p>
+    
+</p>
+<header>Contribution</header>
+<p>
+    
+</p>
+<header>Implementation</header>
+<p>
+    
+</p>
+{{< /hp-popup >}}
+
+{{< hp-popup name="Salavei"
+fullname="Pavel Salavei"
+src=""
+institute=""
+field_of_study="" >}}
+<header>Purpose</header>
+<p>
+    
+</p>
+<header>Key takeaway</header>
+<p>
+    
+</p>
+<header>Contribution</header>
+<p>
+    
+</p>
+<header>Implementation</header>
+<p>
+    
+</p>
+{{< /hp-popup >}}
+
+{{< hp-popup name="Boehm"
+fullname="Thomas Boehm"
+src=""
+institute=""
+field_of_study="" >}}
+<header>Purpose</header>
+<p>
+    
+</p>
+<header>Key takeaway</header>
+<p>
+    
+</p>
+<header>Contribution</header>
+<p>
+    
+</p>
+<header>Implementation</header>
+<p>
+    
+</p>
+{{< /hp-popup >}}
+
+{{< hp-popup name="Römer2"
+fullname="Winfried Römer"
+src=""
+institute=""
+field_of_study="" >}}
+<header>Purpose</header>
+<p>
+    
+</p>
+<header>Key takeaway</header>
+<p>
+    
+</p>
+<header>Contribution</header>
+<p>
+    
+</p>
+<header>Implementation</header>
+<p>
+    
+</p>
+{{< /hp-popup >}}
+
+{{< hp-popup name="Kim"
+fullname="Hak-Sung Kim"
+src=""
+institute=""
+field_of_study="" >}}
+<header>Purpose</header>
+<p>
+    
+</p>
+<header>Key takeaway</header>
+<p>
+    
+</p>
+<header>Contribution</header>
+<p>
+    
+</p>
+<header>Implementation</header>
+<p>
+    
+</p>
+{{< /hp-popup >}}
+
+{{< hp-popup name="Icking"
+fullname="Leon-Samuel Icking"
+src=""
+institute=""
+field_of_study="" >}}
+<header>Purpose</header>
+<p>
+    
+</p>
+<header>Key takeaway</header>
+<p>
+    
+</p>
+<header>Contribution</header>
+<p>
+    
+</p>
+<header>Implementation</header>
+<p>
+    
+</p>
+{{< /hp-popup >}}
+
+
+{{< hp-popup name="Gonzáles-Delgado"
+fullname="Alejandro Gonzáles-Delgado"
+src=""
+institute=""
+field_of_study="" >}}
+<header>Purpose</header>
+<p>
+    
+</p>
+<header>Key takeaway</header>
+<p>
+    
+</p>
+<header>Contribution</header>
+<p>
+    
+</p>
+<header>Implementation</header>
+<p>
+    
+</p>
+{{< /hp-popup >}}
+
+{{< hp-popup name="Koch"
+fullname="Hans-Georg Koch"
+src=""
+institute=""
+field_of_study="" >}}
+<header>Purpose</header>
+<p>
+    
+</p>
+<header>Key takeaway</header>
+<p>
+    
+</p>
+<header>Contribution</header>
+<p>
+    
+</p>
+<header>Implementation</header>
+<p>
+    
+</p>
+{{< /hp-popup >}}
+
+{{< hp-popup name="Bouveret"
+fullname="Emanuelle Bouveret"
+src=""
+institute=""
+field_of_study="" >}}
+<header>Purpose</header>
+<p>
+    
+</p>
+<header>Key takeaway</header>
+<p>
+    
+</p>
+<header>Contribution</header>
+<p>
+    
+</p>
+<header>Implementation</header>
+<p>
+    
+</p>
+{{< /hp-popup >}}
+
+{{< hp-popup name="Icking2"
+fullname="Leon-Samuel Icking"
+src=""
+institute=""
+field_of_study="" >}}
+<header>Purpose</header>
+<p>
+    
+</p>
+<header>Key takeaway</header>
+<p>
+    
+</p>
+<header>Contribution</header>
+<p>
+    
+</p>
+<header>Implementation</header>
+<p>
+    
+</p>
+{{< /hp-popup >}}
+
+{{< hp-popup name="S. Cocioba"
+fullname="Sebastian S. Cocioba"
+src=""
+institute=""
+field_of_study="" >}}
+<header>Purpose</header>
+<p>
+    
+</p>
+<header>Key takeaway</header>
+<p>
+    
+</p>
+<header>Contribution</header>
+<p>
+    
+</p>
+<header>Implementation</header>
+<p>
+    
+</p>
+{{< /hp-popup >}}
+
+{{< hp-popup name="Schwab"
+fullname="Markus Schwab"
+src=""
+institute=""
+field_of_study="" >}}
+<header>Purpose</header>
+<p>
+    
+</p>
+<header>Key takeaway</header>
+<p>
+    
+</p>
+<header>Contribution</header>
+<p>
+    
+</p>
+<header>Outlook</header>
+<p>
+    
+</p>
+{{< /hp-popup >}}
+
+{{< hp-popup name="Kalweit"
+fullname="Gabriel Kalweit"
+src=""
+institute=""
+field_of_study="" >}}
+<header>Purpose</header>
+<p>
+    
+</p>
+<header>Key takeaway</header>
+<p>
+    
+</p>
+<header>Contribution</header>
+<p>
+    
+</p>
+<header>Outlook</header>
+<p>
+    
+</p>
+{{< /hp-popup >}}
+
+{{< hp-popup name="Iannetti"
+fullname="Eligo Iannetti"
+src=""
+institute=""
+field_of_study="" >}}
+<header>Purpose</header>
+<p>
+    
+</p>
+<header>Key takeaway</header>
+<p>
+    
+</p>
+<header>Contribution</header>
+<p>
+    
+</p>
+<header>Outlook</header>
+<p>
+    
+</p>
+{{< /hp-popup >}}
+
+{{< hp-popup name="Schäfer"
+fullname="Richard Schäfer"
+src=""
+institute=""
+field_of_study="" >}}
+<header>Purpose</header>
+<p>
+    
+</p>
+<header>Key takeaway</header>
+<p>
+    
+</p>
+<header>Contribution</header>
+<p>
+    
+</p>
+<header>Outlook</header>
+<p>
+    
 </p>
 {{< /hp-popup >}}
 
 
 {{< hp-popup-meetup name="BFH"
-fullname="BFH" >}}
+fullname="BFH European Meetup" >}}
 <header>Purpose</header>
 <p>
-    Let's do a winter scene. Use your imagination, maybe there's a happy little tree... he lives right there. Just sorta stir it up, don't overdo -- just enough to bring it together. I'm lazy... I look for easy ways to do things. Begin laying in just some beautiful little highlights. We'll just sort of see what happens. The round brush is so fun, let's go back to that. Just make little X's, and we'll put in a happy little sky. Always keep the brush moving.
+    
+</p>
+<header>Key takeaway</header>
+<p>
+    
 </p>
 <header>Contribution</header>
 <p>
-    Let's do a winter scene. Use your imagination, maybe there's a happy little tree... he lives right there. Just sorta stir it up, don't overdo -- just enough to bring it together. I'm lazy... I look for easy ways to do things. Begin laying in just some beautiful little highlights. We'll just sort of see what happens. The round brush is so fun, let's go back to that. Just make little X's, and we'll put in a happy little sky. Always keep the brush moving.
+    
+</p>
+<header>Implementation</header>
+<p>
+    
+</p>
+{{< /hp-popup-meetup >}}
+
+{{< hp-popup-meetup name="Münster"
+fullname="Münster Meetup" >}}
+<header>Purpose</header>
+<p>
+    
+</p>
+<header>Key takeaway</header>
+<p>
+    
+</p>
+<header>Contribution</header>
+<p>
+    
+</p>
+<header>Implementation</header>
+<p>
+    
+</p>
+{{< /hp-popup-meetup >}}
+
+{{< hp-popup-meetup name="Faculty Day"
+fullname="University Freiburg Biology Faculty Day and Summer Symposium" >}}
+<header>Purpose</header>
+<p>
+    
+</p>
+<header>Key takeaway</header>
+<p>
+    
+</p>
+<header>Contribution</header>
+<p>
+    
+</p>
+<header>Implementation</header>
+<p>
+    
 </p>
 {{< /hp-popup-meetup >}}
 
