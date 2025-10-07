@@ -42,14 +42,17 @@ toc:
 ---
 
 ## Overview {#h1}
-  I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
-  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
-  Let them all be individuals. We'll put some happy little leaves here and there. These things happen automatically.
-  All you have to do is just let them happen. Everyone wants to enjoy the good parts - but you have to build the framework first. 
-  Let's do that again. I'm gonna start with a little Alizarin crimson and a touch of Prussian blue. 
-  The very fact that you're aware of suffering is enough reason to be overjoyed that you're alive and can experience it. If you do too much it's going to lose its effectiveness. 
-  If you don't think every day is a good day - try missing a few. You'll see. In life you need colors. Fluff it up a little and hypnotize it. We can fix anything. Automatically, 
-  all of these beautiful, beautiful things will happen. There we go. Look at them little <a id="stickbug" href="https://www.youtube.com/watch?v=rsDTJpsjxgs"title=";)">rascals</a>.
+  The goal of our project is to develop a modular and scalable toolkit utilizing *Repebodies* in *E. coli* as an alternative to antibodies, thereby improving accessibility and expanding therapeutic applications. Antibodies are indispensable tools in immunity, diagnostics, and research. However, significant limitations remain in high production costs, lengthy development timelines, and challenges in large-scale manufacturing. These restrict broader accessibility and commercial viability, especially for smaller research groups. Moreover, issues of efficacy and adverse effects remain significant barriers to therapeutic application <a class=”ref” href="#ref1">[1]</a><a class=”ref” href="#ref2">[2]</a>.
+
+  To address these challenges, we propose *Repebodies* as an alternative scaffold. Using the retron system, we generate mutations within the leucine rich repeat domains to enhance specificity and sensitivity while maintaining modularity. 
+  To systematically optimize this platform, we structure our work into three engineering cycles: 
+<ul>
+<li>Repebody design and Retron mutagenesis</li>
+<li>Binding assay</li>
+<li>Selection</li>
+</ul>
+
+Each cycle followed the design–build–test–learn framework, allowing us to iterate, troubleshoot, and integrate insights from one stage into the next. As we moved through several cycles, we continuously improved our constructs and methods, building a foundation for Repebodies to serve as a practical alternative to monoclonal antibodies.
 
 ##  Project cycle {#h2}
 {{< eng-slider-container title="Retrons">}}
@@ -459,6 +462,6 @@ caption="**Figure 2:** Cell lysates of native (A) and denatured (B) mCherry-HA a
 {{< /eng-slider-container >}}
 
 ## References {#re}
-<div class="f5"> 
-<p id="Ref1"> [1] Li P, Sun M, Wohland T, Yang D, Ho B, Ding JL. Molecular Mechanisms that Govern the Specificity of Sushi Peptides for Gram-Negative Bacterial Membrane Lipids. Biochemistry. 2006 Sep 1;45(35):10554–62. </p>
-</div>
+[1] <a class=”ref” name="ref1"></a> McDonnell, S., Floyd Principe, R., Soares Zamprognio, M., & Whelan, J. (2023). Challenges and Emerging Technologies in Biomanufacturing of Monoclonal Antibodies (mAbs). IntechOpen. https://doi.org/10.5772/intechopen.108565
+
+[2] <a class=”ref” name="ref2"></a> Justin K.H. Liu, The history of monoclonal antibody development – Progress, remaining challenges and future innovations,Annals of Medicine and Surgery,Volume 3, Issue 4,2014, Pages 113-116,ISSN 2049-0801, https://doi.org/10.1016/j.amsu.2014.09.00
