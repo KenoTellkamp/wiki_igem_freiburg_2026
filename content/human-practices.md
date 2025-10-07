@@ -785,7 +785,6 @@ field_of_study="Computer Science and Machine Learning" >}}
 </p>
 <header>Contribution</header>
 <p>
-    <p>
     The idea to use an AI model would involve generating or optimizing sequences specific to a given target. There are advantages and disadvantages to *Repebodies* compared to antibodies when working with AI. On one hand, there is no large database for *Repebodies* to train the AI. On the other hand, the number of variables and subsequently the number of possible sequences is significantly lower.
     Dr. Kalweit talked to us about two different pathways we could use to implement AI in project:
 

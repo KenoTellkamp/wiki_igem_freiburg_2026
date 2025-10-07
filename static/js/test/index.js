@@ -64,7 +64,7 @@ document.addEventListener('DOMContentLoaded', function() {
     ctx.canvas.width = canvas.clientWidth * scaleFactor;
     ctx.canvas.height = canvas.clientHeight * scaleFactor;
 
-
+    let currentY = 0;
     progress = 0;
 
     function everyFrame() {
@@ -78,7 +78,7 @@ document.addEventListener('DOMContentLoaded', function() {
         const canvasScroll = (window.scrollY - canvasTop - window.innerHeight / 2) / canvasHeight / 2;
 
         ctx.clearRect(0, 0, canvas.width, canvas.height);
-        const currentY = drawLineNew(ctx, scaledKnots, 1.17 * progress);
+        currentY = drawLineNew(ctx, scaledKnots, 1.17 * progress);
         if (currentY < canvasScroll)
         { 
             progress += 0.001;
