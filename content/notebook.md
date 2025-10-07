@@ -1,5 +1,5 @@
 ---
-title: Notebook
+title: Labbook
 featured_image: 'https://static.igem.wiki/teams/5057/featuredimages/notebook.jpg'
 omit_header_text: true
 sidecontent: true
@@ -29,8 +29,6 @@ toc:
     text: "Selection"
   - id: "h5"
     text: "TPD"
-  - id: "h6"
-    text: "Mammalian Cells"
 ---
 
 {{< protocol title="Cloning" id="h1" >}}
@@ -486,7 +484,7 @@ button-id="pcdna-rb-bfp-ha-a1e" >}}
 
 
 
-{{< protocol title="Repebody" id="h2" >}}
+{{< protocol title="Repebody characterization" id="h2" >}}
 
 {{< protocol-content 
 name="Test - unmod-repebody: expression and binding" 
@@ -796,12 +794,6 @@ button-id="2nd-attempt-at-pet303-a1e-linker-ha-pet303-p62-linker-10xhis-pulldown
 
 
 
-{{< /protocol >}}
-
-
-
-
-{{< protocol title="Mammalian Cells" id="h6" >}}
 
 {{< protocol-content 
 name="U2OS Transfection: p62-mCherry & EGFP" 
@@ -963,8 +955,6 @@ button-id="microscopy-single-transfection-targets-i" >}}
 
 {{< /pdf >}}
 {{< /protocol-content >}}
-
-
 
 
 {{< /protocol >}}

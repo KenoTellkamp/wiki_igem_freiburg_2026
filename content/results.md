@@ -745,9 +745,9 @@ After 24 hours of incubation, the positive control showed a clear and intense bl
 Figure 1 presents a representative selection of four *Repebody*-mCherry constructs alongside controls to visualize these patterns. We also prepared a master control plate that included all individual control conditions except for the co-transformation of *Repebody* and eGFP constructs.
 
 {{< figure
-src=""
-alt="Missing"
-caption="Missing"
+src="https://static.igem.wiki/teams/5672/figures/bacth/result-figure-1.webp"
+alt="qualitative assay figure"
+caption="**Figure 1:** Selection of M63/Maltose plates used in BACTH essay after 48 hours of incubation at 30° C.  Only a single sample of the controls was plated. (A) Plate with triplicates of pKT25-unmodified-*Repebody* + pUT18C-mCherry (6) / pUT18C-eGFP (6n) and respective controls. (B) Plate with triplicates of pKT25-unmodified-*Repebody*-(GGS)3 + pUT18C-mCherry-(GGS)3 (8) / pUT18C-eGFP-(GGS)3 (8n) and respective controls. (C) Plate with triplicates of pKT25-ssDNA-optimized-*Repebody* + pUT18C-mCherry (14)  / pUT18C-eGFP (14n) and respective controls. (D) Plate with triplicates of pKT25-ssDNA-optimized-*Repebody*-(GGS)3 + pUT18C-mCherry-(GGS)3 / pUT18C-eGFP-(GGS)3 and respective controls. (E) sample A: control with different *Repebody*; sample B: control with different *Repebody*; sample C: pKNT25 + pUT18-mCherry; sample D: pKNT25 + pUT18C-mCherry; sample E: pKT25 + pUT18-eGFP; sample F: pKT25 + pUT18C-eGFP; sample G: pKNT25-ssDNA-optimized-*Repebody* + pUT18; sample H: pKT25-ssDNA-optimized-*Repebody* + pUT18; sample pos.: T18 and T25 with leucine zipper; sample neg.: plasmids with T25 and T18 sub units, without *Repebody* or mCherry."
 >}}
 
 The results of the BACTH assay are summarized in table 2. 
@@ -904,16 +904,15 @@ Overnight cultures (50 mL) from the same colonies used in the BACTH assay were l
 Signals were detected for all samples on both anti-HA (Figure 2) and anti-His blots (Figure 3), except for the negative control, which confirmed the expression of the target and *Repebody* fusion proteins. However, the combinations containing eGFP appeared weaker compared to their mCherry counterparts. As expected, negative controls remained undetectable, thus confirming the specificity of the antibody signals and indicating no background expression.
 
 {{< figure
-src=""
-alt="Missing"
-caption="Missing"
+src="https://static.igem.wiki/teams/5672/figures/bacth/results-figure-2.webp"
+alt="dot-blot figure"
+caption="**Figure 2:** Dot blot of the selected construct combinations lysate. Lysate of *E. coli* BTH101 co-transformed with the *Repebody*-T25 and mCherry-/EGFP-T18 constructs were used. Both *Repebodies* were tagged with an 6xHis-tag. mCherry in the positive control (‘E’) was either marked with an His- or HA-tag dependent on the probing antibody. Otherwise mCherry and EGFP had an HA-tag. The negative control was a T25 and T18 plasmid without a *Repebody* or mCherry/EGFP."
 >}}
 
-{{< figure
-src=""
-alt="Missing"
-caption="Missing"
->}}
+##### Discussion:
+The close to non visible signal observed in the EGFP samples is consistent with the known regulatory mechanism of the lac promoter, which is activated by cAMP produced upon adenylate cyclase reconstitution. Strong interactions, such as those between *Repebody* and mCherry, lead to higher cAMP levels, enhanced lac promoter activity, and consequently greater protein expression. Conversely, weaker or absent interactions, as seen in *Repebody*–EGFP pairs, result in lower cAMP production and reduced expression levels. This feedback can explain why the EGFP controls produce weaker signals despite confirmed protein expression.
+As expected the negative control without any tagged protein remains unmarked by the antibodies. Ideally we would have wanted to repeat that experiment also with construct combinations, that yielded a negative result in the BACTH essay and with decreased protein concentration of the positive control, to make the EGFP controls more visible. 
+
 
 ##### Conclusion
 The weaker signal observed in the eGFP samples is consistent with the known regulatory mechanism of the lac promoter, which is activated by cAMP produced upon adenylate cyclase reconstitution. Strong interactions, such as those between *Repebody* and mCherry, lead to higher cAMP levels, enhanced lac promoter activity, and consequently greater protein expression. Conversely, weaker or absent interactions, as seen in *Repebody*–eGFP pairs, result in lower cAMP production and reduced expression levels. This feedback can explain why the eGFP controls produce weaker signals despite confirmed protein expression.
