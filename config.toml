@@ -103,12 +103,8 @@ unsafe = true
         weight = 1
         parent = "Parts"  
 [[menu.main]]
-    name = "Human Practices"
-    pageRef = "/human-practices/"
-    weight = 40
-[[menu.main]]
     id = "Team"
-    weight = 50 
+    weight = 40 
 name = "Team"
     [[menu.main]] 
         name = "Team Members"
@@ -120,3 +116,7 @@ name = "Team"
         pageRef = "/attributions/"
         weight = 2
         parent = "Team"
+[[menu.main]]
+    name = "Human Practices"
+    pageRef = "/human-practices/"
+    weight = 50

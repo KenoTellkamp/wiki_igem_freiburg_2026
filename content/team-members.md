@@ -34,44 +34,12 @@ js: "team-members.js"
     </div>
     <div class="section-header">Advisors</div>
     <div style="width: 100%">
-        {{< advisor-introduction-left Name="Michael Spadt" src="https://static.igem.wiki/teams/5672/humanpractices/stare.webp" >}}
-            Why iGEM? <br>
-            I participated in 2022 as a memeber myself, since then I just stuck with iGEM and always loved experiencing iGEM again and again with a fresh pair of eyes and a new perspective. You never get bored! <br>
-            Which fictional character would be your research assistant? <br>
-            Hades from Hercules (a.k.a.  angry portable bunsen burner)
-        {{< /advisor-introduction-left >}}
-        {{< advisor-introduction-right Name="Amelie Stange" src="https://static.igem.wiki/teams/5672/humanpractices/stare.webp" >}}
-            Why iGEM? <br>
-            I was curious to experience working in research and developing your own project. I am grateful for our project in 2023 and wanted to continue the support for the new team. <br>
-            If you could add a word to the dictionary, what would you add and what would it mean? <br>
-            Flooren: lying on the floor to find inner peace and to calm the troubled mind.
-        {{< /advisor-introduction-left >}}
-        {{< advisor-introduction-left Name="Isabelle Tipp" src="https://static.igem.wiki/teams/5672/humanpractices/stare.webp" >}}
-            Why iGEM? <br>
-            I learned so many skills through iGEM, and I wanted to help the new team discover theirs. <br>
-            If you could go back in time and make a cave painting, what would you draw? <br>
-            Pseudomonas with happy little faces :)
-        {{< /advisor-introduction-left >}}
-        {{< advisor-introduction-right Name="Ivana Rozić" src="https://static.igem.wiki/teams/5672/humanpractices/stare.webp" >}}
-            Why iGEM? <br>
-            To be honest: I think I miss the stress a bit. <br>
-            What's your favourite biological fact? <br>
-            Your brain has no pain receptors, it can't fell pain!
-        {{< /advisor-introduction-left >}}
-        {{< advisor-introduction-left Name="Jan Zielinski" src="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp" >}}
-            Why iGEM? <br>
-            I wanted to share my experience with the new team! <br>
-            What't the last thing you did for the first time? <br>
-            I saw capybaras for the first time in real life!
-        {{< /advisor-introduction-left >}}
-        {{< advisor-introduction-right Name="Nicole Kucera" src="https://static.igem.wiki/teams/5672/humanpractices/stare.webp" >}}
-            Why iGEM? <br>
-            It's great seeing motivated students bring their own projects to life and shape it with their bold, creative ideas. I also love connecting with them and being part of that journey. <br>
-            What would you put in a time capsule? <br>
-            A Rubik's Cube
-        {{< /advisor-introduction-left >}}
-        {{< advisor-introduction-left Name="Niels Geipel" src="https://static.igem.wiki/teams/5672/humanpractices/stare.webp" >}}
-            Test Answer 1
-        {{< /advisor-introduction-left >}}
+        {{< member-introduction-left Name="Michael Spädt" src="https://static.igem.wiki/teams/5672/humanpractices/stare.webp" questions="Why did you join iGEM?/Which fictional character would be your research assistant?" answers="I participated in 2022 as a memeber myself, since then I just stuck with iGEM and always loved experiencing iGEM again and again with a fresh pair of eyes and a new perspective. You never get bored!/Hades from Hercules (a.k.a.  angry portable bunsen burner)" >}}
+        {{< member-introduction-right Name="Amelie Stange" src="https://static.igem.wiki/teams/5672/humanpractices/stare.webp" questions="Why did you join iGEM?/If you could add a word to the dictionary, what would you add and what would it mean?" answers="I was curious to experience working in research and developing your own project. I am grateful for our project in 2023 and wanted to continue the support for the new team./Flooren: lying on the floor to find inner peace and to calm the troubled mind." >}}
+        {{< member-introduction-left Name="Isabelle Tipp" src="https://static.igem.wiki/teams/5672/humanpractices/stare.webp" questions="Why did you join iGEM?/If you could go back in time and make a cave painting, what would you draw?" answers="I learned so many skills through iGEM, and I wanted to help the new team discover theirs./Pseudomonas with happy little faces :)" >}}
+        {{< member-introduction-right Name="Ivana Rozić" src="https://static.igem.wiki/teams/5672/humanpractices/stare.webp" questions="Why did you join iGEM?/What's your favourite biological fact?" answers="To be honest: I think I miss the stress a bit./Your brain has no pain receptors, it can't feel pain!" >}}
+        {{< member-introduction-left Name="Jan Zielinski" src="https://static.igem.wiki/teams/5672/humanpractices/stare.webp" questions="Why did you join iGEM?/What't the last thing you did for the first time? " answers="I wanted to share my experience with the new team!/I saw capybaras for the first time in real life!" >}}
+        {{< member-introduction-right Name="Nicole Kucera" src="https://static.igem.wiki/teams/5672/humanpractices/stare.webp" questions="Why did you join iGEM?/What would you put in a time capsule? " answers="It's great seeing motivated students bring their own projects to life and shape it with their bold, creative ideas. I also love connecting with them and being part of that journey./A Rubik's Cube!" >}}
+        {{< member-introduction-left Name="Niels Geipel" src="https://static.igem.wiki/teams/5672/humanpractices/stare.webp" questions="Why did you join iGEM?/What's your favorite way to procrastinate?" answers="I previously participated and it sparked my interest in synthetic biology. Now I wanted to follow the journey of a new team from the advisors perspective. My aim was to learn, from how they tell their own, different story./Hiking all day to be too exhausted for work later." >}}
     </div>
 </div>
