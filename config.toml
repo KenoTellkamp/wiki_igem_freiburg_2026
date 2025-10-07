@@ -120,7 +120,3 @@ name = "Team"
         pageRef = "/attributions/"
         weight = 2
         parent = "Team"
-[[menu.main]]
-    name = "Achievements"
-    pageRef = "/achievements/"
-    weight = 60
