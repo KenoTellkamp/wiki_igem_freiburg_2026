@@ -771,7 +771,7 @@ field_of_study="Plant Molecular Physiology" >}}
 </p>
 <header>References</header>
 <p>
-    [1] <a class=”ref” name="ref9"></a> Aubry, M., Wang, W.-A., Guyodo, Y., Delacou, E., Guigner, J.-M., Espeli, O., Lebreton, A., Guyot, F., & Gueroui, Z. (2020). Engineering E. coli for Magnetic Control and the Spatial Localization of Functions. ACS Synthetic Biology, 9(11), 3030–3041. <a href="https://doi.org/10.1021/acssynbio.0c00286">https://doi.org/10.1021/acssynbio.0c00286</a>
+    [1] <a class=”ref” name="ref9"></a> Aubry, M., Wang, W.-A., Guyodo, Y., Delacou, E., Guigner, J.-M., Espeli, O., Lebreton, A., Guyot, F., & Gueroui, Z. (2020). Engineering <i>E. coli</i> for Magnetic Control and the Spatial Localization of Functions. ACS Synthetic Biology, 9(11), 3030–3041. <a href="https://doi.org/10.1021/acssynbio.0c00286">https://doi.org/10.1021/acssynbio.0c00286</a>
 </p>
 {{< /hp-popup >}}
 
