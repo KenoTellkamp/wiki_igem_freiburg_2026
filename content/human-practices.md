@@ -28,9 +28,21 @@ toc:
 
 ## Ethics
 
-<p>
-    Ethics text yay
-</p>
+Antibodies are indispensable tools in research, being widely used in antigen-binding assays such as Western Blot, ELISA, Immunoprecipitation, and Flow Cytometry due to their high specificity and binding affinity to target molecules. However, precisely because they are considered so crucial and irreplaceable, the ethically complex and resource-intensive manufacturing processes behind the production of novel antibodies are often overlooked by those who have the privilege to access them. 
+
+##### How are commercially available custom antibodies made?
+ 
+It is important to examine how the commercially available antibodies are produced in order to understand the flaws of current systems and why alternative approaches are necessary. First, we must differentiate between monoclonal and polyclonal antibodies, as they diverge both in their production and applications for end-users. <a class="ref" href="ref101">[1]</a>
+
+**Custom polyclonal Antibodies (pAbs)**
+ 
+Polyclonal Antibodies originate from multiple B-cell clones and recognize several epitopes on a single target antigen. For their production, animals such as rabbits, guinea pigs, rats, mice, goats, or chickens are immunized with a given antigen for several weeks. The resulting serum contains a heterogenous mixture of immunoglobulins. After the immunization protocol is completed, samples are sent to end-users, who can decide whether to continue immunization by extending the protocol, collect terminal bleeds, or terminate the project without further action. As the production of polyclonal antibodies results in a finite supply, larger animals are preferred, as they yield greater serum volume <a class="ref" href="ref102">[2]</a>.
+
+**Custom Monoclonal Antibodies (mAbs)**
+ 
+The production of Monoclonal Antibodies, in contrast, derives from a single B-cell and exhibits remarkable specificity by binding to one specific epitope on the target antigen.  Animals such as mice, rabbits, rats, hamsters, chickens, guinea pigs or goats are immunized through a series of injections over several weeks, and test bleeds are performed in order to assess immune response. The best responding animals are further boosted twice and their cells are then harvested for hybridoma fusion. In this step, antibody-producing B cells are fused with immortalized myeloma cells in vitro, creating a cell line able to produce antibodies indefinitely. This process takes around 6 months to be completed.
+
+As raised by the “EU Reference Laboratory for alternatives to animal testing (EURL ECVAM) Recommendation on Non-Animal-Derived antibodies”, the current production of both monoclonal and polyclonal antibodies, still heavily relies on animal immunization, and is associated with sophisticated laboratory infrastructure and considerable costs <a class="ref" href="ref103">[3]</a>. This situation led us to rethink antibody technologies and develop alternatives guided by three core values: Animal Welfare, Decentralized Bioeconomy and Open Science. 
 
 </div>
 
@@ -44,32 +56,9 @@ toc:
     <div class="hp-value-text">
 
 ## Animal welfare
-<p>
-    I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
-  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
-  Let them all be individuals. We'll put some happy little leaves here and there. These things happen automatically.
-  All you have to do is just let them happen. Everyone wants to enjoy the good parts - but you have to build the framework first. 
-  Let's do that again. I'm gonna start with a little Alizarin crimson and a touch of Prussian blue. 
-  The very fact that you're aware of suffering is enough reason to be overjoyed that you're alive and can experience it. If you do too much it's going to lose its effectiveness. 
-  If you don't think every day is a good day - try missing a few. You'll see. In life you need colors. Fluff it up a little and hypnotize it. We can fix anything. Automatically, 
-  all of these beautiful, beautiful things will happen. There we go. Look at them little <a id="stickbug" href="https://www.youtube.com/watch?v=rsDTJpsjxgs"title=";)">rascals</a>.
-  <br>
-  <br>
-  Let's do a winter scene. Use your imagination, maybe there's a happy little tree...
-  he lives right there. Just sorta stir it up, don't overdo -- just enough to bring 
-  it together. I'm lazy... I look for easy ways to do things. Begin laying in just
-  some beautiful little highlights. We'll just sort of see what happens. The round 
-  brush is so fun, let's go back to that. Just make little X's, and we'll put in a
-  happy little sky. Always keep the brush moving. 
-  I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
-  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
-  Let them all be individuals. We'll put some happy little leaves here and there. These things happen automatically.
-  All you have to do is just let them happen. Everyone wants to enjoy the good parts - but you have to build the framework first. 
-  Let's do that again. I'm gonna start with a little Alizarin crimson and a touch of Prussian blue. 
-  The very fact that you're aware of suffering is enough reason to be overjoyed that you're alive and can experience it. If you do too much it's going to lose its effectiveness. 
-  If you don't think every day is a good day - try missing a few. You'll see. In life you need colors. Fluff it up a little and hypnotize it. We can fix anything. Automatically, 
-  all of these beautiful, beautiful things will happen. There we go. Look at them little <a id="stickbug" href="https://www.youtube.com/watch?v=rsDTJpsjxgs"title=";)">rascals</a>.
-</p>
+Despite the emergence of promising in vitro Technologies, there is a striking contrast between guidelines and reality. The EU Directive 2010/63/EU on the protection of animals used for scientific purposes states that animal-based methods and technologies should not be employed when non-animal alternatives capable of producing equivalent results are available <a class="ref" href="ref104">[4]</a>. However, fully animal-free alternatives for certain applications, such as antibody production, are not yet available to replace animal-based methods. Consequently, according to the Deutsches Zentrum zum Schutz von Versuchstieren (Bf3R) (German centre for the protection of laboratory animals), 35930 animals were used in monoclonal and polyclonal antibody production in Germany in 2023 alone <a class="ref" href="ref105">[5]</a>. 
+ 
+To reflect on this issue, we have reached out to Jana Wilken, spokesperson for “Tierversuche Verstehen” (Understanding Animal testing). She provided us with statistical numbers and emphasized that the debate on animal testing goes far beyond the traditional Three Rs (Replacement, Reduction, and Refinement). Transparency is crucial, as animals used in science are often forgotten and remain invisible to end-users who simply purchase reagents. She further made us reflect that while alternatives must always be pursued, scientists should also make sure that, when animals are used, their dignity and welfare is safeguarded. 
 </div>
 </div>
 
@@ -81,32 +70,10 @@ toc:
     <div class="hp-value-text">
 
 ## Bioeconomy
-<p>
-    I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
-  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
-  Let them all be individuals. We'll put some happy little leaves here and there. These things happen automatically.
-  All you have to do is just let them happen. Everyone wants to enjoy the good parts - but you have to build the framework first. 
-  Let's do that again. I'm gonna start with a little Alizarin crimson and a touch of Prussian blue. 
-  The very fact that you're aware of suffering is enough reason to be overjoyed that you're alive and can experience it. If you do too much it's going to lose its effectiveness. 
-  If you don't think every day is a good day - try missing a few. You'll see. In life you need colors. Fluff it up a little and hypnotize it. We can fix anything. Automatically, 
-  all of these beautiful, beautiful things will happen. There we go. Look at them little <a id="stickbug" href="https://www.youtube.com/watch?v=rsDTJpsjxgs"title=";)">rascals</a>.
-  <br>
-  <br>
-  Let's do a winter scene. Use your imagination, maybe there's a happy little tree...
-  he lives right there. Just sorta stir it up, don't overdo -- just enough to bring 
-  it together. I'm lazy... I look for easy ways to do things. Begin laying in just
-  some beautiful little highlights. We'll just sort of see what happens. The round 
-  brush is so fun, let's go back to that. Just make little X's, and we'll put in a
-  happy little sky. Always keep the brush moving. 
-  I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
-  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
-  Let them all be individuals. We'll put some happy little leaves here and there. These things happen automatically.
-  All you have to do is just let them happen. Everyone wants to enjoy the good parts - but you have to build the framework first. 
-  Let's do that again. I'm gonna start with a little Alizarin crimson and a touch of Prussian blue. 
-  The very fact that you're aware of suffering is enough reason to be overjoyed that you're alive and can experience it. If you do too much it's going to lose its effectiveness. 
-  If you don't think every day is a good day - try missing a few. You'll see. In life you need colors. Fluff it up a little and hypnotize it. We can fix anything. Automatically, 
-  all of these beautiful, beautiful things will happen. There we go. Look at them little <a id="stickbug" href="https://www.youtube.com/watch?v=rsDTJpsjxgs"title=";)">rascals</a>.
-</p>
+The production of antibodies is currently highly centralized and relies heavily on large companies with specialized infrastructure. This dependency limits the autonomy of individual researchers and institutions, as they cannot produce novel antibodies themselves and must instead rely on ordering them from external providers. 
+In conversation with Prof. Dr. Joachin Boldt, it became clear that we must always think about the challenges in biology on a global scale, particularly through the bioethical principle of Global Justice. As described by Dr. Joseph Millium and Dr. Ezekiel J. Emanuel in their book Global Justice and Bioethics, fairness and equity in distributing the benefits and burdens in biological research are essential.
+The centralization of antibody production in companies reinforces the inequality in the scientific landscape, as only laboratories with sufficient investment can afford to order the needed antibodies. Since discovery in research is linked to the available technologies, the centralization of resources feeds a cycle of inequality that limits global scientific practice. 
+
 </div>
 </div>
 
@@ -118,34 +85,29 @@ toc:
     <div class="hp-value-text">
 
 ## Open Science
-<p>
-    I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
-  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
-  Let them all be individuals. We'll put some happy little leaves here and there. These things happen automatically.
-  All you have to do is just let them happen. Everyone wants to enjoy the good parts - but you have to build the framework first. 
-  Let's do that again. I'm gonna start with a little Alizarin crimson and a touch of Prussian blue. 
-  The very fact that you're aware of suffering is enough reason to be overjoyed that you're alive and can experience it. If you do too much it's going to lose its effectiveness. 
-  If you don't think every day is a good day - try missing a few. You'll see. In life you need colors. Fluff it up a little and hypnotize it. We can fix anything. Automatically, 
-  all of these beautiful, beautiful things will happen. There we go. Look at them little <a id="stickbug" href="https://www.youtube.com/watch?v=rsDTJpsjxgs"title=";)">rascals</a>.
-  <br>
-  <br>
-  Let's do a winter scene. Use your imagination, maybe there's a happy little tree...
-  he lives right there. Just sorta stir it up, don't overdo -- just enough to bring 
-  it together. I'm lazy... I look for easy ways to do things. Begin laying in just
-  some beautiful little highlights. We'll just sort of see what happens. The round 
-  brush is so fun, let's go back to that. Just make little X's, and we'll put in a
-  happy little sky. Always keep the brush moving. 
-  I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
-  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
-  Let them all be individuals. We'll put some happy little leaves here and there. These things happen automatically.
-  All you have to do is just let them happen. Everyone wants to enjoy the good parts - but you have to build the framework first. 
-  Let's do that again. I'm gonna start with a little Alizarin crimson and a touch of Prussian blue. 
-  The very fact that you're aware of suffering is enough reason to be overjoyed that you're alive and can experience it. If you do too much it's going to lose its effectiveness. 
-  If you don't think every day is a good day - try missing a few. You'll see. In life you need colors. Fluff it up a little and hypnotize it. We can fix anything. Automatically, 
-  all of these beautiful, beautiful things will happen. There we go. Look at them little <a id="stickbug" href="https://www.youtube.com/watch?v=rsDTJpsjxgs"title=";)">rascals</a>.
-</p>
+To explore the value of Open Science, we spoke with Sebastian Cocioba, a strong advocate of democratizing knowledge through the sharing of tools, protocols, and transparent communication. Thus, it became clear to us as a team that Open Science goes beyond making tools accessible, but also about promoting collaboration. Guided by this principle, we envisioned the outcome of our Project as a toolkit that would allow researchers to create custom binding molecules for their protein of interest directly in their own lab without depending on large companies or even on us, as developers. However, we recognize that the independence we aim to provide also entails the responsibility of ensuring safe and ethical application of our toolkit by end-users. The considerations surrounding potential risks and oversight are discussed further on our Safety page.
+
 </div>
 </div>
+
+<div class="nested-copy-line-height tj nested-links box-with-shadow" style="margin-top: 4rem;">
+
+## Conclusion
+It is safe to state that the use of custom antibodies in research represents both a fundamental tool and a persistent ethical and practical problem, as their production is deeply tied to animal use and remains unevenly distributed to researchers worldwide due to high costs and dependency on centralized companies. Our project aims to change this reality. A toolkit that would empower researchers to create custom binding molecules for their protein of interest directly in their own lab, democratizing access to essential tools and promoting innovation.
+
+#### References
+[1] <a class="ref" name="ref101"></a>
+
+[2] <a class="ref" name="ref102"></a>
+
+[3] <a class="ref" name="ref103"></a>
+
+[4] <a class="ref" name="ref104"></a>
+
+[5] <a class="ref" name="ref105"></a>
+
+</div>
+
 
 </div>
  <!-- Responsive arrow SVG -->
@@ -242,6 +204,29 @@ To show how our project has been shaped by dialogue and diverse perspectives, we
             </svg>
         </button>
     </div>
+
+
+<div class="nested-copy-line-height tj nested-links box-with-shadow" style="width: 80%; margin-left: auto; margin-right: auto;">
+
+## Outlook
+Throughout our Integrated Human Practices journey, each conversation has **broadened our perspective** and **revealed new directions for our project CONCAVE**. The insights we gained highlight not only the versatility of *Repebodies* but also the **importance of interdisciplinary collaboration** for realizing their full potential.
+
+**Therapeutics:** Future research could explore their use as receptors, clotting agents, or tumor-detecting molecules. Their small size, high specificity, and cost-effectiveness make them promising candidates for accessible medical solutions. To advance Repebodies toward clinical use would require steps comparable to antibody development, such as humanization, large-scale production testing, and immunogenicity screening. Understanding these processes helps define what further optimization is needed before *Repebodies* could become viable diagnostic or therapeutic tools.
+
+
+**Artificial Intelligence:** Another promising avenue lies in the integration of artificial intelligence. AI-based design could greatly accelerate the generation of *Repebody* variants by predicting viable sequences based on structural models rather than relying solely on random mutagenesis. This would allow for a more targeted and efficient exploration of sequences, potentially improving the quality and expanding the diversity of our protein binders.
+
+**Patenting:** Beyond the scientific aspects, we also considered the ethical and legal dimensions of our work. The question of whether to patent our project led us to reflect on the balance between innovation and openness. Ultimately, we decided to make our findings publicly available, reinforcing our commitment to accessibility and collaboration in science.
+
+Looking ahead, these insights provide a clear path forward:
+
+Developing *Repebodies* with **improved biocompatibility**, integrating **computational design methods**, and maintaining an open, ethical approach to innovation. Our Integrated Human Practices have shown us that progress emerges through dialogue - each new perspective brings us closer to **making science more inclusive, adaptable, and impactful**.
+
+
+
+
+</div>
+
     
 
 {{< hp-popup name="Gensch"
