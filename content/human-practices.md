@@ -228,7 +228,7 @@ To show how our project has been shaped by dialogue and diverse perspectives, we
         {{< hp-sign-text text="Bacteria" rotation="10.9" X="31.6" Y="44.4" link="/freiburg/results/#h2" >}}
         {{< hp-sign-text text="BACTH" rotation="-4.18" X="65.35" Y="49.65" link="/freiburg/results/#h4" >}}
         {{< hp-sign-text text="Surface Display" rotation="1.92" X="82.7" Y="50.4" link="/freiburg/description/#h7" >}}
-        <button class="hp-sign" style="left:6.2%; top:20.8%; transform: rotate(-1deg);" onclick="showPopup("Faculty Day")">
+        <button class="hp-sign" style="left:6.2%; top:20.8%; transform: rotate(-1deg);" onclick='showPopup("Faculty")'>
             <svg viewBox="0 0 200 100" class="hp-sign-svg">
                 <path id="curve" d="
                 M 0,100 
@@ -357,7 +357,7 @@ field_of_study="Cell Biology" >}}
 <p>
     Based on his guidance, we began culturing U2OS TRex cells and designed experiments incorporating EBSS-induced autophagy and Bafilomycin A1 treatment. We also contacted Prof. Dr. Ian Ganley to optimize our microscopy readouts for confocal imaging.
 </p>
-<header>Meeting 2</header>
+<header class="hp-ihp-multi-interact">Meeting 2</header>
 <header>Purpose</header>
 <p>
     We reached out to Riccardo Babaic again to discuss the use of the Tet-On system in U2OS TRex cells, when transiently transfecting the constructs.
@@ -865,7 +865,7 @@ fullname="Münster Meetup" >}}
 </p>
 {{< /hp-popup-meetup >}}
 
-{{< hp-popup-meetup name="Faculty Day"
+{{< hp-popup-meetup name="Faculty"
 fullname="University Freiburg Biology Faculty Day and Summer Symposium" >}}
 <header>Purpose</header>
 <p>
