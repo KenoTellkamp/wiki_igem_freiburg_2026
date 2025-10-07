@@ -103,7 +103,7 @@ This plasmid is missing one link
   {{< /pd-carousel-item>}}
 
   {{< pd-carousel-item  
-  Title="Repebody, 6xHis"
+  Title="*Repebody*, 6xHis"
   img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
   Plasmid-name="pIG25-108"
   href="../" >}}
@@ -122,7 +122,7 @@ This plasmid is missing one link
   {{< /pd-carousel-item>}}
 
   {{< pd-carousel-item  
-  Title="Repebody, 6xHis, RBS, mCherry, HA"
+  Title="*Repebody*, 6xHis, RBS, mCherry, HA"
   img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
   Plasmid-name="pIG-113"
   href="../" >}}

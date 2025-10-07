@@ -22,14 +22,14 @@ toc:
         link = "bba-25iqcj3b"
         id = "BBa_25IQCJ3B"
         name = "ssDNA-mutation optimized mCherry-binding *Repebody*"
-        description = "Encodes for an mCherry binding *Repebody*. Codon optimized for *E. coli* expression."
+        description = "Encodes for an mCherry binding *Repebody*. Codon optimized for *E.* *coli* expression."
     >}}
 
 {{< part
         link = "bba-25x0la8k"
         id = "BBa_25X0LA8K"
         name = "mCherry-binding *Repebody*"
-        description = "Encodes for an mCherry binding *Repebody*. Codon optimized for *E. coli* expression."
+        description = "Encodes for an mCherry binding *Repebody*. Codon optimized for *E.* *coli* expression."
     >}}
 
 {{< part
@@ -43,14 +43,14 @@ toc:
         link = "bba-25giiwic"
         id = "BBa_25GIIWIC"
         name = "HA-tag"
-        description = "Encodes for an HA-tag bound by anti-HA antibodies. Used in purification and analysis. Codon optimized for expression in *E. coli*. (Sequence from pET303-mCherry-HA)"
+        description = "Encodes for an HA-tag bound by anti-HA antibodies. Used in purification and analysis. Codon optimized for expression in *E.* *coli*. (Sequence from pET303-mCherry-HA)"
     >}}
 
 {{< part
         link = "bba-251pevcu"
         id = "BBa_251PEVCU"
         name = "p62-wt"
-        description = "Encodes for mammalian p62-wt protein, used in plasmid pRB90 for mammalian expression, and in pET-p62-linker-10xHis for binding assay from *E. coli* cells (from pRB90 plasmid)"
+        description = "Encodes for mammalian p62-wt protein, used in plasmid pRB90 for mammalian expression, and in pET-p62-linker-10xHis for binding assay from *E.* *coli* cells (from pRB90 plasmid)"
     >}}
 
 {{< part
@@ -155,14 +155,14 @@ toc:
         link = "bba-25dcbaz7"
         id = "BBa_25DCBAZ7"
         name = "LRRV targeting Retron 1"
-        description = "repebody editing retron"
+        description = "*Repebody* editing retron"
     >}}
 
 {{< part
         link = "bba-254txzj8"
         id = "BBa_254TXZJ8"
         name = "LRRV targeting Retron 2"
-        description = "repebody editing retron"
+        description = "*Repebody* editing retron"
     >}}
 
 {{< part
@@ -197,7 +197,7 @@ toc:
         link = "bba-253j3lf3"
         id = "BBa_253J3LF3"
         name = "mCherry-binding *Repebody*-4GGS-mTagBFP2-4GGS-HA-A1E"
-        description = "Repebody degrader"
+        description = "*Repebody* degrader"
     >}}
 
 {{< part
@@ -224,63 +224,63 @@ toc:
 {{< part
         link = "bba-25a9293o"
         id = "BBa_25A9293O"
-        name = "Repebody[mutopt]-HisTag-'tgataa'"
+        name = "*Repebody*[mutopt]-HisTag-'tgataa'"
         description = "His tagged mutation-optimized *Repebody* for pCDFDuetIso expression"
     >}}
 
 {{< part
         link = "bba-25h9d35l"
         id = "BBa_25H9D35L"
-        name = "mCherry-binding_Repebody - 6xHis - GGS3 - T25"
+        name = "mCherry-binding_*Repebody* - 6xHis - GGS3 - T25"
         description = "The T25 fragment of adenylate cyclase fused to the mCherry-binding *Repebody* using a GGS3 - linker for increased flexibility. When the *Repebody* binds mCherry fused to the other fragment (link part), the two subunits start a mechanism that indicates if the BACTH system is working. The His-Tag is for experimental validation."
     >}}
 
 {{< part
         link = "bba-255qhyde"
         id = "BBa_255QHYDE"
-        name = "mCherry-binding_Repebody - 6xHis - T25"
+        name = "mCherry-binding_*Repebody* - 6xHis - T25"
         description = "The T25 fragment of adenylate cyclase fused to the mCherry-binding *Repebody*. When the *Repebody* binds mCherry bound to the other fragment (link part), the two subunits start a mechanism that indicates if the BACTH system is working. The His-Tag is for experimental validation."
     >}}
 
 {{< part
         link = "bba-25l4rpgj"
         id = "BBa_25L4RPGJ"
-        name = "ssDNA-optimized-mCherry-binding_Repebody - 6xHis - GGS3 - T25"
+        name = "ssDNA-optimized-mCherry-binding_*Repebody* - 6xHis - GGS3 - T25"
         description = "The T25 fragment of adenylate cyclase fused to the ssDNA-optimized-mCherry-binding *Repebody* using a GGS3 - linker for increased flexibility. When the *Repebody* binds mCherry fused to the other fragment (link part), the two subunits start a mechanism that indicates if the BACTH system is working. The His-Tag is for experimental validation."
     >}}
 
 {{< part
         link = "bba-25qrq2fk"
         id = "BBa_25QRQ2FK"
-        name = "ssDNA-optimized-mCherry-binding_Repebody - 6xHis - T25"
+        name = "ssDNA-optimized-mCherry-binding_*Repebody* - 6xHis - T25"
         description = "The T25 fragment of adenylate cyclase fused to the ssDNA-optimized-mCherry-binding *Repebody*. When the *Repebody* binds mCherry fused to the other fragment (link part), the two subunits start a mechanism that indicates if the BACTH system is working. The His-Tag is for experimental validation."
     >}}
 
 {{< part
         link = "bba-25fkox5q"
         id = "BBa_25FKOX5Q"
-        name = "T25 - GGS3 - mCherry-binding_Repebody - 6xHis"
+        name = "T25 - GGS3 - mCherry-binding_*Repebody* - 6xHis"
         description = "The T25 fragment of adenylate cyclase fused to the mCherry-binding *Repebody* using a GGS3 - linker for increased flexibility. When the *Repebody* binds mCherry fused to the other fragment (link part), the two subunits start a mechanism that indicates if the BACTH system is working. The His-Tag is for experimental validation."
     >}}
 
 {{< part
         link = "bba-2540izie"
         id = "BBa_2540IZIE"
-        name = "T25 - mCherry-binding_Repebody - 6xHis"
+        name = "T25 - mCherry-binding_*Repebody* - 6xHis"
         description = "The T25 fragment of adenylate cyclase fused to the mCherry-binding *Repebody*. When the *Repebody* binds mCherry fused to the other fragment (link part), the two subunits start a mechanism that indicates if the BACTH system is working. The His-Tag is for experimental validation."
     >}}
 
 {{< part
         link = "bba-252lebs1"
         id = "BBa_252LEBS1"
-        name = "T25 - GGS3 - ssDNA-optimized-mCherry-binding_Repebody - 6xHis"
+        name = "T25 - GGS3 - ssDNA-optimized-mCherry-binding_*Repebody* - 6xHis"
         description = "The T25 fragment of adenylate cyclase fused to the ssDNA-optimized-mCherry-binding *Repebody* using a GGS3 - linker for increased flexibility. When the *Repebody* binds mCherry fused to the other fragment (link part), the two subunits start a mechanism that indicates if the BACTH system is working. The His-Tag is for experimental validation."
     >}}
 
 {{< part
         link = "bba-25hk2h4o"
         id = "BBa_25HK2H4O"
-        name = "T25 - ssDNA-optimized-mCherry-binding_Repebody - 6xHis"
+        name = "T25 - ssDNA-optimized-mCherry-binding_*Repebody* - 6xHis"
         description = "The T25 fragment of adenylate cyclase fused to the ssDNA-optimized-mCherry-binding *Repebody*. When the *Repebody* binds mCherry fused to the other fragment (link part), the two subunits start a mechanism that indicates if the BACTH system is working. The His-Tag is for experimental validation."
     >}}
 
@@ -372,7 +372,7 @@ toc:
         link = "bba-252j7v7j"
         id = "BBa_252J7V7J"
         name = "Plasmid internal targeting Retron with RiboJ"
-        description = "repebody editing retron with rIboj"
+        description = "*Repebody* editing retron with rIboj"
     >}}
 
 {{< part

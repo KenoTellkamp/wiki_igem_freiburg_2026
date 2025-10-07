@@ -301,13 +301,13 @@ We began our binding studies by focusing on the GFP-binding protein (GBP), a wel
 
   {{< /eng-slide >}}
   {{< eng-slide stage="Design" >}}
-  While the general principle for the pulldown remains the same, the next pulldown only focused on the ssDNA-*Repebody* as our best basic part, and did not rely on co-expressed samples anymore. Separate expression of bait proteins enabled measuring of their concentration via fluorescence, which in turn allowed the pulldown to expose the prey protein to known numbers of molecules, therefore giving us better information about how strongly the ssDNA-Repebody interacts with mCherry compared to EGFP.
+  While the general principle for the pulldown remains the same, the next pulldown only focused on the ssDNA-*Repebody* as our best basic part, and did not rely on co-expressed samples anymore. Separate expression of bait proteins enabled measuring of their concentration via fluorescence, which in turn allowed the pulldown to expose the prey protein to known numbers of molecules, therefore giving us better information about how strongly the ssDNA-*Repebody* interacts with mCherry compared to EGFP.
 
   This setup enabled comparison of binding strengths and specificity, key for evaluating the *Repebody* as an antibody alternative.
 
   {{< /eng-slide >}}
   {{< eng-slide stage="Build" >}}
-  With the plasmid for expression of the ssDNA-Repebody already made, we cloned two new coding sequences into the pET303 vector:
+  With the plasmid for expression of the ssDNA-*Repebody* already made, we cloned two new coding sequences into the pET303 vector:
 <ul>
   <li>pIG25-110: pET303_mCherry-HA</li>
   <li>pIG25-111: pET303_EGFP-HA</li>

@@ -198,7 +198,7 @@ To show how our project has been shaped by dialogue and diverse perspectives, we
             </div>
         </button>
         {{< hp-sign-text text="TPD" rotation="-2.7" X="34.6" Y="23.55" link="/freiburg/description/#h6" >}}
-        {{< hp-sign-text text="Repebody" rotation="-2.7" X="49.2" Y="23.4" link="/freiburg/description/#h3" >}}
+        {{< hp-sign-text text="<i>Repebody</i>" rotation="-2.7" X="49.2" Y="23.4" link="/freiburg/description/#h3" >}}
         {{< hp-sign-text-meetup text="Münster" rotation="-2.7" X="75" Y="25.3" link="Münster" >}}
         {{< hp-sign-text-meetup text="BFH" rotation="-2.7" X="93.65" Y="26.2" link="BFH" >}}
         {{< hp-sign-text text="Selection" rotation="0" X="71.2" Y="38.4" link="/freiburg/description/#h5" >}}
@@ -582,7 +582,7 @@ institute="Department of life sciences, Korea Advanced Institute of Science and 
 field_of_study="Biochemical Engineering" >}}
 <header>Purpose</header>
 <p>
-    Prof. Emer. Dr. Hak-Sung Kim developed the original <i>>Repebody</i> <a class=”ref” href="#ref13">[1]</a>. We based a lot of our research on his publications. We asked him for the sequence of a <i>>Repebody</i> able to bind a fluorescent protein <a class=”ref” href="#ref14">[2]</a>, which we could use for our experiments. Additionally, we had some questions about the exact binding specificity of the mCherry-binding <i>Repebody</i>, a mutation occurring in the <i>>Repebodies</i> and the specific strain they used to express them. 
+    Prof. Emer. Dr. Hak-Sung Kim developed the original <i>Repebody</i> <a class=”ref” href="#ref13">[1]</a>. We based a lot of our research on his publications. We asked him for the sequence of a <i>Repebody</i> able to bind a fluorescent protein <a class=”ref” href="#ref14">[2]</a>, which we could use for our experiments. Additionally, we had some questions about the exact binding specificity of the mCherry-binding <i>Repebody</i>, a mutation occurring in the <i>>Repebodies</i> and the specific strain they used to express them. 
 </p>
 <header>Key takeaway</header>
 <p>

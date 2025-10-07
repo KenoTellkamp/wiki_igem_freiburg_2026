@@ -49,7 +49,7 @@ toc:
 ---
 
 ## ssDNA optimized *Repebody* characterization {#h2}
-This page will encompass the results characterizing the expression and binding of the unmodified–Repebody and our derivative of it, the ssDNA-Repebody. Various different methods and experimental setups were used to analyze their behaviours with emphasis being put on reliable soluble expression in *E. coli* Bl21 (DE3) cells and binding specificity. 
+This page will encompass the results characterizing the expression and binding of the unmodified *Repebody* and our derivative of it, the ssDNA-*Repebody*. Various different methods and experimental setups were used to analyze their behaviours with emphasis being put on reliable soluble expression in *E. coli* Bl21 (DE3) cells and binding specificity. 
 
 ### Expression {#h2-1}
 ##### Aim
@@ -464,7 +464,7 @@ The BACTH system is based on the adenylate cyclase of the pathogenic bacterium *
 Further information can be found in the [BACTH background](/freiburg/description/#h5-1) section of our description page. 
  
 
-### Qualitative BACTH assay using the unmodified-*Repebody* and the ssDNA-optimized-Repebody as well as mCherry as the target {#h4-1}
+### Qualitative BACTH assay using the unmodified-*Repebody* and the ssDNA-optimized-*Repebody* as well as mCherry as the target {#h4-1}
 
 ##### Aim
   We aimed to test whether the BACTH system is suitable for detecting interactions of a *Repebody* and its specific binding partner. Successful detection of the interaction between our *Repebodies* and mCherry would serve as a proof of concept. We aimed to find out if the size of the *Repebody* or the position of its binding site would hinder the interaction of the two adenylate cyclase subunits, thereby rendering the BACTH system non-functional. These factors also dictated our decisions in [plasmid design](/freiburg/plasmid-design/#). 

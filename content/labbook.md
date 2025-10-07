@@ -52,7 +52,7 @@ button-id="pet303-mcherry-ha-pig25" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="pET303-unmod-repebody-6xHis" 
+name="pET303-unmod-*Repebody*-6xHis" 
 button-id="pet303-unmod-repebody-6xhis" >}}
 {{< pdf name="cloning/2025-06-15-cloning-of-pet303-unmod-repebody-6xhis-pig25-109">}}
 
@@ -60,7 +60,7 @@ button-id="pet303-unmod-repebody-6xhis" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="pET303-ssDNA-optimized-repebody-6xHis" 
+name="pET303-ssDNA-optimized-*Repebody*-6xHis" 
 button-id="pet303-ssdna-optimized-repebody-6xHis" >}}
 {{< pdf name="cloning/2025-07-15-cloning-of-pet303-ssdna-optimized-repebody-6xhis-pig25-108">}}
 
@@ -68,7 +68,7 @@ button-id="pet303-ssdna-optimized-repebody-6xHis" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="pCDFDuet-unmod-repebody-6xHis" 
+name="pCDFDuet-unmod-*Repebody*-6xHis" 
 button-id="cloning-unmod-repebody-into-pcdfduet" >}}
 {{< pdf name="cloning/2025-07-05-cloning-unmod-repebody-into-pcdfduet">}}
 
@@ -76,7 +76,7 @@ button-id="cloning-unmod-repebody-into-pcdfduet" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="pCDFDuet-ssDNA-repebody-6xHis" 
+name="pCDFDuet-ssDNA-*Repebody*-6xHis" 
 button-id="pcdf-duet-ssdna-repebody-6xhis" >}}
 {{< pdf name="cloning/2025-07-22-pcdf-duet-ssdna-repebody-6xhis-pig25-112">}}
 
@@ -84,7 +84,7 @@ button-id="pcdf-duet-ssdna-repebody-6xhis" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="pCDFDuet-unmod-repebody-6xHis-EGFP-HA" 
+name="pCDFDuet-unmod-*Repebody*-6xHis-EGFP-HA" 
 button-id="pcdfduet-unmod-repebody-6xhis-egfp-ha" >}}
 {{< pdf name="cloning/2025-07-21-cloning-of-pcdfduet-unmod-repebody-6xhis-egfp-ha-pig25-117">}}
 
@@ -92,7 +92,7 @@ button-id="pcdfduet-unmod-repebody-6xhis-egfp-ha" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="pCDFDuet-ssDNA-repebody-6xHis-EGFP-HA" 
+name="pCDFDuet-ssDNA-*Repebody*-6xHis-EGFP-HA" 
 button-id="pcdfduet-ssdna-repebody-6xhis-egfp-ha" >}}
 {{< pdf name="cloning/2025-07-21-cloning-of-pcdfduet-ssdna-repebody-6xhis-egfp-ha-pig25-114">}}
 
@@ -100,7 +100,7 @@ button-id="pcdfduet-ssdna-repebody-6xhis-egfp-ha" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="pCDFDuet-unmod-repebody-6xHis-mCherry-HA" 
+name="pCDFDuet-unmod-*Repebody*-6xHis-mCherry-HA" 
 button-id="cloning-mcherry-into-pcdfduet-unmod-repebody" >}}
 {{< pdf name="cloning/2025-10-06-cloning-mcherry-into-pcdfduet-unmod-repebody">}}
 
@@ -108,7 +108,7 @@ button-id="cloning-mcherry-into-pcdfduet-unmod-repebody" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="pCDFDuet-ssDNA-repebody-6xHis-mCherry-HA" 
+name="pCDFDuet-ssDNA-*Repebody*-6xHis-mCherry-HA" 
 button-id="pcdf-duet-ssdna-repebody-6xhis-mcherry-ha" >}}
 {{< pdf name="cloning/2025-07-15-cloning-of-pcdf-duet-ssdna-repebody-6xhis-mcherry-ha-pig25-113">}}
 
@@ -216,7 +216,7 @@ button-id="pcdfduetiso-cloning" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="pCDFDuetIso-Repebody" 
+name="pCDFDuetIso-*Repebody*" 
 button-id="pcdfduetiso-repebody-cloning" >}}
 {{< pdf name="cloning/2025-08-18-pcdfduetiso-repebody-cloning">}}
 
@@ -240,7 +240,7 @@ button-id="pcdfduet1-mcherry-cloning" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="pCDFDuetIso-EGFP-Repebody" 
+name="pCDFDuetIso-EGFP-*Repebody*" 
 button-id="pcdfduetiso-egfp-repebody-cloning" >}}
 {{< pdf name="cloning/2025-09-28-pcdfduetiso-egfp-repebody-cloning">}}
 
@@ -487,7 +487,7 @@ button-id="pcdna-rb-bfp-ha-a1e" >}}
 {{< protocol title="<i>Repebody</i> characterization" id="h2" >}}
 
 {{< protocol-content 
-name="Test - unmod-repebody: expression and binding" 
+name="Test - unmod-*Repebody*: expression and binding" 
 button-id="test-unmod-repebody-expression-and-binding" >}}
 {{< pdf name="repebody/2025-07-08-test-unmod-repebody-expression-and-binding">}}
 
@@ -495,7 +495,7 @@ button-id="test-unmod-repebody-expression-and-binding" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="800 ml cultures of unmod-Repebody & fluorescent proteins for gelfiltration & concentration measurement" 
+name="800 ml cultures of unmod-*Repebody* & fluorescent proteins for gelfiltration & concentration measurement" 
 button-id="800-ml-cultures-of-unmod-repebody-pet303-mcherry-tev-10xhis-pet303-egfp-tev-10xhis-pet303-mtagbfp2-tev-10xhis-for-gelfiltration-and-concentration-measurement" >}}
 {{< pdf name="repebody/2025-09-22-800-ml-cultures-of-unmod-repebody-pet303-mcherry-tev-10xhis-pet303-egfp-tev-10xhis-pet303-mtagbfp2-tev-10xhis-for-gelfiltration-and-concentration-measurement">}}
 
@@ -511,7 +511,7 @@ button-id="ssdna-expression-1l-culture" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="Test - ssDNA-Repebody: expression in pET303" 
+name="Test - ssDNA-*Repebody*: expression in pET303" 
 button-id="test-ssdna-repebody-expression-in-pet303" >}}
 {{< pdf name="repebody/2025-08-13-test-ssdna-repebody-expression-in-pet303">}}
 
@@ -519,7 +519,7 @@ button-id="test-ssdna-repebody-expression-in-pet303" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="Test - ssDNA-Repebody: expression in pCDF-DuetIso" 
+name="Test - ssDNA-*Repebody*: expression in pCDF-DuetIso" 
 button-id="test-ssdna-expression-in-pcdf-duetiso" >}}
 {{< pdf name="repebody/2025-09-22-test-ssdna-expression-in-pcdf-duetiso">}}
 
@@ -527,7 +527,7 @@ button-id="test-ssdna-expression-in-pcdf-duetiso" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="Quantitative ssDNA-Repebody Pulldown with normalized mCherry-HA to EGFP-HA concentrations" 
+name="Quantitative ssDNA-*Repebody* Pulldown with normalized mCherry-HA to EGFP-HA concentrations" 
 button-id="quantitative-ssdna-repebody-pulldown-with-normalized-mcherry-ha-to-egfp-ha-concentrations" >}}
 {{< pdf name="repebody/2025-09-22-quantitative-ssdna-repebody-pulldown-with-normalized-mcherry-ha-to-egfp-ha-concentrations">}}
 
@@ -535,7 +535,7 @@ button-id="quantitative-ssdna-repebody-pulldown-with-normalized-mcherry-ha-to-eg
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="Far Western Blot of mCherry-HA and EGFP-HA with ssDNA-repebody as staining solution" 
+name="Far Western Blot of mCherry-HA and EGFP-HA with ssDNA-*Repebody* as staining solution" 
 button-id="far-western-blot-of-mcherry-ha-and-egfp-ha-with-ssdna-repebody-as-staining-solution" >}}
 {{< pdf name="repebody/2025-09-21-far-western-blot-of-mcherry-ha-and-egfp-ha-with-ssdna-repebody-as-staining-solution">}}
 
@@ -543,7 +543,7 @@ button-id="far-western-blot-of-mcherry-ha-and-egfp-ha-with-ssdna-repebody-as-sta
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="Test - unmodified-Repebody & ssDNA-Repebody: expression in pET303" 
+name="Test - unmodified-*Repebody* & ssDNA-*Repebody*: expression in pET303" 
 button-id="test-pet303-unmodified-repebody-and-pet303-ssdna-repebody-expression" >}}
 {{< pdf name="repebody/2025-09-22-test-pet303-unmodified-repebody-and-pet303-ssdna-repebody-expression">}}
 
@@ -551,7 +551,7 @@ button-id="test-pet303-unmodified-repebody-and-pet303-ssdna-repebody-expression"
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="Repebody Coexpression pulldown" 
+name="*Repebody* Coexpression pulldown" 
 button-id="repebody-coexpression-pulldown-with-zymo-columns" >}}
 {{< pdf name="repebody/2025-09-21-repebody-coexpression-pulldown-with-zymo-columns">}}
 
@@ -696,7 +696,7 @@ button-id="egfp-loss-of-function-mutant-screening" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name=" pCDFDuetIso-Repebody expression, 18˚C, 25˚C (1)" 
+name=" pCDFDuetIso-*Repebody* expression, 18˚C, 25˚C (1)" 
 button-id="failed-pcdfduetiso-repebody-expression-18-c-25-c" >}}
 {{< pdf name="retron/2025-09-23-failed-pcdfduetiso-repebody-expression-18-c-25-c">}}
 
@@ -704,7 +704,7 @@ button-id="failed-pcdfduetiso-repebody-expression-18-c-25-c" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name=" pCDFDuetIso-Repebody expression, 18˚C, 25˚C (2)" 
+name=" pCDFDuetIso-*Repebody* expression, 18˚C, 25˚C (2)" 
 button-id="pcdfduetiso-repebody-expression-18-c-25-c" >}}
 {{< pdf name="retron/2025-09-23-pcdfduetiso-repebody-expression-18-c-25-c">}}
 
@@ -712,7 +712,7 @@ button-id="pcdfduetiso-repebody-expression-18-c-25-c" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name=" pCDFDuetIso-Repebody expression, 30˚C" 
+name=" pCDFDuetIso-*Repebody* expression, 30˚C" 
 button-id="pcdfduetiso-repebody-expression-30-c" >}}
 {{< pdf name="retron/2025-09-22-pcdfduetiso-repebody-expression-30-c">}}
 
@@ -893,7 +893,7 @@ button-id="rb-a1e-and-rb-ha-microscopy" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="Repebody Transfection FACS" 
+name="*Repebody* Transfection FACS" 
 button-id="repebody-transfection-facs" >}}
 {{< pdf name="mammaliancells/2025-09-03-repebody-transfection-facs">}}
 

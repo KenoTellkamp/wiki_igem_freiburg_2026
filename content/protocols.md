@@ -14,10 +14,10 @@ toc:
     text: "Cloning"
 ---
 
-{{< protocol title="Repebody characterization" >}}
+{{< protocol title="*Repebody* characterization" >}}
 
 {{< protocol-content 
-name="E. coli BL21 (DE3) protein expression and extraction" 
+name="*E.* *coli* BL21 (DE3) protein expression and extraction" 
 button-id="e-coli-bl21-de3-protein-expression-and-extraction" >}}
 {{< pdf name="repebody/general/e-coli-bl21-de3-protein-expression-and-extraction">}}
 
@@ -113,7 +113,7 @@ button-id="serial-dilution" >}}
 
 
 
-{{< protocol title="Repebody characterization" >}}
+{{< protocol title="*Repebody* characterization" >}}
 
 {{< protocol-content 
 name="Culture media preparation" 
