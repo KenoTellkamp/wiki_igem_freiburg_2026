@@ -982,7 +982,7 @@ The results of these experiments, shown in Table 3, were inconclusive. Around tw
 		<td></td>
 	</tr>
 <tr>
-		<td>14 diluted with 14n<td>
+		<td>14 diluted with 14n</td>
 		<td>1:10,000</td>
 		<td></td>
 	</tr>
