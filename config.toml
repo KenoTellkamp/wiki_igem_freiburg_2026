@@ -79,8 +79,8 @@ unsafe = true
         weight = 1
         parent = "Labwork"
     [[menu.main]]
-        name = "Notebook"
-        pageRef = "/notebook/"
+        name = "Labbook"
+        pageRef = "/labbook/"
         weight = 2
         parent = "Labwork"
     [[menu.main]]
