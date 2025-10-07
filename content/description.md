@@ -15,9 +15,9 @@ toc:
   - id: "h2"
     text: "Implementation"
     subpoints:
-      - id: "h1-1"
+      - id: "h2-1"
         text: "The Idea"
-      - id: "h1-2"
+      - id: "h2-2"
         text: "Progress"
       - id: "h2-3"
         text: "Unfinished Business"
@@ -207,7 +207,7 @@ caption="**Figure 2:** 2D-projection of VLR 3D-structure. N-terminus on the left
   Unlike antibodies, which are created through V(D)J (Variable-Diversity-Joining) recombination by combining gene fragments <a class="ref" href="#ref7">[7]</a>, VLRs achieve diversity through a different type of gene rearrangement. VLRs are expressed from just a single gene that is flanked by many cassette sequences, which encode variable LRRs. Each cassette can consist of one or multiple LRRVs of different amino acid composition. During development of the immune cell a random array of these cassettes is copied into the incomplete germ-line VLR gene, creating a vast pool of diverse antigen-binding receptors in a process similar to gene conversion or copy choice <a class="ref" href="#ref8">[8,</a><a class="ref" href="#ref9">9,</a><a class="ref" href="#ref10">10]</a>.
 
   ### Why VLRs are interesting {#h3-3}
-  VLRs represent a promising  alternative to antibodies in research and diagnostics. The significant difference in structure and composition between VLRs and antibodies leads to substantial changes in their binding affinity to targets. Since VLRs originated in evolutionarily distant animals, they recognize molecular structures that antibodies often cannot <a class="ref" href="#ref4">[4,</a><a class="ref" href="#ref11">11]</a>. For example, they can bind conserved mammalian proteins or complex sugar patterns (glycan structures) that antibodies do not usually attack due to immune tolerance mechanisms in mammals [12]. This makes them a valuable alternative binding scaffold. Novel VLRs can also be discovered via immunization of jawless vertebrates, analogous to the selection of novel antibodies <a class="ref" href="#ref11">[11]</a>. The soluble monomeric form of a VLR, without the multimerizing tail, can then be applied in research in the same manner as antibodies.
+  VLRs represent a promising  alternative to antibodies in research and diagnostics. The significant difference in structure and composition between VLRs and antibodies leads to substantial changes in their binding affinity to targets. Since VLRs originated in evolutionarily distant animals, they recognize molecular structures that antibodies often cannot <a class="ref" href="#ref4">[4,</a><a class="ref" href="#ref11">11]</a>. For example, they can bind conserved mammalian proteins or complex sugar patterns (glycan structures) that antibodies do not usually attack due to immune tolerance mechanisms in mammals <a class="ref" href="#ref12">[12]</a>. This makes them a valuable alternative binding scaffold. Novel VLRs can also be discovered via immunization of jawless vertebrates, analogous to the selection of novel antibodies <a class="ref" href="#ref11">[11]</a>. The soluble monomeric form of a VLR, without the multimerizing tail, can then be applied in research in the same manner as antibodies.
 
   ### Why you should use *Repebodies* {#h3-4}
   For widespread use, proteins like VLRs or antibodies ideally need to be expressed in simple, scalable systems such as *Escherichia coli*. However, both proteins suffer from low yields and frequent misfolding when expressed in bacteria, which limits large-scale applications <a class="ref" href="#ref13">[13]</a>.
@@ -268,7 +268,7 @@ caption="**Figure 2:** 2D-projection of VLR 3D-structure. N-terminus on the left
   If you don't think every day is a good day - try missing a few. You'll see. In life you need colors. Fluff it up a little and hypnotize it. We can fix anything. Automatically, 
   all of these beautiful, beautiful things will happen. There we go. Look at them little <a id="stickbug" href="https://www.youtube.com/watch?v=rsDTJpsjxgs"title=";)">rascals</a>.
 
-### Conclusion - Why retrons matter for our project
+### Conclusion - Why retrons matter for our project {#h4-4}
   I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
   Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
   Let them all be individuals. We'll put some happy little leaves here and there. These things happen automatically.
@@ -305,7 +305,7 @@ caption="**Figure 2:** 2D-projection of VLR 3D-structure. N-terminus on the left
   The BACTH system might be suitable to be applied in the Concave toolbox. It functions *in vivo*, which means that the *Repebodies* in selected clones can easily be sequenced and produced. A growth based assay could especially be well suited to select single functional *Repebody*-target combinations from a large library. Finally it may also be possible to adapt it to be high-throughput, using simple automation solutions. 
   Because of these characteristics, we decided to test the BACTH system on its applicability in at the Concave toolbox (see <a href=”/freiburg/results/”>results</a><a href=”/freiburg/engineering/”>engineering cycle</a> pages).
 
-### Cell-Surface presentation {#5-2}
+### Cell-Surface presentation {#h5-2}
 #### Magnetic selection {#h5-2-1}
   We are developing the magnetic selection system based on a publication by Aubrey et al. <a class=”ref” href="#ref23">[23]</a> The magnetic *E.coli* cells were designed by overexpressing a fusion construct of mCherry and ferritin. 
   Ferritin from Pyroccocus Furiosus is a homo-24-meric protein central to iron storage. Ferritins exist in all domains of life and are mainly used to prevent hydroxyl radical formation by shielding the iron from hydrogen peroxide and storing it in the less reactive Fe(III) form <a class=”ref” href="#ref25">[25]</a>. The subunits assemble into a hollow spherical structure, the center of which is used to store a ferrihydrite-like mineral core <a class=”ref” href="#ref24">[24]</a>. Each subunit contains an active centre which can oxidize Fe2+ to Fe3+, using oxygen as the electron acceptor.
