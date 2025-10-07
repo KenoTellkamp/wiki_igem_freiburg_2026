@@ -15,9 +15,9 @@ toc:
   - id: "h2"
     text: "Implementation"
     subpoints:
-      - id: "h1-1"
+      - id: "h2-1"
         text: "The Idea"
-      - id: "h1-2"
+      - id: "h2-2"
         text: "Progress"
       - id: "h2-3"
         text: "Unfinished Business"
