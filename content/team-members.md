@@ -30,7 +30,7 @@ js: "team-members.js"
     <div class="section-header">Principal Investigators</div>
     <div style="width: 100%">
         {{< member-introduction-left Name="Nicole Gensch" src="https://static.igem.wiki/teams/5672/humanpractices/stare.webp" questions="Why did you join iGEM?/How do you get motivated for difficulat tasks?" answers="I enjoy supportiing students as they explore research, work independently, and face the ups and downs of a project. Teaching methods, watching them gain skills, and seeing everyone have fun and grow together over the summer is truly rewarding./Once I overcome procrastination, I start with small, manageable tasks. Taking regular breaks and keeping a positive routine helps me maintain energy and focus, making it easier to tackle difficult tasks step by step." >}}
-        {{< member-introduction-right Name="Pavel Salavei" src="https://static.igem.wiki/teams/5672/humanpractices/stare.webp" questions="Q1/Q2/Q3" answers="A1/A2/A3" >}}
+        {{< member-introduction-right Name="Pavel Salavei" src="https://static.igem.wiki/teams/5672/humanpractices/stare.webp" questions="Why did you join iGEM?/What’s your favorite biological fact?" answers="I love it!/Lemons float in water while limes sink." >}}
     </div>
     <div class="section-header">Advisors</div>
     <div style="width: 100%">

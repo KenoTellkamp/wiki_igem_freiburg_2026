@@ -219,7 +219,7 @@ We began our binding studies by focusing on the GFP-binding protein (GBP), a wel
   {{< eng-slide stage="Design" >}}
   To improve the result quality, the next experiment was designed to saturate mCherry with the *Repebody*. Additionally, we wanted to have large volumes of highly pure samples to obtain clearer images of the shift in molecular weight.
 
-  This required extensive purification of large amounts of proteins. To achieve this, the expression of the *Repebody* in the pET303 backbone was optimized under variable conditions to identify those producing the most soluble protein. Verification was done via semi-quantitative western blotting. The intention was to create large volumes of *repebody* to combine with fluorescent proteins mCherry, EGFP, mTagBFP2 in a 2:1 ratio to fully saturate them.
+  This required extensive purification of large amounts of proteins. To achieve this, the expression of the *Repebody* in the pET303 backbone was optimized under variable conditions to identify those producing the most soluble protein. Verification was done via semi-quantitative western blotting. The intention was to create large volumes of *Repebody* to combine with fluorescent proteins mCherry, EGFP, mTagBFP2 in a 2:1 ratio to fully saturate them.
 
   {{< /eng-slide >}}
   {{< eng-slide stage="Build" >}}
