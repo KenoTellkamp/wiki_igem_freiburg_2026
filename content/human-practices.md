@@ -42,7 +42,7 @@ Polyclonal Antibodies originate from multiple B-cell clones and recognize severa
  
 The production of Monoclonal Antibodies, in contrast, derives from a single B-cell and exhibits remarkable specificity by binding to one specific epitope on the target antigen.  Animals such as mice, rabbits, rats, hamsters, chickens, guinea pigs or goats are immunized through a series of injections over several weeks, and test bleeds are performed in order to assess immune response. The best responding animals are further boosted twice and their cells are then harvested for hybridoma fusion. In this step, antibody-producing B cells are fused with immortalized myeloma cells in vitro, creating a cell line able to produce antibodies indefinitely. This process takes around 6 months to be completed.
 
-As raised by the “EU Reference Laboratory for alternatives to animal testing (EURL ECVAM) Recommendation on Non-Animal-Derived antibodies”, the current production of both monoclonal and polyclonal antibodies, still heavily relies on animal immunization, and is associated with sophisticated laboratory infrastructure and considerable costs <a class="ref" href="ref103">[3]</a>. This situation led us to rethink antibody technologies and develop alternatives guided by three core values: Animal Welfare, Decentralized Bioeconomy and Open Science. 
+As raised by the *EU Reference Laboratory for alternatives to animal testing (EURL ECVAM) Recommendation on Non-Animal-Derived antibodies*, the current production of both monoclonal and polyclonal antibodies, still heavily relies on animal immunization, and is associated with sophisticated laboratory infrastructure and considerable costs <a class="ref" href="ref103">[3]</a>. This situation led us to rethink antibody technologies and develop alternatives guided by three core values: Animal Welfare, Decentralized Bioeconomy and Open Science. 
 
 </div>
 
@@ -56,15 +56,15 @@ As raised by the “EU Reference Laboratory for alternatives to animal testing (
     <div class="hp-value-text">
 
 ## Animal welfare
-Despite the emergence of promising in vitro Technologies, there is a striking contrast between guidelines and reality. The EU Directive 2010/63/EU on the protection of animals used for scientific purposes states that animal-based methods and technologies should not be employed when non-animal alternatives capable of producing equivalent results are available <a class="ref" href="ref104">[4]</a>. However, fully animal-free alternatives for certain applications, such as antibody production, are not yet available to replace animal-based methods. Consequently, according to the Deutsches Zentrum zum Schutz von Versuchstieren (Bf3R) (German centre for the protection of laboratory animals), 35930 animals were used in monoclonal and polyclonal antibody production in Germany in 2023 alone <a class="ref" href="ref105">[5]</a>. 
+Despite the emergence of promising in vitro Technologies, there is a striking contrast between guidelines and reality. The *EU Directive 2010/63/EU on the protection of animals used for scientific purposes* states that animal-based methods and technologies should not be employed when non-animal alternatives capable of producing equivalent results are available <a class="ref" href="ref104">[4]</a>. However, fully animal-free alternatives for certain applications, such as antibody production, are not yet available to replace animal-based methods. Consequently, according to the *Deutsches Zentrum zum Schutz von Versuchstieren* (*Bf3R*) (*German centre for the protection of laboratory animals*), 35930 animals were used in monoclonal and polyclonal antibody production in Germany in 2023 alone <a class="ref" href="ref105">[5]</a>. 
  
-To reflect on this issue, we have reached out to Jana Wilken, spokesperson for “Tierversuche Verstehen” (Understanding Animal testing). She provided us with statistical numbers and emphasized that the debate on animal testing goes far beyond the traditional Three Rs (Replacement, Reduction, and Refinement). Transparency is crucial, as animals used in science are often forgotten and remain invisible to end-users who simply purchase reagents. She further made us reflect that while alternatives must always be pursued, scientists should also make sure that, when animals are used, their dignity and welfare is safeguarded. 
+To reflect on this issue, we have reached out to Jana Wilken, spokesperson for *Tierversuche Verstehen* (*Understanding Animal testing*). She provided us with statistical numbers and emphasized that the debate on animal testing goes far beyond the traditional Three Rs (Replacement, Reduction, and Refinement). Transparency is crucial, as animals used in science are often forgotten and remain invisible to end-users who simply purchase reagents. She further made us reflect that while alternatives must always be pursued, scientists should also make sure that, when animals are used, their dignity and welfare is safeguarded. 
 
 <strong class="hp-value-strong">More about Jana Wilken</strong>
 
 <div class="flex">
 
-Jana Wilken is a science communicator and spokesperson for Tierversuche Verstehen, an organization that provides transparent and accessible information about the use of animals in research in Germany. Through her work, she seeks to build dialogue between researchers and society, promote efforts to reduce animal use, and ensure that those animals essential to research are treated with fairness and care.
+Jana Wilken is a science communicator and spokesperson for *Tierversuche Verstehen*, an organization that provides transparent and accessible information about the use of animals in research in Germany. Through her work, she seeks to build dialogue between researchers and society, promote efforts to reduce animal use, and ensure that those animals essential to research are treated with fairness and care.
 
 <img class="hp-value-image" src="https://static.igem.wiki/teams/5672/humanpractices/pictures/jana-wilken.webp" alt="Picture of Jana Wilken">
 </div>
@@ -81,14 +81,14 @@ Jana Wilken is a science communicator and spokesperson for Tierversuche Verstehe
 
 ## Bioeconomy
 The production of antibodies is currently highly centralized and relies heavily on large companies with specialized infrastructure. This dependency limits the autonomy of individual researchers and institutions, as they cannot produce novel antibodies themselves and must instead rely on ordering them from external providers. 
-In conversation with Prof. Dr. Joachin Boldt, it became clear that we must always think about the challenges in biology on a global scale, particularly through the bioethical principle of Global Justice. As described by Dr. Joseph Millium and Dr. Ezekiel J. Emanuel in their book Global Justice and Bioethics, fairness and equity in distributing the benefits and burdens in biological research are essential.
+In conversation with Prof. Dr. Joachin Boldt, it became clear that we must always think about the challenges in biology on a global scale, particularly through the bioethical principle of *Global Justice*. As described by Dr. Joseph Millium and Dr. Ezekiel J. Emanuel in their book *Global Justice and Bioethics*, fairness and equity in distributing the benefits and burdens in biological research are essential.
 The centralization of antibody production in companies reinforces the inequality in the scientific landscape, as only laboratories with sufficient investment can afford to order the needed antibodies. Since discovery in research is linked to the available technologies, the centralization of resources feeds a cycle of inequality that limits global scientific practice. 
 
 <strong class="hp-value-strong">More about Joachim Boldt</strong>
 
 <div class="flex">
 
-Joachim Boldt is a bioethicist at the University of Freiburg whose work explores the ethical dimensions of synthetic biology. He invited us to reflect about the values of bioethics, especially Global Justice, and had a major influence in our project.
+Joachim Boldt is a bioethicist at the University of Freiburg whose work explores the ethical dimensions of synthetic biology. He invited us to reflect about the values of bioethics, especially *Global Justice*, and had a major influence in our project.
 
 <img class="hp-value-image" src="https://static.igem.wiki/teams/5672/humanpractices/pictures/joachimboldt.webp" alt="Picture of Joachim Boldt">
 </div>
@@ -104,7 +104,7 @@ Joachim Boldt is a bioethicist at the University of Freiburg whose work explores
     <div class="hp-value-text">
 
 ## Open Science
-To explore the value of Open Science, we spoke with Sebastian Cocioba, a strong advocate of democratizing knowledge through the sharing of tools, protocols, and transparent communication. Thus, it became clear to us as a team that Open Science goes beyond making tools accessible, but also about promoting collaboration. Guided by this principle, we envisioned the outcome of our Project as a toolkit that would allow researchers to create custom binding molecules for their protein of interest directly in their own lab without depending on large companies or even on us, as developers. However, we recognize that the independence we aim to provide also entails the responsibility of ensuring safe and ethical application of our toolkit by end-users. The considerations surrounding potential risks and oversight are discussed further on our Safety page.
+To explore the value of Open Science, we spoke with Sebastian Cocioba, a strong advocate of democratizing knowledge through the sharing of tools, protocols, and transparent communication. Thus, it became clear to us that Open Science goes beyond making tools accessible, but also about promoting collaboration. Guided by this principle, we envisioned the outcome of our Project as a toolkit that would allow researchers to create custom binding molecules for their protein of interest directly in their own lab without depending on large companies or even on us, as developers. However, we recognize that the independence we aim to provide also entails the responsibility of ensuring safe and ethical application of our toolkit by end-users. The considerations surrounding potential risks and oversight are discussed further on our Safety page.
 
 <strong class="hp-value-strong">More about Sebastian S. Cocioba</strong>
 
