@@ -128,6 +128,7 @@ We began our binding studies by focusing on the GFP-binding protein (GBP), a wel
   <li>pIG25-20: GST-mTagBFP2-mGBP - a mutated version of GBP</li>
   <li>pIG25-24: GST-mTagBFP2</li>
   </ul>
+  
   After expressing the protein in *E. coli* and preparing the cell lysates, we combined them and performed IMAC to test whether GBP could pull down EGFP through His-tag affinity. The resulting protein mixtures were analyzed by SDS-PAGE and Coomassie staining to observe if GBP specifically binds to EGFP and to distinguish true interaction from background signals.
 
   {{< /eng-slide >}}
