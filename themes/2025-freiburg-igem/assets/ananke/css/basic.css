@@ -19,7 +19,7 @@ th, td {
 } */
 
 table {
-   width: 100%;
+  width: 100%;
   border: 4px #a7dbd8;
   border-collapse: collapse;
   border-radius: 10px;
@@ -142,7 +142,7 @@ h3:not(.slide-container-title, .eng-cycle-title, .sub-points, .protocol-name) {
     margin-bottom: 1rem;
     border-radius: 10px;
     padding: 0.4rem 0.5rem;
-    border: 0.5rem #fa907a solid;
+    border: 0.4rem #fa907a solid;
 }
 
 h4 {
@@ -171,7 +171,7 @@ h5 {
     margin-bottom: 1rem;
     border-radius: 10px;
     padding: 0.4rem 0.2rem;
-    border: 0.5rem #a7dbd8 solid;
+    border: 0.4rem #a7dbd8 solid;
 }
 
 h6{
