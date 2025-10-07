@@ -248,22 +248,22 @@ To show how our project has been shaped by dialogue and diverse perspectives, we
 fullname=" Dr. Nicole Gensch"
 src="https://static.igem.wiki/teams/5672/humanpractices/stare.webp"
 institute="Signalling Factory, CIBSS, Albert-Ludwigs-Universität Freiburg"
-field_of_study="Field of study: Cell Biology" >}}
+field_of_study="Biotechnology" >}}
 <header>Purpose</header>
 <p>
-    Let's do a winter scene. Use your imagination, maybe there's a happy little tree... he lives right there. Just sorta stir it up, don't overdo -- just enough to bring it together. I'm lazy... I look for easy ways to do things. Begin laying in just some beautiful little highlights. We'll just sort of see what happens. The round brush is so fun, let's go back to that. Just make little X's, and we'll put in a happy little sky. Always keep the brush moving.
+    The Signalling Factory had recently begun researching DARPins independently of us, and since our PI Nicole Gensch is a leading member of that research group, she approached us about the possibility of using DARPins in our project instead of <i>Repebodies</i>.
 </p>
 <header>Key takeaway</header>
 <p>
-    Let's do a winter scene. Use your imagination, maybe there's a happy little tree... he lives right there. Just sorta stir it up, don't overdo -- just enough to bring it together. I'm lazy... I look for easy ways to do things. Begin laying in just some beautiful little highlights. We'll just sort of see what happens. The round brush is so fun, let's go back to that. Just make little X's, and we'll put in a happy little sky. Always keep the brush moving.
+    It would be most advantageous for us to begin with our work using <i>Repebodies</i> rather than DARPins, but if they prove to be difficult to handle, we would still be able to switch to DARPins. DARPins are generally more researched than <i>Repebodies</i>, which might be easier to use in a project of our scale, but also made our work less original.
 </p>
 <header>Contribution</header>
 <p>
-    Let's do a winter scene. Use your imagination, maybe there's a happy little tree... he lives right there. Just sorta stir it up, don't overdo -- just enough to bring it together. I'm lazy... I look for easy ways to do things. Begin laying in just some beautiful little highlights. We'll just sort of see what happens. The round brush is so fun, let's go back to that. Just make little X's, and we'll put in a happy little sky. Always keep the brush moving.
+    Dr. Nicole Gensch informed us about possible synergies between our team working with the Signalling Factory with DARPins, such as genetic material exchange and shared knowledge. When asked about what advantages or disadvantages DARPins may have over <i>Repebodies</i>, we discussed the flexibility of the proteins, as well as what kinds of proteins they can bind. DARPins, compared to <i>Repebodies</i>, are much less flexible, which may cause the binding strength to decrease. However, DARPins are known to have incredibly high binding strengths against many proteins, including when compared to <i>Repebodies</i>, but this may be due to a lack of research on <i>Repebodies</i>. Additionally, the consensus sequence of DARPins is different and less compatible with the retron system in comparison to <i>Repebodies</i>. Dr. Nicole Gensch also discussed current research around DARPins with us. In general, it can be said that DARPins have been studied more than <i>Repebodies</i>, suggesting that choosing to work with <i>Repebodies</i> would make our project more novel. Furthermore, the combination of targeted protein degradation together with a binding domain was already done in DARPins with bioPROTAC. We also asked Dr. Nicole Gensch if DARPins are more soluble than <i>Repebodies</i>, or if they needed a similar strain to Origami to efficiently express them in bacteria. She responded that since DARPins do not contain any disulfide bridges, they should be easily expressible in the bacterial cytosol. However, she also recommended that we try expressing <i>Repebodies</i> in BL21, since they may still fold properly even without the knock-out mutations of Origami. 
 </p>
 <header>Implementation</header>
 <p>
-    Let's do a winter scene. Use your imagination, maybe there's a happy little tree... he lives right there. Just sorta stir it up, don't overdo -- just enough to bring it together. I'm lazy... I look for easy ways to do things. Begin laying in just some beautiful little highlights. We'll just sort of see what happens. The round brush is so fun, let's go back to that. Just make little X's, and we'll put in a happy little sky. Always keep the brush moving.
+    We decided to continue to work with <i>Repebodies</i> for the time being. Concurrently, we kept in mind that we could switch to DARPins if <i>Repebodies</i> proved to be too difficult to work with. We preferred <i>Repebodies</i>, since they would allow us to conduct more original research, and because they seemed to be more promising when integrated into the retron system we had planned.
 </p>
 {{< /hp-popup >}}
 
@@ -341,6 +341,7 @@ fullname="Riccardo Babic"
 src=""
 institute="PhD Student at the Kraft Lab, Institute of Biochemistry and Molecular Biology University of Freiburg "
 field_of_study="Cell Biology" >}}
+<header class="hp-ihp-multi-interact">First Interaction</header>
 <header>Purpose</header>
 <p>
     Following our discussions on Targeted Protein Degradation with Prof. Claudine Kraft, she introduced us to Riccardo Babic to provide guidance, materials, and support for the practical design of our degradation experiments.
@@ -357,7 +358,7 @@ field_of_study="Cell Biology" >}}
 <p>
     Based on his guidance, we began culturing U2OS TRex cells and designed experiments incorporating EBSS-induced autophagy and Bafilomycin A1 treatment. We also contacted Prof. Dr. Ian Ganley to optimize our microscopy readouts for confocal imaging.
 </p>
-<header class="hp-ihp-multi-interact">Meeting 2</header>
+<header class="hp-ihp-multi-interact">Second Interaction</header>
 <header>Purpose</header>
 <p>
     We reached out to Riccardo Babaic again to discuss the use of the Tet-On system in U2OS TRex cells, when transiently transfecting the constructs.
@@ -374,7 +375,7 @@ field_of_study="Cell Biology" >}}
 <p>
     Considering Riccardo’s feedback, as well as challenges with cloning our degrader constructs into pRB10 and culturing TRex cells, we decided to abandon the Tet-On-based design and clone all constructs into the pcDNA3.1 backbone. 
 </p>
-<header>Meeting 3</header>
+<header class="hp-ihp-multi-interact">Third Interaction</header>
 <header>Purpose</header>
 <p>
     We contacted Riccardo Babic to review results from Western Blot, Flow Cytometry, and microscopy experiments, and receive feedback on how we could improve experimental design and data presentation.
@@ -437,7 +438,7 @@ field_of_study="Cellular Homeostasis" >}}
 </p>
 <header>Contribution</header>
 <p>
-    We introduced our iGEM project to Prof. Dr. Ian Ganley, explaining the idea of ultimately developing a *Repebody* toolkit to generate a bispecific LRR-nanobody degrader that targets proteins to the lysosome, leading to degradation. Prof. Dr. Ian Ganley was enthusiastic about our project and confirmed that he and his research group have stable cell lines in both U2OS and HeLa cells which stably express the fusion construct. He recommended stable expression (e.g. via retroviral transduction) or lowering our DNA amount for transient expression to avoid over-expression and mislocalization. Regarding the fixation with PFA, he mentioned that the method is indeed compatible with fixed samples. However, he warned that the pH of the fixative solution must not be higher than pH 7.0, since higher pH can lead to an increase of the pH in the lysosomal environment and dequench GFP fluorescence, which could give a false negative result.
+    We introduced our iGEM project to Prof. Dr. Ian Ganley, explaining the idea of ultimately developing a <i>Repebody</i> toolkit to generate a bispecific LRR-nanobody degrader that targets proteins to the lysosome, leading to degradation. Prof. Dr. Ian Ganley was enthusiastic about our project and confirmed that he and his research group have stable cell lines in both U2OS and HeLa cells which stably express the fusion construct. He recommended stable expression (e.g. via retroviral transduction) or lowering our DNA amount for transient expression to avoid over-expression and mislocalization. Regarding the fixation with PFA, he mentioned that the method is indeed compatible with fixed samples. However, he warned that the pH of the fixative solution must not be higher than pH 7.0, since higher pH can lead to an increase of the pH in the lysosomal environment and dequench GFP fluorescence, which could give a false negative result.
 </p>
 <header>Implementation</header>
 <p>
@@ -452,19 +453,19 @@ institute="Faculty of Biology, University of Freiburg"
 field_of_study="Biochemie und Funktionelle Proteomanalyse" >}}
 <header>Purpose</header>
 <p>
-    After conducting several preliminary experiments to test the binding of our degrader construct to both the POI and the autophagy initiator in *E. coli*, we wondered how we could test this in mammalian cells as well. We reached out to Prof. Dr. Pitter Huesgen, an expert in Biochemistry and Functional Proteomics to ask him about Co-Immunoprecipitation (Co-IP), a method to measure protein-protein interactions. 
+    After conducting several preliminary experiments to test the binding of our degrader construct to both the POI and the autophagy initiator in <i>E. coli</i>, we wondered how we could test this in mammalian cells as well. We reached out to Prof. Dr. Pitter Huesgen, an expert in Biochemistry and Functional Proteomics to ask him about Co-Immunoprecipitation (Co-IP), a method to measure protein-protein interactions. 
 </p>
 <header>Key takeaway</header>
 <p>
-    *Repebodies* represent not only an alternative to conventional antibodies used in research, but they can also be useful for researchers who study less-researched proteins or non-model organisms, as they often struggle to find suitable novel antibodies that bind to their POIs. We should conduct a Co-IP to test the intracellular binding of our *Repebody* to mCherry, as well as A1E to p62 in mammalian cells.
+    <i>Repebodies</i> represent not only an alternative to conventional antibodies used in research, but they can also be useful for researchers who study less-researched proteins or non-model organisms, as they often struggle to find suitable novel antibodies that bind to their POIs. We should conduct a Co-IP to test the intracellular binding of our <i>Repebody</i> to mCherry, as well as A1E to p62 in mammalian cells.
 </p>
 <header>Contribution</header>
 <p>
-    First, we introduced Prof. Dr. Pitter Huesgen to our project. He showed great interest in repebodies and noted that it would be an interesting alternative for novel antibodies, especially for labs who work with less-researched proteins or non-conventional model organisms, as they face limitations finding a suitable antibody with few options available for them. Among the many applications *Repebodies* could have, he also added that Co-IP could be one of them. We presented our initial concept for expression of the degrader and target constructs: inducible degrader and constitutive target. When doing co-transfections, we should test different ratios of the degrader construct to the target construct, he recommended. He also had some other suggestions on our plasmid design, such as including an internal ribosome entry site (IRES) sequence. Additionally, he remarked that one of our first experiments should test if the expression of the targets alone is working in mammalian cells. Next, we talked about the possibility of using Co-IP to verify that our degrader construct is binding to their targets as expected. Prof. Dr. Pitter Huesgen offered to provide us with the materials we would need for the Co-IP, as well as the Western Blot, including primary and secondary antibodies and magnetic beads. He referred us to Maya Dierig, a PhD student who was also present in the initial meeting, to coordinate with her.
+    First, we introduced Prof. Dr. Pitter Huesgen to our project. He showed great interest in repebodies and noted that it would be an interesting alternative for novel antibodies, especially for labs who work with less-researched proteins or non-conventional model organisms, as they face limitations finding a suitable antibody with few options available for them. Among the many applications <i>Repebodies</i> could have, he also added that Co-IP could be one of them. We presented our initial concept for expression of the degrader and target constructs: inducible degrader and constitutive target. When doing co-transfections, we should test different ratios of the degrader construct to the target construct, he recommended. He also had some other suggestions on our plasmid design, such as including an internal ribosome entry site (IRES) sequence. Additionally, he remarked that one of our first experiments should test if the expression of the targets alone is working in mammalian cells. Next, we talked about the possibility of using Co-IP to verify that our degrader construct is binding to their targets as expected. Prof. Dr. Pitter Huesgen offered to provide us with the materials we would need for the Co-IP, as well as the Western Blot, including primary and secondary antibodies and magnetic beads. He referred us to Maya Dierig, a PhD student who was also present in the initial meeting, to coordinate with her.
 </p>
 <header>Implementation</header>
 <p>
-    Although we did not manage to conduct this due to time constraints and issues with cell culture, we did plan experiments to test both the intracellular binding of A1E to p62, as well as the *Repebody* to mCherry.  
+    Although we did not manage to conduct this due to time constraints and issues with cell culture, we did plan experiments to test both the intracellular binding of A1E to p62, as well as the <i>Repebody</i> to mCherry.  
 </p>
 {{< /hp-popup >}}
 
@@ -479,7 +480,7 @@ field_of_study="Biochemistry and Functional Proteomics" >}}
 </p>
 <header>Key takeaway</header>
 <p>
-    Maya Dierig recommended using anti-HA magnetic beads to pull on the HA-Tag of the *Repebody* construct, then blot against the targets either with anti-mCherry or anti-GFP.
+    Maya Dierig recommended using anti-HA magnetic beads to pull on the HA-Tag of the <i>Repebody</i> construct, then blot against the targets either with anti-mCherry or anti-GFP.
 </p>
 <header>Contribution</header>
 <p>
@@ -499,7 +500,7 @@ institute="Signalling Factory, CIBSS, Albert-Ludwigs-Universität Freiburg"
 field_of_study="Biochemistry" >}}
 <header>Purpose</header>
 <p>
-    To properly design and imply the experiments that characterize our construct-*Repebodies*, we consulted Dr. Pavel Salavei, our secondary PI. He’s an expert in protein expression, purification and flow cytometry. We’ve consulted him about protein expression and detection, binding assay, and flow cytometry for mammalian cells. 
+    To properly design and imply the experiments that characterize our construct-<i>Repebodies</i>, we consulted Dr. Pavel Salavei, our secondary PI. He’s an expert in protein expression, purification and flow cytometry. We’ve consulted him about protein expression and detection, binding assay, and flow cytometry for mammalian cells. 
 </p>
 <header>Key takeaway</header>
 <p>
@@ -507,7 +508,7 @@ field_of_study="Biochemistry" >}}
 </p>
 <header>Contribution</header>
 <p>
-    To increase the efficiency of our pulldown assays, Dr. Pavel Salavei suggested using  Ni-NTA columns and Co-NTA chromatography. When we encountered the issue with unspecific background bindings on western blot images, he recommended increasing the Tween-20 concentration in the TBST buffer and washing time. Additionally, he proposed to use PBST rather than TBST for preparing the primary antibody dilution. Furthermore, Dr. Pavel Salavei supported us with the design of our *Repebodies* far western blot experiment for the binding assays. Dr. Pavel Salavei highlighted the importance of proper normalization in sample preparation to ensure quantitative and comparable results. In addition, he helped us optimize the preparation of SDS-PAGE gels by recommending to double the amount of TEMED being used to speed up polymerization and reduce leakage. He conducted all of the gel filtrations needed for our experiments, which would not have been possible without him. Finally, he supported our team members in the analysis of our data produced by our experiments.
+    To increase the efficiency of our pulldown assays, Dr. Pavel Salavei suggested using  Ni-NTA columns and Co-NTA chromatography. When we encountered the issue with unspecific background bindings on western blot images, he recommended increasing the Tween-20 concentration in the TBST buffer and washing time. Additionally, he proposed to use PBST rather than TBST for preparing the primary antibody dilution. Furthermore, Dr. Pavel Salavei supported us with the design of our <i>Repebodies</i> far western blot experiment for the binding assays. Dr. Pavel Salavei highlighted the importance of proper normalization in sample preparation to ensure quantitative and comparable results. In addition, he helped us optimize the preparation of SDS-PAGE gels by recommending to double the amount of TEMED being used to speed up polymerization and reduce leakage. He conducted all of the gel filtrations needed for our experiments, which would not have been possible without him. Finally, he supported our team members in the analysis of our data produced by our experiments.
 </p>
 <header>Implementation</header>
 <p>
@@ -516,25 +517,25 @@ field_of_study="Biochemistry" >}}
 {{< /hp-popup >}}
 
 {{< hp-popup name="Boehm"
-fullname="Thomas Boehm"
+fullname="Prof. Dr. Thomas Boehm"
 src=""
-institute=""
-field_of_study="" >}}
+institute="Max-Planck Institut Institute of Biology Tübingen"
+field_of_study="Immunology" >}}
 <header>Purpose</header>
 <p>
-    
+    Early in the research phase for our project, we contacted Prof. Dr. Thomas Boehm, group leader at the Max-Plank Institute for biology in Tübingen, Germany. Prof. Dr. Thomas Boehm is an expert on <a href="/freiburg/description/#h3">variable lymphocyte receptors (VLRs)</a>. Our key question was whether VLRs, and especially Repebodies, could be expressed in bacterial cells or whether the absence of a disulfide bridge in their C-terminal cap would hinder correct folding.  
 </p>
 <header>Key takeaway</header>
 <p>
-    
+    In Prof. Dr. Thomas Boehm's experience, expression of VLRs in a bacterial host does not pose a problem. However, he couldn’t answer if <i>Repebodies</i> would be expressed better in comparison, since he only works with VLRs. He also stated that fusing a VLR to another protein at the VLRs C-terminus should not hinder the VLRs binding abilities, due to VLRs being fused to membrane anchors in their natural hosts. The same should apply to <i>Repebodies</i>, since only the N-cap is different from that of VLRs. Finally, he told us that some VLRs can detect specific glyco-motives. At this point of time it remains unclear if <i>Repebodies</i> share this capacity, although this prospect poses an interesting avenue to explore.
 </p>
 <header>Contribution</header>
 <p>
-    
+    Prof. Dr. Thomas Boehm told us that in his experience the expression of VLRs in bacteria functions reliably, without the necessity of using a special <i>E. coli</i> strain. Since the <i>Repebody</i> is specifically created in order to optimize their expression efficiency in <i>E. coli</i>, there shouldn’t be any problem expressing them. He remarked that customizing the <i>Repebody’s</i> amino acid sequence could render it cytotoxic, due to the possibility of blocking important proteins for the cell's survival. Prof. Dr. Thomas Boehm also drew our attention to an additional problem with testing a custom <i>Repebody</i>. We would need to differentiate between the custom <i>Repebody</i> not binding to the desired target but being a functional one with the wrong binding affinities and it not folding correctly, thus not working at all. He also noted that it is possible to fuse proteins to the C-terminus of VLRs. Since a <i>Repebody</i> only makes use of a different N-cap, it should be possible to create similar fusion proteins with them. According to Prof. Dr. Thomas Boehm, VLRs are also able to detect specific glyco-motives, enabling specific binding of glycolised proteins in contrast to antibodies. He remarked though that testing a <i>Repebody’s</i> binding abilities <i>in vivo</i> would be difficult, since we chose bacteria as the host for our system. Prof. Dr. Thomas Boehm also informed us about the customization process of VLRs in jawless fish, their origin. The DNA sequence that encodes for the VLR in the jawless fish genome is flanked by cassettes of variable sequences. These sequences can be copied and shuffled into the VLR sequence during the development of the immune cell. At last he offered to provide us with VLR sequences and additional information on VLRs from his group.
 </p>
 <header>Implementation</header>
 <p>
-    
+    Prof. Dr. Thomas Boehm's insights into VLRs, especially their apparent ability to function as fusion proteins and the ease of expression, reaffirmed our decision to use <i>Repebodies</i> as our variable protein binder. We also decided on using standard <i>E. coli</i> lab strains like DH10b and BL21 for <i>Repebody</i> production and testing, though we still acquired the Origami strain, in which disulfide bonds can form as a backup, in case the <i>Repebody</i> wouldn’t fold correctly. Due to time constraints we were unable to create a custom <i>Repebody</i>, and thus did not face the challenge of testing whether it does not possess the correct binding affinity or if it does not fold properly. We also decided against performing tests if a <i>Repebody</i> is able to detect glycolised proteins, due to the difficulty of testing this <i>in vivo</i> and the time constraints existing within an iGEM project. Yet this prospect of the project poses an interesting outlook on the potential of <i>Repebodies</i> being used to detect glyco-motives in analytics, diagnostics and therapeutics.
 </p>
 {{< /hp-popup >}}
 
@@ -549,85 +550,114 @@ field_of_study="Synthetic Biology of Signalling Processes" >}}
 </p>
 <header>Key takeaway</header>
 <p>
-    We could potentially use O-GlcNAc, to create glycolised proteins in *E. coli*. These proteins could be used to test the ability of *Repebodies* to detect and bind glyco-motivs. 
+    We could potentially use O-GlcNAc, to create glycolised proteins in <i>E. coli</i>. These proteins could be used to test the ability of <i>Repebodies</i> to detect and bind glyco-motivs. 
 </p>
 <header>Contribution</header>
 <p>
-    Prof. Dr. Winfried Römer gave us two ideas on how we could test if *Repebodies* also detect and bind glyco-motifs. The first one involves buying glycolipids, but since these are expensive and time consuming to create, he advised against using these. Instead, he proposed that O-GlcNAc, a post-translational glycosylation pathway, could be an alternative. However, we would need to conduct further research to investigate the presence of O-GlcNAc in bacteria. We also talked about possible problems, which could appear using O-GlcNAc, namely that such glyco-patterns are not recognized by *Repebodies*. He also offered us that his group could help us model the interaction of *Repebodies* and sugars. Finally, he remarked that if *Repebodies* are able to detect specific glyco-motives that may be useful for targeting cancerous human cells.  
+    Prof. Dr. Winfried Römer gave us two ideas on how we could test if <i>Repebodies</i> also detect and bind glyco-motifs. The first one involves buying glycolipids, but since these are expensive and time consuming to create, he advised against using these. Instead, he proposed that O-GlcNAc, a post-translational glycosylation pathway, could be an alternative. However, we would need to conduct further research to investigate the presence of O-GlcNAc in bacteria. We also talked about possible problems, which could appear using O-GlcNAc, namely that such glyco-patterns are not recognized by <i>Repebodies</i>. He also offered us that his group could help us model the interaction of <i>Repebodies</i> and sugars. Finally, he remarked that if <i>Repebodies</i> are able to detect specific glyco-motives that may be useful for targeting cancerous human cells.  
 </p>
 <header>Implementation</header>
 <p>
-    After evaluating the scale of the project, we decided not to test the ability of *Repebodies* to detect specific glyco-motives. Instead, we wanted to focus on the binding of un-glycosylised proteins, since those are easier to produce in *E. coli* and therefore making it easier to prove the interaction  Especially Prof. Dr. Winfried Römer's last remark, that *Repebodies* might help targeting cancer cells is an interesting new application of *Repebodies* and our project. 
+    After evaluating the scale of the project, we decided not to test the ability of <i>Repebodies</i> to detect specific glyco-motives. Instead, we wanted to focus on the binding of un-glycosylised proteins, since those are easier to produce in <i>E. coli</i> and therefore making it easier to prove the interaction  Especially Prof. Dr. Winfried Römer's last remark, that <i>Repebodies</i> might help targeting cancer cells is an interesting new application of <i>Repebodies</i> and our project. 
 </p>
 {{< /hp-popup >}}
 
 {{< hp-popup name="Kim"
-fullname="Hak-Sung Kim"
+fullname="Prof. Emer. Dr. Hak-Sung Kim"
 src=""
-institute=""
-field_of_study="" >}}
+institute="Department of life sciences, Korea Advanced Institute of Science and Technology (KAIST)"
+field_of_study="Biochemical Engineering" >}}
 <header>Purpose</header>
 <p>
-    
+    Prof. Emer. Dr. Hak-Sung Kim developed the original <i>>Repebody</i> <a class=”ref” href="#ref13">[1]</a>. We based a lot of our research on his publications. We asked him for the sequence of a <i>>Repebody</i> able to bind a fluorescent protein <a class=”ref” href="#ref14">[2]</a>, which we could use for our experiments. Additionally, we had some questions about the exact binding specificity of the mCherry-binding <i>Repebody</i>, a mutation occurring in the <i>>Repebodies</i> and the specific strain they used to express them. 
 </p>
 <header>Key takeaway</header>
 <p>
-    
+    Prof. Emer. Dr. Hak-Sung Kim provided us with the amino acid sequence of the mCherry-binding <i>Repebody</i>. He also told us that they used the <i>E. coli</i> Origami strain in order to facilitate the correct folding of the <i>Repebody</i>. 
 </p>
 <header>Contribution</header>
 <p>
-    
+    Prof. Kim supported our research, by providing us with the amino acid sequence for a mCherry-binding <i>Repebody</i>. He also referred us to one of his articles, which explained the origins of the mutation in the sequence of the mCherry-binding <i>Repebody</i> compared to the original one. In his work Prof. Emer. Dr. Hak-Sung Kim used the <i>E. coli</i> strain Origami, which has mutations in its glutathione reductase and thioredoxin reductase facilitating the formation of disulfide bridges. He explained to us that they used this strain to improve the folding of the <i>Repebody</i>, since it has a disulfide bridge near its C-terminus. 
 </p>
 <header>Implementation</header>
 <p>
-    
+    With the support of Prof. Emer. Dr. Hak-Sung Kim, we were able to base our project on the mCherry-binding <i>Repebody</i>. We derived the DNA sequence of both the unmodified-<i>Repebody</i>, part of our best composite part, and the ssDNA-optimized-<i>Repebody</i>, our best basic part, from the amino acid sequence of the mCherry-binding <i>Repebody</i>. Additionally, this enabled us to use mCherry and eGFP for our assays in order to characterize the <i>Repebody</i>. We also acquired the <i>E. coli</i> Origami strain, in case the expression of <i>Repebodies</i> proves to be difficult because of its disulfide bonds. Since this did not occur, we ended up using the standard strains DH10b and BL21 instead.
+</p>
+<header>References</header>
+<p>
+[1] <a class=”ref” name="ref13"></a> Lee, S.-C., Park, K., Han, J., Lee, J.-J., Kim, H. J., Hong, S., Heu, W., Kim, Y. J., Ha, J.-S., Lee, S.-G., Cheong, H.-K., Jeon, Y. H., Kim, D., & Kim, H.-S. (2012). Design of a binding scaffold based on variable lymphocyte receptors of jawless vertebrates by module engineering. </i>Proceedings of the National Academy of Sciences of the United States of America, 109</i>(9), 3299–3304. <a href="https://doi.org/10.1073/pnas.1113193109">https://doi.org/10.1073/pnas.1113193109</a>
+
+[2] <a class=”ref” name="ref14"></a> Kim, H.-Y., Lee, J.-J., Kim, N., Heo, W. D., & Kim, H.-S. (2016). Tracking protein–protein interaction and localization in living cells using a high-affinity molecular binder. <i>Biochemical and Biophysical Research Communications, 470</i>(4), 857–863.0 <a href="https://doi.org/10.1016/j.bbrc.2016.01.129">https://doi.org/10.1016/j.bbrc.2016.01.129</a>
+
 </p>
 {{< /hp-popup >}}
 
 {{< hp-popup name="Icking"
 fullname="Leon-Samuel Icking"
 src=""
-institute=""
-field_of_study="" >}}
+institute="Kalmbach Lab, University of Neuchtâtel"
+field_of_study="Plant Molecular Physiology" >}}
 <header>Purpose</header>
 <p>
-    
+    We got in contact with Leon-Samuel Icking, a PhD student and former member of the iGEM Freiburg team to discuss the feedback we received at the BFH. Considering that he has been working with iGEM for several years, we asked for advice on how to present our project and what parts of our project to focus on, since we were just starting with our experiments.
 </p>
 <header>Key takeaway</header>
 <p>
-    
+    Leon-Samuel Icking provided us with many ideas regarding a selection that compliments our retron system and to focus more on generating a functioning retron system, treating targeted protein degradation as an application of our toolkit. Additionally, he gave us recommendations on who we should talk to and how to improve the presentation of our project.
 </p>
 <header>Contribution</header>
 <p>
-    
+    During the BFH, we were asked why we do not generate proteins with the desired binding affinities with the help of AI. Regarding this, Leon-Samuel Icking suggested having a functioning in vivo selection system. This creates a process of generating proteins with different affinities that is entirely in vivo, which would not be possible with AI. He urged us to focus on the idea of decentralized bioeconomy -  since our project offers the autonomous generation of <i>Repebodies</i> independent from corporations. To gather more information regarding this topic, he recommended reaching out to Drew Endy. In addition, we should get in touch with biochemists and inquire which proteins they would need antibodies for to understand the target audience of our toolkit and create personal investment. Leon-Samuel Icking suggested focusing on the novel part of generating <i>Repebodies</i> and to consider Targeted Protein Degradation as one possible application of <i>Repebodies</i>. If we manage to generate <i>Repebodies</i>, we should consider producing them for different commercially used tags (His-tag, SpyTag, etc.). Additionally, he recommended reaching out to Prof. Dr. Pitter Huesgen, a biochemist and expert in protein-protein interactions.
 </p>
 <header>Implementation</header>
 <p>
-    
+    Leon-Samuel Ickings advice was incredibly helpful and influenced the direction of our project. Because he urged us to look into different selection systems for our project and general encouragement to talk to experts, we started reaching out to different researchers and put a lot of work into finding an approach that would work well with our retron system. Following Leons-Samuel Ickings advice, we ended up reaching out to both Drew Endy and later in our project Prof. Dr. Pitter Huesgen. Unfortunately we were not able to implement his idea of producing Repebodies with different commonly used tags due to time constraints. 
 </p>
 {{< /hp-popup >}}
 
 
 {{< hp-popup name="Gonzáles-Delgado"
-fullname="Alejandro Gonzáles-Delgado"
+fullname="Dr. Alejandro Gonzáles-Delgado"
 src=""
-institute=""
-field_of_study="" >}}
+institute="Gladstone institutes"
+field_of_study="Molecular Microbiology" >}}
+<header class="hp-ihp-multi-interact">First Interaction</header>
 <header>Purpose</header>
 <p>
-    
+    Since we decided on retrons as the engine for the generation of different variants, we searched for literature concerning their design. The article “multi-site editing of individual bacterial genomes using multitrons" <a class=”ref” href="#ref2">[1]</a> by Dr. Alejandro Gonzáles-Delgado (et al.) describes a retron design with multiple donors connected in a chain, which can be applied to our project. We decided to contact the author to verify the feasibility of our project and optimize our cloning strategy as we were concerned about multiple MSD cassettes interfering with each other if they bind to the same site.
 </p>
 <header>Key takeaway</header>
 <p>
-    
+    Dr. Alejandro Gonzáles-Delgado encouraged us to try our design out, stating that generally our retron design is plausible, though troubleshooting might still be needed to ensure its functionality.
 </p>
 <header>Contribution</header>
 <p>
-    
+    After explaining our idea of a simpler retron design, he told us that a design based on separating the two components of the retron, the msr and the msd, would be the most efficient for our project, as it is more compact and versatile. He agreed that attempting to make a simple proof of concept first, before moving on to designs with multiple donors to eventually generate substantial diversity was the right decision. Additionally, we included a full msr-msd downstream of the recombinase CspRecT, to limit self competition, which Dr. Alejandro Gonzáles-Delgado said would be possible. He recommended using recJ- strains to increase retron integration rates. We asked about the pMS_366 plasmid that we are using and what it means for a plasmid to be curable, since we were unable to find concrete information. Regarding this, he explained that curing a plasmid describes the process of bacteria not replicating a plasmid at high temperatures. For pMS_366 plasmid it is the protein dependent pSC101 ORI which causes this reaction at around 37°C. He clarified that this does not completely remove the retron plasmid from a population, it only decreases the chance of replication. Finally, he recommended growing the bacteria at 34°C and encouraged us to experiment with different temperatures to determine the exact point at which the plasmid is cured, since this might be relevant to control the editing activity. 
 </p>
 <header>Implementation</header>
 <p>
-    
+    Thanks to Dr. Alejandro Gonzáles-Delgado, we were able to optimize our cloning strategy by increasing the temperature from 30°C to 34°C during incubation, leading to accelerated growth. We did not manage to determine the exact temperature at which the plasmid is cured.
+</p>
+<header>References</header>
+<p>
+    [1] <a class=”ref” name="ref2"></a> González-Delgado, A., Lopez, S. C., Rojas-Montero, M., Fishman, C. B., & Shipman, S. L. (2024). Simultaneous multi-site editing of individual genomes using retron arrays. Nature Chemical Biology, 20(11), 1482–1492. <a href="https://doi.org/10.1038/s41589-024-01665-7">https://doi.org/10.1038/s41589-024-01665-7</a>
+</p>
+<header class="hp-ihp-multi-interact">Second Interaction</header>
+<header>Purpose</header>
+<p>
+    After receiving inconclusive experimental results for our retron editing, indicating a lack, or more likely an undetectable rate of mutations, we reached out to Dr. Alejandro Gonzáles-Delgado to find future paths for troubleshooting our design. 
+</p>
+<header>Key takeaway</header>
+<p>
+    Using rifampicin to verify a baseline mutation rate would be a great way to test induction conditions, as well as using the plasmid by the researchers.
+</p>
+<header>Contribution</header>
+<p>
+    Dr. Alejandro Gonzáles-Delgado explained that while it is true that positioning the retron ncRNA in the end of the operon increases mutation efficiency in pUC plasmids, it does not in low copy plasmids like pMS_366.  Additionally, Dr. Alejandro Gonzales-Delgado explained that retron ssDNAs with 25 bp homology arms work 50% worse than 35 bp homology arms. Ultimately, there are several reasons as to why our editing might not be detectable. One possibility is the positioning of the ncRNA upstream of the reverse transcriptase - this could theoretically compete with the ncRNA that encodes for the donor of our target sequence which we cloned into pms_366.
+</p>
+<header>Implementation</header>
+<p>
+    Due to time constraints it was not possible to adjust the retron design according to Dr. Alejandro González-Delgado. For future attempts, starting with testing the mutation frequency of the RNA polymerase B donor, as well as including longer homology arms into the ssDNA donor cassette would be advantageous. Additionally,  it is crucial to use a plasmid containing exclusively chosen donor sequences to limit possible interferences.
 </p>
 {{< /hp-popup >}}
 
@@ -638,65 +668,97 @@ institute="Institute for Biochemistry and Molecular Biology"
 field_of_study="Biochemistry and Molecular Biology" >}}
 <header>Purpose</header>
 <p>
-    
+    Despite being optimized for  <i>E. coli</i>, <i>Repebodies</i> still present disulfide bonds. The expression of proteins with disulfide bonds requires oxidative conditions which might cause issues when expressing <i>Repebodies</i> outside of specialized <i>E. coli</i> strains. In our research, we came across the article which used an <i>E. coli</i> strain with knockouts that help with the formation of disulfide bonds.<a class="ref" href="#ref10">[1]</a> We wanted to know whether these knockouts are essential to the expression of proteins with disulfide bonds like our <i>Repebody</i> and if there was a possibility to work around this. To gain more insights on this issue, we reached out to Prof. Dr. Hans-Georg Koch, expert in protein transport and assembly.
 </p>
 <header>Key takeaway</header>
 <p>
-    
+    Surface display offers a promising alternative to two-hybrid systems, as it circumvents the reducing conditions of the cytoplasm and allows correct folding of disulfide-bonded proteins such as <i>Repebodies</i>. He encouraged us to look into type V autotransporters and recommended using knockout strains to improve efficiency. To verify successful surface display, we should perform cell fractionation followed by western blot analysis. For selection experiments requiring intact cells, adapting an ELISA for whole-cell use was suggested, ensuring careful handling to minimize proteolysis.
 </p>
 <header>Contribution</header>
 <p>
-    
+    Initially, we discussed the possibility of using a two-hybrid system. However, Prof. Dr. Hans-Georg Koch recommended using a surface display system, which would avoid issues caused by reducing conditions in the periplasm and would allow correct folding of <i>Repebodies</i>. He provided us with a detailed explanation on the process of transporting proteins to the surface, describing the challenges of exporting proteins across the two membranes of <i>E. coli</i>. While the oxidative conditions of the periplasm promotes disulfide bond formation, a protein that folds prematurely, forming rigid disulfide bonds, can become difficult to export to the surface. To address this, he recommended considering <i>E. coli</i> strains with dsbA and dsbB knockouts. He suggested that we explore type V autotransporters, as they offer a suitable mechanism for displaying our <i>Repebody</i> on the outer membrane compared to other transport systems. According to him, transporting a protein of around 30 kDa to the outer membrane should be feasible. To verify successful surface display, we could perform cell fractionation to isolate the membrane fraction and analyze it via western blot, although there is no straightforward assay for detecting surface expression. Regarding the implementation of surface-display-based selection, where maintaining intact cells is crucial, he suggested adapting an ELISA protocol to work with whole cells. Finally, he noted that proteolysis could become an issue if the cells are not handled carefully.
 </p>
 <header>Implementation</header>
 <p>
-    
+    Prof. Dr. Hans-Georg Koch insights made us consider surface presentation based selection and we started drafting ideas for it. Ultimately, we chose not to implement his ideas regarding surface display of <i>Repebodies</i> due to time constraints. However, his detailed explanation of surface presentation combined with the recommendation of type V autotransporters inspired us to do more research on surface display, eventually leading to the idea of using magnetic <i>E. coli</i>.
+</p>
+<header>References</header>
+<p>
+    [1] <a class="ref" name="ref10"></a> Appelt, E. A., Thoden, J. B., Dancy, C., Bachmeier, H. D., Gehrke, S. A., Staffenson, M. A., Rayment, I., Katt, M. E., Holden, H. M., & Shusta, E. V. (2025). A method for facile production of variable lymphocyte receptors using  SHUFFLE ESCHERICHIA COLI . Biotechnology Progress, 41(3), e3530. <a href="https://doi.org/10.1002/btpr.3530">https://doi.org/10.1002/btpr.3530</a>
 </p>
 {{< /hp-popup >}}
 
 {{< hp-popup name="Bouveret"
-fullname="Emanuelle Bouveret"
+fullname="Dr. Emmanuelle Bouveret"
 src=""
-institute=""
-field_of_study="" >}}
+institute="Institut de Microbiologie de la Méditerranée, French National Centre for Scientific Research"
+field_of_study="Microbiology and Molecular Biology" >}}
 <header>Purpose</header>
 <p>
-    
+    During the BFH meetup, it was emphasized that we should also focus on a selection system suited to our requirements, rather than merely mentioning it as a future outlook. Consequently, we investigated different possible methods, including a bacterial two-hybrid system. In the course of this research, we identified the <a href="/freiburg/description/#h5">BACTH system</a> as a promising and well-established system to screen large libraries of proteins for their interaction. We contacted Dr. Emmanuelle Bouveret, group leader of the Stress Adaptation and Metabolism (SAMe) research group at the Pasteur Institute, as she was the main author of a comprehensive review about the BACTH system <a class="ref" href="#ref15">[1]</a>. We used her paper as the main source for the BACTH assay. While reading the publication a few questions came up that needed answering, before the engineering of the required parts could commence:
+<ol>
+<li>Could BACTH work with our project? </li>
+<li>Why is the expression of T25 + ‘prey’ and T18 + ‘bait’ regulated/initiated by the lac-promotor (positive feedback loop?) ?</li>
+<li>How is the ‘prey’/’bait’ linked to the T25/T18 subunits? Is a flexible linker used or are the Proteins directly fused together?</li>
+<li>Is it important that the larger interaction partner is fused to T18?</li>
+<li>Are there more two hybrid systems we should explore?</li>
+</ol>
+
+After testing the BACTH assay, we contacted Dr. Emmanuelle Bouveret to ask her if we followed her protocol correctly, since our results looked different from the ones published by her. 
+
 </p>
 <header>Key takeaway</header>
 <p>
-    
+    The most important takeaway from the meeting with Dr. Emmanuelle Bouveret was that the BACTH system should be able to work as we imagined it to, if our mutation system is functional on the same plasmid the ‘prey’ sits on. Furthermore, she suggested using minimal media plates with X-Gal and IPTG for the essays, as this combination gives the most solid and easily visible results. Lastly, she answered our second question, why the system uses a lac promotor, as this would cause a positive feedback loop. As she explained, a constitutive promoter would lead to too many false positives. If the construct is placed behind a lac promoter, which exhibits a certain leakiness, the positive feedback loop leads to a clearer distinction of positive and negative samples. Dr. Emmanuelle Bouveret also corrected a mistake we made, while following her protocol. 
 </p>
 <header>Contribution</header>
 <p>
-    
+    Dr. Emmanuelle Bouveret expressed confidence that the BACTH system could work in our toolbox, as we intend it to do. The only condition she mentioned was that the mutation system we would employ in order to create a library of <i>Repebodies</i>, would need to be functional within the BACTH system. That means that the mutation apparatus can’t interfere with the expression patterns of the lac promoter and that it would need to work on a plasmid that encodes for the <i>Repebody</i>-adenylate-cyclase-subunit fusion protein. She also explained why the system was designed with a lac-promoter. First she stated that a constitutive promoter would lead to too many false positives, which would make screening more difficult and damage the integrity of the results. Since the lac promoter is a little leaky, there is enough protein in a cell, to “find” each other and interact. This would enable the synthesis of small amounts of cAMP, which in turn would enhance the activity of the lac promoter, leading to a positive feedback loop. Although this only allows for qualitative and not quantitative essays, it enhances the output and thus leads to more reliable results. Dr. Emmanuelle Bouveret also suggested trying the <i>Repebody</i> and the ‘bait’ protein in T25 and T18 containing plasmids, in order to find the best combination of these with the subunits. She also proposed using minimal media plates, such as M63 plates, with maltose or lactose, X-Gal and IPTG. This combination should yield the best results. As the strain used for BACTH has its endogenous adenylate cyclase knocked out (cya<sup>-</sup>), only bacteria with an interacting ‘prey’ and ‘bait’ pair would survive on the minimal media plates. In addition these colonies would turn blue. She also advised us to plate the required bacteria strain first on LB-agar laced with X-Gal and IPTG, and pick a white colony, which we should use for our experiments. This way we could make sure to use an adenylate cyclase deficient clone for the assays. Referring to our final question, she mentioned that additional two hybrid systems or systems yielding a similar result, would involve a split fluorophore assays like split eGFP or FRET/BRET.
+    In the second conversation Dr. Emmanuelle Bouveret suggested dropping 2 µL of culture in a single point on the selection plate, instead of spreading them evenly over the whole plate. This ensures a visible blue spot, if ‘prey’ and ‘bait’ interact. 
+
 </p>
 <header>Implementation</header>
 <p>
-    
+    Thanks to Dr. Emmanuelle Bouveret's insights on the BACTH system, we decided to apply it as a possible selection system for our custom <i>Repebodies</i> and started the design of its parts. We also followed her suggestion and used M63 plates with X-Gal for our essays. Due to time constraints, we couldn't test all the possible combinations of ‘prey’ and ‘bait’ fused to both adenylate cyclase subunits, but instead focused on testing different combinations with the ‘prey’ always being fused to the T25 sub unit and the ‘bait’ to the T18 subunit. Finally, we also followed a slightly modified protocol described in her review and used the <i>E. coli</i> strain and plasmids in the Euromedx BACTH kit as she advised us to. We also changed the way of plating on the selection plates, to make the results clearer. 
+</p>
+<header>References</header>
+<p>
+    [1] <a class="ref" name="ref15"></a> Battesti, A., & Bouveret, E. (2012). The bacterial two-hybrid system based on adenylate cyclase reconstitution in <i>Escherichia coli</i>. <i>Methods, 58</i>(4), 325–334. <a href="https://doi.org/10.1016/j.ymeth.2012.07.018">https://doi.org/10.1016/j.ymeth.2012.07.018</a>
 </p>
 {{< /hp-popup >}}
 
 {{< hp-popup name="Icking2"
 fullname="Leon-Samuel Icking"
 src=""
-institute=""
-field_of_study="" >}}
+institute="Kalmbach Lab, University of Neuchtâtel"
+field_of_study="Plant Molecular Physiology" >}}
 <header>Purpose</header>
 <p>
-    
+    After talking to Prof. Dr. Hans-Georg Koch, we looked more into a selection system involving surface display. It would need to be able to find a <i>Repebody</i> with binding affinity to a specific target protein in a mixed population of bacteria containing different <i>Repebody</i> variants. We contacted Leon Samuel-Icking again to discuss the design of different experiments and how a selection assay for a surface displayed <i>Repebody</i> would work.
 </p>
 <header>Key takeaway</header>
 <p>
-    
+    Leon Samuel-Icking suggested using chromoproteins to differentiate the bacteria based on what they are expressing in the experiment -  one for the bacteria expressing *Repebodies* and another for the bacteria expressing ferritin. He assisted us in the development of a procedure to test the selection with the mCherry <i>Repebody</i>.
 </p>
 <header>Contribution</header>
 <p>
-    
+    Leon Samuel-Icking helped us create an experimental outline to clarify the steps needed to develop a functional selection system. 
+    This would include: 
+    <ol>
+    <li>Expressing <i>Pyrococcus furiosus</i> ferritin and chromoproteins to verify <i>E. coli</i> magnetophoresis</li>
+    <li>Expressing mCherry on the <i>E. coli</i> outer membrane</li>
+    <li>Expressing the <i>Repebody</i> on the outer membrane</li>
+    <li>Creating a device prototype for an electromagnet-based selection device.</li>
+    </ol>
+    This would require steps of washing and separation. Once these steps are completed and verified, he suggested conducting an experiment to test how we would quantify the specificity of selecting bacteria containing the desired <i>Repebodies</i> through adhesion with antigen expressing magnetic bacteria. The statistical analysis of this experiment can also be applied to the BACTH selection system. 
 </p>
 <header>Implementation</header>
 <p>
-    
+    Following up to the meeting, we ordered the pyrococcus furiosus ferritin sequence and contacted Zoher Gueroui , main author of  the paper describing the magnetization of <i>E. coli</i>.<a class=”ref” href="#ref9">[1]</a> We managed to clone and express the ferritin, though we were not able to test the magnetization. 
+</p>
+<header>References</header>
+<p>
+    [1] <a class=”ref” name="ref9"></a> Aubry, M., Wang, W.-A., Guyodo, Y., Delacou, E., Guigner, J.-M., Espeli, O., Lebreton, A., Guyot, F., & Gueroui, Z. (2020). Engineering E. coli for Magnetic Control and the Spatial Localization of Functions. ACS Synthetic Biology, 9(11), 3030–3041. <a href="https://doi.org/10.1021/acssynbio.0c00286">https://doi.org/10.1021/acssynbio.0c00286</a>
 </p>
 {{< /hp-popup >}}
 
@@ -753,7 +815,7 @@ institute="Institute of Computer Science, University of Freiburg"
 field_of_study="Computer Science and Machine Learning" >}}
 <header>Purpose</header>
 <p>
-    At the BFH Meet-Up, we were questioned about our decision not to support our wetlab experiments and design with an AI modelling tool, as many of the other teams do. So we reached out to Dr. Gabriel Kalweit, mentioned by Roland Mertelsmann of the BioThera Mertelsmann foundation, to explore the potential of AI tools to identify and optimize binding sequences of the *Repebody*.
+    At the BFH Meet-Up, we were questioned about our decision not to support our wetlab experiments and design with an AI modelling tool, as many of the other teams do. So we reached out to Dr. Gabriel Kalweit, mentioned by Roland Mertelsmann of the BioThera Mertelsmann foundation, to explore the potential of AI tools to identify and optimize binding sequences of the <i>Repebody</i>.
 </p>
 <header>Key takeaway</header>
 <p>
@@ -763,13 +825,13 @@ field_of_study="Computer Science and Machine Learning" >}}
 <p>
     It is feasible to integrate AI into our project. Utilizing it to generate or optimize binding sequences represents an effective strategy to skip the in-vivo mutation process. However, the resulting model would be applicable only to one specific target, which in our case, would be the red fluorescent protein mCherry.
     <ol>
-        <li>The first approach builds on datasets of existing complex structures, similar to the *Repebody*, using *RF Diffusion* as a way to generate sequences based on structural information.</li>
-        <li>The second approach is presumably better suited to our project, because it does not requirea database. Instead, the idea is to use *RosETTAFold* to create a physical model through combinations of fixed sequence blocks. To then optimize the generated sequences, and to weed out major errors, we would put them through a forward folding process using *AlphaFold*. </li>
+        <li>The first approach builds on datasets of existing complex structures, similar to the <i>Repebody</i>, using <i>RF Diffusion</i> as a way to generate sequences based on structural information.</li>
+        <li>The second approach is presumably better suited to our project, because it does not requirea database. Instead, the idea is to use <i>RosETTAFold</i> to create a physical model through combinations of fixed sequence blocks. To then optimize the generated sequences, and to weed out major errors, we would put them through a forward folding process using <i>AlphaFold</i>. </li>
     </ol>
 </p>
 <header>Outlook</header>
 <p>
-    By implementing this AI pipeline, we could generate *Repebody*-diversity more efficiently. Instead of creating random variants and subsequently selecting promising candidates, the AI could directly propose viable sequences, which could then be synthesized and experimentally validated, for instance through our selection system, BACTH. In the scope of our project, we were not able to try either of these methods but wanted to show the potential of implementing AI in our project nonetheless.
+    By implementing this AI pipeline, we could generate <i>Repebody</i>-diversity more efficiently. Instead of creating random variants and subsequently selecting promising candidates, the AI could directly propose viable sequences, which could then be synthesized and experimentally validated, for instance through our selection system, BACTH. In the scope of our project, we were not able to try either of these methods but wanted to show the potential of implementing AI in our project nonetheless.
 </p>
 {{< /hp-popup >}}
 
@@ -780,7 +842,7 @@ institute="Twist Bioscience"
 field_of_study="Drug discovery" >}}
 <header>Purpose</header>
 <p>
-    We got in touch with our contact at Twist Bioscience to gather information about the industrial antibody development, in order to compare conventional methods to our *Repebody* diversification. He referred us to Dr. Eligio Iannetti, business development manager - EMEA antibody development services with Twist Bioscience. 
+    We got in touch with our contact at Twist Bioscience to gather information about the industrial antibody development, in order to compare conventional methods to our <i>Repebody</i> diversification. He referred us to Dr. Eligio Iannetti, business development manager - EMEA antibody development services with Twist Bioscience. 
 </p>
 <header>Key takeaway</header>
 <p>
@@ -788,12 +850,12 @@ field_of_study="Drug discovery" >}}
 </p>
 <header>Contribution</header>
 <p>
-    Dr. Eligio Iannetti told us that at Twist newly developed antibodies to be used in humans go through a multi-stepped humanization process. First, an in silico humanization is performed. According to Dr. Eligio Iannetti, a humanization rate of at least 80% is needed for antibodies to be used in humans. After that, multiple variants are created and screened for their binding affinities. Following production, the immunogenicity is tested by measuring the expression of cytokines. He also mentioned that we should also think of the implication a production of *Repebodies* on a large scale might have. For example we would have to check if the *Repebodies* would self accumulate and measure their melting temperature to estimate their shelf life.
+    Dr. Eligio Iannetti told us that at Twist newly developed antibodies to be used in humans go through a multi-stepped humanization process. First, an in silico humanization is performed. According to Dr. Eligio Iannetti, a humanization rate of at least 80% is needed for antibodies to be used in humans. After that, multiple variants are created and screened for their binding affinities. Following production, the immunogenicity is tested by measuring the expression of cytokines. He also mentioned that we should also think of the implication a production of <i>Repebodies</i> on a large scale might have. For example we would have to check if the <i>Repebodies</i> would self accumulate and measure their melting temperature to estimate their shelf life.
 
 </p>
 <header>Outlook</header>
 <p>
-    Dr. Eligio Iannetti gave us valuable insights into the processes of antibody development that would also have to be considered in *Repebody* development. Since we are working within the limited time frame of an iGEM project, we didn’t manage to implement any of the principles we learned from Dr. Iannetti into our procedures. Nevertheless, he helped us with comparing our solution to conventional antibody development. 
+    Dr. Eligio Iannetti gave us valuable insights into the processes of antibody development that would also have to be considered in <i>Repebody</i> development. Since we are working within the limited time frame of an iGEM project, we didn’t manage to implement any of the principles we learned from Dr. Iannetti into our procedures. Nevertheless, he helped us with comparing our solution to conventional antibody development. 
 
 </p>
 {{< /hp-popup >}}
@@ -805,22 +867,22 @@ institute="Institut für Transfusionsmedizin und Gentherapie, Universitätsklini
 field_of_study="Transfusion Medicine and Internal Medicine" >}}
 <header>Purpose</header>
 <p>
-    We contacted Prof. Dr. Richard Schäfer, deputy director of the institute for transfusion medicine and gene therapy at the Universitätsklinikum Freiburg, to gain insights about protein humanization and explore ideas for additional applications of *Repebodies* in medicine. 
+    We contacted Prof. Dr. Richard Schäfer, deputy director of the institute for transfusion medicine and gene therapy at the Universitätsklinikum Freiburg, to gain insights about protein humanization and explore ideas for additional applications of <i>Repebodies</i> in medicine. 
 </p>
 <header>Key takeaway</header>
 <p>
-    Although Prof. Dr. Richard Schäfer does not specialize in protein humanization, he explained that modifying the amino acid sequence and glycosylation patterns can increase the similarity of the POI to human proteins. He suggested contacting experts on human LRR-containing proteins. A different approach he proposed is to express the *Repebodies* in mammalian cell lines. Prof. Dr. Richard Schäfer also shared plenty of possible applications for *Repebodies* in diagnostics and therapeutics like using them as a clotting agent or to combat cancer.
+    Although Prof. Dr. Richard Schäfer does not specialize in protein humanization, he explained that modifying the amino acid sequence and glycosylation patterns can increase the similarity of the POI to human proteins. He suggested contacting experts on human LRR-containing proteins. A different approach he proposed is to express the <i>Repebodies</i> in mammalian cell lines. Prof. Dr. Richard Schäfer also shared plenty of possible applications for <i>Repebodies</i> in diagnostics and therapeutics like using them as a clotting agent or to combat cancer.
 </p>
 <header>Contribution</header>
 <p>
-    Prof. Dr. Richard Schäfer told us to contact experts on human proteins, which are at least slightly similar to *Repebodies*. Especially experts on proteins with LRRs, such as Toll-like receptors, could help us further. He also suggested producing the *Repebody* in human cell lines, such as myeloma cell lines, to for example enable glycosylation. We could also screen individual parts of the *Repebody* for their respective immunogenicity. He also proposed to cleave off immunogenic parts, for example by including TEV-sites. Prof. Dr. Richard Schäfer had multiple ideas on how *Repebodies* could be used as a diagnostic or therapeutic tool. One possibility might be to convert them to activators by fusing an activator domain to them. In this way they could function as receptors able to start signal cascades, leading to diverse outcomes and application opportunities. Another idea he had was using *Repebodies* as a clotting agent, by enabling them to accumulate, if bleeding occurs. 
+    Prof. Dr. Richard Schäfer told us to contact experts on human proteins, which are at least slightly similar to <i>Repebodies</i>. Especially experts on proteins with LRRs, such as Toll-like receptors, could help us further. He also suggested producing the <i>Repebody</i> in human cell lines, such as myeloma cell lines, to for example enable glycosylation. We could also screen individual parts of the <i>Repebody</i> for their respective immunogenicity. He also proposed to cleave off immunogenic parts, for example by including TEV-sites. Prof. Dr. Richard Schäfer had multiple ideas on how <i>Repebodies</i> could be used as a diagnostic or therapeutic tool. One possibility might be to convert them to activators by fusing an activator domain to them. In this way they could function as receptors able to start signal cascades, leading to diverse outcomes and application opportunities. Another idea he had was using <i>Repebodies</i> as a clotting agent, by enabling them to accumulate, if bleeding occurs. 
 
-    Prof. Dr. Richard Schäfer suggested that *Repebodies* could possibly be used to detect solid tumors. They could be well suited for that application due to their small size and specific detection abilities. *Repebodies* might be used to inhibit the growth of cancerous tumors or be used as a marker that recruits the body's immune cells, which in turn kill the transformed cell. He mentioned that a cancer therapy using *Repebodies* could be considerably cheaper than comparable methods, such as CAR-T-cell therapy. Prof. Dr. Richard Schäfer told us to contact experts in cancer research in order to determine the exact way *Repebodies* could influence diagnostics and therapeutics. 
+Prof. Dr. Richard Schäfer suggested that <i>Repebodies</i> could possibly be used to detect solid tumors. They could be well suited for that application due to their small size and specific detection abilities. <i>Repebodies</i> might be used to inhibit the growth of cancerous tumors or be used as a marker that recruits the body's immune cells, which in turn kill the transformed cell. He mentioned that a cancer therapy using <i>Repebodies</i> could be considerably cheaper than comparable methods, such as CAR-T-cell therapy. Prof. Dr. Richard Schäfer told us to contact experts in cancer research in order to determine the exact way <i>Repebodies</i> could influence diagnostics and therapeutics. 
 
 </p>
 <header>Outlook</header>
 <p>
-    Prof. Dr. Richard Schäfer gave us a lot of valuable insights into the applicability of *Repebodies*. He stated that they show great promise in therapeutics and could also be applied in diagnostics in the future.  In addition, he highlighted how variable and cheap protein binders could benefit medicine. *Repebodies* could serve as receptors, clotting agents or could possibly even help to combat different types of cancer. Considering the scope of an iGEM project, we couldn’t explore the many possible applications of *Repebodies* further, though they make our Concave toolbox all the more critical for future researchers and patients. 
+    Prof. Dr. Richard Schäfer gave us a lot of valuable insights into the applicability of <i>Repebodies</i>. He stated that they show great promise in therapeutics and could also be applied in diagnostics in the future.  In addition, he highlighted how variable and cheap protein binders could benefit medicine. <i>Repebodies</i> could serve as receptors, clotting agents or could possibly even help to combat different types of cancer. Considering the scope of an iGEM project, we couldn’t explore the many possible applications of <i>Repebodies</i> further, though they make our Concave toolbox all the more critical for future researchers and patients. 
 </p>
 {{< /hp-popup >}}
 
@@ -837,11 +899,15 @@ fullname="BFH European Meetup" >}}
 </p>
 <header>Contribution</header>
 <p>
-    
+    After presenting our project, we received the feedback that although our project is unique and interesting, it is rather complicated. To avoid confusion, we should elaborate on how the retron system works, as well as trying to explain our project in a more simple manner. During the poster exhibition, we were asked why we did not use AI to generate proteins with specific binding affinities. This made us consider looking more into how AI models could contribute to our project. Additionally, the question of whether we have considered what selection system to use arose on multiple occasions. After the poster exhibition, we had the opportunity to talk to Leon-Samuel Icking, a former iGEM Freiburg team member and advisor. We talked about possible selection systems, including surface display through adhesion with magnetic beads covered in antigens. He suggested replicating the experiments of a publication regarding magnetic *E. coli* <a class=”ref” href="#ref12">[1]</a> and to test whether this would be a viable option for the selection of our <i>Repebody</i>. 
 </p>
 <header>Implementation</header>
 <p>
-    
+    The feedback we received from judges, as well as other iGEMers was incredibly insightful. It helped us realize that there was a lot of room for improvement regarding how to present our project idea in a clear and simple manner. The Meetup highlighted the importance of sharing and discussing our project idea with others and encouraged us to reach out to more experts and to focus more on Human Practices in general. We took the feedback from our judges and fellow iGEMers to heart and started focusing on researching possible selection systems, e.g. surface display and two-hybrid systems. To support this, we decided to reach out to Leon-Samuel Icking, as well as Prof. Dr. Hans Georg Koch, Dr. Emanuelle Bouveret and more.
+</p>
+<header>References</header>
+<p>
+    [1] <a class=”ref” name="ref12"></a> Al-ramahi, Y., Nyerges, A., Margolles, Y., Cerdán, L., Ferenc, G., Pál, C., Fernández, L. Á., & De Lorenzo, V. (2021). ssDNA recombineering boosts in vivo evolution of nanobodies displayed on bacterial surfaces. Communications Biology, 4(1), 1169. <a href="https://doi.org/10.1038/s42003-021-02702-0">https://doi.org/10.1038/s42003-021-02702-0</a>
 </p>
 {{< /hp-popup-meetup >}}
 
@@ -853,7 +919,7 @@ fullname="Münster Meetup" >}}
 </p>
 <header>Key takeaway</header>
 <p>
-    The most numerous feedback we got was to thoroughly compare antibodies with *Repebodies*. We should not only consider chemical differences, but also the different development pipelines. 
+    The most numerous feedback we got was to thoroughly compare antibodies with <i>Repebodies</i>. We should not only consider chemical differences, but also the different development pipelines. 
 </p>
 <header>Contribution</header>
 <p>
@@ -877,11 +943,11 @@ fullname="University Freiburg Biology Faculty Day and Summer Symposium" >}}
 </p>
 <header>Contribution</header>
 <p>
-    We had the opportunity to present our project to the attendees, allowing us to practice speaking before an audience and receiving feedback. We were able to gain new insights from the audience about how to present our results. After our presentation was over, we spoke  to many professors and researchers who were interested in our approach to generating *Repebodies*. In a discussion with Dr. Chris van der Does, he told us to reach out to Dr. Thomas Wallner with regards to BACTH, since they had collaborated on that topic before. Dr. Thomas Wallner agreed to support us with an optimized BACTH protocol, as well as supplying us with some material for the assay. Dr. Chris van der Does also supplied us with materials needed for the BACTH system. 
+    We had the opportunity to present our project to the attendees, allowing us to practice speaking before an audience and receiving feedback. We were able to gain new insights from the audience about how to present our results. After our presentation was over, we spoke  to many professors and researchers who were interested in our approach to generating <i>Repebodies</i>. In a discussion with Dr. Chris van der Does, he told us to reach out to Dr. Thomas Wallner with regards to BACTH, since they had collaborated on that topic before. Dr. Thomas Wallner agreed to support us with an optimized BACTH protocol, as well as supplying us with some material for the assay. Dr. Chris van der Does also supplied us with materials needed for the BACTH system. 
 </p>
 <header>Implementation</header>
 <p>
-    Thanks to contributions from Dr. Wallner and Dr. van der Does, we successfully tested the BACTH system with our *Repebody*.
+    Thanks to contributions from Dr. Wallner and Dr. van der Does, we successfully tested the BACTH system with our <i>Repebody</i>.
 </p>
 {{< /hp-popup-meetup >}}
 
