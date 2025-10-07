@@ -130,7 +130,7 @@ h2 {
     padding: 0.4rem 0.5rem;
 }
 
-h3 {
+h3:not(.slide-container-title, .eng-cycle-title) {
     text-align:left;
     font-weight:bold;
     color:#911b29;
