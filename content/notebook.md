@@ -22,7 +22,7 @@ toc:
       - id: "h1-4"
         text: "TPD"
   - id: "h2"
-    text: <i>Repebody</i>
+    text: <i>Repebody</i> characterization
   - id: "h3"
     text: "Retron"
   - id: "h4"
@@ -484,7 +484,7 @@ button-id="pcdna-rb-bfp-ha-a1e" >}}
 
 
 
-{{< protocol title="Repebody characterization" id="h2" >}}
+{{< protocol title="<i>Repebody</i> characterization" id="h2" >}}
 
 {{< protocol-content 
 name="Test - unmod-repebody: expression and binding" 
