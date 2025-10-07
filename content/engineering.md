@@ -57,56 +57,25 @@ Each cycle followed the design–build–test–learn framework, allowing us to 
 ##  Project cycle {#h2}
 {{< eng-slider-container title="Retrons">}}
     {{< eng-slide stage="Design">}}
-During the initial planning process of our project, we decided to use an antimicrobial peptide called Sushi S1 which derives from the lipopolysaccharide (LPS)-binding region of Factor C of horseshoe crabs. Our literature research showed that Sushi S1 has one of the lowest minimum inhibitory concentrations (MIC) and minimum bactericidal concentrations (MBC) against gram-negative bacteria like *E.&nbsp;coli* in general [[1]](#Ref1) and our target pathogen *Pseudomonas aeruginosa* in particular [[2]](#Ref2). By choosing a highly effective AMP, we want to make sure that as much bacteria as possible are killed upon delivery of the plasmid and induction of peptide expression.
+  At the core of Concave is the idea to create a simple and accessible toolbox that allows scientists to design a protein binder matching their specific needs.
+  To make this development process cheap and time effective, we wanted to establish a system that autonomously creates a vast library of various protein binders and screens that library for the binder with the best affinity to a protein of interest. [*Repebodies*](/freiburg/description/#h3), whose binding affinity is conveyed by leucine-rich repeat modules<a class=”ref” href="#ref1">[1]</a><a class=”ref” href="#ref2">[2]</a>, are the optimal choice. They are designed to be easily expressed in bacteria, which makes their production less expensive and they are compatible with our chosen diversification method. We wanted to employ a mutation system based on [retrons](/freiburg/description/#h4) to continuously mutate the *Repebodies* *in vivo* until the selection system recognizes the ideal one. 
+  As a first step we decided to test the binding specificity of a mCherry-binding-*Repebody*<a class=”ref” href="#ref3">[3]</a>. To confirm this interaction, we performed pulldowns, gelfiltrations and a Far-Western blot.
 
-In previous publications the functionality of Sushi S1 was only tested by applying the synthesized peptide to the bacteria [[3]](#Ref3). It was shown that the peptide binds with high affinity to Lipopolysaccharides (LPS) on the surface of the outer membrane of gram-negative bacteria [[4,](#Ref4)[5](#Ref5)]. Since we have not found any papers trying to express Sushi S1 inside the targeted bacterium, we decided to first test what cellular localization of the peptide has the biggest impact on the bacterial growth.
-
-We designed three versions of our plasmid allowing us to test the effect of Sushi S1 at three different locations: in the cytoplasm, the periplasm or the extracellular space. In the framework of iGEM we first focused on experiments with the gram-negative bacterium *E. coli*. 
     {{< /eng-slide >}}    
     {{< eng-slide stage="Build">}}
-Using the pET-22b(+) plasmid backbone we cloned three variants of Sushi S1:
+  We created two versions of the mCherry-binding-*Repebody*:
+  The unmodified-mCherry-binding-*Repebody*, with an *E.coli* codon-optimized version of the original sequence.
+  The ssDNA-optimized-mCherry-binding-*Repebody*, which was specifically built to function with the retron mutation system. 
+  We decided to use EGFP as a negative control for all our experiments, because it has a very similar size and structure to mCherry, and no interactions between EGFP and the mCherry-binding-*Repebody* have been reported <a class=”ref” href="#ref3">[3]</a>. The *Repebodies* were tagged with a 6xHis-tag and mCherry and EGFP with an HA-tag, to facilitate experiments such as pulldowns and Western blot. 
 
-- Cytoplasmic: pelB signal sequence was deleted from plasmid backbone
-- Periplasmic: pelB signal sequence [[6]](#Ref6) 
-- Extracellular: insertion of heat-stable toxin II (HSTII) secretion sequence [[7]](#Ref7) 
-
-For cloning purposes and plasmid amplification we used *E.&nbsp;coli* Top 10. The nucleotide sequence of Sushi S1 was ordered as a synthesized G-block fragment from IDT. Our cloning strategy for the various plasmids consisted of a combination of restriction digest, Gibson assembly and Site Directed Mutagenesis (get more details about the cloning process in our [Notebook](https://2025.igem.wiki/freiburg/notebook)).
     {{< /eng-slide >}}
     {{< eng-slide stage="Test">}}
-We performed growth curve experiments in *E.&nbsp;coli* BL21(DE3) and *E.&nbsp;coli* BL21(DE3)-pRARE2-LysS and measured OD<sub>600</sub> over time after induction of Sushi S1 expression (read more about our growth curve experiments on the [Results page](https://2025.igem.wiki/freiburg/results)). We compared the three localizations with the growth of two different controls (empty pET-22b(+) plasmid and non-induced cultures).
+  Using [various experimental setups](/freiburg/engineering/#h4), such as pull-downs, gel filtration and Far-Western blotting, we were able to show that both *Repebodies* have an affinity for mCherry, whereas EGFP gets recognized only within the framework of the Far-Western blot. We also worked on testing the [retron mutation system](/freiburg/engineering/#h5), the [selection system](/freiburg/engineering/#h6) and the implementation of *Repebodies* into [targeted protein degradation](/freiburg/description/#h6).
 
-{{< figure 
-src="https://static.igem.wiki/teams/5057/results/plasmid/signaling-sequences-comparison.png" 
-alt="Experimental Setup" 
-caption="**Figure 1 Expression of Sushi S1 fused to different localization sequences in *E.&nbsp;coli* BL21(DE3)** OD<sub>600</sub> values of bacterial cultures after peptide induction with 0.5&nbsp;mM IPTG, cultured at 30°C and 200&nbsp;rpm in LB-medium (n = 2). pelB-Sushi: periplasmic Sushi S1, HSTII-Sushi: extracellular Sushi S1, Sushi: cytoplasmic Sushi S1. Controls: empty pET-22b(+) plasmid and uninduced bacterial cultures." 
-width="90%">}}
-
-Our initial findings revealed: 
-
-- Sushi S1 expression inhibited bacterial growth for all three localization sequences at least to some degree. 
-- The extracellular version HSTII‑Sushi S1 showed the strongest growth impairment.
-- Induction of the empty pET-22b(+) plasmid also impaired growth. Therefore, a new control was required.
-
-To address the issue of a new control and to verify our results we  switched to pET-22b(+) plasmids containing the fluorescent protein mCherry as negative control. At this point we also changed our medium from LB‑medium to Mueller-Hinton broth (MH medium), as further literature research showed that it is recommended for testing antimicrobial susceptibility [[8]](#Ref8).
-
-Although the results for HSTII-Sushi S1 were reproducible and bacterial growth was significantly reduced compared to mCherry expression, we observed  that  OD<sub>600</sub> values started to increase again after approximately 6 hours.
-
-{{< figure 
-src="https://static.igem.wiki/teams/5057/results/plasmid/hstii-sushi-0-5iptg-1.png" 
-alt="Experimental Setup" 
-caption="**Figure 2 Expression of HSTII-Sushi S1 in *E.&nbsp;coli* BL21(DE3)** OD<sub>600</sub> values of bacterial cultures after peptide induction with 0.5&nbsp;mM IPTG, cultured at 30°C and 200&nbsp;rpm in MH-medium (n=2). Sushi: extracellular HSTII-Sushi S1. Controls: pET-22b(+) plasmid containing HSTII-mCherry sequence and uninduced bacterial cultures." 
-width="70%">}}
-
-To test if we could eliminate this effect, we repeated the experiment in *E.&nbsp;coli* BL21(DE3) with pRARE2 LysS plasmid. In this strain,  Sushi S1 expression inhibited growth for 24 h, but the mCherry control also showed strong growth inhibition. 
     {{< /eng-slide >}}
     {{< eng-slide stage="Learn">}}
-From our expression experiments with Sushi S1 in *E.&nbsp;coli* we can draw two main conclusions: 
+  During our project we managed to proof that our *Repebodies* bind specifically to mCherry and not to EGFP. We took the first steps of implementing the retron mutation system into the Concave toolbox. The BACTH system was successfully tested with the *Repebody*-mCherry combinations and we have moved towards creating the first *Repebody*-targeting-chimera for targeted protein degradation. See our [results](/freiburg/results) page for more detailed information.
 
-- **Effectiveness of AMP delivery concept** <br> Our chosen AMP Sushi S1 reduced bacterial growth at a significant level when produced within the target organism. Although the bacteria started growing again after about 6 hours, we were able to show that the concept of delivering a plasmid encoding a potent AMP to the bacteria works. 
-
-- **Optimal peptide localization (signal peptide selection)** <br> The secreted form of Sushi S1 (HSTII-Sushi S1) showed the strongest impact on bacterial growth. This aligns with  literature data, showing that Sushi S1 binds to Lipopolysaccharides (LPS) on outer bacterial membranes. 
-
-Based on these findings, we decided to focus on HSTII-Sushi S1 in all following expression experiments in *E.&nbsp;coli*.
     {{< /eng-slide >}} 
 {{< /eng-slider-container >}}
 
