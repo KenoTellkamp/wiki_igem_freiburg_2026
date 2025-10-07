@@ -187,7 +187,7 @@ To show how our project has been shaped by dialogue and diverse perspectives, we
         {{< hp-human-button firstname="Hans-Georg" name="Koch" id="Koch" X="82.3" Y="45.3" >}}
         {{< hp-human-button firstname="Emanuelle" name="Bouveret" id="Bouveret" X="63.2" Y="56.7" >}}
         {{< hp-human-button firstname="Leon-Samuel" name="Icking" id="Icking2" X="83" Y="59.3" >}}
-        {{< hp-human-button firstname="Sebastian" name="S. Cocioba" id="S. Cocioba" X="76.4" Y="63.5" >}}
+        {{< hp-human-button firstname="Sebastian" name="S. Cocioba" id="Cocioba" X="76.4" Y="63.5" >}}
         {{< hp-human-button firstname="Markus" name="Schwab" id="Schwab" X="18.1" Y="88.7" >}}
         {{< hp-human-button firstname="Gabriel" name="Kalweit" id="Kalweit" X="29" Y="90.7" >}}
         {{< hp-human-button firstname="Eligio" name="Iannetti" id="Iannetti" X="63" Y="87.7" >}}
@@ -775,9 +775,9 @@ field_of_study="Plant Molecular Physiology" >}}
 </p>
 {{< /hp-popup >}}
 
-{{< hp-popup name="S. Cocioba"
+{{< hp-popup name="Cocioba"
 fullname="Sebastian S. Cocioba"
-src=""
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/sebastians-cocioba.webp"
 institute="Independent Researcher at Binomica Labs"
 field_of_study="Plant Engineering" >}}
 <header>Purpose</header>
