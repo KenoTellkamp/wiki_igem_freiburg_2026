@@ -55,7 +55,7 @@ toc:
 Each cycle followed the design–build–test–learn framework, allowing us to iterate, troubleshoot, and integrate insights from one stage into the next. As we moved through several cycles, we continuously improved our constructs and methods, building a foundation for Repebodies to serve as a practical alternative to monoclonal antibodies.
 
 ##  Project cycle {#h2}
-{{< eng-slider-container title="Retrons">}}
+{{< eng-slider-container title="Concave">}}
     {{< eng-slide stage="Design">}}
   At the core of Concave is the idea to create a simple and accessible toolbox that allows scientists to design a protein binder matching their specific needs.
   To make this development process cheap and time effective, we wanted to establish a system that autonomously creates a vast library of various protein binders and screens that library for the binder with the best affinity to a protein of interest. [*Repebodies*](/freiburg/description/#h3), whose binding affinity is conveyed by leucine-rich repeat modules<a class=”ref” href="#ref1">[1]</a><a class=”ref” href="#ref2">[2]</a>, are the optimal choice. They are designed to be easily expressed in bacteria, which makes their production less expensive and they are compatible with our chosen diversification method. We wanted to employ a mutation system based on [retrons](/freiburg/description/#h4) to continuously mutate the *Repebodies* *in vivo* until the selection system recognizes the ideal one. 
