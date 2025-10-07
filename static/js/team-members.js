@@ -1,5 +1,9 @@
 function nextQuestion(node, questions, answers)
 {
+    if (typeof secretMode === 'undefined') // so i can push without having to remove all questions/answers
+    {
+        secretMode = true;
+    }
     questions = questions.split("/");
     answers = answers.split("/");
     const parentDiv = node.parentNode.parentNode;
@@ -7,7 +11,7 @@ function nextQuestion(node, questions, answers)
     const questionDiv = contentDiv.querySelector('.hp-question');
     const answerDiv = contentDiv.querySelector('.hp-answer');
 
-    fps = 50;
+    fps = 100;
     cooldown = 1000/fps;
 
     if (!("index" in node)) node.index = 0;
@@ -15,7 +19,7 @@ function nextQuestion(node, questions, answers)
     node.index += 1;
     if (node.index >= questions.length) node.index = 0;
 
-    typingEffect(node, questionDiv.childNodes[0], questions[node.index], answerDiv.childNodes[0], answers[node.index], Date.now(), cooldown, 0);
+    typingEffect(node, questionDiv.childNodes[0], questions[node.index], answerDiv.childNodes[0], secretMode ? "No peeking!" : answers[node.index], Date.now(), cooldown, 0);
 }
 
 function typingEffect(node, questionTextNode, question, answerTextNode, answer, then, cooldown, step)
