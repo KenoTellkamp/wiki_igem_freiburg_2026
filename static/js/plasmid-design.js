@@ -1,30 +1,34 @@
 document.addEventListener("DOMContentLoaded", function() {
-  const slides = document.querySelectorAll(".carousel-item");
-  const nextBtn = document.querySelector(".carousel-btn.next");
-  const prevBtn = document.querySelector(".carousel-btn.prev");
-  let current = 0;
+  const carouselBoxes = document.querySelectorAll(".carousel-box");
 
-  // Von Anfang an erstes Slide aktivieren
-  if (slides.length > 0) {
-    slides[0].classList.add("active");
-  }
+  const carouselSlides = []; // keeps nodeLists of all slide in each carousel
+  let currentIndices = []; // keeps track of current indices for each carousel
+  for (let i = 0; i < carouselBoxes.length; i++)
+  {
+    carouselSlides.push(carouselBoxes[i].querySelectorAll(".carousel-item"));
+    currentIndices.push(0);
 
-  function showSlide(index) {
-    slides.forEach((slide, i) => {
-      slide.classList.remove("active");
-      if (i === index) {
-        slide.classList.add("active");
-      }
+    nextBtn = carouselBoxes[i].querySelector(".carousel-btn.next");
+    nextBtn.addEventListener("click", () => {
+      prevIndex = currentIndices[i];
+      currentIndices[i] = (currentIndices[i] + 1) % carouselSlides[i].length;
+      showSlide(carouselSlides[i], prevIndex, currentIndices[i]);
     });
+    
+
+    prevBtn = carouselBoxes[i].querySelector(".carousel-btn.prev");
+    prevBtn.addEventListener("click", () => {
+      prevIndex = currentIndices[i];
+      currentIndices[i] = (currentIndices[i] - 1 + carouselSlides[i].length) % carouselSlides[i].length;
+      showSlide(carouselSlides[i], prevIndex, currentIndices[i]);
+    });
+    showSlide(carouselSlides[i], -1, 0); // initial display of the first slide
   }
+  console.log(carouselBoxes, carouselSlides);
 
-  nextBtn.addEventListener("click", () => {
-    current = (current + 1) % slides.length;
-    showSlide(current);
-  });
-
-  prevBtn.addEventListener("click", () => {
-    current = (current - 1 + slides.length) % slides.length;
-    showSlide(current);
-  });
+  function showSlide(carouselSlides, prevIndex, newIndex)
+  {
+    if (prevIndex >= 0) carouselSlides[prevIndex].classList.remove("active");
+    carouselSlides[newIndex].classList.add("active");
+  }
 });
