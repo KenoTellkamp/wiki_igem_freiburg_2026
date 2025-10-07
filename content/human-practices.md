@@ -487,7 +487,7 @@ field_of_study="Biochemistry and Functional Proteomics" >}}
 </p>
 <header>Implementation</header>
 <p>
-    We implemented her feedback on our cell lysis protocol  and optimized the experimental design by adding controls. We received the magnetic beads, primary and secondary antibodies, as well as a magnetic rack for Co-IP. Although we did not manage to conduct the Co-IP due to time constraints, we implemented Maya’s feedback in the planning phases of the experiment.
+    We implemented her feedback on our cell lysis protocol  and optimized the experimental design by adding controls. We received the magnetic beads, primary and secondary antibodies, as well as a magnetic rack for Co-IP. Although we did not manage to conduct the Co-IP due to time constraints, we used the materials we were given to conduct Immunoprecipitation (IP) for the binding assays.
 
 </p>
 {{< /hp-popup >}}
