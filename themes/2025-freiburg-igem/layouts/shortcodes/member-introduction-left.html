@@ -1,22 +1,24 @@
 <div class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow" style="width: 95%; padding: 1%; padding-right: 0">
-    <div style="display: grid; grid-template-columns: 150px 1fr 100px; column-gap: 3%; height: 40vh">
+    <div style="display: grid; grid-template-columns: 200px 1fr 100px; column-gap: 3%; height: 43vh">
         <div style="grid-column-start: 1">
-            <img src={{ .Get "src" }} style="border-radius: 50%"/>
-            <div class="tc" style="font-size: 20px; font-weight: bold; color: #30646d">{{ .Get "Name" }}</div>
+            <div style="overflow: hidden; border-radius: 50%; aspect-ratio: 1 / 1">
+                <img src={{ .Get "src" }} style="transform: scale({{ .Get "Zoom" }})"/>
+            </div>
+            <div class="tc" style="font-size: 20px; font-weight: bold">{{ .Get "Name" }}</div>
         </div>
         <div style="grid-column-start: 2" class="hp-content">
-            <div class="speech-bubble hp-question" style="margin-top: 0.5%; margin-bottom: 1%; height: 25%; background-color: #a7dbd8">
+            <div class="speech-bubble hp-question" style="margin-top: 0.5%; margin-bottom: 1%; height: 17%; background-color: #a7dbd8; padding-left: 1%; padding-right: 1%">
                 {{ index (split (.Get "questions") "/") 0 }}
                 <div class="arrow-up" style="transform: rotate(90deg); right: -12px; top: 50%; border-bottom: 10px solid #a7dbd8"></div>
             </div>
-            <div class="speech-bubble hp-answer" style="height: 67%">
+            <div class="speech-bubble hp-answer" style="height: 75%; padding-left: 1%; padding-right: 1%">
                 {{ index (split (.Get "answers") "/") 0 }}
                 <div class="arrow-up" style="transform: rotate(-90deg); left: -12px; top: 25%"></div>
             </div>
         </div>
         <div style="grid-column-start: 3; position: relative">
-            <img src="https://static.igem.wiki/teams/5672/larrys/larry-peeking-right.svg" style="transform: scaleX(-100%)"/>
-            <img id="button-{{ index (split (.Get "Name") " ") 1 }}" src="https://static.igem.wiki/teams/5672/membersintroduction/button.svg" style="position: absolute; right: 10%; bottom: 0px" onclick="nextQuestion(this, {{ .Get "questions" }}, {{ .Get "answers" }})"/>
+            <img src="https://static.igem.wiki/teams/5672/larrys/larry-peeking-right.svg" style="transform: scaleX(-110%); position: relative; right: 4%"/>
+            <img id="button-{{ index (split (.Get "Name") " ") 1 }}" src="https://static.igem.wiki/teams/5672/membersintroduction/button.svg" style="position: absolute; right: 20%; bottom: 6.5%; transform: scale(150%)" onclick="nextQuestion(this, {{ .Get "questions" }}, {{ .Get "answers" }})"/>
         </div>
     </div>
     <script type="module">
