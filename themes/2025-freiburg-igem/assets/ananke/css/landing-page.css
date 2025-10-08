@@ -55,22 +55,22 @@
 
 .vlr-info-c-terminal:hover::before
 {
-    left: 80%;
-    top: 25%;
+    left: 100%;
+    top: 50%;
     content: "C-terminal Cap";
 }
 
 .vlr-info-repeats:hover::before
 {
-    left:100%;
+    left:110%;
     top: 15%;
     content: "Variable Leucine-rich repeats";
 }
 
 .vlr-info-n-terminal:hover::before
 {
-    left: 100%;
-    top: 40%;
+    left: 80%;
+    top: 50%;
     content: "N-terminal Cap";
 }
 

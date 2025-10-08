@@ -477,7 +477,7 @@ This plasmid is missing one link
   Plasmid-name="pIG25-138"
   href="/freiburg/protocols/#h2-2" >}}
   GBP, GFP binding nanobody. 10xHis affinity tag for detection and purification. Sequence includes GGSGG linker between GBP and 10xHis-tag.
-  Used to check expression in E.coli and [binding](/freiburg/Engineering/#h4-1) to EGFP (pIG25-111)
+  Used to check expression in *E. coli* and [binding](/freiburg/Engineering/#h4-1) to EGFP (pIG25-111)
   {{< /pd-carousel-item>}}
 {{< /plasmid-design >}}
 
@@ -496,7 +496,7 @@ This plasmid is missing one link
   Plasmid-name="pIG25-139"
   href="/freiburg/protocols/#h2-2" >}}
   mGBP, a mutated version of GBP (F103A, E104R), serves as a non-binding negative control. 10xHis affinity tag for detection and purification. Sequence includes GGSGG linker between mGBP and 10xHis-tag.
-  Used to check expression in E.coli and [binding](/freiburg/Engineering/#h4-1) to EGFP (pIG25-111)
+  Used to check expression in *E. coli* and [binding](/freiburg/Engineering/#h4-1) to EGFP (pIG25-111)
   {{< /pd-carousel-item>}}
 {{< /plasmid-design >}}
 
@@ -506,7 +506,7 @@ This plasmid is missing one link
   img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
   Plasmid-name="pIG25-17"
   href="/freiburg/protocols/#h2-2" >}}
-  Relies on genomic lac-repressor and T7 polymerase of E.coli BL21 (DE3) cells for inducible expression. IPTG inactivates repressor, allowing expression of T7 polymerase, which in turn transcribes gene of interest. Beta-lactamase gene confers resistance to Ampicillin.
+  Relies on genomic lac-repressor and T7 polymerase of *E. coli* BL21 (DE3) cells for inducible expression. IPTG inactivates repressor, allowing expression of T7 polymerase, which in turn transcribes gene of interest. Beta-lactamase gene confers resistance to Ampicillin.
   {{< /pd-carousel-item>}}
 
   {{< pd-carousel-item  
@@ -524,7 +524,7 @@ This plasmid is missing one link
   img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
   Plasmid-name="pIG25-19"
   href="/freiburg/protocols/#h2-2" >}}
-  Used for inducible expression in E.coli Bl21 (DE3) cells. Lac-repressor expressed from lacI gene inhibits transcription by binding lac operon downstream of tac-promotor. IPTG binds and inactivates the repressor, inducing expression. Beta-lactamase gene confers resistance to Ampicillin.
+  Used for inducible expression in *E. coli* Bl21 (DE3) cells. Lac-repressor expressed from lacI gene inhibits transcription by binding lac operon downstream of tac-promotor. IPTG binds and inactivates the repressor, inducing expression. Beta-lactamase gene confers resistance to Ampicillin.
   {{< /pd-carousel-item>}}
 
   {{< pd-carousel-item  
@@ -543,6 +543,7 @@ This plasmid is missing one link
   Plasmid-name="pIG25-19"
   href="/freiburg/protocols/#h2-2" >}}
   Used for inducible expression in E.coli Bl21 (DE3) cells. Lac-repressor expressed from lacI gene inhibits transcription by binding lac operon downstream of tac-promotor. IPTG binds and inactivates the repressor, inducing expression. Beta-lactamase gene confers resistance to Ampicillin.
+  Used for inducible expression in *E. coli* Bl21 (DE3) cells. Lac-repressor expressed from lacI gene inhibits transcription by binding lac operon downstream of tac-promotor. IPTG binds and inactivates the repressor, inducing expression. Beta-lactamase gene confers resistance to Ampicillin.
   {{< /pd-carousel-item>}}
 
   {{< pd-carousel-item  
