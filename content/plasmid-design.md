@@ -190,6 +190,374 @@ This plasmid is missing one link
   {{< /pd-carousel-item>}}
 {{< /plasmid-design >}}
 
+## Mammalian Expression Plasmids
+{{< plasmid-design id="" >}}
+  {{< pd-carousel-item  
+  Title="Backbone"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pIG25-11 (pcDNA3.1)"
+  href="../" >}}
+  This backbone is a standard for expression of recombinant proteins in mammalian cells. It can be cultivated in bacteria due to its PBR322 origin of replication and ampicillin resistance, isolated and then used for transfection of mammalian cells. For stable expression and propagation, it uses the CMV promoter, bGH_PolyA terminator and the SV40 origin of replication. Additionally, this plasmid can confer the neomycin resistance with the SV40 promoter and SV40 polyA terminator, enabling antibiotic selection for mammalian cells as well.
+  {{< /pd-carousel-item>}}
+
+  {{< pd-carousel-item  
+  Title="Insert"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pIG25-11 (pcDNA3.1)"
+  href="../" >}}
+  Fusion construct of three proteins and an affinity tag. Intended for expression in mammalian cells using pcDNA3.1 backbone. Repebody binds mCherry, A1E binds endogenous p62, therefore recruiting any mCherry-labeled target into the lysosomal degradation pathway. Contains mTagBFP2 as a reporter protein for detection via microscopy and FACS, HA affinity tag can be used to perform Co-Immunoprecipitation binding assays checking Repebody and A1E binding and detection via western blot. Sequence includes 4GGS linkers upstream and downstream of mTagBFP2. Used in [experiments](/freiburg/Results/#h5)
+  to target mCherry-labeled proteins for lysosomal degradation.
+  {{< /pd-carousel-item>}}
+{{< /plasmid-design >}}
+
+{{< plasmid-design id="" >}}
+  {{< pd-carousel-item  
+  Title="Backbone"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pIG25-141 (pcDNA3.1_Repebody-mTagBFP2-HA-A1E)"
+  href="../" >}}
+  This backbone is a standard for expression of recombinant proteins in mammalian cells. It can be cultivated in bacteria due to its PBR322 origin of replication and ampicillin resistance, isolated and then used for transfection of mammalian cells. For stable expression and propagation, it uses the CMV promoter, bGH_PolyA terminator and the SV40 origin of replication. Additionally, this plasmid can confer the neomycin resistance with the SV40 promoter and SV40 polyA terminator, enabling antibiotic selection for mammalian cells as well.
+  {{< /pd-carousel-item>}}
+
+  {{< pd-carousel-item  
+  Title="Insert"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pIG25-141 (pcDNA3.1_Repebody-mTagBFP2-HA-A1E)"
+  href="../" >}}
+  Fusion construct of three proteins and an affinity tag. Intended for expression in mammalian cells using pcDNA3.1 backbone. Repebody binds mCherry, A1E binds endogenous p62, therefore recruiting any mCherry-labeled target into the lysosomal degradation pathway. Contains mTagBFP2 as a reporter protein for detection via microscopy and FACS, HA affinity tag can be used to perform Co-Immunoprecipitation binding assays checking Repebody and A1E binding and detection via western blot. Sequence includes 4GGS linkers upstream and downstream of mTagBFP2. Used in [experiments](/freiburg/Results/#h5)
+  to target mCherry-labeled proteins for lysosomal degradation.
+  {{< /pd-carousel-item>}}
+{{< /plasmid-design >}}
+
+{{< plasmid-design id="" >}}
+  {{< pd-carousel-item  
+  Title="Backbone"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pIG25-142 (pcDNA3.1_Repebody-mTagBFP2-HA)"
+  href="../" >}}
+  This backbone is a standard for expression of recombinant proteins in mammalian cells. It can be cultivated in bacteria due to its PBR322 origin of replication and ampicillin resistance, isolated and then used for transfection of mammalian cells. For stable expression and propagation, it uses the CMV promoter, bGH_PolyA terminator and the SV40 origin of replication. Additionally, this plasmid can confer the neomycin resistance with the SV40 promoter and SV40 polyA terminator, enabling antibiotic selection for mammalian cells as well.
+  {{< /pd-carousel-item>}}
+
+  {{< pd-carousel-item  
+  Title="Insert"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pIG25-142 (pcDNA3.1_Repebody-mTagBFP2-HA)"
+  href="../" >}}
+  Fusion construct of two proteins and an affinity tag. Intended for expression in mammalian cells using pcDNA3.1 backbone. Contains mTagBFP2 as a reporter protein for detection via microscopy and FACS, HA affinity tag can be used to perform Co-Immunoprecipitation binding assays checking Repebody binding and detection via western blot. Sequence includes 4GGS linker upstream of mTagBFP2. This construct is supposed to serve as a negative control for  [degradation](/freiburg/Results/#h5)
+  regarding pIG25-141 as it lacks A1E, the p62-nanobody which would target a construct for lysosomal degradation.
+  {{< /pd-carousel-item>}}
+{{< /plasmid-design >}}
+
+{{< plasmid-design id="" >}}
+  {{< pd-carousel-item  
+  Title="Backbone"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pIG25-129 (pcDNA3.1_GBP-mTagBFP2-HA-A1E)"
+  href="../" >}}
+  This backbone is a standard for expression of recombinant proteins in mammalian cells. It can be cultivated in bacteria due to its PBR322 origin of replication and ampicillin resistance, isolated and then used for transfection of mammalian cells. For stable expression and propagation, it uses the CMV promoter, bGH_PolyA terminator and the SV40 origin of replication. Additionally, this plasmid can confer the neomycin resistance with the SV40 promoter and SV40 polyA terminator, enabling antibiotic selection for mammalian cells as well.
+  {{< /pd-carousel-item>}}
+
+  {{< pd-carousel-item  
+  Title="Insert"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pIG25-129 (pcDNA3.1_GBP-mTagBFP2-HA-A1E)"
+  href="../" >}}
+  Fusion construct of three proteins and an affinity tag. Intended for expression in mammalian cells using pcDNA3.1 backbone. GBP binds EGFP, A1E binds endogenous p62, therefore recruiting any EGFP-labeled target into the lysosomal degradation pathway. Contains mTagBFP2 as a reporter protein for detection via microscopy and FACS, HA affinity tag can be used to perform Co-Immunoprecipitation binding assays checking A1E and GBP binding and detection via western blot. Sequence includes 4GGS linkers upstream and downstream of mTagBFP2. Used in [experiments](/freiburg/Results/#h5) to target EGFP-labeled proteins for lysosomal degradation.
+  {{< /pd-carousel-item>}}
+{{< /plasmid-design >}}
+
+{{< plasmid-design id="" >}}
+  {{< pd-carousel-item  
+  Title="Backbone"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pIG25-130 (pcDNA3.1_mGBP-mTagBFP2-HA-A1E)"
+  href="../" >}}
+  This backbone is a standard for expression of recombinant proteins in mammalian cells. It can be cultivated in bacteria due to its PBR322 origin of replication and ampicillin resistance, isolated and then used for transfection of mammalian cells. For stable expression and propagation, it uses the CMV promoter, bGH_PolyA terminator and the SV40 origin of replication. Additionally, this plasmid can confer the neomycin resistance with the SV40 promoter and SV40 polyA terminator, enabling antibiotic selection for mammalian cells as well.
+  {{< /pd-carousel-item>}}
+
+  {{< pd-carousel-item  
+  Title="Insert"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pIG25-130 (pcDNA3.1_mGBP-mTagBFP2-HA-A1E)"
+  href="../" >}}
+  Fusion construct of three proteins and an affinity tag. Intended for expression in mammalian cells using pcDNA3.1 backbone. mGBP is a non-binding mutated version of GBP., A1E binds endogenous p62, therefore recruiting this construct toward the lysosomal degradation pathway. Contains mTagBFP2 as a reporter protein for detection via microscopy and FACS, HA affinity tag can be used to perform Co-Immunoprecipitation binding assays checking A1E binding and detection via western blot. Sequence includes 4GGS linkers upstream and downstream of mTagBFP2. Used in [experiments](/freiburg/Results/#h5) as a negative control for targeting EGFP labeled proteins for lysosomal degradation.
+  {{< /pd-carousel-item>}}
+{{< /plasmid-design >}}
+
+{{< plasmid-design id="" >}}
+  {{< pd-carousel-item  
+  Title="Backbone"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pIG25-119 (pcDNA3.1_EGFP-mCherry)"
+  href="../" >}}
+  This backbone is a standard for expression of recombinant proteins in mammalian cells. It can be cultivated in bacteria due to its PBR322 origin of replication and ampicillin resistance, isolated and then used for transfection of mammalian cells. For stable expression and propagation, it uses the CMV promoter, bGH_PolyA terminator and the SV40 origin of replication. Additionally, this plasmid can confer the neomycin resistance with the SV40 promoter and SV40 polyA terminator, enabling antibiotic selection for mammalian cells as well.
+  {{< /pd-carousel-item>}}
+
+  {{< pd-carousel-item  
+  Title="Insert"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pIG25-119 (pcDNA3.1_EGFP-mCherry)"
+  href="../" >}}
+  Fusion construct of two staple fluorescent proteins, EGFP and mCherry. Intended to be expressed in mammalian cells using the pcDNA3.1 backbone, where the combination of EGFP and mCherry is intended to serve as a readout for ta. EGFP is pH-sensitive, causing its fluorescence to be quenched in the acidic environment of the lysosome. On the contrary, mCherry is unaffected by this environment, which allows the evaluation of lysosomal degradation via the ratio of EGFP fluorescence to mCherry fluorescence. Used in TPD [experiments](/freiburg/Results/#h5).
+  {{< /pd-carousel-item>}}
+{{< /plasmid-design >}}
+
+{{< plasmid-design id="" >}}
+  {{< pd-carousel-item  
+  Title="Backbone"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pIG25-120 (pcDNA3.1_mCherry-EGFP-FIS1)"
+  href="../" >}}
+  This backbone is a standard for expression of recombinant proteins in mammalian cells. It can be cultivated in bacteria due to its PBR322 origin of replication and ampicillin resistance, isolated and then used for transfection of mammalian cells. For stable expression and propagation, it uses the CMV promoter, bGH_PolyA terminator and the SV40 origin of replication. Additionally, this plasmid can confer the neomycin resistance with the SV40 promoter and SV40 polyA terminator, enabling antibiotic selection for mammalian cells as well.
+  {{< /pd-carousel-item>}}
+
+  {{< pd-carousel-item  
+  Title="Insert"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pIG25-120 (pcDNA3.1_mCherry-EGFP-FIS1)"
+  href="../" >}}
+  Fusion construct of two staple fluorescent proteins, EGFP and mCherry, and FIS1, a sequence causing localization to the outer mitochondrial membrane of mammalian cells. Serves the same function as the previously described EGFP-mCherry regarding its reporter function, but with the addition of FIS1 this construct is intended to be used for evaluation of mitochondrial [degradation](/freiburg/Results/#h5).
+  {{< /pd-carousel-item>}}
+{{< /plasmid-design >}}
+
+{{< plasmid-design id="" >}}
+  {{< pd-carousel-item  
+  Title="Backbone"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pIG25-26 (pTurboGFP-mito)"
+  href="../" >}}
+  This backbone can be cultivated in bacteria due to its pUC origin of replication and kanamycin resistance, isolated and then used for transfection of mammalian cells. For stable expression and propagation, it uses the CMV promoter. Additionally, this plasmid can confer the neomycin resistance enabling antibiotic selection for mammalian cells as well.
+  {{< /pd-carousel-item>}}
+
+  {{< pd-carousel-item  
+  Title="Insert"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pIG25-26 (pTurboGFP-mito)"
+  href="../" >}}
+  GFP fluorescent reporter protein fused to C-terminus of MTS mitochondria targeting sequence. Intended as a positive control for mCherry-EGFP-FIS1 mitochondria [labeling](/freiburg/Results/#h5). (pIG25-120).
+  {{< /pd-carousel-item>}}
+{{< /plasmid-design >}}
+
+{{< plasmid-design id="" >}}
+  {{< pd-carousel-item  
+  Title="Backbone"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pIG25-21 (pEGFP-N1_mTagBFP2)"
+  href="../" >}}
+  This backbone can be used for stable expression in mammalian cells, GFP is inserted already, intended to be fused with a protein of interest for fluorescent labeling. It can be cultivated in bacteria due to its pUC origin of replication and kanamycin resistance, isolated and then used for transfection of mammalian cells. For stable expression and propagation, it uses the CMV promoter and the SV40 origin of replication. Additionally, this plasmid can confer the neomycin resistance enabling antibiotic selection for mammalian cells as well.
+  {{< /pd-carousel-item>}}
+
+  {{< pd-carousel-item  
+  Title="Insert"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pIG25-21 (pEGFP-N1_mTagBFP2)"
+  href="../" >}}
+  Contains mTagBFP2 as a fluorescent reporter protein instead of EGFP, plasmid is equally designed for upstream insertion of coding sequence to generate fusion construct. Used in our [experiments](/freiburg/Results/#h5) as a control for cytosolic accumulation of mTagBFP2.
+  {{< /pd-carousel-item>}}
+{{< /plasmid-design >}}
+
+{{< plasmid-design id="" >}}
+  {{< pd-carousel-item  
+  Title="Backbone"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pIG25-25 (pEGFP-N1_mCherry)"
+  href="../" >}}
+  This backbone can be used for stable expression in mammalian cells, GFP is inserted already, intended to be fused with a protein of interest for fluorescent labeling. It can be cultivated in bacteria due to its pUC origin of replication and kanamycin resistance, isolated and then used for transfection of mammalian cells. For stable expression and propagation, it uses the CMV promoter and the SV40 origin of replication. Additionally, this plasmid can confer the neomycin resistance enabling antibiotic selection for mammalian cells as well.
+  {{< /pd-carousel-item>}}
+
+  {{< pd-carousel-item  
+  Title="Insert"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pIG25-25 (pEGFP-N1_mCherry)"
+  href="../" >}}
+  Contains mCherry as a fluorescent reporter protein instead of EGFP, plasmid is equally designed for upstream insertion of coding sequence to generate fusion construct. Used in our [experiments](/freiburg/Results/#h5) as a control for cytosolic accumulation of mCherry.
+  {{< /pd-carousel-item>}}
+{{< /plasmid-design >}}
+
+{{< plasmid-design id="" >}}
+  {{< pd-carousel-item  
+  Title="Backbone"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pIG25-14 (pRB90_mCherry-p62-wt)"
+  href="../" >}}
+  This backbone has pBR322 origin of replication and ampicillin resistance for propagation in bacteria, from which it can be isolated and then used for transfection of mammalian cells. It uses the CMV promoter and the SV40 origin of replication in the mammalian cell. Additionally, this plasmid can confer hygromycin resistance enabling antibiotic selection for mammalian cells as well.
+  {{< /pd-carousel-item>}}
+
+  {{< pd-carousel-item  
+  Title="Insert"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pIG25-14 (pRB90_mCherry-p62-wt)"
+  href="../" >}}
+  Codes for fusion construct of wild-type p62 and mCherry. This causes fluorescent labeling of p62, a mammalian protein involved in lysosomal degradation. Used in our [experiments](/freiburg/Results/#h5) as a control for lysosome formation.
+  {{< /pd-carousel-item>}}
+{{< /plasmid-design >}}
+
+## Bacterial Expression Plasmids
+{{< plasmid-design id="" >}}
+  {{< pd-carousel-item  
+  Title="Backbone"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pIG25-01 (pET303_EGFP-TEV-10xHis)"
+  href="../" >}}
+  The gene of interest is expressed using a T7 promoter and terminator, transcribed by the T7 polymerase. It is regulated by the lactose controlled operon lacO, with the inhibitor protein being expressed by the gene lacI. We are expressing this plasmid in the *Escherichia coli* strain BL21 (DE3), which contains a T7 polymerase also controlled by a lactose operon. This way, the gene of interest is only transcribed after induction of the bacterial culture with Isopropyl-β-D-thiogalactopyranoside (IPTG).
+  {{< /pd-carousel-item>}}
+
+  {{< pd-carousel-item  
+  Title="Insert"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pIG25-01 (pET303_EGFP-TEV-10xHis)"
+  href="../" >}}
+  EGFP, standard fluorescent reporter protein. 10xHis affinity tag for detection and purification of recombinant protein. TEV protease site can be used to detach His-tag from EGFP for elution in the affinity column. Used in [gel filtrations](/freiburg/Results/#h2-4) assays to analyze binding behaviour of the *Repebody* and for obtaining a [standard curve](/freiburg/Results/#results-2) relating fluorescence to protein concentration
+  {{< /pd-carousel-item>}}
+{{< /plasmid-design >}}
+
+{{< plasmid-design id="" >}}
+  {{< pd-carousel-item  
+  Title="Backbone"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pIG25-15 (pET303_mCherry-TEV-10xHis)"
+  href="../" >}}
+  The gene of interest is expressed using a T7 promoter and terminator, transcribed by the T7 polymerase. It is regulated by the lactose controlled operon lacO, with the inhibitor protein being expressed by the gene lacI. We are expressing this plasmid in the *Escherichia coli* strain BL21 (DE3), which contains a T7 polymerase also controlled by a lactose operon. This way, the gene of interest is only transcribed after induction of the bacterial culture with Isopropyl-β-D-thiogalactopyranoside (IPTG).
+  {{< /pd-carousel-item>}}
+
+  {{< pd-carousel-item  
+  Title="Insert"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pIG25-15 (pET303_mCherry-TEV-10xHis)"
+  href="../" >}}
+  mCherry, standard fluorescent reporter protein. 10xHis affinity tag for detection and purification of recombinant protein. TEV protease site can be used to detach His-tag from mCherry for elution in the affinity column. Used in [gel filtrations](/freiburg/Results/#h2-4) assays to analyze binding behaviour of the *Repebody* and for obtaining a [standard curve](/freiburg/Results/#results-2) relating fluorescence to protein concentration
+  {{< /pd-carousel-item>}}
+{{< /plasmid-design >}}
+
+{{< plasmid-design id="" >}}
+  {{< pd-carousel-item  
+  Title="Backbone"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pIG25-23 (pET303_mTagBFP2-TEV-10xHis)"
+  href="../" >}}
+  The gene of interest is expressed using a T7 promoter and terminator, transcribed by the T7 polymerase. It is regulated by the lactose controlled operon lacO, with the inhibitor protein being expressed by the gene lacI. We are expressing this plasmid in the *Escherichia coli* strain BL21 (DE3), which contains a T7 polymerase also controlled by a lactose operon. This way, the gene of interest is only transcribed after induction of the bacterial culture with Isopropyl-β-D-thiogalactopyranoside (IPTG).
+  {{< /pd-carousel-item>}}
+
+  {{< pd-carousel-item  
+  Title="Insert"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pIG25-23 (pET303_mTagBFP2-TEV-10xHis)"
+  href="../" >}}
+  mTagBFP2, standard fluorescent reporter protein. 10xHis affinity tag for detection and purification of recombinant protein. TEV protease site can be used to detach His-tag from mTagBFP2 for elution in the affinity column. Used in [gel filtrations](/freiburg/Results/#h2-4) assays to analyze binding behaviour of the *Repebody* and for obtaining a [standard curve](/freiburg/Results/#results-2) relating fluorescence to protein concentration
+  {{< /pd-carousel-item>}}
+{{< /plasmid-design >}}
+
+{{< plasmid-design id="" >}}
+  {{< pd-carousel-item  
+  Title="Backbone"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pIG25-110 (pET303_mCherry-HA)"
+  href="../" >}}
+  The gene of interest is expressed using a T7 promoter and terminator, transcribed by the T7 polymerase. It is regulated by the lactose controlled operon lacO, with the inhibitor protein being expressed by the gene lacI. We are expressing this plasmid in the *Escherichia coli* strain BL21 (DE3), which contains a T7 polymerase also controlled by a lactose operon. This way, the gene of interest is only transcribed after induction of the bacterial culture with Isopropyl-β-D-thiogalactopyranoside (IPTG).
+  {{< /pd-carousel-item>}}
+
+  {{< pd-carousel-item  
+  Title="Insert"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pIG25-110 (pET303_mCherry-HA)"
+  href="../" >}}
+  mCherry, standard fluorescent reporter protein. HA affinity tag for detection, can also be used for purification of recombinant protein. Used in [pulldowns](/freiburg/Results/#results-3) and [far western blot](/freiburg/Results/#h2-5) to analyze binding behaviour of the Repebody.
+  {{< /pd-carousel-item>}}
+{{< /plasmid-design >}}
+
+{{< plasmid-design id="" >}}
+  {{< pd-carousel-item  
+  Title="Backbone"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pIG25-138 (pET303_GBP-10xHis)"
+  href="../" >}}
+  The gene of interest is expressed using a T7 promoter and terminator, transcribed by the T7 polymerase. It is regulated by the lactose controlled operon lacO, with the inhibitor protein being expressed by the gene lacI. We are expressing this plasmid in the *Escherichia coli* strain BL21 (DE3), which contains a T7 polymerase also controlled by a lactose operon. This way, the gene of interest is only transcribed after induction of the bacterial culture with Isopropyl-β-D-thiogalactopyranoside (IPTG).
+  {{< /pd-carousel-item>}}
+
+  {{< pd-carousel-item  
+  Title="Insert"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pIG25-138 (pET303_GBP-10xHis)"
+  href="../" >}}
+  GBP, GFP binding nanobody. 10xHis affinity tag for detection and purification. Sequence includes GGSGG linker between GBP and 10xHis-tag.
+  Used to check expression in E.coli and [binding](/freiburg/Engineering/#h4-1) to EGFP (pIG25-111)
+  {{< /pd-carousel-item>}}
+{{< /plasmid-design >}}
+
+{{< plasmid-design id="" >}}
+  {{< pd-carousel-item  
+  Title="Backbone"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pIG25-139 (pET303_mGBP-10xHis)"
+  href="../" >}}
+  The gene of interest is expressed using a T7 promoter and terminator, transcribed by the T7 polymerase. It is regulated by the lactose controlled operon lacO, with the inhibitor protein being expressed by the gene lacI. We are expressing this plasmid in the *Escherichia coli* strain BL21 (DE3), which contains a T7 polymerase also controlled by a lactose operon. This way, the gene of interest is only transcribed after induction of the bacterial culture with Isopropyl-β-D-thiogalactopyranoside (IPTG).
+  {{< /pd-carousel-item>}}
+
+  {{< pd-carousel-item  
+  Title="Insert"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pIG25-139 (pET303_mGBP-10xHis)"
+  href="../" >}}
+  mGBP, a mutated version of GBP (F103A, E104R), serves as a non-binding negative control. 10xHis affinity tag for detection and purification. Sequence includes GGSGG linker between mGBP and 10xHis-tag.
+  Used to check expression in E.coli and [binding](/freiburg/Engineering/#h4-1) to EGFP (pIG25-111)
+  {{< /pd-carousel-item>}}
+{{< /plasmid-design >}}
+
+{{< plasmid-design id="" >}}
+  {{< pd-carousel-item  
+  Title="Backbone"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pIG25-17 (pML52_6xHis-GFP)"
+  href="../" >}}
+  Relies on genomic lac-repressor and T7 polymerase of E.coli BL21 (DE3) cells for inducible expression. IPTG inactivates repressor, allowing expression of T7 polymerase, which in turn transcribes gene of interest. Beta-lactamase gene confers resistance to Ampicillin.
+  {{< /pd-carousel-item>}}
+
+  {{< pd-carousel-item  
+  Title="Insert"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pIG25-17 (pML52_6xHis-GFP)"
+  href="../" >}}
+  6xHis-EGFP, fluorescent reporter protein. 6xHis affinity tag can be used for purification and detection. Was employed in our experiments to test [binding](/freiburg/Engineering/#h4-1) with GBP (pIG25-19, pIG25-20, pIG25-24).
+  {{< /pd-carousel-item>}}
+{{< /plasmid-design >}}
+
+{{< plasmid-design id="" >}}
+  {{< pd-carousel-item  
+  Title="Backbone"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pIG25-19 (pGEX_GST-thrombin-mTagBFP2-GBP-4T-1)"
+  href="../" >}}
+  Used for inducible expression in E.coli Bl21 (DE3) cells. Lac-repressor expressed from lacI gene inhibits transcription by binding lac operon downstream of tac-promotor. IPTG binds and inactivates the repressor, inducing expression. Beta-lactamase gene confers resistance to Ampicillin.
+  {{< /pd-carousel-item>}}
+
+  {{< pd-carousel-item  
+  Title="Insert"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pIG25-19 (pGEX_GST-thrombin-mTagBFP2-GBP-4T-1)"
+  href="../" >}}
+  GST as a tag that can be used for detection and purification, thrombin protease site can be used to cleave GST from the rest of the construct. Also contains mTagBFP2 as a standard reporter protein. GBP is a GFP binding nanobody, this construct was used to evaluate [binding](/freiburg/Engineering/#h4-1) to EGFP-6xHis (pIG25-17)
+  {{< /pd-carousel-item>}}
+{{< /plasmid-design >}}
+
+{{< plasmid-design id="" >}}
+  {{< pd-carousel-item  
+  Title="Backbone"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pIG25-19 (pGEX_GST-thrombin-mTagBFP2-4T-1)"
+  href="../" >}}
+  Used for inducible expression in E.coli Bl21 (DE3) cells. Lac-repressor expressed from lacI gene inhibits transcription by binding lac operon downstream of tac-promotor. IPTG binds and inactivates the repressor, inducing expression. Beta-lactamase gene confers resistance to Ampicillin.
+  {{< /pd-carousel-item>}}
+
+  {{< pd-carousel-item  
+  Title="Insert"
+  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Plasmid-name="pIG25-24 (pGEX_GST-thrombin-mTagBFP2-4T-1)"
+  href="../" >}}
+  GST as a tag that can be used for detection and purification, thrombin protease site can be used to cleave GST from the rest of the construct. Also contains mTagBFP2 as a standard reporter protein. Was used in our experiments to test binding of (pIG25-19) to EGFP-6xHis (pIG25-17), where it served as a control that EGFP does not [binding](/freiburg/Engineering/#h4-1) GST or mTagBFP2.
+  {{< /pd-carousel-item>}}
+{{< /plasmid-design >}}
+
+
 ## Ref {#h3}
 <div class="f5"> 
 <p id="Ref1"> [1] M.G. Schubert, D.B. Goodman, T.M. Wannier, D. Kaur, F. Farzadfard, T.K. Lu, S.L. Shipman, & G.M. Church, High-throughput functional variant screens via in vivo production of single-stranded DNA, Proc. Natl. Acad. Sci. U.S.A. 118 (18) e2018181118, <a href="url">https://doi.org/10.1073/pnas.2018181118</a> (2021). </p>
