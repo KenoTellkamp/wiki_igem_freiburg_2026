@@ -1098,7 +1098,7 @@ Following starvation, cells were harvested and each sample was split into two Fa
 
 #### Results
 {{< figure
-src="missing"
+src="https://static.igem.wiki/teams/5672/figures/bar-charts/mtagbfp2-facs.webp"
 alt="missing"
 caption="**Figure X+12**: Degradation ability via quantification of mTagBFP2 positive cells (y-axis, % of parent, single cell, living population). Two different targets were transfected, each co-transfected with empty vector pcDNA3.1 (left), Repebody-mTagBFP2-HA (middle) or Repebody-mTagBFP2-HA-A1E (right). For each condition shown on the x-axis, one sample was treated with EBBS starvation for 2 hours. "
 >}}
@@ -1107,13 +1107,13 @@ epebody-mTagBFP2-HA exhibits a strong mTagBFP2 fluorescence signal throughout al
 The minor fluctuations seen when comparing samples at 0 and 2 hours of EBSS treatment suggest that starvation did not lead to an altered degradation and thus mTagBFP2 amount. 
 
 {{< figure
-src="missing"
+src="https://static.igem.wiki/teams/5672/figures/bar-charts/egfp-facs.webp"
 alt="missing"
 caption="**Figure X+13**: Degradation ability via quantification of EGFP positive cells (y-axis, % of parent, single cell, living population). Two different targets were transiently transfected, each were co-transfected with empty vector pcDNA3.1 (left), Repebody-mTagBFP2-HA (middle) or Repebody-mTagBFP2-HA-A1E (right). For each condition shown on the x-axis, one sample was treated with EBBS starvation for 2 hours."
 >}}
 
 {{< figure
-src="missing"
+src="https://static.igem.wiki/teams/5672/figures/bar-charts/mcherry-facs.webp"
 alt="missing"
 caption="**Figure X+14**: Degradation ability via quantification of mCherry  positive cells (y-axis, % of parent, single cell, living population). Two different targets were transiently transfected, each were co-transfected with empty vector pcDNA3.1 (left), Repebody-mTagBFP2-HA (middle) or Repebody-mTagBFP2-HA-A1E (right). For each condition shown on the x-axis, one sample was treated with EBBS starvation for 2 hours."
 >}}
@@ -1121,7 +1121,7 @@ caption="**Figure X+14**: Degradation ability via quantification of mCherry  pos
 When comparing fluorescence detection of the targets across EGFP and mCherry channels, a consistently higher number of mCherry-positive cells was observed in all samples. Additionally, the overall fluorescence profiles of EGFP and mCherry followed similar trends. Notably, samples subjected to EBSS-induced starvation for 2 hours exhibited an increased number of fluorescently positive cells in both channels, with the exception of the co-transfected samples Repebody-mTagBFP2-HA + EGFP-mCherry and Repebody-mTagBFP2-HA-A1E + mCherry-EGFP-Fis1.
 
 {{< figure
-src="missing"
+src="https://static.igem.wiki/teams/5672/figures/bar-charts/mcherry-to-egfp-ratio-facs.webp"
 alt="missing"
 caption="**Figure X+15**: Degradation ability via analysis of mCherry/EGFP mean fluorescence intensity ratio (y-axis).Two different targets were transiently transfected, each were co-transfected with empty vector pcDNA3.1 (left), Repebody-mTagBFP2-HA (middle) or Repebody-mTagBFP2-HA-A1E (right). For each condition shown on the x-axis, one sample was treated with EBBS starvation for 2 hours."
 >}}
