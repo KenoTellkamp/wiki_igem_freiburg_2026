@@ -270,7 +270,7 @@ button-id="pcdfduet1-egfp-mcherry-cloning" >}}
 <!-- Selection -->
 ### Selection {.sub-points #h1-3}
 {{< protocol-content 
-name="pKNT25-unmodified-mCherry-binding *Repebody*-6xHis" 
+name="pKNT25-unmodified-mCherry-binding &nbsp;*Repebody*-6xHis" 
 button-id="pknt25-unmodified-repebody-6xhis" >}}
 {{< pdf name="cloning/2025-08-18-pknt25-unmodified-repebody-6xhis">}}
 
@@ -278,7 +278,7 @@ button-id="pknt25-unmodified-repebody-6xhis" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="pKNT25-unmodified-mCherry-binding *Repebody*-6xHis-GGS" 
+name="pKNT25-unmodified-mCherry-binding &nbsp;*Repebody*-6xHis-GGS" 
 button-id="pknt25-unmodified-repebody-6xhis-ggs" >}}
 {{< pdf name="cloning/2025-09-13-pknt25-unmodified-repebody-6xhis-ggs">}}
 
@@ -286,7 +286,7 @@ button-id="pknt25-unmodified-repebody-6xhis-ggs" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="pKNT25-ssDNA-optimized-mCherry-binding *Repebody*-6xHis" 
+name="pKNT25-ssDNA-optimized-mCherry-binding &nbsp;*Repebody*-6xHis" 
 button-id="pknt25-ssdna-optimized-repebody-6xhis" >}}
 {{< pdf name="cloning/2025-09-13-pknt25-ssdna-optimized-repebody-6xhis">}}
 
@@ -294,7 +294,7 @@ button-id="pknt25-ssdna-optimized-repebody-6xhis" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="pKNT25-ssDNA-optimized-mCherry-binding *Repebody*-6xHis-GGS" 
+name="pKNT25-ssDNA-optimized-mCherry-binding &nbsp;*Repebody*-6xHis-GGS" 
 button-id="pknt25-ssdna-optimized-repebody-6xhis-ggs" >}}
 {{< pdf name="cloning/2025-09-13-pknt25-ssdna-optimized-repebody-6xhis-ggs">}}
 
@@ -302,7 +302,7 @@ button-id="pknt25-ssdna-optimized-repebody-6xhis-ggs" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="pKT25-unmodified-mCherry-binding *Repebody*-6xHis" 
+name="pKT25-unmodified-mCherry-binding &nbsp;*Repebody*-6xHis" 
 button-id="pkt25-unmodified-repebody-6xhis" >}}
 {{< pdf name="cloning/2025-09-13-pkt25-unmodified-repebody-6xhis">}}
 
@@ -310,7 +310,7 @@ button-id="pkt25-unmodified-repebody-6xhis" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="pKT25-unmodified-mCherry-binding *Repebody*-6xHis-GGS" 
+name="pKT25-unmodified-mCherry-binding &nbsp;*Repebody*-6xHis-GGS" 
 button-id="pkt25-unmodified-repebody-6xhis-ggs" >}}
 {{< pdf name="cloning/2025-08-12-pkt25-unmodified-repebody-6xhis-ggs">}}
 
@@ -318,7 +318,7 @@ button-id="pkt25-unmodified-repebody-6xhis-ggs" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="pKT25-ssDNA-optimized-mCherry-binding *Repebody*-6xHis" 
+name="pKT25-ssDNA-optimized-mCherry-binding &nbsp;*Repebody*-6xHis" 
 button-id="pkt25-ssdna-optimized-repebody-6xhis" >}}
 {{< pdf name="cloning/2025-09-13-pkt25-ssdna-optimized-repebody-6xhis">}}
 
@@ -326,7 +326,7 @@ button-id="pkt25-ssdna-optimized-repebody-6xhis" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="pKT25-ssDNA-optimized-mCherry-binding *Repebody*-6xHis-GGS" 
+name="pKT25-ssDNA-optimized-mCherry-binding &nbsp;*Repebody*-6xHis-GGS" 
 button-id="pkt25-ssdna-optimized-repebody-6xhis-ggs" >}}
 {{< pdf name="cloning/pkt25-ssdna-optimized-repebody-6xhis-ggs">}}
 
@@ -495,7 +495,7 @@ button-id="test-unmod-repebody-expression-and-binding" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="800 ml cultures of unmod-*Repebody* & fluorescent proteins for gelfiltration & concentration measurement" 
+name="800 ml cultures of unmod-*Repebody*&nbsp; & fluorescent proteins for gelfiltration & concentration measurement" 
 button-id="800-ml-cultures-of-unmod-repebody-pet303-mcherry-tev-10xhis-pet303-egfp-tev-10xhis-pet303-mtagbfp2-tev-10xhis-for-gelfiltration-and-concentration-measurement" >}}
 {{< pdf name="repebody/2025-09-22-800-ml-cultures-of-unmod-repebody-pet303-mcherry-tev-10xhis-pet303-egfp-tev-10xhis-pet303-mtagbfp2-tev-10xhis-for-gelfiltration-and-concentration-measurement">}}
 
@@ -527,7 +527,7 @@ button-id="test-ssdna-expression-in-pcdf-duetiso" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="Quantitative ssDNA-*Repebody* Pulldown with normalized mCherry-HA to EGFP-HA concentrations" 
+name="Quantitative ssDNA-*Repebody*&nbsp; Pulldown with normalized mCherry-HA to EGFP-HA concentrations" 
 button-id="quantitative-ssdna-repebody-pulldown-with-normalized-mcherry-ha-to-egfp-ha-concentrations" >}}
 {{< pdf name="repebody/2025-09-22-quantitative-ssdna-repebody-pulldown-with-normalized-mcherry-ha-to-egfp-ha-concentrations">}}
 
@@ -535,7 +535,7 @@ button-id="quantitative-ssdna-repebody-pulldown-with-normalized-mcherry-ha-to-eg
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="Far Western Blot of mCherry-HA and EGFP-HA with ssDNA-*Repebody* as staining solution" 
+name="Far Western Blot of mCherry-HA and EGFP-HA with ssDNA-*Repebody*&nbsp; as staining solution" 
 button-id="far-western-blot-of-mcherry-ha-and-egfp-ha-with-ssdna-repebody-as-staining-solution" >}}
 {{< pdf name="repebody/2025-09-21-far-western-blot-of-mcherry-ha-and-egfp-ha-with-ssdna-repebody-as-staining-solution">}}
 
@@ -543,7 +543,7 @@ button-id="far-western-blot-of-mcherry-ha-and-egfp-ha-with-ssdna-repebody-as-sta
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="Test - unmodified-*Repebody* & ssDNA-*Repebody*: expression in pET303" 
+name="Test - unmodified-*Repebody*&nbsp; & ssDNA-*Repebody*: expression in pET303" 
 button-id="test-pet303-unmodified-repebody-and-pet303-ssdna-repebody-expression" >}}
 {{< pdf name="repebody/2025-09-22-test-pet303-unmodified-repebody-and-pet303-ssdna-repebody-expression">}}
 
@@ -551,7 +551,7 @@ button-id="test-pet303-unmodified-repebody-and-pet303-ssdna-repebody-expression"
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="*Repebody* Coexpression pulldown" 
+name="*Repebody*&nbsp; Coexpression pulldown" 
 button-id="repebody-coexpression-pulldown-with-zymo-columns" >}}
 {{< pdf name="repebody/2025-09-21-repebody-coexpression-pulldown-with-zymo-columns">}}
 
@@ -575,7 +575,7 @@ button-id="western-blot-for-mcherry-ha-and-egfp-ha-lysate-sample-2" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="IP- Binding assay: Unmodified *Repebody* to mCherry & EGFP" 
+name="IP- Binding assay: Unmodified &nbsp;*Repebody*&nbsp; to mCherry & EGFP" 
 button-id="ip-binding-assay-unmodified-repebody-to-mcherry-and-egfp" >}}
 {{< pdf name="repebody/2025-09-22-ip-binding-assay-unmodified-repebody-to-mcherry-and-egfp">}}
 
@@ -583,7 +583,7 @@ button-id="ip-binding-assay-unmodified-repebody-to-mcherry-and-egfp" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="IP- Binding assay: Unmodified *Repebody* to mCherry & EGFP (2)" 
+name="IP- Binding assay: Unmodified &nbsp;*Repebody*&nbsp; to mCherry & EGFP (2)" 
 button-id="ip-binding-assay-unmodified-repebody-to-mcherry-and-egfp" >}}
 {{< pdf name="repebody/2025-09-30-ip-binding-assay-unmodified-repebody-to-mcherry-and-egfp-2">}}
 
@@ -591,7 +591,7 @@ button-id="ip-binding-assay-unmodified-repebody-to-mcherry-and-egfp" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="IP- Binding assay: ssDNA *Repebody* & Unmodified *Repebody* to mCherry & EGFP" 
+name="IP- Binding assay: ssDNA &nbsp;*Repebody*&nbsp; & Unmodified &nbsp;*Repebody*&nbsp; to mCherry & EGFP" 
 button-id="ip-binding-assay-ssdna-repebody-and-unmodified-repebody-to-mcherry-and-egfp" >}}
 {{< pdf name="repebody/2025-09-30-ip-binding-assay-ssdna-repebody-and-unmodified-repebody-to-mcherry-and-egfp">}}
 
@@ -696,7 +696,7 @@ button-id="egfp-loss-of-function-mutant-screening" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name=" pCDFDuetIso-*Repebody* expression, 18˚C, 25˚C (1)" 
+name=" pCDFDuetIso-*Repebody*&nbsp;expression, 18˚C, 25˚C (1)" 
 button-id="failed-pcdfduetiso-repebody-expression-18-c-25-c" >}}
 {{< pdf name="retron/2025-09-23-failed-pcdfduetiso-repebody-expression-18-c-25-c">}}
 
@@ -704,7 +704,7 @@ button-id="failed-pcdfduetiso-repebody-expression-18-c-25-c" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name=" pCDFDuetIso-*Repebody* expression, 18˚C, 25˚C (2)" 
+name=" pCDFDuetIso-*Repebody*&nbsp;expression, 18˚C, 25˚C (2)" 
 button-id="pcdfduetiso-repebody-expression-18-c-25-c" >}}
 {{< pdf name="retron/2025-09-23-pcdfduetiso-repebody-expression-18-c-25-c">}}
 
@@ -712,7 +712,7 @@ button-id="pcdfduetiso-repebody-expression-18-c-25-c" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name=" pCDFDuetIso-*Repebody* expression, 30˚C" 
+name=" pCDFDuetIso-*Repebody*&nbsp;expression, 30˚C" 
 button-id="pcdfduetiso-repebody-expression-30-c" >}}
 {{< pdf name="retron/2025-09-22-pcdfduetiso-repebody-expression-30-c">}}
 
@@ -796,7 +796,7 @@ button-id="2nd-attempt-at-pet303-a1e-linker-ha-pet303-p62-linker-10xhis-pulldown
 
 
 {{< protocol-content 
-name="U2OS Transfection: p62-mCherry & EGFP" 
+name="MICROSCOPY: p62-mCherry, EGFP in U2OS" 
 button-id="u2os-transfection-p62-mcherry-egfp" >}}
 {{< pdf name="mammaliancells/2025-06-28-u2os-transfection-p62-mcherry-egfp">}}
 
@@ -805,7 +805,7 @@ button-id="u2os-transfection-p62-mcherry-egfp" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="Transfection for Imaging at LIC" 
+name="Confocal microscopy: Co-transfection of EGFP, p62-mCherry, mTagBFP2" 
 button-id="transfection-for-imaging-at-lic" >}}
 {{< pdf name="mammaliancells/2025-07-15-transfection-for-imaging-at-lic">}}
 
@@ -813,7 +813,7 @@ button-id="transfection-for-imaging-at-lic" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="PEI transfections EGFP with various DNA/PEI concentrations" 
+name="PEI transfection optimisation in U2OS cells" 
 button-id="transfections-egfp-with-various-dnapei-concentrations" >}}
 {{< pdf name="mammaliancells/2025-08-09-pei-transfections-egfp-with-various-dnapei-concentrations">}}
 
@@ -821,7 +821,7 @@ button-id="transfections-egfp-with-various-dnapei-concentrations" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="Transfection for Flow cytometry 1:3" 
+name="FACS: EGFP mCherry mTagBFP2 in U2OS" 
 button-id="transfection-for-flow-cytometry-13" >}}
 {{< pdf name="mammaliancells/2025-08-09-transfection-for-flow-cytometry-13">}}
 
@@ -829,7 +829,7 @@ button-id="transfection-for-flow-cytometry-13" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="TRex Transfection test 1:2 DNA/PEI" 
+name="FACS: EGFP mCherry mTagBFP2 transfection in U2OS TRex" 
 button-id="trex-transfection-test-12-dnapei" >}}
 {{< pdf name="mammaliancells/2025-08-11-trex-transfection-test-12-dnapei">}}
 
@@ -837,7 +837,7 @@ button-id="trex-transfection-test-12-dnapei" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="HeLa optimal PEI/DNA ration experiment EGFP" 
+name="MICROSCOPY: PEI transfection optimisation in HeLA cells" 
 button-id="hela-optimal-peidna-ration-experiment-egfp-komprimiert" >}}
 {{< pdf name="mammaliancells/2025-08-19-hela-optimal-peidna-ration-experiment-egfp-komprimiert">}}
 
@@ -845,15 +845,7 @@ button-id="hela-optimal-peidna-ration-experiment-egfp-komprimiert" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="HeLa transfection for FACS #2" 
-button-id="hela-transfection-for-facs-2" >}}
-{{< pdf name="mammaliancells/2025-08-23-hela-transfection-for-facs-2">}}
-
-{{< /pdf >}}
-{{< /protocol-content >}}
-
-{{< protocol-content 
-name="Transfection optimization for Flow Cytometry in a 6well plate" 
+name="FACS: Transfection optimisation in HeLa cells" 
 button-id="transfection-optimization-for-flow-cytometry-in-a-6well-plate" >}}
 {{< pdf name="mammaliancells/2025-08-25-transfection-optimization-for-flow-cytometry-in-a-6well-plate">}}
 
@@ -861,7 +853,7 @@ button-id="transfection-optimization-for-flow-cytometry-in-a-6well-plate" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="Transfection optimization for Flow Cytometry in a 6well plate HELA" 
+name="FACS #2: Transfection optimisation in HeLa cells" 
 button-id="transfection-optimization-for-flow-cytometry-in-a-6well-plate-hela" >}}
 {{< pdf name="mammaliancells/2025-08-27-transfection-optimization-for-flow-cytometry-in-a-6well-plate-hela">}}
 
@@ -869,15 +861,7 @@ button-id="transfection-optimization-for-flow-cytometry-in-a-6well-plate-hela" >
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="1/3 DNA Transfection Efficiency" 
-button-id="dna-transfection-efficiency" >}}
-{{< pdf name="mammaliancells/2025-08-28-13-dna-transfection-efficiency">}}
-
-{{< /pdf >}}
-{{< /protocol-content >}}
-
-{{< protocol-content 
-name="HeLa mitoEGFP/EGFP-mCherry Starvation experiment in EBSS" 
+name="CONFOCAL MICROSCOPY: mitoEGFP; EGFP-mCherry Transfection under EBSS Starvation in HeLA cells" 
 button-id="hela-mitoegfpegfp-mcherry-starvation-experiment-in-ebss" >}}
 {{< pdf name="mammaliancells/2025-08-30-hela-mitoegfpegfp-mcherry-starvation-experiment-in-ebss">}}
 
@@ -885,23 +869,7 @@ button-id="hela-mitoegfpegfp-mcherry-starvation-experiment-in-ebss" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="RB A1E and RB HA microscopy" 
-button-id="rb-a1e-and-rb-ha-microscopy" >}}
-{{< pdf name="mammaliancells/2025-09-03-rb-a1e-and-rb-ha-microscopy">}}
-
-{{< /pdf >}}
-{{< /protocol-content >}}
-
-{{< protocol-content 
-name="*Repebody* Transfection FACS" 
-button-id="repebody-transfection-facs" >}}
-{{< pdf name="mammaliancells/2025-09-03-repebody-transfection-facs">}}
-
-{{< /pdf >}}
-{{< /protocol-content >}}
-
-{{< protocol-content 
-name="Transfection RB deg and targets cell lysis and WB" 
+name="Western Blot: P62 degradation" 
 button-id="transfection-rb-deg-and-targets-cell-lysis-and-wb" >}}
 {{< pdf name="mammaliancells/2025-09-03-transfection-rb-deg-and-targets-cell-lysis-and-wb">}}
 
@@ -909,7 +877,7 @@ button-id="transfection-rb-deg-and-targets-cell-lysis-and-wb" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="MICROSCOPY: Single transfection TARGETS" 
+name="MICROSCOPY 1#: Single transfection TARGETS" 
 button-id="microscopy-single-transfection-targets" >}}
 {{< pdf name="mammaliancells/2025-09-09-microscopy-single-transfection-targets">}}
 
@@ -925,7 +893,7 @@ button-id="western-blot-of-the-expression-of-target-egfp-mcherry-egfp-mch-fis-mc
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="#1 FACS - NO DEG + NO STARVATION" 
+name="FACS: Targets EGFP-mCherry, EGFP-mCherry-FIS, mCherry-EGFP-FIS in HeLa cells" 
 button-id="facs-no-deg-no-starvation" >}}
 {{< pdf name="mammaliancells/2025-09-12-1-facs-no-deg-no-starvation">}}
 
@@ -941,7 +909,7 @@ button-id="microscopy-single-transfection-degraders" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="FACS/WB: *Repebody* degradation + EBSS" 
+name="FACS/WB:&nbsp;*Repebody*&nbsp;degradation + EBSS treatment" 
 button-id="facswb-repebody-degradation-ebss" >}}
 {{< pdf name="mammaliancells/2025-09-18-facswb-repebody-degradation-ebss">}}
 
@@ -949,7 +917,7 @@ button-id="facswb-repebody-degradation-ebss" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="MICROSCOPY: Single transfection TARGETS I" 
+name="Microscopy 2# : Single transfection TARGETS" 
 button-id="microscopy-single-transfection-targets-i" >}}
 {{< pdf name="mammaliancells/2025-09-22-microscopy-single-transfection-targets-i">}}
 
