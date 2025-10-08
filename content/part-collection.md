@@ -171,6 +171,13 @@ toc:
         name = "mTagBFP2"
         description = "Fluorescent protein, used pmTagBFP2 for simple cytosolic expression in mammalian cells"
     >}}
+
+{{< part
+        link = "bba-2542sok3"
+        id = "BBa_2542SOK3"
+        name = "FIS1"
+        description = "Encodes Mitochondrial fission 1 protein (FIS1), a component of the mitochondrial complex that promotes mitochondrial fission."
+    >}}
 {{< /part-collection >}}
 
 
@@ -380,12 +387,5 @@ toc:
         id = "BBa_25ZTWID8"
         name = "EGFP post sdm"
         description = "EGFP used in EGFP-mCherry target"
-    >}}
-
-{{< part
-        link = "bba-2542sok3"
-        id = "BBa_2542SOK3"
-        name = "FIS1"
-        description = "Encodes Mitochondrial fission 1 protein (FIS1), a component of the mitochondrial complex that promotes mitochondrial fission."
     >}}
 {{< /part-collection >}}

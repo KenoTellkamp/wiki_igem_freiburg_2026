@@ -674,7 +674,7 @@ pKT25-ssDNA-optimized-<i>Repebdy</i> (C-ssDNA-<i>Repebdy</i>), pUT18-mCherry (N-
 		<td>/</td>
 	</tr>
 </table>
-
+<br>
 
 ##### Conclusion
 The results suggest that the combination of *Repebody* and mCherry fusion proteins could reconstitute adenylate cyclase activity, as seen in blue colonies. Such reconstitution was not observed with *Repebody* and eGFP pairs. 
