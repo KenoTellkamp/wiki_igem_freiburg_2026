@@ -102,7 +102,7 @@ js: "plasmid-design.js"
 
   {{< pd-carousel-item  
   Title="ssDNA optimized mCherry-binding *Repebody*-6xHis"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pet303-ssdna-rb-his.svg"
   Plasmid-name="pIG25-108"
   href="/freiburg/protocols/#h2-2" >}}
   The multiple cloning site (MCS) transcribed by the T7 polymerase contains our [ssDNA optimized mCherry-binding *Repebody*](https://registry.igem.org/parts/bba-25iqcj3b), a short XhoI restriction enzyme scar, and a [6xHis-tag](https://registry.igem.org/parts/bba-k4790077). The XhoI restriction enzyme was used in our cloning strategy to insert the ssDNA optimized *Repebody* into the vector. The 6xHis-tag is used to detect and purify the ssDNA optimized *Repebody* in our [experiments](/freiburg/results/#h2).  
@@ -175,7 +175,7 @@ js: "plasmid-design.js"
 
   {{< pd-carousel-item  
   Title="Plasmid"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/put18c-mch-ha-ggs3.svg"
   Plasmid-name="plG25-158"
   href="/freiburg/protocols/#h2-2" >}}
   The pUT18C - mCherry - HA - GGS plasmid is one of the before-mentioned constructs. Here, it serves as an example to show all the different features. mCherry with an HA-Tag, cloned into the backbone on the C-terminal side of the T18 subunit. In between you can see the GGS-linker. This plasmid is one of the constructs used in our [selection experiments](/freiburg/results/#h4).
