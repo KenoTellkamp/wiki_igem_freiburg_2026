@@ -186,26 +186,7 @@ js: "plasmid-design.js"
 {{< plasmid-design id="" >}}
   {{< pd-carousel-item  
   Title="Backbone"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
-  Plasmid-name="pIG25-11"
-  href="/freiburg/protocols/#h2-2" >}}
-  This backbone is a standard for expression of recombinant proteins in mammalian cells. It can be cultivated in bacteria due to its PBR322 origin of replication and ampicillin resistance, isolated and then used for transfection of mammalian cells. For stable expression and propagation, it uses the CMV promoter, bGH_PolyA terminator and the SV40 origin of replication. Additionally, this plasmid can confer the neomycin resistance with the SV40 promoter and SV40 polyA terminator, enabling antibiotic selection for mammalian cells as well.
-  {{< /pd-carousel-item>}}
-
-  {{< pd-carousel-item  
-  Title="Insert"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
-  Plasmid-name="pIG25-11"
-  href="/freiburg/protocols/#h2-2" >}}
-  Fusion construct of three proteins and an affinity tag. Intended for expression in mammalian cells using pcDNA3.1 backbone. Repebody binds mCherry, A1E binds endogenous p62, therefore recruiting any mCherry-labeled target into the lysosomal degradation pathway. Contains mTagBFP2 as a reporter protein for detection via microscopy and FACS, HA affinity tag can be used to perform Co-Immunoprecipitation binding assays checking Repebody and A1E binding and detection via western blot. Sequence includes 4GGS linkers upstream and downstream of mTagBFP2. Used in [experiments](/freiburg/Results/#h5)
-  to target mCherry-labeled proteins for lysosomal degradation.
-  {{< /pd-carousel-item>}}
-{{< /plasmid-design >}}
-
-{{< plasmid-design id="" >}}
-  {{< pd-carousel-item  
-  Title="Backbone"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pcdna3-1.svg"
   Plasmid-name="pIG25-141"
   href="/freiburg/protocols/#h2-2" >}}
   This backbone is a standard for expression of recombinant proteins in mammalian cells. It can be cultivated in bacteria due to its PBR322 origin of replication and ampicillin resistance, isolated and then used for transfection of mammalian cells. For stable expression and propagation, it uses the CMV promoter, bGH_PolyA terminator and the SV40 origin of replication. Additionally, this plasmid can confer the neomycin resistance with the SV40 promoter and SV40 polyA terminator, enabling antibiotic selection for mammalian cells as well.
@@ -224,7 +205,7 @@ js: "plasmid-design.js"
 {{< plasmid-design id="" >}}
   {{< pd-carousel-item  
   Title="Backbone"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pcdna3-1.svg"
   Plasmid-name="pIG25-142"
   href="/freiburg/protocols/#h2-2" >}}
   This backbone is a standard for expression of recombinant proteins in mammalian cells. It can be cultivated in bacteria due to its PBR322 origin of replication and ampicillin resistance, isolated and then used for transfection of mammalian cells. For stable expression and propagation, it uses the CMV promoter, bGH_PolyA terminator and the SV40 origin of replication. Additionally, this plasmid can confer the neomycin resistance with the SV40 promoter and SV40 polyA terminator, enabling antibiotic selection for mammalian cells as well.
@@ -243,7 +224,7 @@ js: "plasmid-design.js"
 {{< plasmid-design id="" >}}
   {{< pd-carousel-item  
   Title="Backbone"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pcdna3-1.svg"
   Plasmid-name="pIG25-129"
   href="/freiburg/protocols/#h2-2" >}}
   This backbone is a standard for expression of recombinant proteins in mammalian cells. It can be cultivated in bacteria due to its PBR322 origin of replication and ampicillin resistance, isolated and then used for transfection of mammalian cells. For stable expression and propagation, it uses the CMV promoter, bGH_PolyA terminator and the SV40 origin of replication. Additionally, this plasmid can confer the neomycin resistance with the SV40 promoter and SV40 polyA terminator, enabling antibiotic selection for mammalian cells as well.
@@ -261,7 +242,7 @@ js: "plasmid-design.js"
 {{< plasmid-design id="" >}}
   {{< pd-carousel-item  
   Title="Backbone"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pcdna3-1.svg"
   Plasmid-name="pIG25-130"
   href="/freiburg/protocols/#h2-2" >}}
   This backbone is a standard for expression of recombinant proteins in mammalian cells. It can be cultivated in bacteria due to its PBR322 origin of replication and ampicillin resistance, isolated and then used for transfection of mammalian cells. For stable expression and propagation, it uses the CMV promoter, bGH_PolyA terminator and the SV40 origin of replication. Additionally, this plasmid can confer the neomycin resistance with the SV40 promoter and SV40 polyA terminator, enabling antibiotic selection for mammalian cells as well.
@@ -279,7 +260,7 @@ js: "plasmid-design.js"
 {{< plasmid-design id="" >}}
   {{< pd-carousel-item  
   Title="Backbone"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pcdna3-1.svg"
   Plasmid-name="pIG25-119"
   href="/freiburg/protocols/#h2-2" >}}
   This backbone is a standard for expression of recombinant proteins in mammalian cells. It can be cultivated in bacteria due to its PBR322 origin of replication and ampicillin resistance, isolated and then used for transfection of mammalian cells. For stable expression and propagation, it uses the CMV promoter, bGH_PolyA terminator and the SV40 origin of replication. Additionally, this plasmid can confer the neomycin resistance with the SV40 promoter and SV40 polyA terminator, enabling antibiotic selection for mammalian cells as well.
@@ -297,7 +278,7 @@ js: "plasmid-design.js"
 {{< plasmid-design id="" >}}
   {{< pd-carousel-item  
   Title="Backbone"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pcdna3-1.svg"
   Plasmid-name="pIG25-120"
   href="/freiburg/protocols/#h2-2" >}}
   This backbone is a standard for expression of recombinant proteins in mammalian cells. It can be cultivated in bacteria due to its PBR322 origin of replication and ampicillin resistance, isolated and then used for transfection of mammalian cells. For stable expression and propagation, it uses the CMV promoter, bGH_PolyA terminator and the SV40 origin of replication. Additionally, this plasmid can confer the neomycin resistance with the SV40 promoter and SV40 polyA terminator, enabling antibiotic selection for mammalian cells as well.
@@ -333,7 +314,7 @@ js: "plasmid-design.js"
 {{< plasmid-design id="" >}}
   {{< pd-carousel-item  
   Title="Backbone"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pegfp-n1.svg"
   Plasmid-name="pIG25-21"
   href="/freiburg/protocols/#h2-2" >}}
   This backbone can be used for stable expression in mammalian cells, GFP is inserted already, intended to be fused with a protein of interest for fluorescent labeling. It can be cultivated in bacteria due to its pUC origin of replication and kanamycin resistance, isolated and then used for transfection of mammalian cells. For stable expression and propagation, it uses the CMV promoter and the SV40 origin of replication. Additionally, this plasmid can confer the neomycin resistance enabling antibiotic selection for mammalian cells as well.
@@ -351,7 +332,7 @@ js: "plasmid-design.js"
 {{< plasmid-design id="" >}}
   {{< pd-carousel-item  
   Title="Backbone"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pegfp-n1.svg"
   Plasmid-name="pIG25-25"
   href="/freiburg/protocols/#h2-2" >}}
   This backbone can be used for stable expression in mammalian cells, GFP is inserted already, intended to be fused with a protein of interest for fluorescent labeling. It can be cultivated in bacteria due to its pUC origin of replication and kanamycin resistance, isolated and then used for transfection of mammalian cells. For stable expression and propagation, it uses the CMV promoter and the SV40 origin of replication. Additionally, this plasmid can confer the neomycin resistance enabling antibiotic selection for mammalian cells as well.
