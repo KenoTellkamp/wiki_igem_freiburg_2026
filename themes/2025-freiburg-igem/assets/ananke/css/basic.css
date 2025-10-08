@@ -2,6 +2,10 @@
     text-decoration: none;
 }
 
+.rotated-image {
+  transform: rotateX(270deg);
+}
+
 /* table {
   border: 2px #a7dbd8 solid;
   border-collapse: separate;
