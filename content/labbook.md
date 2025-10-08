@@ -796,7 +796,7 @@ button-id="2nd-attempt-at-pet303-a1e-linker-ha-pet303-p62-linker-10xhis-pulldown
 
 
 {{< protocol-content 
-name="U2OS Transfection: p62-mCherry & EGFP" 
+name="MICROSCOPY: p62-mCherry, EGFP in U2OS" 
 button-id="u2os-transfection-p62-mcherry-egfp" >}}
 {{< pdf name="mammaliancells/2025-06-28-u2os-transfection-p62-mcherry-egfp">}}
 
@@ -805,7 +805,7 @@ button-id="u2os-transfection-p62-mcherry-egfp" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="Transfection for Imaging at LIC" 
+name="Confocal microscopy: Co-transfection of EGFP, p62-mCherry, mTagBFP2" 
 button-id="transfection-for-imaging-at-lic" >}}
 {{< pdf name="mammaliancells/2025-07-15-transfection-for-imaging-at-lic">}}
 
@@ -813,7 +813,7 @@ button-id="transfection-for-imaging-at-lic" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="PEI transfections EGFP with various DNA/PEI concentrations" 
+name="PEI transfection optimisation in U2OS cells" 
 button-id="transfections-egfp-with-various-dnapei-concentrations" >}}
 {{< pdf name="mammaliancells/2025-08-09-pei-transfections-egfp-with-various-dnapei-concentrations">}}
 
@@ -821,7 +821,7 @@ button-id="transfections-egfp-with-various-dnapei-concentrations" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="Transfection for Flow cytometry 1:3" 
+name="FACS: EGFP mCherry mTagBFP2 in U2OS" 
 button-id="transfection-for-flow-cytometry-13" >}}
 {{< pdf name="mammaliancells/2025-08-09-transfection-for-flow-cytometry-13">}}
 
@@ -829,7 +829,7 @@ button-id="transfection-for-flow-cytometry-13" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="TRex Transfection test 1:2 DNA/PEI" 
+name="FACS: EGFP mCherry mTagBFP2 transfection in U2OS TRex" 
 button-id="trex-transfection-test-12-dnapei" >}}
 {{< pdf name="mammaliancells/2025-08-11-trex-transfection-test-12-dnapei">}}
 
@@ -837,7 +837,7 @@ button-id="trex-transfection-test-12-dnapei" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="HeLa optimal PEI/DNA ration experiment EGFP" 
+name="MICROSCOPY: PEI transfection optimisation in HeLA cells" 
 button-id="hela-optimal-peidna-ration-experiment-egfp-komprimiert" >}}
 {{< pdf name="mammaliancells/2025-08-19-hela-optimal-peidna-ration-experiment-egfp-komprimiert">}}
 
@@ -845,15 +845,7 @@ button-id="hela-optimal-peidna-ration-experiment-egfp-komprimiert" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="HeLa transfection for FACS #2" 
-button-id="hela-transfection-for-facs-2" >}}
-{{< pdf name="mammaliancells/2025-08-23-hela-transfection-for-facs-2">}}
-
-{{< /pdf >}}
-{{< /protocol-content >}}
-
-{{< protocol-content 
-name="Transfection optimization for Flow Cytometry in a 6well plate" 
+name="FACS: Transfection optimisation in HeLa cells" 
 button-id="transfection-optimization-for-flow-cytometry-in-a-6well-plate" >}}
 {{< pdf name="mammaliancells/2025-08-25-transfection-optimization-for-flow-cytometry-in-a-6well-plate">}}
 
@@ -861,7 +853,7 @@ button-id="transfection-optimization-for-flow-cytometry-in-a-6well-plate" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="Transfection optimization for Flow Cytometry in a 6well plate HELA" 
+name="FACS #2: Transfection optimisation in HeLa cells" 
 button-id="transfection-optimization-for-flow-cytometry-in-a-6well-plate-hela" >}}
 {{< pdf name="mammaliancells/2025-08-27-transfection-optimization-for-flow-cytometry-in-a-6well-plate-hela">}}
 
@@ -869,15 +861,7 @@ button-id="transfection-optimization-for-flow-cytometry-in-a-6well-plate-hela" >
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="1/3 DNA Transfection Efficiency" 
-button-id="dna-transfection-efficiency" >}}
-{{< pdf name="mammaliancells/2025-08-28-13-dna-transfection-efficiency">}}
-
-{{< /pdf >}}
-{{< /protocol-content >}}
-
-{{< protocol-content 
-name="HeLa mitoEGFP/EGFP-mCherry Starvation experiment in EBSS" 
+name="CONFOCAL MICROSCOPY: mitoEGFP; EGFP-mCherry Transfection under EBSS Starvation in HeLA cells" 
 button-id="hela-mitoegfpegfp-mcherry-starvation-experiment-in-ebss" >}}
 {{< pdf name="mammaliancells/2025-08-30-hela-mitoegfpegfp-mcherry-starvation-experiment-in-ebss">}}
 
@@ -885,23 +869,7 @@ button-id="hela-mitoegfpegfp-mcherry-starvation-experiment-in-ebss" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="RB A1E and RB HA microscopy" 
-button-id="rb-a1e-and-rb-ha-microscopy" >}}
-{{< pdf name="mammaliancells/2025-09-03-rb-a1e-and-rb-ha-microscopy">}}
-
-{{< /pdf >}}
-{{< /protocol-content >}}
-
-{{< protocol-content 
-name="*Repebody* Transfection FACS" 
-button-id="repebody-transfection-facs" >}}
-{{< pdf name="mammaliancells/2025-09-03-repebody-transfection-facs">}}
-
-{{< /pdf >}}
-{{< /protocol-content >}}
-
-{{< protocol-content 
-name="Transfection RB deg and targets cell lysis and WB" 
+name="Western Blot: P62 degradation" 
 button-id="transfection-rb-deg-and-targets-cell-lysis-and-wb" >}}
 {{< pdf name="mammaliancells/2025-09-03-transfection-rb-deg-and-targets-cell-lysis-and-wb">}}
 
@@ -909,7 +877,7 @@ button-id="transfection-rb-deg-and-targets-cell-lysis-and-wb" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="MICROSCOPY: Single transfection TARGETS" 
+name="MICROSCOPY 1#: Single transfection TARGETS" 
 button-id="microscopy-single-transfection-targets" >}}
 {{< pdf name="mammaliancells/2025-09-09-microscopy-single-transfection-targets">}}
 
@@ -925,7 +893,7 @@ button-id="western-blot-of-the-expression-of-target-egfp-mcherry-egfp-mch-fis-mc
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="#1 FACS - NO DEG + NO STARVATION" 
+name="FACS: Targets EGFP-mCherry, EGFP-mCherry-FIS, mCherry-EGFP-FIS in HeLa cells" 
 button-id="facs-no-deg-no-starvation" >}}
 {{< pdf name="mammaliancells/2025-09-12-1-facs-no-deg-no-starvation">}}
 
@@ -941,7 +909,7 @@ button-id="microscopy-single-transfection-degraders" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="FACS/WB: *Repebody* degradation + EBSS" 
+name="FACS/WB: *Repebody* degradation + EBSS treatment" 
 button-id="facswb-repebody-degradation-ebss" >}}
 {{< pdf name="mammaliancells/2025-09-18-facswb-repebody-degradation-ebss">}}
 
@@ -949,7 +917,7 @@ button-id="facswb-repebody-degradation-ebss" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="MICROSCOPY: Single transfection TARGETS I" 
+name="Microscopy 2# : Single transfection TARGETS" 
 button-id="microscopy-single-transfection-targets-i" >}}
 {{< pdf name="mammaliancells/2025-09-22-microscopy-single-transfection-targets-i">}}
 
