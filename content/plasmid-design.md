@@ -22,7 +22,7 @@ js: "plasmid-design.js"
 
 ## Retrons
 
-{{< plasmid-design >}}
+{{< plasmid-design id="iso" >}}
   {{< pd-carousel-item  
   Title="Backbone and resistance"
   img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
@@ -50,7 +50,7 @@ js: "plasmid-design.js"
   {{< /pd-carousel-item>}}
 {{< /plasmid-design >}}
 
-{{< plasmid-design >}}
+{{< plasmid-design id="" >}}
 This plasmid is missing one link
   {{< pd-carousel-item 
   Title="Backbone and resistance"
@@ -95,7 +95,7 @@ This plasmid is missing one link
 
 ## *Repebody*
 
-{{< plasmid-design >}}
+{{< plasmid-design id="srbexp" >}}
   This plasmid is missing some links
   {{< pd-carousel-item  
   Title="Backbone and Resistance, T7 promoter, T7 terminator, LacO, LacI, RBS"
@@ -114,7 +114,7 @@ This plasmid is missing one link
   {{< /pd-carousel-item>}}
 {{< /plasmid-design >}}
 
-{{< plasmid-design >}}
+{{< plasmid-design id="coexp" >}}
   This plasmid is missing some links
   {{< pd-carousel-item  
   Title="Backbone and Resistance, T7 promoter, T7 terminator, LacO, LacI, RBS"
@@ -136,7 +136,7 @@ This plasmid is missing one link
 
 ## Selection
 
-{{< plasmid-design >}}
+{{< plasmid-design id="" >}}
   This plasmid is missing some links
   {{< pd-carousel-item  
   Title="pKNT25 Backbone"
@@ -163,7 +163,7 @@ This plasmid is missing one link
   {{< /pd-carousel-item>}}
 {{< /plasmid-design >}}
 
-{{< plasmid-design >}}
+{{< plasmid-design id="" >}}
   This plasmid is missing some links
   {{< pd-carousel-item  
   Title="pUT18 Backbone"

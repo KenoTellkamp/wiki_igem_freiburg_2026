@@ -49,16 +49,16 @@ toc:
 ---
 
 ## ssDNA optimized *Repebody* characterization {#h2}
-This page will encompass the results characterizing the expression and binding of the unmodified *Repebody* and our derivative of it, the ssDNA-*Repebody*. Various different methods and experimental setups were used to analyze their behaviours with emphasis being put on reliable soluble expression in *E. coli* Bl21 (DE3) cells and binding specificity. 
+Here we present the results characterizing the expression and binding of the original, unmodified mCherry-binding *Repebody* [BBa_25X0LA8K](https://registry.igem.org/parts/bba-25x0la8k) and our engineered derivative of it, [BBa_25IQCJ3B](https://registry.igem.org/parts/bba-25iqcj3b), the ssDNA optimized mCherry-binding *Repebody*. Various different methods and experimental setups were used to analyze their behaviours with emphasis being put on reliable soluble expression in *E. coli* Bl21 (DE3) cells and binding specificity. 
 
 ### Expression {#h2-1}
 ##### Aim
-Determine optimal IPTG concentration and temperature for expression of ssDNA-*Repebody*, compare it to expression of unmodified-*Repebody* using *E. coli* Bl21 (DE3) cells.
-*Repebody* was cloned into the plasmid backbones pET303 and pCDF-DuetIso.
+Determine optimal IPTG concentration and temperature for expression of the ssDNA optimized mCherry-binding *Repebody*, compare it to expression of unmodified mCherry-binding *Repebody* using *E. coli* Bl21 (DE3) cells.
+The *Repebody* was cloned into the plasmid backbones pET303 and pCDF-DuetIso.
 
 ##### Experimental design
 The *Repebody* variants were cloned into the pET303 vector with a C-terminal 6xHis-Tag and transformed into *E. coli* BL21(DE3) cells.
-The cultures were incubated using 200 mL LB-medium in a 1 L flask containing ampicillin (100 µg/ml) at 37°C to an OD<sub>600</sub> between 0.5 and 0.6
+The cultures were incubated using 200 mL LB-medium in a 1 L flask containing ampicillin (100 µg/mL) at 37°C to an OD<sub>600</sub> between 0.5 and 0.6
 Four different concentrations of IPTG (0.1 mM, 0.4 mM, 0.7 mM, 1.0 mM) were tested at two different temperatures (18°C for 24 h, 25°C for 16 h) in 20 mL of culture flasks. The final OD<sub>600</sub> was measured of all cultures and used as an indicator for total cell amount. This OD<sub>600</sub> was then used to normalize the amount of cells taken out for all samples, in order to measure the expression per cell, and not per culture volume.
 After induction, cell pellets were lysed by sonication. Soluble and insoluble protein fractions were separated by centrifugation, and analyzed by SDS-PAGE and Western blotting with an anti-His antibody for detection of the *Repebody* and anti-RNA polymerase beta-subunit antibody as a loading control. For quantification, band intensities were analyzed with FIJI to evaluate optimal conditions.
 
@@ -79,7 +79,7 @@ alt="Quantitative evaluation of protein amounts in western blot using FIJI"
 caption="**Figure 2:** Quantitative evaluation of protein amounts using FIJI. Band intensities of supernatant were normalized to loading control in order to determine which expression condition had the highest yield per cell."
 >}}
 
-To obtain the protein amount per culture and not per cell, these values (Figure 2) must be multiplied by their respective final OD<sub>600</sub>
+To obtain the protein amount per culture and not per cell, these values (Figure 2) must be multiplied by their respective final OD<sub>600</sub>.
 
 This constitutes the following values:
 
@@ -101,71 +101,72 @@ caption="**Figure 4:** Western blot of insoluble fraction of ssDNA-*Repebody* ex
 ###### Comparison of ssDNA-*Repebody* to unmodified-*Repebody*
 
 To assess whether the ssDNA modification affected protein expression, the ssDNA-*Repebody* and unmodified-*Repebody* were expressed under identical conditions in *E. coli* BL21(DE3) cells using the pET303 vector. Inductions were performed with IPTG concentrations ranging from 0.1 to 1.0 mM at either 18°C for 24 hours or 25°C for 16 hours. Soluble fractions obtained after cell lysis and centrifugation were analyzed by SDS–PAGE and Western blotting using an anti-His antibody for *Repebody* detection.
+
 Both constructs produced a protein band at approximately 30 kDA, consistent with the expected molecular weight of the *Repebody* (Figure 5). Comparing the different IPTG concentrations and the two incubation temperatures revealed no significant differences in expression pattern and signal intensities between ssDNA-*Repebody* and unmodified-*Repebody* in the soluble fraction. The pellet fractions were not evaluated.
-This indicates that the ssDNA modification did not substantially alter the expression efficiency or solubility under the tested conditions.
+This indicates that the [ssDNA modification](https://registry.igem.org/parts/bba-25iqcj3b) did not substantially alter the expression efficiency or solubility under the tested conditions.
 
 
 {{< figure
-src="https://static.igem.wiki/teams/5672/figures/sds-page/pet303-srb-urb-testexp-soluble.webp"
-alt="Western blot of soluble fraction of ssDNA-*Repebody* and  unmod-*Repebody* expressed in *E. coli* BL21 (DE3) cells."
-caption="**Figure 5:** Western blot of soluble fraction of ssDNA-*Repebody* and  unmod-*Repebody* expressed in *E. coli* BL21 (DE3) cells. Detection was performed with an anti-His antibody."
+src="https://static.igem.wiki/teams/5672/figures/sds-page/pet303-srb-urb-testexp.webp"
+alt="Western blot of soluble fraction of ssDNA-*Repebody* and unmod-*Repebody* expressed in *E. coli* BL21 (DE3) cells."
+caption="**Figure 5:** Western blot of soluble fraction of ssDNA-*Repebody* and unmod-*Repebody* expressed in *E. coli* BL21 (DE3) cells. Detection was performed with an anti-His antibody."
 >}}
 
 ###### Expression in pCDF-DuetIso backbone
 
-In order to evaluate the compatibility of the pCDF-DuetIso backbone for ssDNA-*Repebody* expression, the construct was subcloned into this vector and expressed in *E. coli* BL21(DE3) cells. The pCDF-DuetIso plasmid <!-- (LINK - plasmid design) --> was specifically designed to function with the mutation system used to generate binding diversity variants. Expression tests were conducted under the same conditions as for the pET303 system, with varying IPTG concentrations (0.1–1.0 mM) and incubation temperatures (18°C for 24 hours and 25°C for 16 hours).
+In order to evaluate the compatibility of the pCDF-DuetIso backbone for ssDNA-*Repebody* expression, the construct was subcloned into this vector and expressed in *E. coli* BL21(DE3) cells. The [pCDFDuetIso plasmid](/freiburg/plasmid-design/#iso) was specifically designed to function with the mutation system used to generate binding diversity variants. Expression tests were conducted under the same conditions as for the pET303 system, with varying IPTG concentrations (0.1–1.0 mM) and incubation temperatures (18°C for 24 hours and 25°C for 16 hours).
 
 Western blot analysis of the soluble fractions revealed a clear band at approximately 30 kDa under all tested induction conditions (Figure 6), confirming consistent expression of the ssDNA-*Repebody* from the pCDF-DuetIso construct. Densitometric quantification of band intensities using FIJI software indicated a minor increase in expression levels with higher IPTG concentrations at both induction temperatures (Figure 7).
 
 Analysis of the insoluble fractions revealed the presence of the *Repebody* at the expected molecular weight, indicating that a small portion of the protein was present in aggregated form or inclusion bodies (Figure 8). However, the soluble fraction displayed a much stronger signal, demonstrating that the majority of the ssDNA-*Repebody* was produced as a soluble cytosolic protein.
 
-Together these results demonstrate the successful expression of the ssDNA-*Repebody* within the pCDF-DuetIso system and validate its functionality as an alternative expression platform for further experiments. 
+Together these results demonstrate the successful expression of the ssDNA-*Repebody* within the pCDFDuetIso system and validate its functionality as an alternative expression platform for further experiments. 
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/sds-page/pcdf-duetiso-srb-testexp-soluble.webp"
-alt="Western blot of soluble fraction of ssDNA-*Repebody* expressed in pCDF-DuetIso."
-caption="**Figure 6:** Western blot of soluble fraction of ssDNA-*Repebody* expressed in pCDF-DuetIso. Anti-RNA-polymerase antibody as loading control (top), and anti-His antibody staining to confirm protein expression (bottom)."
+alt="Western blot of soluble fraction of ssDNA-*Repebody* expressed in pCDFDuetIso."
+caption="**Figure 6:** Western blot of soluble fraction of ssDNA-*Repebody* expressed in pCDFDuetIso. Anti-RNA-polymerase antibody as loading control (top), and anti-His antibody staining to confirm protein expression (bottom)."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/bar-charts/pcdf-duetiso-fiji-barchart.webp"
 alt="Quantitative evaluation of protein amounts in western blot using FIJI software."
-caption="**Figure 7:** Quantitative evaluation of protein amounts using FIJI software. Band intensities of supernatant were normalized to the loading control. Shown expression levels in the soluble fraction of pCDF-DuetIso-ssDNA-*Repebody*."
+caption="**Figure 7:** Quantitative evaluation of protein amounts using FIJI software. Band intensities of supernatant were normalized to the loading control. Shown expression levels in the soluble fraction of pCDFDuetIso-ssDNA-*Repebody*."
 >}}
 
 {{< figure
-srce="https://static.igem.wiki/teams/5672/figures/sds-page/pcdf-duetiso-srb-testexp-pellet.webp"
-alt="Western blot of insoluble fraction of ssDNA-*Repebody* expressed in pCDF-DuetIso."
-caption="**Figure 8:** Western blot of insoluble fraction of ssDNA-*Repebody* expressed in pCDF-DuetIso. Anti-His antibody staining to confirm protein expression."
+src="https://static.igem.wiki/teams/5672/figures/sds-page/pcdf-duetiso-srb-testexp-pellet.webp"
+alt="Western blot of insoluble fraction of ssDNA-*Repebody* expressed in pCDFDuetIso."
+caption="**Figure 8:** Western blot of insoluble fraction of ssDNA-*Repebody* expressed in pCDFDuetIso. Anti-His antibody staining to confirm protein expression."
 >}}
 
-Overall, western blotting confirmed consistent cytosolic expression of both *Repebody* variants in pET303 vector and also ssDNA-*Repebody*  in pCDF-DuetIso vector, allowing further characterization and protein purification.
+Overall, western blotting confirmed consistent cytosolic expression of both *Repebody* variants in pET303 vector and also ssDNA-*Repebody*  in pCDFDuetIso vector, allowing further characterization and protein purification.
 
 ##### Conclusion
-The results demonstrate successful optimization of *Repebody* expression in *E. coli* BL21 (DE3) for both variants in the pET303 vector, as well as for the ssDNA-*Repebody* in pCDF-DuetIso vector. No major differences in protein expression or solubility were observed at 18°C or 25°C or at the various tested IPTG concentrations. Regarding the values used for expression of large culture volume, the ssDNA-*Repebody* in pET303 (Figure 1) was initially evaluated based on rough band size, resulting in picking 25°C / 0.4 mM as the optimal condition. Later, thorough investigation via densitometric (FIJI) evaluation shows minor differences in protein amounts, revealing that 25°C / 0.1 mM should have optimally been picked (Figure 3).
+The results demonstrate successful optimization of *Repebody* expression in *E. coli* BL21 (DE3) for both variants in the pET303 vector, as well as for the ssDNA-*Repebody* in pCDFDuetIso vector. No major differences in protein expression or solubility were observed at 18°C or 25°C or at the various tested IPTG concentrations. Regarding the values used for expression of large culture volume, the ssDNA-*Repebody* in pET303 (Figure 1) was initially evaluated based on rough band size, resulting in picking 25°C / 0.4 mM as the optimal condition. Later, thorough investigation via densitometric (FIJI) evaluation shows minor differences in protein amounts, revealing that 25°C / 0.1 mM should have optimally been picked (Figure 3).
 
 Western blot analyses confirmed that the *Repebody* was predominantly present in the soluble fraction, which indicates that it was properly folded and that aggregation was reduced under these conditions.
-A comparison with the unmodified *Repebody* revealed no significant differences in soluble expression levels, suggesting that the ssDNA modification does not impair protein expression or solubility. These findings confirms that the engineered modification is compatible with the *E. coli* expression system.
-Subcloning of the ssDNA-*Repebody* into the pCDF-DuetIso vector, showing consistent expression as soluble protein, further validated the expression flexibility of this construct across plasmid backbones.
+A comparison with the unmodified *Repebody* revealed no significant differences in soluble expression levels, suggesting that the [ssDNA modification](https://registry.igem.org/parts/bba-25iqcj3b) does not impair protein expression or solubility. These findings confirms that the engineered modification is compatible with the *E. coli* expression system.
+Subcloning of the ssDNA-*Repebody* into the pCDFDuetIso vector, showing consistent expression as soluble protein, further validated the expression flexibility of this construct across plasmid backbones.
 
 ### Binding {#h2-2}
-To test the binding of both the ssDNA-*Repebody* and the unmodified-*Repebody* to its target mCherry, we performed pulldown assays and gel filtration chromatography. Emphasis was also placed on testing the specificity of our newly designed ssDNA-*Repebody*, by investigating  its interactions with EGFP and mTagBFP2. Since these proteins share structural similarities to mCherry, the absence of binding by the *Repebody* variants serves as a strong indicator of specificity. Previously, the unmodified-*Repebody* revealed an almost equal affinity toward mCherry and mOrange [1], motivating us to test the affinity toward other beta-barrel-structured fluorescent proteins as well.
+To test the binding of both the [ssDNA-*Repebody*](https://registry.igem.org/parts/bba-25iqcj3b) and the [unmodified-*Repebody*](https://registry.igem.org/parts/bba-25x0la8k) to its target mCherry, we performed pulldown assays and gel filtration chromatography. Emphasis was also placed on testing the specificity of our newly designed ssDNA-*Repebody*, by investigating  its interactions with EGFP and mTagBFP2. Since these proteins share structural similarities to mCherry, the absence of binding by the *Repebody* variants serves as a strong indicator of specificity. Previously, the unmodified-*Repebody* revealed an almost equal affinity toward mCherry and mOrange <a class="ref" href="#ref1">[1]</a>, motivating us to test the affinity toward other beta-barrel-structured fluorescent proteins as well.
 
 #### Co-expression pulldown
 ##### Aim
 Next, we focused on demonstrating the binding of both *Repebody* variants to mCherry following co-expression in the same cell, and test whether they can also bind EGFP.
 
 ##### Experimental design
-To test the interaction, we designed four expression plasmids based on the pCDF-Duet1 backbone. 
+To test the interaction, we designed four expression [plasmids](/freiburg/protocols/#h2-2) based on the pCDFDuet1 backbone. 
 Each carries two coding sequences:
 <ul>
-<li>plG-113: ssDNA-*Repebody*-6xHis + mCherry-HA</li>
+<li><a href="/freiburg/plasmid-design/#coexp">plG-113</a>: ssDNA-*Repebody*-6xHis + mCherry-HA</li>
 <li>plG-114: ssDNA-*Repebody*-6xHis + EGFP-HA</li>
 <li>plG-116: unmodified-*Repebody*-6xHis + mCherry-HA</li>
 <li>plG-117: unmodified-*Repebody*-6xHis + EGFP-HA</li>
 </ul>
 
-All constructs were expressed under the optimized conditions previously identified (Figure 1, 25 °C, 0.4 mM IPTG, 16 h). After harvest by centrifugation, the cells were lysed by sonication, and the soluble fraction was applied to a Ni-NTA spin column to capture the His-tagged *Repebody*. If binding occurred, co-expressed mCherry-HA should be retained and detectable in the elution fractions by western blotting using an anti-HA antibody. EGFP-HA served as a non-binding control.
+All constructs were expressed under the optimized conditions previously identified (Figure 1, 25 °C, 0.4 mM IPTG, 16 h). After harvest by centrifugation, the cells were lysed by sonication, and the soluble fraction was applied to a Ni-NTA spin column to capture the His-tagged *Repebody*. If binding occurred, co-expressed [mCherry-HA](https://registry.igem.org/parts/bba-25gr2jdm) should be retained and detectable in the elution fractions by western blotting using an anti-HA antibody. [EGFP-HA](https://registry.igem.org/parts/bba-25t0ia49) served as a non-binding control.
 
 ##### Results
 The HA blot (Figure 9) revealed the presence of mCherry-HA in the elution fraction when co-expressed with both *Repebody* variants. In contrast, no HA signal was detected when EGFP-HA was co-expressed.
@@ -178,28 +179,29 @@ caption="**Figure 9:** Western blot of the elution fractions obtained after Ni-N
 
 ##### Conclusion
 The Western blot supports the specific interaction between *Repebody* and mCherry (Figure 9).
+
 As the proteins were co-expressed in the same cell and loaded directly onto the column after the soluble fraction was separated from the cell debris pellet, it can be concluded that interaction  between mCherry-HA and *Repebody* occurs directly in cytoplasm.
 
 #### Pulldown with normalized EGFP and mCherry amounts
-##### Concentration measurement
+###### Concentration measurement
 ##### Aim
 Measure the concentration of mCherry-HA and EGFP-HA in their respective soluble fractions after cell lysis.
 
 ##### Experimental design
-To compare the affinity of the *Repebody* to mCherry  and/versus EGFP via a binding assay, the *Repebody* must be exposed to the same amount of molecules for both potential binding partners. Otherwise, no quantitative evaluation about the relative affinity, and thus the specificity can be made.
+To compare the affinity of the *Repebody* to mCherry  and/versus EGFP via a binding assay, the *Repebody* must be exposed to the same amount of molecules for both potential binding partners. Otherwise, no quantitative evaluation about the relative affinity, and thus the specificity, can be made.
 
-As a result, the following plasmids were used in subsequent pulldown experiments:
+As a result, the following [plasmids](/freiburg/protocols/#h2-2) were used in subsequent pulldown experiments:
 <ul>
-<li>pIG25-108: pET303_ssDNA-*Repebody*-6xHis</li>
+<li><a href="/freiburg/plasmid-design/#srbexp">pIG25-108</a>: pET303_ssDNA-*Repebody*-6xHis</li>
 <li>pIG25-110: pET303_mCherry-HA</li>
-<li>pIG25-111:pET303_EGFP-HA</li>
+<li>pIG25-111: pET303_EGFP-HA</li>
 <li>pIG25-15: pET303_mCherry-TEV-10xHis</li>
 <li>pIG25-01: pET303_EGFP-TEV-10xHis</li>
 </ul>
 
 *E. coli* Bl21 (DE3) cells were used for expression, the soluble fractions were obtained via sonication and centrifugation. For pIG25-15 and pIG25-01, the bacteria were cultivated in 800 ml total culture volume. After sonication and centrifugation, soluble fractions were purified via immobilized metal affinity chromatography (IMAC) and gel filtration (this purification was done by our secondary PI, Dr. Salavei, as was every gel filtration shown by us). With large volumes of highly pure samples, the concentration was measured via nanodrop, and the fluorescence for each concentration in a dilution series was measured via a plate reader (Figures 11 and 12). This approach provides a specific range of fluorescence intensity, in which we can determine the concentration of fluorescing proteins with reasonable accuracy.
 
-##### Results
+##### Results {#fluorstand}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/concentration-curves/mcherry-standard-curve.webp"
@@ -223,12 +225,12 @@ Using the linear (regression) equation and the fluorescence values of the solubl
 As these values differ by only ~2%, and mCherry and EGFP have almost the same molecular weight (~28 kDa), for future applications we assumed that the same lysate volume can be used to achieve nearly the same amount of the protein.
 
 
-##### Pulldown
+###### Pulldown
 ##### Aim
 Quantitatively compare the affinities of the ssDNA-*Repebody* binding to mCherry and EGFP, respectively.
 
 ##### Experimental design
-This experiment will be using the concentrations of mCherry-HA and EGFP-HA to attempt a quantitative evaluation of the relative binding affinity of the *Repebody*. The basic experimental setup is comparable to the pulldown with co-expressed samples. Here, the three proteins used for this binding assay were expressed individually in *E. coli* BL21 (DE3) cells with the plasmids pIG25-110, pIG25-111 and pIG25-108, as described in <!-- link to plasmid design page -->. In total, eight different input conditions were prepared to test binding across a range of target protein concentrations. The inputs were adjusted to give a final volume of 120 µl with PBS. Inputs 1-6 were designed to have increasing amounts of protein for the *Repebody* to bind to, whereas inputs 7 and 8 served as negative controls to assess the background binding of HA-tagged proteins to the Ni-NTA resin.
+This experiment will be using the concentrations of mCherry-HA and EGFP-HA to attempt a quantitative evaluation of the relative binding affinity of the *Repebody*. The basic experimental setup is comparable to the pulldown with co-expressed samples. Here, the three proteins used for this binding assay were expressed individually in *E. coli* BL21 (DE3) cells with the [plasmids](/freiburg/protocols/#h2-2) pIG25-110, pIG25-111 and [pIG25-108](/freiburg/plasmid-design/#srbexp). In total, eight different input conditions were prepared to test binding across a range of target protein concentrations. The inputs were adjusted to give a final volume of 120 µL with PBS. Inputs 1-6 were designed to have increasing amounts of protein for the *Repebody* to bind to, whereas inputs 7 and 8 served as negative controls to assess the background binding of HA-tagged proteins to the Ni-NTA resin.
 
 ##### Results
 Western blotting was used to analyze the elution and flow-through fraction for His- and HA-tagged proteins, respectively (Figure 13). Anti-His staining confirmed the presence of the *Repebody* in the elution fractions across all samples.
@@ -243,6 +245,7 @@ caption="**Figure 13:** Western Blot of elution fraction (anti-HA and anti-His) 
 The anti-HA staining of the elution fraction revealed the presence of mCherry-HA when co-loaded onto the column with the *Repebody*, indicating interaction between the two proteins (Figure 13). Some background binding of HA-tagged proteins to the Ni-NTA column was observed (visible in control lanes 7 and 8). But the signal intensity of lanes containing both *Repebody* and mCherry-HA (inputs 1–3) was substantially stronger than in the negative control (input 7). Interestingly, input 1, containing five times less mCherry-HA than input 7, still yielded a stronger signal. This suggests that the detected mCherry-HA was retained through interaction with the *Repebody* rather than non-specific binding to the resin.
 
 EGFP-HA was only detected in the elution fractions at higher input volumes (inputs 5 and 6), which indicates weaker binding compared to mCherry-HA (Figure 13). The observation that input 6 produced a slightly stronger band than input 8 (despite equal loading volumes) suggests that EGFP may also bind to the *Repebody*, albeit less efficiently than mCherry.
+
 The anti-HA western blotting of the flow-through fractions revealed residual mCherry-HA and EGFP-HA that did not bind to the *Repebody* or the Ni-NTA resin. As expected, the intensity of the flow-through bands increased with higher input volumes of each protein, reflecting the proportion of unbound protein passing through the column. This observation confirms that not all available mCherry-HA or EGFP-HA molecules interact with the *Repebody* under the tested conditions. Specifically, the stronger retention of mCherry-HA in the elutions corresponded with its reduced presence in the flow-through compared to EGFP-HA. This is consistent with the higher affinity binding of the *Repebody* to mCherry.
 
 The clarity of this result is compromised by the fact that there is background binding of the column to HA-tagged proteins, but the thickness of the bands from inputs 1-3 compared to the band from input 7 confirms that the presence of mCherry-HA in the elution fraction can not solely be explained by unspecific binding to the Ni-NTA column. This is especially true when considering that input 1 had five times less mCherry-HA molecules compared to input 7, yet produced a thicker band, indicating that the presence of mCherry-HA in the elution fraction is largely attributed to the *Repebody* binding mCherry-HA.
@@ -253,10 +256,10 @@ Anti-His blotting of the elution fractions confirmed the presence of the *Repebo
 
 ### Gel filtration {#h2-4}
 ##### Aim
-Analyze binding and specificity of the *Repebody* variants via gel filtrations
+Analyze binding and specificity of the *Repebody* variants via gel filtrations.
 
 ##### Experimental design
-Size exclusion chromatography separates proteins natively by hydrodynamic size using a porous material. Unlike gel electrophoresis using agarose or polyacrylamide, the matrix  is composed in such a way that its pores exclude larger proteins, causing them to elute faster. The continuous flow out of the column is monitored by a UV-VIS detector. Most proteins containing amino acids tyrosine, tryptophan or cystine could be detected at 280 nm, fluorescent proteins could be detected additionally at their excitation maximum. 
+Size exclusion chromatography, also called gel filtration, separates proteins natively by hydrodynamic size using a porous material. Unlike gel electrophoresis using agarose or polyacrylamide, the matrix  is composed in such a way that its pores exclude larger proteins, causing them to elute faster. The continuous flow out of the column is monitored by a UV-VIS detector. Most proteins containing amino acids tyrosine, tryptophan or cystine could be detected at 280 nm, fluorescent proteins could be detected additionally at their excitation maximum. 
 
 To analyze the binding between two proteins, each protein was first applied to the column individually to determine its elution volume. Subsequently, a mixture of both proteins was loaded onto the column. If the complex elutes at an earlier volume, this indicates an increased hydrodynamic size and therefore an interaction between the two proteins. If the elution volume remains unchanged, no interaction is observed.
 
@@ -273,74 +276,74 @@ To assess the specificity of the *Repebody*, the same experimental setup was rep
 
 
 {{< figure
-src=""
-alt=""
+src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/alone/mcherry.webp"
+alt="Gel filtration with purified mCherry-TEV-10xHis."
 caption="**Figure 14:** Gel filtration with purified mCherry-TEV-10xHis. Absorbance is measured at 280 nm (black) and at the excitation maximum of mCherry, 587 nm (red). Peak at around ~17 mL."
 >}}
 
 {{< figure
-src=""
-alt=""
+src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/combined/srb-mcherry-combined.webp"
+alt="Gel filtration with mixture of mCherry-TEV-10xHis and ssDNA-*Repebody* (molar ratio 1:2)."
 caption="**Figure 15:** Gel filtration with mixture of mCherry-TEV-10xHis and ssDNA-*Repebody* (molar ratio 1:2). The graph shows absorbance at 280 nm (black) and at the excitation maximum of mCherry, 587 nm (red). "
 >}}
 
 {{< figure
-src=""
-alt=""
+src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/alone/srb.webp"
+alt="Gel filtration with purified ssDNA-*Repebody*."
 caption="**Figure 16:** Gel filtration with purified ssDNA-*Repebody*. Absorbance is measured at 280 nm (black). Peak at around ~17 mL."
 >}}
 
 {{< figure
-src=""
-alt=""
+src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/alone/urb.webp"
+alt="Gel filtration with purified unmodified-*Repebody*."
 caption="**Figure 17:** Gel filtration with purified unmodified-*Repebody*. Absorbance is measured at 280 nm (black). Peak at around ~17 mL."
 >}}
 
 {{< figure
-src=""
-alt=""
+src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/overlays/srb-mcherry-overlay.webp"
+alt="Overlay of gel filtrations of ssDNA-*Repebody* and mCherry."
 caption="**Figure 18:** Overlay of gel filtration chromatograms recorded at 587 nm. The black trace represents mCherry alone, while the red trace shows the mixture of ssDNA-*Repebody* and mCherry (2:1 molar ratio). The mixture exhibits an earlier elution peak, indicating complex formation."
 >}}
 
 {{< figure
-src=""
-alt=""
+src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/overlays/urb-mcherry-overlay.webp"
+alt="Overlay of gel filtrations of unmodified-*Repebody* and mCherry."
 caption="**Figure 19:** Overlay of gel filtration chromatograms recorded at 587 nm. The black trace represents mCherry alone, while the red trace shows the mixture of unmodifed-*Repebody* and mCherry (2:1 molar ratio). The mixture exhibits an earlier elution peak, indicating complex formation."
 >}}
 
 {{< figure
-src=""
-alt=""
+src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/alone/egfp.webp"
+alt="Gel filtration with purified EGFP-TEV-10xHis."
 caption="**Figure 20:** Gel filtration with purified EGFP-TEV-10xHis. Absorbance is measured at 280 nm (black) and at the excitation maximum of EGFP, 488 nm (red). Peak at around ~17 ml"
 >}}
 
 {{< figure
-src=""
-alt=""
+src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/combined/srb-egfp-combined.webp"
+alt="Gel filtration with purified EGFP-TEV-10xHis and ssDNA-*Repebody*."
 caption="**Figure 21:** Gel filtration with purified EGFP-TEV-10xHis and ssDNA-*Repebody*. Absorbance is measured at 280 nm (black) and at the excitation maximum of EGFP 488 nm (green). Peak at around ~17 mL."
 >}}
 
 {{< figure
-src=""
-alt=""
+src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/combined/urb-egfp-combined.webp"
+alt="Chromatogram of gel filtration with purified EGFP-TEV-10xHis and unmodified-*Repebody*."
 caption="**Figure 22:** Chromatogram of gel filtration with purified EGFP-TEV-10xHis and unmodified-*Repebody*. Absorbance is measured at 280 nm (black) and at the excitation maximum of EGFP 488 nm (green). Peak at around ~17 mL."
 >}}
 
 {{< figure
-src=""
-alt=""
+src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/alone/mtagbfp2.webp"
+alt="Gel filtration with purified mTagBFP2-TEV-10xHis."
 caption="**Figure 23:** Gel filtration with purified mTagBFP2-TEV-10xHis. Absorbance is measured at 280 nm (black) and at the excitation maximum of mTagBFP2, 399 nm (blue). Peak at around ~16.5 mL."
 >}}
 
 {{< figure
-src=""
-alt=""
+src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/combined/mtagbfp2-srb-combined.webp"
+alt="Gel filtration with purified mTagBFP2-TEV-10xHis and ssDNA-*Repebody*."
 caption="**Figure 24:** Gel filtration with purified mTagBFP2-TEV-10xHis and ssDNA-*Repebody*. Absorbance is measured at 280 nm (black) and at the excitation maximum of mTagBFP2, 399 nm (blue). Peak at around ~16.5 mL."
 >}}
 
 {{< figure
-src=""
-alt=""
+src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/combined/mtagbfp2-urb-combined.webp"
+alt="Gel filtration with purified mTagBFP2-TEV-10xHis and unmodified-*Repebody*."
 caption="**Figure 25:** Gel filtration with purified mTagBFP2-TEV-10xHis and unmodified-*Repebody*. Absorbance is measured at 280 nm (black) and 399nm (blue). Peak at around ~16.5 mL."
 >}}
 
@@ -353,83 +356,93 @@ The standard Western Blot relies on antibodies to specifically detect proteins a
 
 Our project aims to explore *Repebodies* as an alternative to antibodies. *Repebodies* can be produced recombinantly in *E. coli*, far easier and also without the use of animals.
 
-In order to test the potential of the *Repebody* to replace standard antibodies for methods like Western blotting, we performed a Far Western blot. 
-Having established the binding of the *Repebody* to mCherry, this modification to the standard western blot was intended as a proof-of-concept for using *Repebodies* in protein detection workflows. In our case, we use *Repebodyies* instead of a primary antibody for target recognition. As our *Repebody* is labeled with a His-tag, it can then be detected with an anti-His antibody, which in turn are recognized by a standard anti-mouse-HRP-antibody, fused to a horseradish peroxidase for imaging via chemiluminescence. This detection sandwich, consisting of *Repebody* that binds the target protein, an anti-His antibody that binds the *Repebody*, and a secondary antibody that binds the anti-His antibody, serves as a proof of concept for the potential applications of the *Repebody* in a staple method of molecular biology, the western blot.
+In order to test the potential of the *Repebody* to replace standard antibodies for methods like Western blotting, we performed a Far Western blot (Figure 26).
+
+Having established the binding of the *Repebody* to mCherry, this modification to the standard western blot was intended as a proof-of-concept for using *Repebodies* in protein detection workflows. In our case, we use *Repebodies* instead of a primary antibody for target recognition. As our *Repebody* is labeled with a His-tag, it can then be detected with an anti-His antibody, which in turn are recognized by a standard anti-mouse-HRP-antibody, fused to a horseradish peroxidase for imaging via chemiluminescence. This detection sandwich, consisting of *Repebody* that binds the target protein, an anti-His antibody that binds the *Repebody*, and a secondary antibody that binds the anti-His antibody, serves as a proof of concept for the potential applications of the *Repebody* in a staple method of molecular biology, the western blot.
+
+{{< figure
+src="https://static.igem.wiki/teams/5672/figures/repebody/westernblot.svg"
+alt="Schematic of a far western blot."
+caption="**Figure 26:** Schematic of a far western blot. Uses standard western blot principles, but applies the Repebody first, which gets detected by an anti-His antibody, allowing detection by HRP-conjugated secondary antibodies."
+>}}
 
 ##### Experimental design
-The target proteins immobilized on the membrane were mCherry-HA and EGFP-HA from clarified lysates. The lysates were prepared following expression in *E. coli* BL21 (DE3) cells harboring the plasmids pIG25-110 and pIG25-111, respectively, as described in <!-- link to protocol […] -->. After expression, the cells were sonicated and centrifuged to obtain clarified lysates.
+The target proteins immobilized on the membrane were mCherry-HA and EGFP-HA from clarified lysates. The lysates were prepared following expression in *E. coli* BL21 (DE3) cells harboring the [plasmids]((/freiburg/protocols/#h2-2)) pIG25-110 and pIG25-111, respectively. After expression, the cells were sonicated and centrifuged to obtain clarified lysates.
+
 The ssDNA-*Repebody* was expressed in *E. coli* BL21 (DE3) cells using the plasmid pIG25-108 under optimized conditions (Figure 1; 25 °C, 0.4 mM IPTG, 16 h). The protein was purified via Ni-NTA spin column chromatography, and the elution fraction was used to prepare the blotting solution (PBS containing 3% BSA, 0.1% Tween 20, and 0.1% sodium azide) at a final protein concentration of approximately 1.1 mg/mL.
 
 ##### Results
 ###### Experiment 1
-Despite the presence of some nonspecific bands most likely from endogenous proteins (Figure 26), the first far-western blot represents a promising initial step toward employing the *Repebody* as an antibody-like reagent in standard western blotting. Notably, mCherry-HA produced a detectable signal, indicating that the *Repebody* can recognize its target in a blotting format.
+Despite the presence of some nonspecific bands most likely from endogenous proteins (Figure 27), the first far-western blot represents a promising initial step toward employing the *Repebody* as an antibody-like reagent in standard western blotting. Notably, mCherry-HA produced a detectable signal, indicating that the *Repebody* can recognize its target in a blotting format.
 
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/sds-page/farwb1.webp"
 alt="First attempt at a far-western blot."
-caption="**Figure 26:** First attempt at a far-western blot. (A) Membrane incubated with the *Repebody* blotting solution, followed by primary anti-His and HRP-conjugated secondary antibodies. (B) Control western blot probed with anti-His antibodies only. Lysates containing mCherry-HA and EGFP-HA were loaded onto SDS gel in undiluted form and at an 8-fold dilution."
+caption="**Figure 27:** First attempt at a far-western blot. (A) Membrane incubated with the *Repebody* blotting solution, followed by primary anti-His and HRP-conjugated secondary antibodies. (B) Control western blot probed with anti-His antibodies only. Lysates containing mCherry-HA and EGFP-HA were loaded onto SDS gel in undiluted form and at an 8-fold dilution."
 >}}
 
 ###### Experiment 2
-To validate the results, the experiment was repeated with Ponceau S staining prior membrane blocking and incubation with *Repebody* /antibody, and the *Repebody* blotting solution was loaded in the last lane as a negative control.
-Increasing the Tween-20 concentration in *Repebody* blotting solution improved binding specificity of the *Repebody*. However, a substantial loss of native proteins during transfer reduced the detectable signal (Figure 27). The appearance of signal for both mCherry-HA and EGFP-HA in the negative controls (Figures 28 and 29) limited the interpretability of these results. Although unintended, this observation may reflect structural similarities between mCherry and EGFP that promote weak cross-reactivity.
+To validate the results, the experiment was repeated with Ponceau S staining prior membrane blocking and incubation with *Repebody* and antibodies, and the *Repebody* blotting solution was loaded in the last lane as a negative control.
+
+Increasing the Tween-20 concentration in *Repebody* blotting solution improved binding specificity of the *Repebody*. However, a substantial loss of native proteins during transfer reduced the detectable signal (Figure 28). The appearance of signal for both mCherry-HA and EGFP-HA in the negative controls (Figures 29 and 30) limited the interpretability of these results. Although unintended, this observation may reflect structural similarities between mCherry and EGFP that promote weak cross-reactivity.
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/sds-page/farwb2-ponceau.webp"
 alt="Ponceau S staining of the membrane prior to incubation with any blotting solution."
-caption="**Figure 27:** Ponceau S staining of the membrane prior to incubation with any blotting solution. The upper panel shows denatured samples. The thick bands correspond in size to mCherry-HA and EGFP-HA. The lower panel shows native samples prepared with SDS-PAGE loading buffer but kept on ice instead of being heated."
+caption="**Figure 28:** Ponceau S staining of the membrane prior to incubation with any blotting solution. The upper panel shows denatured samples. The thick bands correspond in size to mCherry-HA and EGFP-HA. The lower panel shows native samples prepared with SDS-PAGE loading buffer but kept on ice instead of being heated."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/sds-page/farwb2-denatured.webp"
 alt="Far western blot against denatured targets."
-caption="**Figure 28 (denatured samples):** (A) Far-western blot using the *Repebody* blotting solution. (B) Anti-HA staining confirming the presence of both mCherry-HA and EGFP-HA. (C) Anti-His staining used as a control."
+caption="**Figure 29 (denatured samples):** (A) Far-western blot using the *Repebody* blotting solution. (B) Anti-HA staining confirming the presence of both mCherry-HA and EGFP-HA. (C) Anti-His staining used as a control."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/sds-page/farwb2-native.webp"
 alt="Far western blot against native targets."
-caption="**Figure 29 (native samples):**  (A) Far-western blot using the *Repebody* blotting solution. (B) Anti-HA staining confirming the presence of both mCherry-HA and EGFP-HA. (C) Anti-His staining used as a control."
+caption="**Figure 30 (native samples):**  (A) Far-western blot using the *Repebody* blotting solution. (B) Anti-HA staining confirming the presence of both mCherry-HA and EGFP-HA. (C) Anti-His staining used as a control."
 >}}
 
 ###### Experiment 5
 The experiment was repeated with reduced transfer time and purified *Repebody* was used instead of blotting solution for the negative control blotting.
-This further improved experimental reliability. Negative controls behaved as expected, validating that the *Repebody* functions effectively as a blotting reagent (Figures 30 and 31). The increased signal observed for native samples following a shorter transfer time (reduced by half) suggests improved transfer efficiency. Interestingly, *Repebody* binding was specific under denaturing conditions but not under native ones—contrary to results from other assays performed under native conditions (pulldown and gel filtration), which indicated no interaction with EGFP.
+
+This further improved experimental reliability. Negative controls behaved as expected, validating that the *Repebody* functions effectively as a blotting reagent (Figures 31 and 32). The increased signal observed for native samples following a shorter transfer time (reduced by half) suggests improved transfer efficiency. Interestingly, *Repebody* binding was specific under denaturing conditions but not under native ones—contrary to results from other assays performed under native conditions (pulldown and gel filtration), which indicated no interaction with EGFP.
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/sds-page/farwb3-denatured.webp"
 alt="Far western blot against denatured targets."
-caption="**Figure 30 (denatured samples):** (A) Far-western blot using the *Repebody* blotting solution. (B) Anti-HA staining confirming the presence of both mCherry-HA and EGFP-HA. (C) Anti-His staining used as a control."
+caption="**Figure 31 (denatured samples):** (A) Far-western blot using the *Repebody* blotting solution. (B) Anti-HA staining confirming the presence of both mCherry-HA and EGFP-HA. (C) Anti-His staining used as a control."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/sds-page/farwb3-native.webp"
 alt="Far western blot against native targets."
-caption="**Figure 31 (native samples):** (A) Far-western blot using the *Repebody* blotting solution. (B) Anti-HA staining confirming the presence of both mCherry-HA and EGFP-HA. (C) Anti-His staining used as a control."
+caption="**Figure 32 (native samples):** (A) Far-western blot using the *Repebody* blotting solution. (B) Anti-HA staining confirming the presence of both mCherry-HA and EGFP-HA. (C) Anti-His staining used as a control."
 >}}
 
 ###### Experiment 4
-The transfer time was reduced further (by an additional 33%), however even samples diluted 1:4 showed a detectable signal under native conditions and a strong signal when denatured (Figures 32 and 33). With all controls functioning properly, this final experiment supports the reproducibility of the previous results and benefits from the use of samples with known concentrations (Figures 11 and 12), allowing for semi-quantitative estimation of *Repebody* affinities toward mCherry and EGFP.
+The transfer time was reduced further (by an additional 33%), however even samples diluted 1:4 showed a detectable signal under native conditions and a strong signal when denatured (Figures 33 and 34). With all controls functioning properly, this final experiment supports the reproducibility of the previous results and benefits from the use of samples with known concentrations [(Figures 11 and 12)](/freiburg/results/#fluorstand), allowing for semi-quantitative estimation of *Repebody* affinities toward mCherry and EGFP.
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/sds-page/farwb4-denatured.webp"
 alt="Far western blot against denatured targets."
-caption="**Figure 32 (denatured samples):** (A) Far-western blot using the *Repebody* blotting solution. (B) Anti-HA staining confirming the presence of both mCherry-HA and EGFP-HA. (C) Anti-His staining used as a control."
+caption="**Figure 33 (denatured samples):** (A) Far-western blot using the *Repebody* blotting solution. (B) Anti-HA staining confirming the presence of both mCherry-HA and EGFP-HA. (C) Anti-His staining used as a control."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/sds-page/farwb4-denatured.webp"
 alt="Far western blot against native targets."
-caption="**Figure 33 (native samples):** (A) Far-western blot using the *Repebody* blotting solution. (B) Anti-HA staining confirming the presence of both mCherry-HA and EGFP-HA. (C) Anti-His staining used as a control."
+caption="**Figure 34 (native samples):** (A) Far-western blot using the *Repebody* blotting solution. (B) Anti-HA staining confirming the presence of both mCherry-HA and EGFP-HA. (C) Anti-His staining used as a control."
 >}}
 
-##### Conclusion
+##### Conclusion and Outlook
 The far-western blot experiments demonstrate that a single Ni-NTA purification step produces a *Repebody* preparation suitable for use as a functional blotting reagent when expressed in *E. coli* BL21 (DE3) cells. The purified *Repebody* remained stable and active at least 1.5 weeks across multiple applications. Interestingly, native EGFP was detected despite pulldown and gel-filtration assays showing little to no interaction, suggesting that the extended incubation time used in the far-western blot (3 h) may permit accumulation of weak or transient binding. While the *Repebody* displays high affinity for mCherry, weak residual affinity for EGFP could account for this observation.
 
 Future work should include quantitative determination of *Repebody* affinities toward mCherry, EGFP, and mTagBFP2 using kinetic methods such as fluorescence polarization or biolayer interferometry. Engineering approaches could further enhance applicability, for example by fusing the *Repebody* to an antibody constant region recognized by existing secondary antibodies or directly to horseradish peroxidase to enable single-step detection.
 
-Overall, ssDNA- and unmodified *Repebody* variants were successfully expressed and purified in soluble form from *E. coli*. Pulldown, gel-filtration, and far-western blot assays consistently verified specific target recognition, highlighting the potential of *Repebodies* as versatile, antibody-mimetic protein binders with broad biotechnological relevance.
+Overall, [ssDNA optimized](https://registry.igem.org/parts/bba-25iqcj3b) and [unmodified mCherry-binding *Repebody*](https://registry.igem.org/parts/bba-25x0la8k) variants were successfully expressed and purified in soluble form from *E. coli*. Pulldown, gel-filtration, and far-western blot assays consistently verified specific target recognition, highlighting the potential of *Repebodies* as versatile, antibody-mimetic protein binders with broad biotechnological relevance.
 
 ## Retrons {#h3}
 ### pCDFDuetIso {#h3-1}
