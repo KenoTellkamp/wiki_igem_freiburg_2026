@@ -680,8 +680,7 @@ button-id="pcr-test-for-pcdfduetisorb-primers" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="pcr test for pcdfduetiso:rb primers qualitatively
-test retron integration I - - minprepped sample" 
+name="pcr test for pcdfduetiso:rb primers qualitatively test retron integration I - minprepped sample" 
 button-id="pcr-test-for-pcdfduetisorb-primers-qualitatively-test-retron-integration-i-minprepped-sample" >}}
 {{< pdf name="retron/2025-09-03-pcr-test-for-pcdfduetisorb-primers-qualitatively-test-retron-integration-i-minprepped-sample">}}
 
