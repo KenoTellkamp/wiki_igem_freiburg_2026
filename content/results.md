@@ -504,8 +504,8 @@ caption="**Figure 1:** Selection of M63/Maltose plates used in BACTH essay after
 The results of the BACTH assay are summarized in table 1: 
 
 <p id="table-caption">
-<strong>Table 1:</strong> Results of the BACTH assays.** pKNT25-unmodified-*Repebody* (N-unmodified-*Repebody*) pKT25-unmodified-*Repebody* (C-unmodified-*Repebody*), pKNT25-ssDNA-optimized-*Repebody* (N-ssDNA-*Repebdy*) and
-pKT25-ssDNA-optimized-*Repebody* (C-ssDNA-*Repebdy*), were co-transformed with either pUT18-mCherry (N-mCherry), pUT18-EGFP (N-EGFP), pUT18C-mCherry (C-mCherry) or pUT18C-EGFP (C-EGFP). The same was also done with a (GGS)3 linker. ‘/’ indicates the result of this assay was inconclusive. It is likely two samples have been mixed up.
+<strong>Table 1:</strong> Results of the BACTH assays. pKNT25-unmodified-<i>Repebody</i> (N-unmodified-<i>Repebody</i>) pKT25-unmodified-<i>Repebody</i> (C-unmodified-<i>Repebody</i>), pKNT25-ssDNA-optimized-<i>Repebody</i> (N-ssDNA-<i>Repebdy</i>) and
+pKT25-ssDNA-optimized-<i>Repebody</i> (C-ssDNA-<i>Repebdy</i>), were co-transformed with either pUT18-mCherry (N-mCherry), pUT18-EGFP (N-EGFP), pUT18C-mCherry (C-mCherry) or pUT18C-EGFP (C-EGFP). The same was also done with a (GGS)3 linker. ‘/’ indicates the result of this assay was inconclusive. It is likely two samples have been mixed up.
 </p>
 <table>
 	<tr>
@@ -581,8 +581,8 @@ pKT25-ssDNA-optimized-*Repebody* (C-ssDNA-*Repebdy*), were co-transformed with e
 </table>
 
 <p id="table-caption">
-<strong>Table 2:</strong> Results of the BACTH assays of the general controls.** pKNT25-unmodified-*Repebody* (N-unmodified-*Repebody*) pKT25-unmodified-*Repebody* (C-unmodified-*Repebody*), pKNT25-ssDNA-optimized-*Repebody* (N-ssDNA-*Repebdy*),
-pKT25-ssDNA-optimized-*Repebody* (C-ssDNA-*Repebdy*), pUT18-mCherry (N-mCherry), pUT18-EGFP (N-EGFP), pUT18C-mCherry (C-mCherry) and pUT18C-EGFP (C-EGFP), were co-transformed with pUT18C, pUT18, pKNT25 or pKNT25. A positive control with pKT25-zip and pUT18C-zip was made. ‘/’ suggests that no assay was performed with this combination.
+<strong>Table 2:</strong> Results of the BACTH assays of the general controls. pKNT25-unmodified-<i>Repebdy</i> (N-unmodified-<i>Repebdy</i>) pKT25-unmodified-<i>Repebdy</i> (C-unmodified-<i>Repebdy</i>), pKNT25-ssDNA-optimized-<i>Repebdy</i> (N-ssDNA-<i>Repebdy</i>),
+pKT25-ssDNA-optimized-<i>Repebdy</i> (C-ssDNA-<i>Repebdy</i>), pUT18-mCherry (N-mCherry), pUT18-EGFP (N-EGFP), pUT18C-mCherry (C-mCherry) and pUT18C-EGFP (C-EGFP), were co-transformed with pUT18C, pUT18, pKNT25 or pKNT25. A positive control with pKT25-zip and pUT18C-zip was made. ‘/’ suggests that no assay was performed with this combination.
 </p>
 <table>
 	<tr>
@@ -724,7 +724,7 @@ The results of these experiments, shown in Table 3, were inconclusive. Around tw
 
 
 <p id="table-caption">
-<strong>Table 3:</strong>  LB replica plates, with X-Gal (40µg/ml), IPTG (0.5 mM), ampicillin (100 µg/ml) and kanamycin (25 µg/ml), of the serial dilution from selected construct combinations after approximately 18 hours of incubation at 30° C. pKT25-unmodified-*Repebody* (C-unmodified-*Repebody*), pKT25-ssDNA-modified-*Repebody*  (C-ssDNA-*Repebody*), pUT18-mCherry (C-mCherry), pUT18-EGFP (C-EGFP) were used. As well as the positive control with a leucine zipper and the negative control.
+<strong>Table 3:</strong>  LB replica plates, with X-Gal (40µg/ml), IPTG (0.5 mM), ampicillin (100 µg/ml) and kanamycin (25 µg/ml), of the serial dilution from selected construct combinations after approximately 18 hours of incubation at 30° C. pKT25-unmodified-<i>Repebdy</i> (C-unmodified-<i>Repebdy</i>), pKT25-ssDNA-modified-<i>Repebdy</i>  (C-ssDNA-<i>Repebdy</i>), pUT18-mCherry (C-mCherry), pUT18-EGFP (C-EGFP) were used. As well as the positive control with a leucine zipper and the negative control.
 </p>
 
 <table>
