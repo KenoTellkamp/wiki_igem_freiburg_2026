@@ -460,22 +460,22 @@ Results from inducing pCDFDuet1 and pCDFDuetIso using IPTG, measured by hourly s
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/fluorescentcurves/egfp-excitation-linear.svg"
 alt="Normalized EGFP emission intensity"
-caption="**Figure 1**: normalized EGFP emission intensity, plotted for each reaction condition over time."
+caption="**Figure 34**: normalized EGFP emission intensity, plotted for each reaction condition over time."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/fluorescentcurves/mcherry-excitation-linear.svg"
 alt="Normalized mCherry emission intensity"
-caption="**Figure 2**: Normalized mCherry emission intensity, plotted for each reaction condition over time."
+caption="**Figure 35**: Normalized mCherry emission intensity, plotted for each reaction condition over time."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/fluorescentcurves/egfp-emission-vs-mcherry-ratio-2-linear.svg"
 alt="Ratio between both fluorescent channels"
-caption="**Figure 3**: The ratio between both fluorescent channels was plotted against time for each sample. Control samples were omitted for clarity."
+caption="**Figure 36**: The ratio between both fluorescent channels was plotted against time for each sample. Control samples were omitted for clarity."
 >}}
 
-The measurement results from the induction cultures were plotted, and are displayed in figure [N]. In graph A, It can be seen that there is a consistent increase in emission and therefore protein concentration, with most samples generating EGFP at a similar rate, with a relatively large datapoint spread. Similarly to the values from the EGFP measurement, there is a relatively large spread in the measurement values for the mCherry fluorescence intensity displayed in graph B. The fluorescence values from pCDFDuet1 samples seem to be greater on average than those from pCDFDuetIso, but this cannot be said with confidence due to the aforementioned value spread. Finally, the quotient between the fluorescence intensities for EGFP and mCherry was calculated for all measurements, the values of which are shown in graph C. While there appears to be an initially large spread in the fluorescence ratios (t < 4), the ratios converge on two values as time progresses (t => 4), with the exception of the DuetIso 0.1 mM sample.
+The measurement results from the induction cultures were plotted, and are displayed in figures 34-36. In graph A, It can be seen that there is a consistent increase in emission and therefore protein concentration, with most samples generating EGFP at a similar rate, with a relatively large datapoint spread. Similarly to the values from the EGFP measurement, there is a relatively large spread in the measurement values for the mCherry fluorescence intensity displayed in graph B. The fluorescence values from pCDFDuet1 samples seem to be greater on average than those from pCDFDuetIso, but this cannot be said with confidence due to the aforementioned value spread. Finally, the quotient between the fluorescence intensities for EGFP and mCherry was calculated for all measurements, the values of which are shown in graph C. While there appears to be an initially large spread in the fluorescence ratios (t < 4), the ratios converge on two values as time progresses (t => 4), with the exception of the DuetIso 0.1 mM sample.
 From the normalized mCherry and EGFP fluorescence we can see that for each fluorescent reporter both pCDFDuet1 and pCDFDuetIso are able to produce similar amounts of protein. However, the low accuracy of this measurement prevents us from making any strong statements about the exact differences for each reporter, and it is also difficult to identify an optimal concentration of IPTG for the expression. <br>
 On the other hand, the ratio of EGFP and mCherry emission strength, appears to converge between different induction conditions, and remains relatively stable over time. The ratios of EGFP and mCherry emission intensity for either pCDFDuet1-EGFP-mCherry and pCDFDuetIso-EGFP-mCherry approach different values. This indicates that the expression strengths of the promoters have been influenced by converting pCDFDuet1 to pCDFDuetIso. However, as the quotient between the emission ratios of the two plasmids is not particularly large, having a measured value around 1.4, and we found that this was reproducible when we re-ran the experiment. Therefore, it can be concluded with some confidence that the expression strength ratio is slightly affected by using pCDFDuetIso instead of pCDFDuet1, but that this effect is not particularly strong.
 
@@ -519,8 +519,8 @@ Purified pMS366 plasmid DNA was serially diluted across a range from 10 ng to 
 
 ###### Results
 s Ct values are highly sensitive to initial conditions and are largely arbitrary, we needed to establish standard curves using bacterial culture, containing pMS366 and purified pMS366 plasmid DNA, respectively. The mean Ct values of the technical replicates were plotted against the logarithmic concentration of the serial dilution of the sample. 
-Initially, it was our intention to use diluted pMS366 overnight culture as a template. However, this approach produced inconsistent and variable data (Figure [M]).
-Miniprepped DNA provided consistent results (Figure N). 
+Initially, it was our intention to use diluted pMS366 overnight culture as a template. However, this approach produced inconsistent and variable data.
+Miniprepped DNA provided consistent results. 
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/retrons/pms-366-standard-curve-from-liquid-culturecurves.svg"
