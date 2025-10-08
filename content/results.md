@@ -1018,7 +1018,7 @@ At 38 hours pos-transfection, samples were prepared and measured using flow cyto
 
 #### Results
 {{< figure
-src="missing"
+src="https://static.igem.wiki/teams/5672/figures/facs-fused-targets.avif"
 alt="missing"
 caption="**Figure X+7**: Flow cytometry analysis of EGFP and mCherry fluorescence of EGFP-mCherry (A) and mCherry-EGFP-Fis1 (B). Each dot in the presented dot plot represents one live single cell. X-axis: fluorescence intensity of EGFP (green channel). Y-axis: fluorescence intensity of mCherry (red channel). The plot is divided into four quadrants reflecting different expression profiles: Q3 (upper left) represents EGFP-negative, mCherry-positive cells (mCherry only); Q2 (upper right) represents EGFP-positive, mCherry-positive cells (co-expression of both fluorophores); Q1 (lower right) represents EGFP-positive, mCherry-negative cells (EGFP only); and Q4 (lower left) represents non-fluorescence."
 >}}
