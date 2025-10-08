@@ -57,7 +57,7 @@
 {
     left: 80%;
     top: 25%;
-    content: "C-Terminal Cap";
+    content: "C-terminal Cap";
 }
 
 .vlr-info-repeats:hover::before
@@ -71,14 +71,14 @@
 {
     left: 100%;
     top: 40%;
-    content: "N-Terminal Cap";
+    content: "N-terminal Cap";
 }
 
 .rb-info-c-terminal:hover::before
 {
     left: 110%;
     top: 25%;
-    content: "C-Terminal Cap";
+    content: "C-terminal Cap";
 }
 
 .rb-info-repeats:hover::before
@@ -92,7 +92,7 @@
 {
     left: 100%;
     top: 40%;
-    content: "N-Terminal Cap";
+    content: "N-terminal Cap";
 }
 
 .retron-info:hover::before
