@@ -2,7 +2,7 @@ function nextQuestion(node, questions, answers)
 {
     if (typeof secretMode === 'undefined') // so i can push without having to remove all questions/answers
     {
-        secretMode = true;
+        secretMode = false;
     }
     questions = questions.split("/");
     answers = answers.split("/");
