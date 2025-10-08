@@ -57,7 +57,7 @@ This plasmid is missing one link
   img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp" 
   Plasmid-name="pMS366"
   href="../" >}}
-  This plasmid is a low-copy, temperature sensitive backbone designed to allow retron-based recombineering. Since recombineering is not supposed to take place without regulation, the strict arabinose induction system is included in order to express the retron machinery. The low-copy pSC101 origin of replication is used for this plasmid, since it was determined <a class=”ref” href="#Ref1">[1]</a> that this is optimal for expressing the retron for recombineering. This ORI requires the Rep101 protein for copy number control, which denatures at around 37˚C, further drastically reducing the copy number of the plasmid. This plasmid is expressed in bMS.356 *E. coli* cells, in order to allow for optimal ssDNA and non-coding RNA (ncRNA) expression. 
+  This plasmid is a low-copy, temperature sensitive backbone designed to allow retron-based recombineering. Since recombineering is not supposed to take place without regulation, the strict arabinose induction system is included in order to express the retron machinery. The low-copy pSC101 origin of replication is used for this plasmid, since it was determined <a class=”ref” href="#Ref1">[1]</a> that this is optimal for expressing the retron for recombineering. This ORI requires the Rep101 protein for copy number control, which denatures at around 37˚C, further drastically reducing the copy number of the plasmid. This plasmid is expressed in bMS.346 *E. coli* cells, in order to allow for optimal ssDNA and non-coding RNA (ncRNA) expression. 
   {{< /pd-carousel-item>}}
 
   {{< pd-carousel-item 
