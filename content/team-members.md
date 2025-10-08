@@ -130,7 +130,7 @@ js: "team-members.js"
         answers="It's great seeing motivated students bring their own projects to life and shape it with their bold, creative ideas. I also love connecting with them and being part of that journey./A Rubik's Cube!" 
         Zoom="1.2" >}}
         {{< member-introduction-left Name="Niels Geipel" 
-        src="https://static.igem.wiki/teams/5672/humanpractices/stare.webp" 
+        src="https://static.igem.wiki/teams/5672/membersintroduction/introductionpictures/niels-1.webp" 
         questions="Why did you join iGEM?/What's your favorite way to procrastinate?" 
         answers="I previously participated and it sparked my interest in synthetic biology. Now I wanted to follow the journey of a new team from the advisors perspective. My aim was to learn, from how they tell their own, different story./Hiking all day to be too exhausted for work later." 
         Zoom="1.4" >}}
