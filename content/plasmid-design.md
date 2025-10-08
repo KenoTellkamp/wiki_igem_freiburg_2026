@@ -74,7 +74,7 @@ js: "plasmid-design.js"
 
   {{< pd-carousel-item 
   Title="pMS366-RiboJRet"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp" 
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pms366-riboj-ret.svg" 
   Plasmid-name="plG25-22"
   href="/freiburg/protocols/#h2-2" >}}
   This variant of pMS366 was designed for two purposes. Firstly, to demonstrate the capability of the retron system to modify a specific DNA region. Secondly, to investigate the functionality of the [RiboJ self-cleaving ribozyme](https://registry.igem.org/parts/bba-k4216041) and its effect on the retron ssDNA’s recombination compared to a plasmid without RiboJ. The [retron ncRNA in this plasmid](https://registry.igem.org/parts/bba-25rswby3) is designed to generate a ssDNA fragment that anneals to a known non-coding region close to the ORI. We used this sequence as a primer binding site for our qPCR readout to [measure the strength of the retron recombineering system](/freiburg/results/#h3).
@@ -82,7 +82,7 @@ js: "plasmid-design.js"
 
   {{< pd-carousel-item 
   Title="pMS366-double"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp" 
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pms366-singe-double.svg" 
   Plasmid-name="plG25-22"
   href="/freiburg/protocols/#h2-2" >}}
   In order to test the retron recombineering system against our gene of interest, we engineered a pMS366 derivative containing retron ncRNAs that target the *Repebody*'s repeat region. This allows us to exchange one repeat variant with another. Here, we introduced two different ncRNA sequences, [LRRV targeting retron 1](https://registry.igem.org/parts/bba-25dcbaz7) and [LRRV targeting retron 2](https://registry.igem.org/parts/bba-254txzj8), each of which causes a mutation in the repeats and thereby generating  different *Repebody* variants. This particular setup is intended to demonstrate a key feature of our approach: the ability to introduce substantial variability into the *Repebody* by inserting a variable number of ncRNAs. With this we can create a vast library of possible *Repebodies*.  
