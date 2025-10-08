@@ -47,13 +47,13 @@ toc:
       - id: "h5-1"
         text: "Historical Background"
       - id: "h5-2"
-        text: "Ubiquitin–Proteasome System–Based Approaches"
+        text: "UPS–based"
       - id: "h5-3"
-        text: "Autophagy–Lysosomal Pathway (ALP)"
+        text: "ALP-based"
       - id: "h5-4"
-        text: "The Nanobody-based P62 Degradation Factory (PDF-Bin)"
+        text: "p62-induced degradation"
       - id: "h5-5"
-        text: "Tackling the challenges - Our project"
+        text: "Tackling the challenges"
   - id: "h6"
     text: "Implementation"
     subpoints:
@@ -139,14 +139,11 @@ toc:
   Finally, to demonstrate the practical value of our engineered *Repebodies*, we applied them in [standard lab assays](/freiburg/results/#h2) and extended their application to targeted protein [degradation in mammalian cells](/freiburg/description/#6).
 
 ## Retrons {#h3}
-  I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
-  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
-  Let them all be individuals. We'll put some happy little leaves here and there. These things happen automatically.
-  All you have to do is just let them happen. Everyone wants to enjoy the good parts - but you have to build the framework first. 
-  Let's do that again. I'm gonna start with a little Alizarin crimson and a touch of Prussian blue. 
-  The very fact that you're aware of suffering is enough reason to be overjoyed that you're alive and can experience it. If you do too much it's going to lose its effectiveness. 
-  If you don't think every day is a good day - try missing a few. You'll see. In life you need colors. Fluff it up a little and hypnotize it. We can fix anything. Automatically, 
-  all of these beautiful, beautiful things will happen. There we go. Look at them little <a id="stickbug" href="https://www.youtube.com/watch?v=rsDTJpsjxgs"title=";)">rascals</a>.
+A key challenge in synthetic biology that we are confronting is generating targeted, confined mutations, instead of relying on a global, uncontrolled and stochastic mutation rate. Some natural systems address this problem, of creating large amounts of variants of a single, functional gene. For example vertebrates create enormous diversity in their immune receptors through complex multi-enzyme systems, however for this reason among others, transposing this system into E. coli or another prokaryotic cell would be too complex.
+We want something simpler.  A stand-alone system that exploits the benefits of E. coli as a genetically-tractable, fast growing, experimental workhorse
+
+Since early on in the project, we were motivated to design a platform to create confined variability within specific regions of a consensus sequence. mimicking the results of immune system processes, but using prokaryote-friendly machinery.
+Conceptually this meant maintaining conserved structural sites, while allowing delimitated regions to vary between individual bacteria. For scaffolds such as Repebodies, composed of repeating modular motifs as long as a controllable system for site-specific mutagenesis can be found there is potential that by targeting a repeating sequence a scalable mechanism to generate large combinatorial libraries becomes possible.
 
 ### *Repebodies* and ssDNA recombination {#h3-1}
   I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
@@ -178,7 +175,7 @@ toc:
   If you don't think every day is a good day - try missing a few. You'll see. In life you need colors. Fluff it up a little and hypnotize it. We can fix anything. Automatically, 
   all of these beautiful, beautiful things will happen. There we go. Look at them little <a id="stickbug" href="https://www.youtube.com/watch?v=rsDTJpsjxgs"title=";)">rascals</a>.
 
-### Conclusion - Why retrons matter for our project {#3-4}
+### Conclusion - Why retrons matter for our project {#h3-4}
   I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
   Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
   Let them all be individuals. We'll put some happy little leaves here and there. These things happen automatically.
@@ -198,6 +195,11 @@ toc:
   The BACTH system uses only the catalytic domain and the calmodulin-binding site of the adenylate cyclase. The hemolytic domain of the toxin is excluded. It was discovered that the catalytic and calmodulin binding sites, also called T25 and T18 respectfully, can be separated into two inactive subunits, inactivating the adenylate cyclase. If both subunits are put in close proximity the enzymatic activity is restored. The BACTH system takes advantage of this by fusing the two subunits to proteins of interest. If the proteins, also called ‘prey’ and ‘bait’, interact, functional complementation occurs and the adenylate cyclase synthesizes cAMP from ATP <a class=”ref” href="#selection-ref2">[18]</a>.
 
   In *E. coli*, cAMP can bind to the cAMP receptor protein (CRP), also known as catabolite activator protein (CAP). The cAMP-CRP complex can bind to specific DNA sequences and act as a transcription activator <a class=”ref” href="#selection-ref3">[19]</a>. Among other processes the cAMP-CRP complex can also activate the lactose and maltose operons, allowing for these sugars to be metabolized <a class=”ref” href="#selection-ref2">[18]</a>. Therefore, one can monitor protein-protein interactions by assessing the ability of engineered E. coli cells, lacking their native adenylate cyclase, to metabolize sugars such as lactose or maltose.
+
+  {{< figure 
+  src="https://static.igem.wiki/teams/5672/figures/bacth/two-hybrid-system.svg" 
+  alt="BACTH-system" 
+  caption="**Figure X-2**: Functionality of the BACTH system: adenylate cyclase is split in two subunits preventing production of cAMP. Successful binding of pray to bait reconstitutes adenylate cyclase activity. Production of cAMP activates lac-operon dependent reporter gene.">}}
 
 #### Protein interaction - reporter gene activation {#h4-1-1}
   In order to test whether two proteins interact, they are each fused to one of the subunits. These fusion proteins are introduced into an *E. coli* strain that lacks its endogenous adenylate cyclase. Such bacteria are unable to use lactose or maltose as an energy source, since cAMP is needed to express the necessary genes. If the proteins fused to the adenylate cyclase subunits interact, cAMP is produced, enabling the expression of proteins under control of the lactose or maltose operon. Different readout assays can be used to detect the activation of these operons <a class=”ref” href="#selection-ref2">[18]</a>. 
@@ -224,7 +226,7 @@ toc:
   {{< figure 
   src="https://static.igem.wiki/teams/5672/figures/surfacepresentation/ferritin1.svg" 
   alt="Basic structure of a VLR protein" 
-  caption="**Fig. X-1**: Magnetic particle being pulled on by a magnet.">}}
+  caption="**Figure X-2**: Magnetic particle being pulled on by a magnet.">}}
 
   To implement a novel selection approach we plan to modify the magnetic *E. coli* described in this article by attaching the target antigen on their surface via a SpyTag/SpyCatcher-system. In turn, another strain of bacteria, expressing our randomized *Repebodies* on their surface, would be able to bind the target antigen, depending on their *Repebodies* binding affinity (see Fig. X below). 
 
