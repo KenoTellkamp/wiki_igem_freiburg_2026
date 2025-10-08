@@ -517,31 +517,31 @@ pKT25-ssDNA-optimized-<i>Repebody</i> (C-ssDNA-<i>Repebdy</i>), were co-transfor
 	</tr>
 	<tr>
 		<td>N-unmodified-<i>Repebody</i></td>
-		<td>-</td>
-		<td>-</td>
-		<td>-</td>
-		<td>-</td>
+		<td style="text-align: center; vertical-align: middle;">-</td>
+		<td style="text-align: center; vertical-align: middle;">-</td>
+		<td style="text-align: center; vertical-align: middle;">-</td>
+		<td style="text-align: center; vertical-align: middle;">-</td>
 	</tr>
 	<tr>
 		<td>C-unmodified-<i>Repebody</i></td>
-		<td>-</td>
-		<td>-</td>
-		<td>+</td>
-		<td>-</td>
+		<td style="text-align: center; vertical-align: middle;">-</td>
+		<td style="text-align: center; vertical-align: middle;">-</td>
+		<td style="text-align: center; vertical-align: middle;">+</td>
+		<td style="text-align: center; vertical-align: middle;">-</td>
 	</tr>
 	<tr>
 		<td>N-ssDNA-<i>Repebody</i></td>
-		<td>+</td>
-		<td>-</td>
-		<td>/</td>
-		<td>-</td>
+		<td style="text-align: center; vertical-align: middle;">+</td>
+		<td style="text-align: center; vertical-align: middle;">-</td>
+		<td style="text-align: center; vertical-align: middle;">/</td>
+		<td style="text-align: center; vertical-align: middle;">-</td>
 	</tr>
 	<tr>
 		<td>C-ssDNA-<i>Repebody</i></td>
-		<td>-</td>
-		<td>-</td>
-		<td>+</td>
-		<td>-</td>
+		<td style="text-align: center; vertical-align: middle;">-</td>
+		<td style="text-align: center; vertical-align: middle;">-</td>
+		<td style="text-align: center; vertical-align: middle;">+</td>
+		<td style="text-align: center; vertical-align: middle;">-</td>
 	</tr>
 	<tr>
 		<th>(GGS)3</th>
@@ -552,31 +552,31 @@ pKT25-ssDNA-optimized-<i>Repebody</i> (C-ssDNA-<i>Repebdy</i>), were co-transfor
 	</tr>
 	<tr>
 		<td>N-unmodified-<i>Repebody</i></td>
-		<td>+</td>
-		<td>-</td>
-		<td>+</td>
-		<td>-</td>
+		<td style="text-align: center; vertical-align: middle;">+</td>
+		<td style="text-align: center; vertical-align: middle;">-</td>
+		<td style="text-align: center; vertical-align: middle;">+</td>
+		<td style="text-align: center; vertical-align: middle;">-</td>
 	</tr>
 	<tr>
 		<td>C-unmodified-<i>Repebody</i></td>
-		<td>-</td>
-		<td>-</td>
-		<td>-</td>
-		<td>-</td>
+		<td style="text-align: center; vertical-align: middle;">-</td>
+		<td style="text-align: center; vertical-align: middle;">-</td>
+		<td style="text-align: center; vertical-align: middle;">-</td>
+		<td style="text-align: center; vertical-align: middle;">-</td>
 	</tr>
 	<tr>
 		<td>N-ssDNA-<i>Repebody</i></td>
-		<td>+</td>
-		<td>-</td>
-		<td>+</td>
-		<td>-</td>
+		<td style="text-align: center; vertical-align: middle;">+</td>
+		<td style="text-align: center; vertical-align: middle;">-</td>
+		<td style="text-align: center; vertical-align: middle;">+</td>
+		<td style="text-align: center; vertical-align: middle;">-</td>
 	</tr>
 	<tr>
 		<td>C-ssDNA-<i>Repebody</i></td>
-		<td>-</td>
-		<td>-</td>
-		<td>+</td>
-		<td>-</td>
+		<td style="text-align: center; vertical-align: middle;">-</td>
+		<td style="text-align: center; vertical-align: middle;">-</td>
+		<td style="text-align: center; vertical-align: middle;">+</td>
+		<td style="text-align: center; vertical-align: middle;">-</td>
 	</tr>
 </table>
 
@@ -595,83 +595,83 @@ pKT25-ssDNA-optimized-<i>Repebdy</i> (C-ssDNA-<i>Repebdy</i>), pUT18-mCherry (N-
 	</tr>
 	<tr>
 		<td>N-unmodified-<i>Repebody</i></td>
-		<td>/</td>
-		<td>/</td>
-		<td>-</td>
-		<td>/</td>
-		<td>/</td>
+		<td style="text-align: center; vertical-align: middle;">/</td>
+		<td style="text-align: center; vertical-align: middle;">/</td>
+		<td style="text-align: center; vertical-align: middle;">-</td>
+		<td style="text-align: center; vertical-align: middle;">/</td>
+		<td style="text-align: center; vertical-align: middle;">/</td>
 	</tr>
 	<tr>
 		<td>C-unmodified-<i>Repebody</i></td>
-		<td>/</td>
-		<td>/</td>
-		<td>-</td>
-		<td>/</td>
-		<td>/</td>
+		<td style="text-align: center; vertical-align: middle;">/</td>
+		<td style="text-align: center; vertical-align: middle;">/</td>
+		<td style="text-align: center; vertical-align: middle;">-</td>
+		<td style="text-align: center; vertical-align: middle;">/</td>
+		<td style="text-align: center; vertical-align: middle;">/</td>
 	</tr>
 	<tr>
 		<td>N-ssDNA-<i>Repebody</i></td>
-		<td>/</td>
-		<td>/</td>
-		<td>-</td>
-		<td>/</td>
-		<td>/</td>
+		<td style="text-align: center; vertical-align: middle;">/</td>
+		<td style="text-align: center; vertical-align: middle;">/</td>
+		<td style="text-align: center; vertical-align: middle;">-</td>
+		<td style="text-align: center; vertical-align: middle;">/</td>
+		<td style="text-align: center; vertical-align: middle;">/</td>
 	</tr>
 	<tr>
 		<td>C-ssDNA-<i>Repebody</i></td>
-		<td>/</td>
-		<td>/</td>
-		<td>-</td>
-		<td>/</td>
-		<td>/</td>
+		<td style="text-align: center; vertical-align: middle;">/</td>
+		<td style="text-align: center; vertical-align: middle;">/</td>
+		<td style="text-align: center; vertical-align: middle;">-</td>
+		<td style="text-align: center; vertical-align: middle;">/</td>
+		<td style="text-align: center; vertical-align: middle;">/</td>
 	</tr>
 	<tr>
 		<td>N-mCherry</td>
-		<td>-</td>
-		<td>/</td>
-		<td>/</td>
-		<td>/</td>
-		<td>/</td>
+		<td style="text-align: center; vertical-align: middle;">-</td>
+		<td style="text-align: center; vertical-align: middle;">/</td>
+		<td style="text-align: center; vertical-align: middle;">/</td>
+		<td style="text-align: center; vertical-align: middle;">/</td>
+		<td style="text-align: center; vertical-align: middle;">/</td>
 	</tr>
 	<tr>
 		<td>C-mCherry</td>
-		<td>-</td>
-		<td>/</td>
-		<td>/</td>
-		<td>/</td>
-		<td>/</td>
+		<td style="text-align: center; vertical-align: middle;">-</td>
+		<td style="text-align: center; vertical-align: middle;">/</td>
+		<td style="text-align: center; vertical-align: middle;">/</td>
+		<td style="text-align: center; vertical-align: middle;">/</td>
+		<td style="text-align: center; vertical-align: middle;">/</td>
 	</tr>
 	<tr>
 		<td>N-EGFP</td>
-		<td>/</td>
-		<td>-</td>
-		<td>/</td>
-		<td>/</td>
-		<td>/</td>
+		<td style="text-align: center; vertical-align: middle;">/</td>
+		<td style="text-align: center; vertical-align: middle;">-</td>
+		<td style="text-align: center; vertical-align: middle;">/</td>
+		<td style="text-align: center; vertical-align: middle;">/</td>
+		<td style="text-align: center; vertical-align: middle;">/</td>
 	</tr>
 	<tr>
 		<td>C-EGFP</td>
-		<td>/</td>
-		<td>-</td>
-		<td>/</td>
-		<td>/</td>
-		<td>/</td>
+		<td style="text-align: center; vertical-align: middle;">/</td>
+		<td style="text-align: center; vertical-align: middle;">-</td>
+		<td style="text-align: center; vertical-align: middle;">/</td>
+		<td style="text-align: center; vertical-align: middle;">/</td>
+		<td style="text-align: center; vertical-align: middle;">/</td>
 	</tr>
 	<tr>
 		<td>pKT25-zip</td>
-		<td>/</td>
-		<td>/</td>
-		<td>/</td>
-		<td>/</td>
-		<td>+</td>
+		<td style="text-align: center; vertical-align: middle;">/</td>
+		<td style="text-align: center; vertical-align: middle;">/</td>
+		<td style="text-align: center; vertical-align: middle;">/</td>
+		<td style="text-align: center; vertical-align: middle;">/</td>
+		<td style="text-align: center; vertical-align: middle;">+</td>
 	</tr>
 	<tr>
 		<td>pKNT25</td>
-		<td>/</td>
-		<td>/</td>
-		<td>-</td>
-		<td>/</td>
-		<td>/</td>
+		<td style="text-align: center; vertical-align: middle;">/</td>
+		<td style="text-align: center; vertical-align: middle;">/</td>
+		<td style="text-align: center; vertical-align: middle;">-</td>
+		<td style="text-align: center; vertical-align: middle;">/</td>
+		<td style="text-align: center; vertical-align: middle;">/</td>
 	</tr>
 </table>
 <br>
@@ -736,17 +736,18 @@ The results of these experiments, shown in Table 3, were inconclusive. Around tw
 	<tr>
 		<td>C-unmodified-<i>Repebody</i> + C-mCherry</td>
 		<td>undiluted</td>
-		<td>
+		<td style="padding: 0;">
 		{{< figure
 		src="https://static.igem.wiki/teams/5672/figures/bacth/dilutions/6/6-undiluted.avif"
 		alt="sample 6 undiluted"
+		width="80%"
 		>}}
 		</td>
 	</tr>
 	<tr>
 		<td>C-unmodified-<i>Repebody</i> + C-mCherry, diluted with C-unmodified-<i>Repebody</i> + C-EGFP</td>
 		<td>1:100</td>
-		<td>
+		<td style="padding: 0;">
 		{{< figure
 		src="https://static.igem.wiki/teams/5672/figures/bacth/dilutions/6/6-100.avif"
 		alt="sample 6 1:100"
@@ -756,7 +757,7 @@ The results of these experiments, shown in Table 3, were inconclusive. Around tw
 	<tr>
 		<td>C-unmodified-<i>Repebody</i> + C-mCherry, diluted with C-unmodified-<i>Repebody</i> + C-EGFP</td>
 		<td>1:10.000</td>
-		<td>
+		<td style="padding: 0;">
 		{{< figure
 		src="https://static.igem.wiki/teams/5672/figures/bacth/dilutions/6/6-10000.avif"
 		alt="sample 6 1:10000"
@@ -766,7 +767,7 @@ The results of these experiments, shown in Table 3, were inconclusive. Around tw
 	<tr>
 		<td>C-unmodified-<i>Repebody</i> + C-mCherry, diluted with C-unmodified-<i>Repebody</i> + C-EGFP</td>
 		<td>1:100.000</td>
-		<td>
+		<td style="padding: 0;">
 		{{< figure
 		src="https://static.igem.wiki/teams/5672/figures/bacth/dilutions/6/6-100000.avif"
 		alt="sample 6 1:100000"
@@ -776,7 +777,7 @@ The results of these experiments, shown in Table 3, were inconclusive. Around tw
 	<tr>
 		<td>C-unmodified-<i>Repebody</i> + C-mCherry, diluted with C-unmodified-<i>Repebody</i> + C-EGFP</td>
 		<td>1:1.000.000</td>
-		<td>
+		<td style="padding: 0;">
 		{{< figure
 		src="https://static.igem.wiki/teams/5672/figures/bacth/dilutions/6/6-1000000.avif"
 		alt="sample 6 1:1000000"
@@ -786,7 +787,7 @@ The results of these experiments, shown in Table 3, were inconclusive. Around tw
 	<tr>
 		<td>C-unmodified-<i>Repebody</i> + C-EGFP</td>
 		<td>undiltued</td>
-		<td>
+		<td style="padding: 0;">
 		{{< figure
 		src="https://static.igem.wiki/teams/5672/figures/bacth/dilutions/6/6-only-6n.avif"
 		alt="sample 6 neg. Ctrl."
@@ -796,7 +797,7 @@ The results of these experiments, shown in Table 3, were inconclusive. Around tw
 	<tr>
 		<td>C-ssDNA-<i>Repebody</i> + C-mCherry</td>
 		<td>undiluted</td>
-		<td>
+		<td style="padding: 0;">
 		{{< figure
 		src="https://static.igem.wiki/teams/5672/figures/bacth/dilutions/14/14-undiluted.avif"
 		alt="sample 14 undiluted"
@@ -806,7 +807,7 @@ The results of these experiments, shown in Table 3, were inconclusive. Around tw
 	<tr>
 		<td>C-ssDNA-<i>Repebody</i> + C-mCherry, diluted with C-ssDNA-<i>Repebody</i> + C-EGFP</td>
 		<td>1:100</td>
-		<td>
+		<td style="padding: 0;">
 		{{< figure
 		src="https://static.igem.wiki/teams/5672/figures/bacth/dilutions/14/14-100.avif"
 		alt="sample 14 1:100"
@@ -816,7 +817,7 @@ The results of these experiments, shown in Table 3, were inconclusive. Around tw
 	<tr>
 		<td>C-ssDNA-<i>Repebody</i> + C-mCherry, diluted with C-ssDNA-<i>Repebody</i> + C-EGFP</td>
 		<td>1:10.000</td>
-		<td>
+		<td style="padding: 0;">
 		{{< figure
 		src="https://static.igem.wiki/teams/5672/figures/bacth/dilutions/14/14-10000.avif"
 		alt="sample 14 1:10000"
@@ -826,7 +827,7 @@ The results of these experiments, shown in Table 3, were inconclusive. Around tw
 	<tr>
 		<td>C-ssDNA-<i>Repebody</i> + C-mCherry, diluted with C-ssDNA-<i>Repebody</i> + C-EGFP</td>
 		<td>1:100.000</td>
-		<td>
+		<td style="padding: 0;">
 		{{< figure
 		src="https://static.igem.wiki/teams/5672/figures/bacth/dilutions/14/14-100000.avif"
 		alt="sample 14 1:100000"
@@ -836,7 +837,7 @@ The results of these experiments, shown in Table 3, were inconclusive. Around tw
 	<tr>
 		<td>C-ssDNA-<i>Repebody</i> + C-mCherry, diluted with C-ssDNA-<i>Repebody</i> + C-EGFP</td>
 		<td>1:1.000.000</td>
-		<td>
+		<td style="padding: 0;">
 		{{< figure
 		src="https://static.igem.wiki/teams/5672/figures/bacth/dilutions/14/14-1000000.avif"
 		alt="sample 14 1:1000000"
@@ -846,7 +847,7 @@ The results of these experiments, shown in Table 3, were inconclusive. Around tw
 	<tr>
 		<td>C-ssDNA-<i>Repebody</i> + C-EGFP</td>
 		<td>undiltued</td>
-		<td>
+		<td style="padding: 0;">
 		{{< figure
 		src="https://static.igem.wiki/teams/5672/figures/bacth/dilutions/14/14-only-14n.avif"
 		alt="sample 14 neg. Ctrl."
@@ -856,7 +857,7 @@ The results of these experiments, shown in Table 3, were inconclusive. Around tw
 	<tr>
 		<td>pKT25-zip + pUT18C-zip</td>
 		<td>undiluted</td>
-		<td>
+		<td style="padding: 0;">
 		{{< figure
 		src="https://static.igem.wiki/teams/5672/figures/bacth/dilutions/pos/pos-undiluted.avif"
 		alt="sample pos undiluted"
@@ -866,7 +867,7 @@ The results of these experiments, shown in Table 3, were inconclusive. Around tw
 	<tr>
 		<td>pKT25-zip + pUT18C-zip, diluted with pKNT25 + pUT18</td>
 		<td>1:100</td>
-		<td>
+		<td style="padding: 0;">
 		{{< figure
 		src="https://static.igem.wiki/teams/5672/figures/bacth/dilutions/pos/pos-100.avif"
 		alt="sample pos 1:100"
@@ -876,7 +877,7 @@ The results of these experiments, shown in Table 3, were inconclusive. Around tw
 	<tr>
 		<td>pKT25-zip + pUT18C-zip, diluted with pKNT25 + pUT18</td>
 		<td>1:10.000</td>
-		<td>
+		<td style="padding: 0;">
 		{{< figure
 		src="https://static.igem.wiki/teams/5672/figures/bacth/dilutions/pos/pos-10000.avif"
 		alt="sample pos 1:10000"
@@ -886,7 +887,7 @@ The results of these experiments, shown in Table 3, were inconclusive. Around tw
 	<tr>
 		<td>pKT25-zip + pUT18C-zip, diluted with pKNT25 + pUT18</td>
 		<td>1:100.000</td>
-		<td>
+		<td style="padding: 0;">
 		{{< figure
 		src="https://static.igem.wiki/teams/5672/figures/bacth/dilutions/pos/pos-100000.avif"
 		alt="sample pos 1:100000"
@@ -896,7 +897,7 @@ The results of these experiments, shown in Table 3, were inconclusive. Around tw
 	<tr>
 		<td>pKT25-zip + pUT18C-zip, diluted with pKNT25 + pUT18</td>
 		<td>1:1.000.000</td>
-		<td>
+		<td style="padding: 0;">
 		{{< figure
 		src="https://static.igem.wiki/teams/5672/figures/bacth/dilutions/pos/pos-1000000.avif"
 		alt="sample pos 1:1000000"
@@ -906,7 +907,7 @@ The results of these experiments, shown in Table 3, were inconclusive. Around tw
 	<tr>
 		<td>pKNT25 + pUT18</td>
 		<td>undiluted</td>
-		<td>
+		<td style="padding: 0;">
 		{{< figure
 		src="https://static.igem.wiki/teams/5672/figures/bacth/dilutions/pos/pos-only-neg.avif"
 		alt="sample pos neg. Ctrl."
