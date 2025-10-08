@@ -133,15 +133,15 @@ js: "plasmid-design.js"
 {{< plasmid-design id="" >}}
   {{< pd-carousel-item  
   Title="pKNT25 Backbone"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pknt25.svg"
   Plasmid-name="plG25-30"
   href="/freiburg/protocols/#h2-2" >}}
-  The first part of the two-hybrid system consists of a *Repebody*-carrying plasmid. For those we used two slightly different backbones, shown here and on the next slide. The pKNT25 backbone has a wild-type lac promoter and no terminator. Besides the p15A origin of replication, originating from the natural *E. coli* plasmid p15A and generating a medium number of replications, it carries a neomycin resistance gene (neoR), controlled by an nptII promoter.  The resistance gene also works against kanamycin, because both of the antibiotics belong to the aminoglycosides. Therefore, in this instance, their structural differences are negligible, allowing us to use kanamycin as a way to verify successful cloning and as experimental validation in the laboratory. Additionally, the plasmid encodes for the T25 subunit, which is a fragment of the *Bordetella pertussis* adenylate cyclase toxin (CyaA). As shown in the picture on the left, on this backbone, the MCS is on the N-terminal side of the T25 subunit.
+  The first part of the [two-hybrid system](/freiburg/description/#h4-1) consists of a *Repebody*-carrying plasmid. For those we used two slightly different backbones, shown here and on the next slide. The pKNT25 backbone has a wild-type lac promoter and no terminator. Besides the p15A origin of replication, originating from the natural *E. coli* plasmid p15A and generating a medium number of replications, it carries a neomycin resistance gene (neoR), controlled by an nptII promoter.  The resistance gene also works against kanamycin, because both of the antibiotics belong to the aminoglycosides. Therefore, in this instance, their structural differences are negligible, allowing us to use kanamycin as a way to verify successful cloning and as experimental validation in the laboratory. Additionally, the plasmid encodes for the T25 subunit, which is a fragment of the *Bordetella pertussis* adenylate cyclase toxin (CyaA). As shown in the picture on the left, on this backbone, the MCS is on the N-terminal side of the T25 subunit.
   {{< /pd-carousel-item>}}
 
   {{< pd-carousel-item  
   Title="pKT25 Backbone"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pkt25.svg"
   Plasmid-name="plG25-31"
   href="/freiburg/protocols/#h2-2" >}}
   The pKT25 backbone is very similar to pKNT25. The main difference is that the MCS is now on the C-terminal side of the T25 subunit. Both *Repebodies* (the unmodified mCherry-binding and the ssDNA-optimized mCherry-binding variant) were cloned individually into the multiple cloning sites of the *Repebody* plasmids. They both have a His-Tag for experimental validation via [dot-blot](/freiburg/results/#h4-2). For each combination, we additionally cloned a plasmid with a GGS-linker between the fusion protein and the T25-subunit. This was done to increase the flexibility of the *Repebody*, resulting in 8 different constructs. Four constructs with pKNT25 as backbone, and four with pKT25.
@@ -149,7 +149,7 @@ js: "plasmid-design.js"
 
   {{< pd-carousel-item  
   Title="Plasmid"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pknt25-ssdna-optimized-repebody-6xhis-ggs3.svg"
   Plasmid-name="plG25-152"
   href="/freiburg/protocols/#h2-2" >}}
   The pKNT25 - ssDNA-optimized-mCherry-binding *Repebody* - 6xHis - GGS plasmid is one of the before-mentioned constructs. Here, it serves as an example to show all the different features. The ssDNA-optimized-mCherry-binding *Repebody* with a His-Tag, cloned into the backbone on the N-terminal side of the T25 subunit. In between you can see the GGS-linker. This plasmid is one of the constructs used in our [selection experiments](/freiburg/results/#h4).
