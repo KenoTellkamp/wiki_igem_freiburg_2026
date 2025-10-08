@@ -25,7 +25,7 @@ toc:
     text: "Lists"
     subpoints:
       - id: "h2-1"
-        text: <i>Buffers and Media</i>
+        text: Buffers and Media
       - id: "h2-2"
         text: "Plasmids"
       - id: "h2-3"
@@ -35,11 +35,11 @@ toc:
 
 ## General Protocols {#h1}
 
-{{< protocol title="Repebody characterization" >}}
+{{< protocol title="<i>Repebody</i> characterization" >}}
 ### *Repebody* {.sub-points #h1-1}
 
 {{< protocol-content 
-name="*E.* *coli* BL21 (DE3) protein expression and extraction" 
+name="*E.* *Coli*&nbsp;BL21 (DE3) protein expression and extraction" 
 button-id="e-coli-bl21-de3-protein-expression-and-extraction" >}}
 {{< pdf name="repebody/general/e-coli-bl21-de3-protein-expression-and-extraction">}}
 
