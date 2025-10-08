@@ -672,6 +672,22 @@ button-id="qpcr-pms-366riboj-retron-determine-standrd-curve" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
+name="pcr test for pcdfduetiso:rb primers" 
+button-id="pcr-test-for-pcdfduetisorb-primers" >}}
+{{< pdf name="retron/2025-08-27-pcr-test-for-pcdfduetisorb-primers">}}
+
+{{< /pdf >}}
+{{< /protocol-content >}}
+
+{{< protocol-content 
+name="pcr test for pcdfduetiso:rb primers qualitatively test retron integration I - minprepped sample" 
+button-id="pcr-test-for-pcdfduetisorb-primers-qualitatively-test-retron-integration-i-minprepped-sample" >}}
+{{< pdf name="retron/2025-09-03-pcr-test-for-pcdfduetisorb-primers-qualitatively-test-retron-integration-i-minprepped-sample">}}
+
+{{< /pdf >}}
+{{< /protocol-content >}}
+
+{{< protocol-content 
 name="EGFP-mCherry counterfluorescence expression (1)" 
 button-id="egfp-mcherry-counterfluorescence-expression-1" >}}
 {{< pdf name="retron/2025-09-22-egfp-mcherry-counterfluorescence-expression-1">}}
@@ -796,7 +812,7 @@ button-id="2nd-attempt-at-pet303-a1e-linker-ha-pet303-p62-linker-10xhis-pulldown
 
 
 {{< protocol-content 
-name="MICROSCOPY: p62-mCherry, EGFP in U2OS" 
+name="p62-mCherry, EGFP in U2OS" 
 button-id="u2os-transfection-p62-mcherry-egfp" >}}
 {{< pdf name="mammaliancells/2025-06-28-u2os-transfection-p62-mcherry-egfp">}}
 
@@ -837,7 +853,7 @@ button-id="trex-transfection-test-12-dnapei" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="MICROSCOPY: PEI transfection optimisation in HeLA cells" 
+name="PEI transfection optimisation in HeLA cells" 
 button-id="hela-optimal-peidna-ration-experiment-egfp-komprimiert" >}}
 {{< pdf name="mammaliancells/2025-08-19-hela-optimal-peidna-ration-experiment-egfp-komprimiert">}}
 
@@ -861,23 +877,16 @@ button-id="transfection-optimization-for-flow-cytometry-in-a-6well-plate-hela" >
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="CONFOCAL MICROSCOPY: mitoEGFP; EGFP-mCherry Transfection under EBSS Starvation in HeLA cells" 
+name="Confocal Microscopy: mitoEGFP; EGFP-mCherry Transfection under EBSS Starvation in HeLA cells" 
 button-id="hela-mitoegfpegfp-mcherry-starvation-experiment-in-ebss" >}}
 {{< pdf name="mammaliancells/2025-08-30-hela-mitoegfpegfp-mcherry-starvation-experiment-in-ebss">}}
 
 {{< /pdf >}}
 {{< /protocol-content >}}
 
-{{< protocol-content 
-name="Western Blot: P62 degradation" 
-button-id="transfection-rb-deg-and-targets-cell-lysis-and-wb" >}}
-{{< pdf name="mammaliancells/2025-09-03-transfection-rb-deg-and-targets-cell-lysis-and-wb">}}
-
-{{< /pdf >}}
-{{< /protocol-content >}}
 
 {{< protocol-content 
-name="MICROSCOPY 1#: Single transfection TARGETS" 
+name="Confocal Microscopy 1#: Single transfection TARGETS" 
 button-id="microscopy-single-transfection-targets" >}}
 {{< pdf name="mammaliancells/2025-09-09-microscopy-single-transfection-targets">}}
 
@@ -901,7 +910,7 @@ button-id="facs-no-deg-no-starvation" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="MICROSCOPY: Single transfection DEGRADERS" 
+name="Confocal Microscopy: Single transfection DEGRADERS" 
 button-id="microscopy-single-transfection-degraders" >}}
 {{< pdf name="mammaliancells/2025-09-14-microscopy-single-transfection-degraders">}}
 
@@ -917,7 +926,15 @@ button-id="facswb-repebody-degradation-ebss" >}}
 {{< /protocol-content >}}
 
 {{< protocol-content 
-name="Microscopy 2# : Single transfection TARGETS" 
+name="Western Blot: p62mCherry, RB deg Degradation" 
+button-id="western-blot-p62mcherry-rb-deg-degradation" >}}
+{{< pdf name="mammaliancells/2025-09-03-western-blot-p62mcherry-rb-deg-degradation">}}
+
+{{< /pdf >}}
+{{< /protocol-content >}}
+
+{{< protocol-content 
+name="Confocal Microscopy 2# : Single transfection TARGETS" 
 button-id="microscopy-single-transfection-targets-i" >}}
 {{< pdf name="mammaliancells/2025-09-22-microscopy-single-transfection-targets-i">}}
 
