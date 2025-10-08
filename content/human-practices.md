@@ -32,17 +32,17 @@ Antibodies are indispensable tools in research, being widely used in antigen-bin
 
 <header class="hp-value-title-whatever">How are commercially available custom antibodies made?</header>
  
-It is important to examine how the commercially available antibodies are produced in order to understand the flaws of current systems and why alternative approaches are necessary. First, we must differentiate between monoclonal and polyclonal antibodies, as they diverge both in their production and applications for end-users <a class="ref" href="ref101">[1]</a>.
+It is important to examine how the commercially available antibodies are produced in order to understand the flaws of current systems and why alternative approaches are necessary. First, we must differentiate between monoclonal and polyclonal antibodies, as they diverge both in their production and applications for end-users <a class="ref" href="#ref101">[1]</a>.
 
 <strong class="hp-value-strong">Custom polyclonal Antibodies (pAbs)</strong>
  
-Polyclonal Antibodies originate from multiple B-cell clones and recognize several epitopes on a single target antigen. For their production, animals such as rabbits, guinea pigs, rats, mice, goats, or chickens are immunized with a given antigen for several weeks. The resulting serum contains a heterogenous mixture of immunoglobulins. After the immunization protocol is completed, samples are sent to end-users, who can decide whether to continue immunization by extending the protocol, collect terminal bleeds, or terminate the project without further action. As the production of polyclonal antibodies results in a finite supply, larger animals are preferred, as they yield greater serum volume <a class="ref" href="ref102">[2]</a>.
+Polyclonal Antibodies originate from multiple B-cell clones and recognize several epitopes on a single target antigen. For their production, animals such as rabbits, guinea pigs, rats, mice, goats, or chickens are immunized with a given antigen for several weeks. The resulting serum contains a heterogenous mixture of immunoglobulins. After the immunization protocol is completed, samples are sent to end-users, who can decide whether to continue immunization by extending the protocol, collect terminal bleeds, or terminate the project without further action. As the production of polyclonal antibodies results in a finite supply, larger animals are preferred, as they yield greater serum volume <a class="ref" href="#ref102">[2]</a>.
 
 <strong class="hp-value-strong">Custom Monoclonal Antibodies (mAbs)</strong>
  
 The production of Monoclonal Antibodies, in contrast, derives from a single B-cell and exhibits remarkable specificity by binding to one specific epitope on the target antigen.  Animals such as mice, rabbits, rats, hamsters, chickens, guinea pigs or goats are immunized through a series of injections over several weeks, and test bleeds are performed in order to assess immune response. The best responding animals are further boosted twice and their cells are then harvested for hybridoma fusion. In this step, antibody-producing B cells are fused with immortalized myeloma cells in vitro, creating a cell line able to produce antibodies indefinitely. This process takes around 6 months to be completed.
 
-As raised by the *EU Reference Laboratory for alternatives to animal testing (EURL ECVAM) Recommendation on Non-Animal-Derived antibodies*, the current production of both monoclonal and polyclonal antibodies, still heavily relies on animal immunization, and is associated with sophisticated laboratory infrastructure and considerable costs <a class="ref" href="ref103">[3]</a>. This situation led us to rethink antibody technologies and develop alternatives guided by three core values: Animal Welfare, Decentralized Bioeconomy and Open Science. 
+As raised by the *EU Reference Laboratory for alternatives to animal testing (EURL ECVAM) Recommendation on Non-Animal-Derived antibodies*, the current production of both monoclonal and polyclonal antibodies, still heavily relies on animal immunization, and is associated with sophisticated laboratory infrastructure and considerable costs <a class="ref" href="#ref103">[3]</a>. This situation led us to rethink antibody technologies and develop alternatives guided by three core values: Animal Welfare, Decentralized Bioeconomy and Open Science. 
 
 </div>
 
@@ -56,7 +56,7 @@ As raised by the *EU Reference Laboratory for alternatives to animal testing (EU
     <div class="hp-value-text">
 
 ## Animal welfare
-Despite the emergence of promising in vitro Technologies, there is a striking contrast between guidelines and reality. The *EU Directive 2010/63/EU on the protection of animals used for scientific purposes* states that animal-based methods and technologies should not be employed when non-animal alternatives capable of producing equivalent results are available <a class="ref" href="ref104">[4]</a>. However, fully animal-free alternatives for certain applications, such as antibody production, are not yet available to replace animal-based methods. Consequently, according to the *Deutsches Zentrum zum Schutz von Versuchstieren* (*Bf3R*) (*German centre for the protection of laboratory animals*), 35930 animals were used in monoclonal and polyclonal antibody production in Germany in 2023 alone <a class="ref" href="ref105">[5]</a>. 
+Despite the emergence of promising in vitro Technologies, there is a striking contrast between guidelines and reality. The *EU Directive 2010/63/EU on the protection of animals used for scientific purposes* states that animal-based methods and technologies should not be employed when non-animal alternatives capable of producing equivalent results are available <a class="ref" href="#ref104">[4]</a>. However, fully animal-free alternatives for certain applications, such as antibody production, are not yet available to replace animal-based methods. Consequently, according to the *Deutsches Zentrum zum Schutz von Versuchstieren* (*Bf3R*) (*German centre for the protection of laboratory animals*), 35930 animals were used in monoclonal and polyclonal antibody production in Germany in 2023 alone <a class="ref" href="#ref105">[5]</a>. 
  
 To reflect on this issue, we have reached out to Jana Wilken, spokesperson for *Tierversuche Verstehen* (*Understanding Animal Testing*). She provided us with statistical numbers and emphasized that the debate on animal testing goes far beyond the traditional Three Rs (Replacement, Reduction, and Refinement). Transparency is crucial, as animals used in science are often forgotten and remain invisible to end-users who simply purchase reagents. She further made us reflect that while alternatives must always be pursued, scientists should also make sure that, when animals are used, their dignity and welfare is safeguarded. 
 
@@ -730,7 +730,7 @@ field_of_study="Molecular Microbiology" >}}
 
 {{< hp-popup name="Koch"
 fullname="Prof. Dr. Hans-Georg Koch"
-src="https://static.igem.wiki/teams/5672/humanpractices/pictures/anonymous-ihp.svg"
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/hansgeorgkoch.avif"
 institute="Institute for Biochemistry and Molecular Biology"
 field_of_study="Biochemistry and Molecular Biology" >}}
 <header>Purpose</header>
@@ -854,7 +854,7 @@ field_of_study="Plant Engineering" >}}
 
 {{< hp-popup name="Schwab"
 fullname="Dr. Markus Schwab"
-src="https://static.igem.wiki/teams/5672/humanpractices/pictures/anonymous-ihp.svg"
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/markus-schwab.avif"
 institute="Campus Technologies Freiburg GmbH"
 field_of_study="Biochemistry and Cell Biology" >}}
 <header>Purpose</header>
