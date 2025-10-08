@@ -77,7 +77,7 @@ This plasmid is missing one link
   {{< /pd-carousel-item>}}
 
   {{< pd-carousel-item 
-  Title="pMS_366-RiboJ-Ret"
+  Title="pMS366-RiboJRet"
   img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp" 
   Plasmid-name="pMS366"
   href="../" >}}
