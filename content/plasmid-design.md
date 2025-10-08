@@ -47,7 +47,7 @@ js: "plasmid-design.js"
   {{< /pd-carousel-item>}}
 {{< /plasmid-design >}}
 
-{{< plasmid-design id="" >}}
+{{< plasmid-design id="pms" >}}
   {{< pd-carousel-item 
   Title="Backbone and resistance"
   img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp" 
@@ -94,7 +94,7 @@ js: "plasmid-design.js"
 {{< plasmid-design id="srbexp" >}}
   {{< pd-carousel-item  
   Title="Backbone"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pet303-ssdna-rb-his.svg"
   Plasmid-name="pIG25-108"
   href="/freiburg/protocols/#h2-2" >}}
   This plasmid was created for the characterization of our [ssDNA optimized mCherry-binding *Repebody*](https://registry.igem.org/parts/bba-25iqcj3b). It was designed to inducibly express the ssDNA optimized *Repebody* along with a [6xHis-tag](https://registry.igem.org/parts/bba-k4790077). For this, we used a pET303 bacterial expression backbone. It contains an AmpR gene, encoding for beta-lactamase, which confers resistance to ampicillin. This is used to select transformed bacteria in the lab. The gene of interest is expressed using a T7 promoter and terminator, transcribed by the T7 polymerase. It is regulated by the lactose controlled operon lacO, with the inhibitor protein being expressed by the gene lacI. The backbone also contains a ribosome binding site (RBS), needed for translation of the encoded protein We are expressing this plasmid in the *Escherichia coli* strain BL21 (DE3), which contains a T7 polymerase also controlled by a lactose operon. This way, the gene of interest is only transcribed after induction of the bacterial culture with Isopropyl-β-D-thiogalactopyranoside (IPTG).
@@ -112,7 +112,7 @@ js: "plasmid-design.js"
 {{< plasmid-design id="coexp" >}}
   {{< pd-carousel-item  
   Title="Backbone"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pcdfduet-ssdna-mch.svg"
   Plasmid-name="pIG-113"
   href="/freiburg/protocols/#h2-2" >}}
   This plasmid was created for the characterization of our [ssDNA optimized mCherry-binding *Repebody*](https://registry.igem.org/parts/bba-25iqcj3b). It was designed to inducibly express the ssDNA optimized *Repebody* along with a [6xHis-tag](https://registry.igem.org/parts/bba-k4790077). For this, we used a pET303 bacterial expression backbone. It contains an AmpR gene, encoding for beta-lactamase, which confers resistance to ampicillin. This is used to select transformed bacteria in the lab. The gene of interest is expressed using a T7 promoter and terminator, transcribed by the T7 polymerase. It is regulated by the lactose controlled operon lacO, with the inhibitor protein being expressed by the gene lacI. The backbone also contains a ribosome binding site (RBS), needed for translation of the encoded protein We are expressing this plasmid in the *Escherichia coli* strain BL21 (DE3), which contains a T7 polymerase also controlled by a lactose operon. This way, the gene of interest is only transcribed after induction of the bacterial culture with Isopropyl-β-D-thiogalactopyranoside (IPTG).
@@ -120,7 +120,7 @@ js: "plasmid-design.js"
 
   {{< pd-carousel-item  
   Title="ssDNA optimized mCherry-binding *Repebody*-6xHis, mCherry-HA"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pcdfduet-ssdna-mch.svg"
   Plasmid-name="pIG-113"
   href="/freiburg/protocols/#h2-2" >}}
   The first multiple cloning site (MCS) transcribed by the T7 polymerase contains our [ssDNA optimized mCherry-binding *Repebody*](https://registry.igem.org/parts/bba-25iqcj3b), a short XhoI restriction enzyme scar, and a [6xHis-tag](https://registry.igem.org/parts/bba-k4790077). The XhoI restriction enzyme was used in our cloning strategy to insert the ssDNA optimized *Repebody* into the vector. The 6xHis-tag is used to detect and purify the ssDNA optimized *Repebody* in our [experiments](/freiburg/results/#h2-2). The second MCS contains [mCherry and an HA-tag](https://registry.igem.org/parts/bba-25gr2jdm). The HA-tag is used to detect mCherry in our [experiments](/freiburg/results/#h2-2).
