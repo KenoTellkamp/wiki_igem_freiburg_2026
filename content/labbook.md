@@ -22,7 +22,7 @@ toc:
       - id: "h1-4"
         text: "TPD"
   - id: "h2"
-    text: <i>Repebody</i> characterization
+    text: <p><i>Repebody</i> Characterization</p>
   - id: "h3"
     text: "Retron"
   - id: "h4"

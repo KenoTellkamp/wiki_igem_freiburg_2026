@@ -57,7 +57,7 @@ This plasmid is missing one link
   img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp" 
   Plasmid-name="pMS366"
   href="../" >}}
-  This plasmid is a low-copy, temperature sensitive backbone designed to allow retron-based recombineering. Since recombineering is not supposed to take place without regulation, the strict arabinose induction system is included in order to express the retron machinery. The low-copy pSC101 origin of replication is used for this plasmid, since it was determined <a class=”ref” href="#Ref1">[1]</a> that this is optimal for expressing the retron for recombineering. This ORI requires the Rep101 protein for copy number control, which denatures at around 37˚C, further drastically reducing the copy number of the plasmid. This plasmid is expressed in bMS.356 *E. coli* cells, in order to allow for optimal ssDNA and non-coding RNA (ncRNA) expression. 
+  This plasmid is a low-copy, temperature sensitive backbone designed to allow retron-based recombineering. Since recombineering is not supposed to take place without regulation, the strict arabinose induction system is included in order to express the retron machinery. The low-copy pSC101 origin of replication is used for this plasmid, since it was determined <a class=”ref” href="#Ref1">[1]</a> that this is optimal for expressing the retron for recombineering. This ORI requires the Rep101 protein for copy number control, which denatures at around 37˚C, further drastically reducing the copy number of the plasmid. This plasmid is expressed in bMS.346 *E. coli* cells, in order to allow for optimal ssDNA and non-coding RNA (ncRNA) expression. 
   {{< /pd-carousel-item>}}
 
   {{< pd-carousel-item 
@@ -77,7 +77,7 @@ This plasmid is missing one link
   {{< /pd-carousel-item>}}
 
   {{< pd-carousel-item 
-  Title="pMS_366-RiboJ-Ret"
+  Title="pMS366-RiboJRet"
   img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp" 
   Plasmid-name="pMS366"
   href="../" >}}
@@ -170,7 +170,7 @@ This plasmid is missing one link
   img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
   Plasmid-name="pUT18"
   href="../" >}}
-  The first part of the two-hybrid system consists of an mCherry-carrying plasmid. The set-up is very similar to how we cloned the *Repebody* plasmids. Again, we used two slightly different backbones, shown here and on the next slide, with an example plasmid on the third slide. The pUT18 backbone has a wild-type lac promoter and no terminator. It contains the high-copy number origin of replication ColE1 and an ampicillin resistance gene (ampR) controlled by an amp promoter, used to verify cloning and validate our experiments.  This plasmid encodes for the T18 subunit, which is the other fragment of CyaA. As shown in the picture on the left, on this backbone, the MCS is on the N-terminal side of the T18 subunit.
+  The second half of the two-hybrid system consists of an mCherry-carrying plasmid. The set-up is very similar to how we cloned the *Repebody* plasmids. Again, we used two slightly different backbones, shown here and on the next slide, with an example plasmid on the third slide. The pUT18 backbone has a wild-type lac promoter and no terminator. It contains the high-copy number origin of replication ColE1 and an ampicillin resistance gene (ampR) controlled by an amp promoter, used to verify cloning and validate our experiments.  This plasmid encodes for the T18 subunit, which is the other fragment of CyaA. As shown in the picture on the left, on this backbone, the MCS is on the N-terminal side of the T18 subunit.
   {{< /pd-carousel-item>}}
 
   {{< pd-carousel-item  

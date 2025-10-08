@@ -1,0 +1,5 @@
+<tr>
+    <td>{{.Get "number" | markdownify}}</td>
+    <td>{{.Get "name" | markdownify}}</td>
+    <td class="sequence">{{ .Get "sequence" | safeHTML }}</td>
+</tr>

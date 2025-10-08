@@ -85,6 +85,66 @@ td{
   overflow: hidden;
 }
 
+.partcollection{
+  background-color: #a7dbd8;
+  border-radius: 10px;
+  padding: 0.7rem;
+  width: 100%;
+}
+
+.partcollection-title {
+  color: #30646d !important;
+  background-color: #a7dbd8 !important;
+  border-radius: 10px !important;
+  padding: 0.5rem !important;
+}
+
+.partcollection table {
+  width: 100%;
+  border: 10px #a7dbd8;
+  border-collapse: collapse;
+  border-radius: 10px;
+  background-color: #edffff;
+  overflow: hidden;
+  padding: 0.7rem;
+}
+
+.partcollection th, .partcollection td {
+  border: 4px #a7dbd8 solid;
+  padding: 8px;
+  text-align: left;
+}
+
+.partcollection th {
+  color:#30646d;
+  background-color: #5aaeae;
+}
+
+.partcollection th:first-child, .partcollection td:first-child {
+  border-left: none;
+}
+
+.partcollection th:last-child, .partcollection td:last-child {
+  border-right: none;
+}
+
+td{
+  overflow: hidden;
+}
+
+td.sequence {
+  word-break: break-word;
+  white-space: pre-wrap;
+}
+
+
+#table-caption {
+    font-size: clamp(0.75rem, 1vw, 1rem);
+    line-height: 1;
+    margin-bottom: 0.5rem;
+    margin-top: 2rem;
+}
+
 #table-caption {
     font-size: clamp(0.75rem, 1vw, 1rem);
     line-height: 1;
