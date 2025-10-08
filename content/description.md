@@ -354,11 +354,11 @@ Advancements in TPD have demonstrated the transformative potential of event-driv
 
 [1] <a class=”ref” name="overview-ref1"></a> Palma, J., Tokarz-Deptuła, B., Deptuła, J., & Deptuła, W. (2018). Natural antibodies – facts known and unknown. *Central European Journal of Immunology, 43*(4), 466–475. [https://doi.org/10.5114/ceji.2018.81354](https://doi.org/10.5114/ceji.2018.81354)
 
-[2] <a class=”ref” name="overview-ref2"></a> Fraunhofer-Gesellschaft. (2021, February). *Top speed antibody development*. Fraunhofer. [https://www.fraunhofer.de/en/press/research-news/2021/february-2021/top-speed-antibody-development.html](https://www.fraunhofer.de/en/press/research-news/2021/february-2021/top-speed-antibody-development.html)
+[2] <a class=”ref” name="overview-ref2"></a> Fraunhofer-Gesellschaft. (2021, February). *Top speed antibody development*. Fraunhofer. [https://www.fraunhofer.de/en/press/research-news/2021/february-2021/top-speed-antibody-development.html](https://www.fraunhofer.de/en/press/research-news/2021/february-2021/top-speed-antibody-development.html), retrieved on: 07.09.2025.
 
-[3] <a class=”ref” name="overview-ref3"></a> Roche. (n.d.). *Antibody development: From discovery to therapeutic application*. Roche. [https://www.roche.com/stories/antibody-development](https://www.roche.com/stories/antibody-development)
+[3] <a class=”ref” name="overview-ref3"></a> Roche. (n.d.). *Antibody development: From discovery to therapeutic application*. Roche. [https://www.roche.com/stories/antibody-development](https://www.roche.com/stories/antibody-development), retrieved on: 07.09.2025.
 
-[4] <a class=”ref” name="overview-ref4"></a> MBL. (n.d.). *Antibody development technology: Strengths of MBL*. MBL.[https://www.mblbio.com/e/company/strengths/antibody_development_technology02.html](https://www.mblbio.com/e/company/strengths/antibody_development_technology02.html)
+[4] <a class=”ref” name="overview-ref4"></a> MBL. (n.d.). *Antibody development technology: Strengths of MBL*. MBL.[https://www.mblbio.com/e/company/strengths/antibody_development_technology02.html](https://www.mblbio.com/e/company/strengths/antibody_development_technology02.html), retrieved on: 07.09.2025.
 
 [5] <a class=”ref” name="overview-ref5"></a> Zhou, Y., Zhang, Y., & Xu, W. (2023). Antibody engineering for infectious diseases: Advances and prospects. *mAbs, 15*(1), 2273018. https://doi.org/10.1080/19420862.2023.2273018
 
