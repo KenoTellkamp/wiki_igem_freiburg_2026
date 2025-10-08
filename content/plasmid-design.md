@@ -101,8 +101,8 @@ js: "plasmid-design.js"
   {{< /pd-carousel-item>}}
 
   {{< pd-carousel-item  
-  Title="ssDNA optimized mCherry-binding *Repebody*, 6xHis"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  Title="ssDNA optimized mCherry-binding *Repebody*-6xHis"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pet303-ssdna-rb-his.svg"
   Plasmid-name="pIG25-108"
   href="/freiburg/protocols/#h2-2" >}}
   The multiple cloning site (MCS) transcribed by the T7 polymerase contains our [ssDNA optimized mCherry-binding *Repebody*](https://registry.igem.org/parts/bba-25iqcj3b), a short XhoI restriction enzyme scar, and a [6xHis-tag](https://registry.igem.org/parts/bba-k4790077). The XhoI restriction enzyme was used in our cloning strategy to insert the ssDNA optimized *Repebody* into the vector. The 6xHis-tag is used to detect and purify the ssDNA optimized *Repebody* in our [experiments](/freiburg/results/#h2).  
@@ -111,7 +111,7 @@ js: "plasmid-design.js"
 
 {{< plasmid-design id="coexp" >}}
   {{< pd-carousel-item  
-  Title="Backbone and Resistance, T7 promoter, T7 terminator, LacO, LacI, RBS"
+  Title="Backbone"
   img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
   Plasmid-name="pIG-113"
   href="/freiburg/protocols/#h2-2" >}}
@@ -119,7 +119,7 @@ js: "plasmid-design.js"
   {{< /pd-carousel-item>}}
 
   {{< pd-carousel-item  
-  Title="*Repebody*, 6xHis, RBS, mCherry, HA"
+  Title="ssDNA optimized mCherry-binding *Repebody*-6xHis, mCherry-HA"
   img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
   Plasmid-name="pIG-113"
   href="/freiburg/protocols/#h2-2" >}}
@@ -159,7 +159,7 @@ js: "plasmid-design.js"
 {{< plasmid-design id="" >}}
   {{< pd-carousel-item  
   Title="pUT18 Backbone"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/put-18.svg"
   Plasmid-name="plG25-32"
   href="/freiburg/protocols/#h2-2" >}}
   The second half of the two-hybrid system consists of an mCherry-carrying plasmid. The set-up is very similar to how we cloned the *Repebody* plasmids. Again, we used two slightly different backbones, shown here and on the next slide, with an example plasmid on the third slide. The pUT18 backbone has a wild-type lac promoter and no terminator. It contains the high-copy number origin of replication ColE1 and an ampicillin resistance gene (ampR) controlled by an amp promoter, used to verify cloning and validate our experiments.  This plasmid encodes for the T18 subunit, which is the other fragment of CyaA. As shown in the picture on the left, on this backbone, the MCS is on the N-terminal side of the T18 subunit.
@@ -167,7 +167,7 @@ js: "plasmid-design.js"
 
   {{< pd-carousel-item  
   Title="pUT18C Backbone"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/put-18c.svg"
   Plasmid-name="plG25-33"
   href="/freiburg/protocols/#h2-2" >}}
   As with the *Repebody* plasmids, the main difference between the pUT18 and pUT18C backbones is the position of the fusion protein relative to the respective subunit. Here, the MCS is on the C-terminal side of T18. We cloned both mCherry and eGFP individually into the multiple cloning sites of the two plasmids. The mCherry is to be bound by the mCherry-binding *Repebody*, enabling the two CyaA fragments to interact, and the eGFP serves as a negative control. They both have an HA-Tag for experimental validation via [dot-blot](/freiburg/results/#h4-2). For each combination, we additionally cloned a plasmid with a GGS-linker between the fusion protein and the T18-subunit. This was done to increase the flexibility of the fluorescent protein and assess whether it impacts the interaction between the CyaA subunits, resulting in 8 different constructs. Four constructs with pUT18 as backbone, and four with pUT18C.
@@ -175,7 +175,7 @@ js: "plasmid-design.js"
 
   {{< pd-carousel-item  
   Title="Plasmid"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/put18c-mch-ha-ggs3.svg"
   Plasmid-name="plG25-158"
   href="/freiburg/protocols/#h2-2" >}}
   The pUT18C - mCherry - HA - GGS plasmid is one of the before-mentioned constructs. Here, it serves as an example to show all the different features. mCherry with an HA-Tag, cloned into the backbone on the C-terminal side of the T18 subunit. In between you can see the GGS-linker. This plasmid is one of the constructs used in our [selection experiments](/freiburg/results/#h4).
