@@ -101,7 +101,7 @@ js: "plasmid-design.js"
   {{< /pd-carousel-item>}}
 
   {{< pd-carousel-item  
-  Title="ssDNA optimized mCherry-binding *Repebody*, 6xHis"
+  Title="ssDNA optimized mCherry-binding *Repebody*-6xHis"
   img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
   Plasmid-name="pIG25-108"
   href="/freiburg/protocols/#h2-2" >}}
@@ -111,7 +111,7 @@ js: "plasmid-design.js"
 
 {{< plasmid-design id="coexp" >}}
   {{< pd-carousel-item  
-  Title="Backbone and Resistance, T7 promoter, T7 terminator, LacO, LacI, RBS"
+  Title="Backbone"
   img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
   Plasmid-name="pIG-113"
   href="/freiburg/protocols/#h2-2" >}}
@@ -119,7 +119,7 @@ js: "plasmid-design.js"
   {{< /pd-carousel-item>}}
 
   {{< pd-carousel-item  
-  Title="*Repebody*, 6xHis, RBS, mCherry, HA"
+  Title="ssDNA optimized mCherry-binding *Repebody*-6xHis, mCherry-HA"
   img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
   Plasmid-name="pIG-113"
   href="/freiburg/protocols/#h2-2" >}}
