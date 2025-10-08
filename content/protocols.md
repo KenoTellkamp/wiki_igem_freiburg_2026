@@ -14,7 +14,7 @@ toc:
     text: "General Protocols"
     subpoints:
       - id: "h1-1"
-        text: <i>Repebody</i>
+        text: "<i>Repebody</i> Characterization"
       - id: "h1-2"
         text: "Retron"
       - id: "h1-3"
@@ -35,8 +35,8 @@ toc:
 
 ## General Protocols {#h1}
 
-{{< protocol title="<i>Repebody</i> characterization" >}}
-### *Repebody* {.sub-points #h1-1}
+{{< protocol title="<i>Repebody</i> characterization"
+id="h1-1" >}}
 
 {{< protocol-content 
 name="*E.* *Coli*&nbsp;BL21 (DE3) protein expression and extraction" 
@@ -82,9 +82,9 @@ button-id="western-blot" >}}
 
 
 
-{{< protocol title="Retron" >}}
+{{< protocol title="Retron" 
+id="h1-2">}}
 
-### Retron {.sub-points #h1-2}
 
 {{< protocol-content 
 name="Induction of pMS_366 based constructs" 
@@ -106,9 +106,9 @@ button-id="time-dependent-fluorescence-measurement" >}}
 
 
 
-{{< protocol title="Selection" >}}
+{{< protocol title="Selection" 
+id="h1-3">}}
 
-### Selection {.sub-points #h1-3}
 
 {{< protocol-content 
 name="BACTH - qualitative assay" 
@@ -139,9 +139,9 @@ button-id="serial-dilution" >}}
 
 
 
-{{< protocol title="TPD" >}}
+{{< protocol title="TPD" 
+id="h1-4">}}
 
-### TPD {.sub-points #h1-4}
 
 {{< protocol-content 
 name="Culture media preparation" 
