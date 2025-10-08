@@ -482,272 +482,10 @@ Further information can be found in the [BACTH background](/freiburg/description
 ##### Aim
   We aimed to test whether the BACTH system is suitable for detecting interactions of a *Repebody* and its specific binding partner. Successful detection of the interaction between our *Repebodies* and mCherry would serve as a proof of concept. We aimed to find out if the size of the *Repebody* or the position of its binding site would hinder the interaction of the two adenylate cyclase subunits, thereby rendering the BACTH system non-functional. These factors also dictated our decisions in [plasmid design](/freiburg/plasmid-design/#). 
 ##### Experimental design
-  We tested both the unmodified-mCherry-binding-*Repebody* and the ssDNA-optimized-mCherry-binding-*Repebody* against mCherry as the target and eGFP as a negative control. We chose eGFP because of its similar size and structure to mCherry, while there is no interaction reported between the *Repebody* and eGFP<sup> <a class=”ref” href="#ref1">[1]</a></sup>. Due to time constraints, we decided to fuse the *Repebodies* exclusively to the T25 subunit, while mCherry and eGFP were fused to the T18 subunit. We did not expect different results when fusing the *Repebodies* to the T18 subunit and mCherry or eGFP to the T25 subunit. Nevertheless, these combinations could also be tested, to find the best one. 
-We tested the following combinations (henceforth the combinations are also be referred to by their sample abbreviation):
-
-<p id="table-caption">
-<strong>Table 1:</strong> All plasmids engineered for the BACTH assays.
-</p>
-<table>
-	<tr>
-		<th>plasmid 1</th>
-    <th>plasmid 2</th>
-    <th>sample name</th>
-    <th>sample type</th>
-	</tr>
-	<tr>
-		<td>pKNT25-unmodified-<i>Repebody</i>-6xHis</td>
-		<td>pUT18-mCherry-HA</td>
-		<td>1</td>
-		<td>sample</td>
-	</tr>
-  <tr>
-		<td>pKNT25-unmodified-<i>Repebody</i>-6xHis</td>
-		<td>pUT18-eGFP-HA</td>
-		<td>1n</td>
-		<td>negative control</td>
-	</tr>
-  <tr>
-		<td>pKNT25-unmodified-<i>Repebody</i>-6xHis</td>
-		<td>pUT18C-mCherry-HA</td>
-		<td>2</td>
-		<td>sample</td>
-	</tr>
-  <tr>
-		<td>pKNT25-unmodified-<i>Repebody</i>-6xHis</td>
-		<td>pUT18C-eGFP-HA</td>
-		<td>2n</td>
-		<td>negative control</td>
-	</tr>
-  <tr>
-		<td>pKNT25-unmodified-<i>Repebody</i>-6xHis-(GGS)3</td>
-		<td>pUT18-mCherry-HA-(GGS)3</td>
-		<td>3</td>
-		<td>sample</td>
-	</tr>
-  <tr>
-		<td>pKNT25-unmodified-<i>Repebody</i>-6xHis-(GGS)3</td>
-		<td>pUT18-eGFP-HA-(GGS)3</td>
-		<td>3n</td>
-		<td>negative control</td>
-	</tr>
-  <tr>
-		<td>pKNT25-unmodified-<i>Repebody</i>-6xHis-(GGS)3</td>
-		<td>pUT18C-mCherry-HA-(GGS)3</td>
-		<td>4</td>
-		<td>sample</td>
-	</tr>
-  <tr>
-		<td>pKNT25-unmodified-<i>Repebody</i>-6xHis-(GGS)3</td>
-		<td>pUT18C-eGFP-HA-(GGS)3</td>
-		<td>4n</td>
-		<td>negative control</td>
-	</tr>
-  <tr>
-		<td>pKT25-unmodified-<i>Repebody</i>-6xHis</td>
-		<td>pUT18-mCherry-HA</td>
-		<td>5</td>
-		<td>sample</td>
-	</tr>
-  <tr>
-		<td>pKNT25-unmodified-<i>Repebody</i>-6xHis</td>
-		<td>pUT18-eGFP-HA</td>
-		<td>5n</td>
-		<td>negative control</td>
-	</tr>
-  <tr>
-		<td>pKT25-unmodified-<i>Repebody</i>-6xHis</td>
-		<td>pUT18C-mCherry-HA</td>
-		<td>6</td>
-		<td>sample</td>
-	</tr>
-  <tr>
-		<td>pKNT25-unmodified-<i>Repebody</i>-6xHis</td>
-		<td>pUT18C-eGFP-HA</td>
-		<td>6n</td>
-		<td>negative control</td>
-	</tr>
-  <tr>
-		<td>pKT25-unmodified-<i>Repebody</i>-6xHis-(GGS)3</td>
-		<td>pUT18-mCherry-HA-(GGS)3</td>
-		<td>7</td>
-		<td>sample</td>
-	</tr>
-  <tr>
-		<td>pKNT25-unmodified-<i>Repebody</i>-6xHis-(GGS)3</td>
-		<td>pUT18-eGFP-HA-(GGS)3</td>
-		<td>7n</td>
-		<td>negative control</td>
-	</tr>
-  <tr>
-		<td>pKT25-unmodified-<i>Repebody</i>-6xHis-(GGS)3</td>
-		<td>pUT18C-mCherry-HA-(GGS)3</td>
-		<td>8</td>
-		<td>sample</td>
-	</tr>
-  <tr>
-		<td>pKNT25-unmodified-<i>Repebody</i>-6xHis-(GGS)3</td>
-		<td>pUT18C-eGFP-HA-(GGS)3</td>
-		<td>8n</td>
-		<td>negative control</td>
-	</tr>
-  <tr>
-		<td>pKNT25-ssDNA-optimized-<i>Repebody</i>-6xHis</td>
-		<td>pUT18-mCherry-HA</td>
-		<td>9</td>
-		<td>sample</td>
-	</tr>
-  <tr>
-		<td>pKNT25-ssDNA-optimized-<i>Repebody</i>-6xHis</td>
-		<td>pUT18-eGFP-HA</td>
-		<td>9n</td>
-		<td>negative control</td>
-	</tr>
-  <tr>
-		<td>pKNT25-ssDNA-optimized--<i>Repebody</i>-6xHis</td>
-		<td>pUT18C-mCherry-HA</td>
-		<td>10</td>
-		<td>sample</td>
-	</tr>
-  <tr>
-		<td>pKNT25-ssDNA-optimized-<i>Repebody</i>-6xHis</td>
-		<td>pUT18C-eGFP-HA</td>
-		<td>10n</td>
-		<td>negative control</td>
-	</tr>
-  <tr>
-		<td>pKNT25-ssDNA-optimized-<i>Repebody</i>-6xHis-(GGS)3</td>
-		<td>pUT18-mCherry-HA-(GGS)3</td>
-		<td>11</td>
-		<td>sample</td>
-	</tr>
-  <tr>
-		<td>pKNT25-ssDNA-optimized-<i>Repebody</i>-6xHis-(GGS)3</td>
-		<td>pUT18-eGFP-HA-(GGS)3</td>
-		<td>11n</td>
-		<td>negative control</td>
-	</tr>
-  <tr>
-		<td>pKNT25-ssDNA-optimized-<i>Repebody</i>-6xHis-(GGS)3</td>
-		<td>pUT18C-mCherry-HA-(GGS)3</td>
-		<td>12</td>
-		<td>sample</td>
-	</tr>
-  <tr>
-		<td>pKNT25-ssDNA-optimized-<i>Repebody</i>-6xHis-(GGS)3</td>
-		<td>pUT18C-eGFP-HA-(GGS)3</td>
-		<td>12n</td>
-		<td>negative control</td>
-	</tr>
-  <tr>
-		<td>pKT25-ssDNA-optimized-<i>Repebody</i>-6xHis</td>
-		<td>pUT18-mCherry-HA</td>
-		<td>13</td>
-		<td>sample</td>
-	</tr>
-  <tr>
-		<td>pKNT25-ssDNA-optimized-<i>Repebody</i>-6xHis</td>
-		<td>pUT18-eGFP-HA</td>
-		<td>13n</td>
-		<td>negative control</td>
-	</tr>
-  <tr>
-		<td>pKT25-ssDNA-optimized-<i>Repebody</i>-6xHis</td>
-		<td>pUT18C-mCherry-HA</td>
-		<td>14</td>
-		<td>sample</td>
-	</tr>
-  <tr>
-		<td>pKNT25-ssDNA-optimized-<i>Repebody</i>-6xHis</td>
-		<td>pUT18C-eGFP-HA</td>
-		<td>14n</td>
-		<td>negative control</td>
-	</tr>
-  <tr>
-		<td>pKT25-ssDNA-optimized-<i>Repebody</i>-6xHis-(GGS)3</td>
-		<td>pUT18-mCherry-HA-(GGS)3</td>
-		<td>15</td>
-		<td>sample</td>
-	</tr>
-  <tr>
-		<td>pKNT25-ssDNA-optimized-<i>Repebody</i>-6xHis-(GGS)3</td>
-		<td>pUT18-eGFP-HA-(GGS)3</td>
-		<td>15n</td>
-		<td>negative control</td>
-	</tr>
-  <tr>
-		<td>pKT25-ssDNA-optimized-<i>Repebody</i>-6xHis-(GGS)3</td>
-		<td>pUT18C-mCherry-HA-(GGS)3</td>
-		<td>16</td>
-		<td>sample</td>
-	</tr>
-  <tr>
-		<td>pKNT25-ssDNA-optimized-<i>Repebody</i>-6xHis-(GGS)3</td>
-		<td>pUT18C-eGFP-HA-(GGS)3</td>
-		<td>16n</td>
-		<td>negative control</td>
-	</tr>
-  <tr>
-		<td>pKNT25-unmodified-<i>Repebody</i>-6xHis</td>
-		<td>pUT18</td>
-		<td>A</td>
-		<td>negative control</td>
-	</tr>
-  <tr>
-		<td>pKT25-unmodified-<i>Repebody</i>-6xHis</td>
-		<td>pUT18</td>
-		<td>B</td>
-		<td>negative control</td>
-	</tr>
-  <tr>
-		<td>pKNT25</td>
-		<td>pUT18-mCherry-HA</td>
-		<td>C</td>
-		<td>negative control</td>
-	</tr>
-  <tr>
-		<td>pKNT25</td>
-		<td>pUT18C-mCherry-HA</td>
-		<td>D</td>
-		<td>negative control</td>
-	</tr>
-  <tr>
-		<td>pKT25</td>
-		<td>pUT18-eGFP-HA</td>
-		<td>E</td>
-		<td>negative control</td>
-	</tr>
-  <tr>
-		<td>pKT25</td>
-		<td>pUT18C-eGFP-HA</td>
-		<td>F</td>
-		<td>negative control</td>
-	</tr>
-  <tr>
-		<td>pKNT25-ssDNA-optimized-<i>Repebody</i>-6xHis</td>
-		<td>pUT18</td>
-		<td>G</td>
-		<td>negative control</td>
-	</tr>
-  <tr>
-		<td>pKT25-ssDNA-optimized-<i>Repebody</i>-6xHis</td>
-		<td>pUT18</td>
-		<td>H</td>
-		<td>negative control</td>
-	</tr>
-  <tr>
-		<td>pKT25-zip</td>
-		<td>pUT18C-zip</td>
-		<td>pos.</td>
-		<td>positive control</td>
-	</tr>
-  <tr>
-		<td>pKNT25</td>
-		<td>pUT18</td>
-		<td>neg.</td>
-		<td>negative control</td>
-	</tr>
-</table>
+We tested both the unmodified-mCherry-binding-*Repebody* ([BBa_25X0LA8K](https://registry.igem.org/parts/bba-25x0la8k)) and the ssDNA-optimized-mCherry-binding-*Repebody* ([BBa_25IQCJ3B](https://registry.igem.org/parts/bba-25iqcj3b)) against mCherry as the target and eGFP as a negative control. We chose eGFP because of its similar size and structure to mCherry, while there is no interaction reported between the *Repebody* and eGFP<a class=”ref” href="#ref1">[1]</a>. Due to time constraints, we decided to fuse the *Repebodies* exclusively to the T25 subunit 
+([BBa_25H9D35L](https://registry.igem.org/parts/bba-25h9d35l), [BBa_255QHYDE](https://registry.igem.org/parts/bba-255qhyde), [BBa_25L4RPGJ](https://registry.igem.org/parts/bba-25l4rpgj), [BBa_25QRQ2FK](https://registry.igem.org/parts/bba-25qrq2fk), [BBa_25FKOX5Q](https://registry.igem.org/parts/bba-25fkox5q), [BBa_2540IZIE](https://registry.igem.org/parts/bba-2540izie), [BBa_252LEBS1](https://registry.igem.org/parts/bba-252lebs1), [BBa_25HK2H4O](registry.igem.org/parts/bba-25hk2h4o)), while mCherry and eGFP were fused to the T18 subunit 
+([BBa_25EO6BEC](https://registry.igem.org/parts/bba-25eo6bec), [BBa_25TAHASE](https://registry.igem.org/parts/bba-25tahase), [BBa_259SSWC8](https://registry.igem.org/parts/bba-259sswc8), [BBa_253I2YTC](https://registry.igem.org/parts/bba-253i2ytc), [BBa_2584YQ8N](https://registry.igem.org/parts/bba-2584yq8n), [BBa_25TTPMRP](https://registry.igem.org/parts/bba-25ttpmrp), [BBa_25V2YRYF](https://registry.igem.org/parts/bba-25v2yryf), [BBa_25H5OOE1](https://registry.igem.org/parts/bba-25h5ooe1)). We did not expect different results when fusing the *Repebodies* to the T18 subunit and mCherry or eGFP to the T25 subunit. Nevertheless, these combinations could also be tested, to find the best one. 
+The combinations we created can be found in the [protocol](/freiburg/protocols) of the BACTH assay.
 
 For the assay we followed the steps disclosed in Dr. Bouveret’s review <a class=”ref” href="#ref3">[3]</a>, a modified version provided by Dr. Wallner and the protocol of the Euromedex kit <a class=”ref” href="#ref4">[4]</a>:
 After co-transforming the plasmids into *E. coli* BTH101, we set up overnight cultures of multiple colonies and induced them with IPTG (0.5 mM). After approximately 18 hours of incubation at 30° C and shaking, 2 µl of the overnight culture were dropped onto M63/Maltose plates with X-Gal (40 µg/ml) and IPTG (0.5 mM). The samples were put on the same plates as their respective controls to ensure easier comparison between them. The plates were photographed after 24 and 48 hours of incubation at 30° C. 
@@ -763,134 +501,177 @@ alt="qualitative assay figure"
 caption="**Figure 1:** Selection of M63/Maltose plates used in BACTH essay after 48 hours of incubation at 30° C.  Only a single sample of the controls was plated. (A) Plate with triplicates of pKT25-unmodified-*Repebody* + pUT18C-mCherry (6) / pUT18C-eGFP (6n) and respective controls. (B) Plate with triplicates of pKT25-unmodified-*Repebody*-(GGS)3 + pUT18C-mCherry-(GGS)3 (8) / pUT18C-eGFP-(GGS)3 (8n) and respective controls. (C) Plate with triplicates of pKT25-ssDNA-optimized-*Repebody* + pUT18C-mCherry (14)  / pUT18C-eGFP (14n) and respective controls. (D) Plate with triplicates of pKT25-ssDNA-optimized-*Repebody*-(GGS)3 + pUT18C-mCherry-(GGS)3 / pUT18C-eGFP-(GGS)3 and respective controls. (E) sample A: control with different *Repebody*; sample B: control with different *Repebody*; sample C: pKNT25 + pUT18-mCherry; sample D: pKNT25 + pUT18C-mCherry; sample E: pKT25 + pUT18-eGFP; sample F: pKT25 + pUT18C-eGFP; sample G: pKNT25-ssDNA-optimized-*Repebody* + pUT18; sample H: pKT25-ssDNA-optimized-*Repebody* + pUT18; sample pos.: T18 and T25 with leucine zipper; sample neg.: plasmids with T25 and T18 sub units, without *Repebody* or mCherry."
 >}}
 
-The results of the BACTH assay are summarized in table 2. 
+The results of the BACTH assay are summarized in table 1: 
 
 <p id="table-caption">
-<strong>Table 2:</strong> Results of the BACTH assays. It is likely that the first replicate of sample 10 got mixed up, due to the reaction tubes being mixed up.
+<strong>Table 1:</strong> Results of the BACTH assays.** pKNT25-unmodified-*Repebody* (N-unmodified-*Repebody*) pKT25-unmodified-*Repebody* (C-unmodified-*Repebody*), pKNT25-ssDNA-optimized-*Repebody* (N-ssDNA-*Repebdy*) and
+pKT25-ssDNA-optimized-*Repebody* (C-ssDNA-*Repebdy*), were co-transformed with either pUT18-mCherry (N-mCherry), pUT18-EGFP (N-EGFP), pUT18C-mCherry (C-mCherry) or pUT18C-EGFP (C-EGFP). The same was also done with a (GGS)3 linker. ‘/’ indicates the result of this assay was inconclusive. It is likely two samples have been mixed up.
 </p>
-
 <table>
 	<tr>
-		<th>sample abbreviation</th>
-<th>result of the BACTH assay</th>
-<th>sample abbreviation</th>
-<th>result of the BACTH assay</th>
-<th>sample abbreviation</th>
-<th>result of the BACTH assay</th>
+		<th></th>
+		<th>N-mCherry</th>
+		<th>N-EGFP</th>
+		<th>C-mCherry</th>
+		<th>C-EGFP</th>
 	</tr>
 	<tr>
-		<td>1</td>
-		<td>negative</td>
-		<td>8</td>
-		<td>negative</td>
-<td>15</td>
-<td>negative</td>
+		<td>N-unmodified-<i>Repebody</i></td>
+		<td>-</td>
+		<td>-</td>
+		<td>-</td>
+		<td>-</td>
+	</tr>
+	<tr>
+		<td>C-unmodified-<i>Repebody</i></td>
+		<td>-</td>
+		<td>-</td>
+		<td>+</td>
+		<td>-</td>
+	</tr>
+	<tr>
+		<td>N-ssDNA-<i>Repebody</i></td>
+		<td>+</td>
+		<td>-</td>
+		<td>/</td>
+		<td>-</td>
+	</tr>
+	<tr>
+		<td>C-ssDNA-<i>Repebody</i></td>
+		<td>-</td>
+		<td>-</td>
+		<td>+</td>
+		<td>-</td>
+	</tr>
+	<tr>
+		<th>(GGS)3</th>
+		<th>N-mCherry</th>
+		<th>N-EGFP</th>
+		<th>C-mCherry</th>
+		<th>C-EGFP</th>
+	</tr>
+	<tr>
+		<td>N-unmodified-<i>Repebody</i></td>
+		<td>+</td>
+		<td>-</td>
+		<td>+</td>
+		<td>-</td>
+	</tr>
+	<tr>
+		<td>C-unmodified-<i>Repebody</i></td>
+		<td>-</td>
+		<td>-</td>
+		<td>-</td>
+		<td>-</td>
+	</tr>
+	<tr>
+		<td>N-ssDNA-<i>Repebody</i></td>
+		<td>+</td>
+		<td>-</td>
+		<td>+</td>
+		<td>-</td>
+	</tr>
+	<tr>
+		<td>C-ssDNA-<i>Repebody</i></td>
+		<td>-</td>
+		<td>-</td>
+		<td>+</td>
+		<td>-</td>
+	</tr>
+</table>
 
-
-</tr>
-<tr>
-		<td>1n</td>
-		<td>negative</td>
-		<td>8n</td>
-		<td>negative</td>
-<td>15n</td>
-<td>negative</td>
+<p id="table-caption">
+<strong>Table 2:</strong> Results of the BACTH assays of the general controls.** pKNT25-unmodified-*Repebody* (N-unmodified-*Repebody*) pKT25-unmodified-*Repebody* (C-unmodified-*Repebody*), pKNT25-ssDNA-optimized-*Repebody* (N-ssDNA-*Repebdy*),
+pKT25-ssDNA-optimized-*Repebody* (C-ssDNA-*Repebdy*), pUT18-mCherry (N-mCherry), pUT18-EGFP (N-EGFP), pUT18C-mCherry (C-mCherry) and pUT18C-EGFP (C-EGFP), were co-transformed with pUT18C, pUT18, pKNT25 or pKNT25. A positive control with pKT25-zip and pUT18C-zip was made. ‘/’ suggests that no assay was performed with this combination.
+</p>
+<table>
+	<tr>
+		<th>General Controls</th>
+		<th>pKNT25</th>
+		<th>pKT25</th>
+		<th>pUT18</th>
+		<th>pUT18C</th>
+		<th>pUT18C-zip<th>
 	</tr>
-<tr>
-		<td>2</td>
-		<td>negative</td>
-		<td>9</td>
-		<td>positive</td>
-<td>16</td>
-<td>positive</td>
+	<tr>
+		<td>N-unmodified-<i>Repebody</i></td>
+		<td>/</td>
+		<td>/</td>
+		<td>-</td>
+		<td>/</td>
+		<td>/</td>
 	</tr>
-<tr>
-		<td>2n</td>
-		<td>negative</td>
-		<td>9n</td>
-		<td>negative</td>
-<td>16n</td>
-<td>negative</td>
+	<tr>
+		<td>C-unmodified-<i>Repebody</i></td>
+		<td>/</td>
+		<td>/</td>
+		<td>-</td>
+		<td>/</td>
+		<td>/</td>
 	</tr>
-<tr>
-		<td>3</td>
-		<td>positive</td>
-		<td>10</td>
-		<td>inconclusive</td>
-<td>A</td>
-<td>negative</td>
+	<tr>
+		<td>N-ssDNA-<i>Repebody</i></td>
+		<td>/</td>
+		<td>/</td>
+		<td>-</td>
+		<td>/</td>
+		<td>/</td>
 	</tr>
-<tr>
-		<td>3n</td>
-		<td>negative</td>
-		<td>10n</td>
-		<td>negative</td>
-<td>B</td>
-<td>negative</td>
+	<tr>
+		<td>C-ssDNA-<i>Repebody</i></td>
+		<td>/</td>
+		<td>/</td>
+		<td>-</td>
+		<td>/</td>
+		<td>/</td>
 	</tr>
-<tr>
-		<td>4</td>
-		<td>positive</td>
-		<td>11</td>
-		<td>positive</td>
-<td>C</td>
-<td>negative</td>
+	<tr>
+		<td>N-mCherry</td>
+		<td>-</td>
+		<td>/</td>
+		<td>/</td>
+		<td>/</td>
+		<td>/</td>
 	</tr>
-<tr>
-		<td>4n</td>
-		<td>negative</td>
-		<td>11n</td>
-		<td>negative</td>
-<td>D</td>
-<td>negative</td>
+	<tr>
+		<td>C-mCherry</td>
+		<td>-</td>
+		<td>/</td>
+		<td>/</td>
+		<td>/</td>
+		<td>/</td>
 	</tr>
-<tr>
-		<td>5</td>
-		<td>negative</td>
-		<td>12</td>
-		<td>positive</td>
-<td>E</td>
-<td>negative</td>
+	<tr>
+		<td>N-EGFP</td>
+		<td>/</td>
+		<td>-</td>
+		<td>/</td>
+		<td>/</td>
+		<td>/</td>
 	</tr>
-<tr>
-		<td>5n</td>
-		<td>negative</td>
-		<td>12n</td>
-		<td>negative</td>
-<td>F</td>
-<td>negative</td>
+	<tr>
+		<td>C-EGFP</td>
+		<td>/</td>
+		<td>-</td>
+		<td>/</td>
+		<td>/</td>
+		<td>/</td>
 	</tr>
-<tr>
-		<td>6</td>
-		<td>positive</td>
-		<td>13</td>
-		<td>negative</td>
-<td>G</td>
-<td>negative</td>
+	<tr>
+		<td>pKT25-zip</td>
+		<td>/</td>
+		<td>/</td>
+		<td>/</td>
+		<td>/</td>
+		<td>+</td>
 	</tr>
-<tr>
-		<td>6n</td>
-		<td>negative</td>
-		<td>13n</td>
-		<td>negative</td>
-<td>H</td>
-<td>negative</td>
-	</tr>
-<tr>
-		<td>7</td>
-		<td>negative</td>
-		<td>14</td>
-		<td>positive</td>
-<td>pos.</td>
-<td>positive</td>
-	</tr>
-<tr>
-		<td>7n</td>
-		<td>negative</td>
-		<td>14n</td>
-		<td>negative</td>
-<td>neg.</td>
-<td>negative</td>
+	<tr>
+		<td>pKNT25</td>
+		<td>/</td>
+		<td>/</td>
+		<td>-</td>
+		<td>/</td>
+		<td>/</td>
 	</tr>
 </table>
 
@@ -943,107 +724,197 @@ The results of these experiments, shown in Table 3, were inconclusive. Around tw
 
 
 <p id="table-caption">
-<strong>Table 3:</strong> LB replica plates, with X-Gal (40µg/ml), IPTG (0.5 mM), ampicillin (100 µg/ml) and kanamycin (25 µg/ml), of the serial dilution from selected construct combinations after approximately 18 hours of incubation at 30° C.
+<strong>Table 3:</strong>  LB replica plates, with X-Gal (40µg/ml), IPTG (0.5 mM), ampicillin (100 µg/ml) and kanamycin (25 µg/ml), of the serial dilution from selected construct combinations after approximately 18 hours of incubation at 30° C. pKT25-unmodified-*Repebody* (C-unmodified-*Repebody*), pKT25-ssDNA-modified-*Repebody*  (C-ssDNA-*Repebody*), pUT18-mCherry (C-mCherry), pUT18-EGFP (C-EGFP) were used. As well as the positive control with a leucine zipper and the negative control.
 </p>
 
 <table>
 	<tr>
-		<th>sample abbreviation</th>
-<th>dilution</th>
-<th>LB plate after 24 hours of incubation at 30° C</th>
-
-</tr>
+		<th>sample</th>
+		<th>dilution</th>
+		<th>LB plate after 24 hours of incubation at 30° C</th>
+	</tr>
 	<tr>
-		<td>6</td>
+		<td>C-unmodified-<i>Repebody</i> + C-mCherry</td>
 		<td>undiluted</td>
-		<td></td>
+		<td>
+		{{< figure
+		src="https://static.igem.wiki/teams/5672/figures/bacth/dilutions/6/6-undiluted.avif"
+		alt="sample 6 undiluted"
+		>}}
+		</td>
 	</tr>
-<tr>
-		<td>6 diluted with 6n</td>
+	<tr>
+		<td>C-unmodified-<i>Repebody</i> + C-mCherry, diluted with C-unmodified-<i>Repebody</i> + C-EGFP</td>
 		<td>1:100</td>
-		<td></td>
+		<td>
+		{{< figure
+		src="https://static.igem.wiki/teams/5672/figures/bacth/dilutions/6/6-100.avif"
+		alt="sample 6 1:100"
+		>}}
+		</td>
 	</tr>
-<tr>
-		<td>6 diluted with 6n</td>
-		<td>1:10,000</td>
-		<td></td>
+	<tr>
+		<td>C-unmodified-<i>Repebody</i> + C-mCherry, diluted with C-unmodified-<i>Repebody</i> + C-EGFP</td>
+		<td>1:10.000</td>
+		<td>
+		{{< figure
+		src="https://static.igem.wiki/teams/5672/figures/bacth/dilutions/6/6-10000.avif"
+		alt="sample 6 1:10000"
+		>}}
+		</td>
 	</tr>
-<tr>
-		<td>6 diluted with 6n</td>
-		<td>1:100,000</td>
-		<td></td>
+	<tr>
+		<td>C-unmodified-<i>Repebody</i> + C-mCherry, diluted with C-unmodified-<i>Repebody</i> + C-EGFP</td>
+		<td>1:100.000</td>
+		<td>
+		{{< figure
+		src="https://static.igem.wiki/teams/5672/figures/bacth/dilutions/6/6-100000.avif"
+		alt="sample 6 1:100000"
+		>}}
+		</td>
 	</tr>
-<tr>
-		<td>6 diluted with 6n</td>
-		<td>1:1,000,000</td>
-		<td></td>
+	<tr>
+		<td>C-unmodified-<i>Repebody</i> + C-mCherry, diluted with C-unmodified-<i>Repebody</i> + C-EGFP</td>
+		<td>1:1.000.000</td>
+		<td>
+		{{< figure
+		src="https://static.igem.wiki/teams/5672/figures/bacth/dilutions/6/6-1000000.avif"
+		alt="sample 6 1:1000000"
+		>}}
+		</td>
 	</tr>
-<tr>
-		<td>6n</td>
-		<td>only 6n</td>
-		<td></td>
+	<tr>
+		<td>C-unmodified-<i>Repebody</i> + C-EGFP</td>
+		<td>undiltued</td>
+		<td>
+		{{< figure
+		src="https://static.igem.wiki/teams/5672/figures/bacth/dilutions/6/6-only-6n.avif"
+		alt="sample 6 neg. Ctrl."
+		>}}
+		</td>
 	</tr>
-<tr>
-		<td>14</td>
+	<tr>
+		<td>C-ssDNA-<i>Repebody</i> + C-mCherry</td>
 		<td>undiluted</td>
-		<td></td>
+		<td>
+		{{< figure
+		src="https://static.igem.wiki/teams/5672/figures/bacth/dilutions/14/14-undiluted.avif"
+		alt="sample 14 undiluted"
+		>}}
+		</td>
 	</tr>
-<tr>
-		<td>14 diluted with 14n</td>
+	<tr>
+		<td>C-ssDNA-<i>Repebody</i> + C-mCherry, diluted with C-ssDNA-<i>Repebody</i> + C-EGFP</td>
 		<td>1:100</td>
-		<td></td>
+		<td>
+		{{< figure
+		src="https://static.igem.wiki/teams/5672/figures/bacth/dilutions/14/14-100.avif"
+		alt="sample 14 1:100"
+		>}}
+		</td>
 	</tr>
-<tr>
-		<td>14 diluted with 14n</td>
-		<td>1:10,000</td>
-		<td></td>
+	<tr>
+		<td>C-ssDNA-<i>Repebody</i> + C-mCherry, diluted with C-ssDNA-<i>Repebody</i> + C-EGFP</td>
+		<td>1:10.000</td>
+		<td>
+		{{< figure
+		src="https://static.igem.wiki/teams/5672/figures/bacth/dilutions/14/14-10000.avif"
+		alt="sample 14 1:10000"
+		>}}
+		</td>
 	</tr>
-<tr>
-		<td>14 diluted with 14n</td>
-		<td>1:100,000</td>
-		<td></td>
+	<tr>
+		<td>C-ssDNA-<i>Repebody</i> + C-mCherry, diluted with C-ssDNA-<i>Repebody</i> + C-EGFP</td>
+		<td>1:100.000</td>
+		<td>
+		{{< figure
+		src="https://static.igem.wiki/teams/5672/figures/bacth/dilutions/14/14-100000.avif"
+		alt="sample 14 1:100000"
+		>}}
+		</td>
 	</tr>
-<tr>
-		<td>14 diluted with 14n</td>
-		<td>1:1,000,000</td>
-		<td></td>
+	<tr>
+		<td>C-ssDNA-<i>Repebody</i> + C-mCherry, diluted with C-ssDNA-<i>Repebody</i> + C-EGFP</td>
+		<td>1:1.000.000</td>
+		<td>
+		{{< figure
+		src="https://static.igem.wiki/teams/5672/figures/bacth/dilutions/14/14-1000000.avif"
+		alt="sample 14 1:1000000"
+		>}}
+		</td>
 	</tr>
-<tr>
-		<td>14n</td>
-		<td>only 14n</td>
-		<td></td>
+	<tr>
+		<td>C-ssDNA-<i>Repebody</i> + C-EGFP</td>
+		<td>undiltued</td>
+		<td>
+		{{< figure
+		src="https://static.igem.wiki/teams/5672/figures/bacth/dilutions/14/14-only-14n.avif"
+		alt="sample 14 neg. Ctrl."
+		>}}
+		</td>
 	</tr>
-<tr>
-		<td>pos.</td>
+	<tr>
+		<td>pKT25-zip + pUT18C-zip</td>
 		<td>undiluted</td>
-		<td></td>
+		<td>
+		{{< figure
+		src="https://static.igem.wiki/teams/5672/figures/bacth/dilutions/pos/pos-undiluted.avif"
+		alt="sample pos undiluted"
+		>}}
+		</td>
 	</tr>
-<tr>
-		<td>pos. diluted with neg.</td>
+	<tr>
+		<td>pKT25-zip + pUT18C-zip, diluted with pKNT25 + pUT18</td>
 		<td>1:100</td>
-		<td></td>
+		<td>
+		{{< figure
+		src="https://static.igem.wiki/teams/5672/figures/bacth/dilutions/pos/pos-100.avif"
+		alt="sample pos 1:100"
+		>}}
+		</td>
 	</tr>
-<tr>
-		<td>pos. diluted with neg.</td>
-		<td>1:10,000</td>
-		<td></td>
+	<tr>
+		<td>pKT25-zip + pUT18C-zip, diluted with pKNT25 + pUT18</td>
+		<td>1:10.000</td>
+		<td>
+		{{< figure
+		src="https://static.igem.wiki/teams/5672/figures/bacth/dilutions/pos/pos-10000.avif"
+		alt="sample pos 1:10000"
+		>}}
+		</td>
 	</tr>
-<tr>
-		<td>pos. diluted with neg.</td>
-		<td>1:100,000</td>
-		<td></td>
+	<tr>
+		<td>pKT25-zip + pUT18C-zip, diluted with pKNT25 + pUT18</td>
+		<td>1:100.000</td>
+		<td>
+		{{< figure
+		src="https://static.igem.wiki/teams/5672/figures/bacth/dilutions/pos/pos-100000.avif"
+		alt="sample pos 1:100000"
+		>}}
+		</td>
 	</tr>
-<tr>
-		<td>pos. diluted with neg.</td>
-		<td>1:1,000,000</td>
-		<td></td>
+	<tr>
+		<td>pKT25-zip + pUT18C-zip, diluted with pKNT25 + pUT18</td>
+		<td>1:1.000.000</td>
+		<td>
+		{{< figure
+		src="https://static.igem.wiki/teams/5672/figures/bacth/dilutions/pos/pos-1000000.avif"
+		alt="sample pos 1:1000000"
+		>}}
+		</td>
 	</tr>
-<tr>
-		<td>neg.</td>
-		<td>only neg.</td>
-		<td></td>
+	<tr>
+		<td>pKNT25 + pUT18</td>
+		<td>undiluted</td>
+		<td>
+		{{< figure
+		src="https://static.igem.wiki/teams/5672/figures/bacth/dilutions/pos/pos-only-neg.avif"
+		alt="sample pos neg. Ctrl."
+		>}}
+		</td>
 	</tr>
 </table>
+<br></br>
 
 ##### Conclusion
 It was expected that the LB plates with the undiluted *Repebody*-mCherry construct combination would be covered by blue colonies. These numbers should decrease the more diluted the samples were. White colonies should not appear. On the negative control plate no colonies should have grown. Based on previous BACTH assay data, we know that the *Repebody*-mCherry constructs used in this experiment reliably interact, producing blue colonies. We also know that the *Repebody*-eGFP constructs do not interact and do not result in blue colonies. The bacteria with these colonies should not be able to survive on the M63/maltose plates and henceforth there should be no white colonies on the LB plates. 
