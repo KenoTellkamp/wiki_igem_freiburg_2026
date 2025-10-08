@@ -998,13 +998,13 @@ button-id="buffers-and-media-list" >}}
     title="Primer List">}}
 {{< primer-list-content 
         number = "1000"
-        name = "place holder 1"
+        name = "mCherry-amp-fwd"
         sequence = "TAATCTCGAGATGGTGAGCAAGGGCGAGGAGGATAAC"
     >}}
     
 {{< primer-list-content 
         number = "1001"
-        name = "place holder 2"
+        name = "mCherry-amp-rev"
         sequence = "AATTTCTAGATCTTGTACAGCTCGTCCATGCCGC"
     >}} 
 
