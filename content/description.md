@@ -141,7 +141,7 @@ toc:
 ## Retrons {#h3}
 A key challenge in synthetic biology that we are confronting is generating targeted, **confined** mutations, instead of relying on a global, uncontrolled and stochastic mutation rate. Some natural systems address this problem, of creating large amounts of variants of a single, functional gene. For example vertebrates create enormous diversity in their immune receptors through complex multi-enzyme systems, however for this reason among others, transposing this system into *Escherichia coli* or another prokaryotic cell would be too complex.
 
-We want something simpler.  A stand-alone system that exploits the benefits of *E. coli* as a genetically-tractable, fast growing, experimental workhorse
+We want something simpler.  A stand-alone system that exploits the benefits of *E. coli* as a genetically-tractable, fast growing, experimental workhorse.
 
 Since early on in the project, we were motivated to design a platform to create confined variability within specific regions of a consensus sequence. mimicking the results of immune system processes, but using prokaryote-friendly machinery.
 
@@ -164,7 +164,7 @@ This question brought us to retrons, which are naturally occurring elements foun
   caption="**Figure 4**: Schematic pathway from ncRNA coding sequence to retron-expressed ssDNA. Initially, the ncRNA is transcribed by a RNA polymerase, and quickly folds into the secondary structure shown. The reverse transcriptase expressed as part of the retron cassette binds to the double-stranded region at the termini, and begins reverse transcription of the ncRNA. This continues until a particular recognition sequence is reached, resulting in the ssDNA encoded by the retron being produced."
 >}}
 
-We realised that if we replaced the msd sequence with our own designed sequence, retrons could provide a continuous intracellular supply of ssDNA donors. This would confine diversity to our regions of interest while avoiding the practical limitations of electroporation-based ssDNA recombineering. In principle, a single retron donor could interact with multiple copies of our highly similar LRRV modules. By using *n* different retrons, we generate a combinatorial variability space of n^4 different *Repebodies*, since our *Repebody* has four retron-accessible repeats <a class="ref" href=”#retref5”>[27, </a><a class="ref" href=”#retret7”>28]</a>.
+We realized that if we replaced the msd sequence with our own designed sequence, retrons could provide a continuous intracellular supply of ssDNA donors. This would confine diversity to our regions of interest while avoiding the practical limitations of electroporation-based ssDNA recombineering. In principle, a single retron donor could interact with multiple copies of our highly similar LRRV modules. By using *n* different retrons, we generate a combinatorial variability space of n<sup>4</sup> different *Repebodies*, since our *Repebody* has four retron-accessible repeats <a class="ref" href=”#retref5”>[27, </a><a class="ref" href=”#retret7”>28]</a>.
 
 {{< figure 
   src="https://static.igem.wiki/teams/5672/figures/retrons/creation-of-variation2b.svg" 
@@ -235,7 +235,8 @@ For our project, this means that large libraries of [*Repebody*](/freiburg/descr
   {{< figure 
   src="https://static.igem.wiki/teams/5672/figures/surfacepresentation/ferritin1.svg" 
   alt="Basic structure of a VLR protein" 
-  caption="**Figure 8**: Magnetic particle being pulled on by a magnet.">}}
+  caption="**Figure 8**: Magnetic particle being pulled on by a magnet."
+  class="rotated-image">}}
 
   To implement a novel selection approach we plan to modify the magnetic *E. coli* described in this article by attaching the target antigen on their surface via a SpyTag/SpyCatcher-system. In turn, another strain of bacteria, expressing our randomized *Repebodies* on their surface, would be able to bind the target antigen, depending on their *Repebodies* binding affinity (see Fig. X below). 
 

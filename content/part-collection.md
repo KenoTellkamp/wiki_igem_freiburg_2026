@@ -357,7 +357,7 @@ toc:
 {{< part
         link = "bba-257h72s6"
         id = "BBa_257H72S6"
-        name = "mCh-EGFP-FIS"
+        name = "mCh-EGFP-Fis1"
         description = "A complex that localizes the fluorophores mCherry and eGFP at the outer membrane of mitochondria through FIS1."
     >}}
 

@@ -334,7 +334,7 @@ field_of_study="Molecular mechanisms of autophagy" >}}
 <header class="hp-ihp-multi-interact">First Interaction</header>
 <header>Purpose</header>
 <p>
-    After talking to Prof. Dr. Manfred Jung (link to his entry), he recommended contacting Prof. Claudine Kraft. Her research focuses on autophagy, the cellular waste disposal system in yeast and mammalian cells. Initially, we had the idea of using targeted protein degradation (TPD) to take advantage of the cell‘s own degradation machinery, with the ultimate goal of degrading proteins involved in disease, such as viral proteins or aggregated proteins. 
+    After talking to Prof. Dr. Manfred Jung, he recommended contacting Prof. Claudine Kraft. Her research focuses on autophagy, the cellular waste disposal system in yeast and mammalian cells. Initially, we had the idea of using targeted protein degradation (TPD) to take advantage of the cell‘s own degradation machinery, with the ultimate goal of degrading proteins involved in disease, such as viral proteins or aggregated proteins. 
     We wanted to learn more about the lysosomal protein degradation system, specifically autophagy. We looked into AbTAC, a TPD approach that uses antibodies instead of a chemical linker. This inspired a new idea to use a single chain antibody binding to the POI and then a degradation sequence, also known as “degron”, to pull POI into the degradation system. When discussing this idea with the team, it was suggested that a novel thing would be to use nanobodies instead of synthetic molecules.
 </p>
 <header>Key takeaway</header>
