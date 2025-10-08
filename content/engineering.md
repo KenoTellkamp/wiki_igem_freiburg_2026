@@ -48,7 +48,7 @@ toc:
   To systematically optimize this platform, we structure our work into three engineering cycles: 
 
 <ul>
-<li>Binding assays and *Repebody* characterization</li>
+<li>Binding assays and <i>Repebody</i> characterization</li>
 <li>Retrons</li>
 <li>Selection</li>
 </ul>
