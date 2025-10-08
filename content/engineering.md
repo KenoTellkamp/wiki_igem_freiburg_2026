@@ -42,7 +42,7 @@ toc:
 ---
 
 ## Introduction {#h1}
-  The goal of our project is to develop a modular and scalable toolkit utilizing *Repebodies* in *E. coli* as an alternative to antibodies, thereby improving accessibility and expanding therapeutic applications. Antibodies are indispensable tools in immunity, diagnostics, and research. However, significant limitations remain in high production costs, lengthy development timelines, and challenges in large-scale manufacturing. These restrict broader accessibility and commercial viability, especially for smaller research groups. <a class=”ref” href="#ref1">[1]</a><a class=”ref” href="#ref2">[2]</a>.
+  The goal of our project is to develop a modular and scalable toolkit utilizing *Repebodies* in *E. coli* as an alternative to antibodies, thereby improving accessibility and expanding therapeutic applications. Antibodies are indispensable tools in immunity, diagnostics, and research. However, significant limitations remain in high production costs, lengthy development timelines, and challenges in large-scale manufacturing. These restrict broader accessibility and commercial viability, especially for smaller research groups. <a class="ref" href="#ref1">[1, </a><a class="ref" href="#ref2">2]</a>.
 
   To address these challenges, we propose *Repebodies* as an alternative scaffold. Using the retron system, we generate mutations within the leucine rich repeat domains to enhance specificity and sensitivity while maintaining modularity. 
   To systematically optimize this platform, we structure our work into three engineering cycles: 
@@ -59,15 +59,15 @@ Each cycle followed the design–build–test–learn framework, allowing us to 
 {{< eng-slider-container title="Concave">}}
     {{< eng-slide stage="Design">}}
   At the core of Concave is the idea to create a simple and accessible toolbox that allows scientists to design a protein binder matching their specific needs.
-  To make this development process cheap and time effective, we wanted to establish a system that autonomously creates a vast library of various protein binders and screens that library for the binder with the best affinity to a protein of interest. [*Repebodies*](/freiburg/description/#h3), whose binding affinity is conveyed by leucine-rich repeat modules<a class=”ref” href="#ref1">[1]</a><a class=”ref” href="#ref2">[2]</a>, are the optimal choice. They are designed to be easily expressed in bacteria, which makes their production less expensive and they are compatible with our chosen diversification method. We wanted to employ a mutation system based on [retrons](/freiburg/description/#h4) to continuously mutate the *Repebodies* *in vivo* until the selection system recognizes the ideal one. 
-  As a first step we decided to test the binding specificity of a mCherry-binding-*Repebody*<a class=”ref” href="#ref3">[3]</a>. To confirm this interaction, we performed pulldowns, gelfiltrations and a Far-Western blot.
+  To make this development process cheap and time effective, we wanted to establish a system that autonomously creates a vast library of various protein binders and screens that library for the binder with the best affinity to a protein of interest. [*Repebodies*](/freiburg/description/#h3), whose binding affinity is conveyed by leucine-rich repeat modules<a class="ref" href="#ref1">[1,</a><a class="ref" href="#ref2">2]</a>, are the optimal choice. They are designed to be easily expressed in bacteria, which makes their production less expensive and they are compatible with our chosen diversification method. We wanted to employ a mutation system based on [retrons](/freiburg/description/#h4) to continuously mutate the *Repebodies* *in vivo* until the selection system recognizes the ideal one.
+  As a first step we decided to test the binding specificity of a mCherry-binding-*Repebody*<a class="ref" href="#ref3">[3]</a>. To confirm this interaction, we performed pulldowns, gelfiltrations and a Far-Western blot.
 
     {{< /eng-slide >}}    
     {{< eng-slide stage="Build">}}
   We created two versions of the mCherry-binding-*Repebody*:
   The unmodified-mCherry-binding-*Repebody*, with an *E. coli* codon-optimized version of the original sequence.
   The ssDNA-optimized-mCherry-binding-*Repebody*, which was specifically built to function with the retron mutation system. 
-  We decided to use EGFP as a negative control for all our experiments, because it has a very similar size and structure to mCherry, and no interactions between EGFP and the mCherry-binding-*Repebody* have been reported <a class=”ref” href="#ref3">[3]</a>. The *Repebodies* were tagged with a 6xHis-tag and mCherry and EGFP with an HA-tag, to facilitate experiments such as pulldowns and Western blot. 
+  We decided to use EGFP as a negative control for all our experiments, because it has a very similar size and structure to mCherry, and no interactions between EGFP and the mCherry-binding-*Repebody* have been reported <a class="ref" href="#ref3">[3]</a>. The *Repebodies* were tagged with a 6xHis-tag and mCherry and EGFP with an HA-tag, to facilitate experiments such as pulldowns and Western blot. 
 
     {{< /eng-slide >}}
     {{< eng-slide stage="Test">}}
@@ -498,7 +498,7 @@ The cloning was done in *E. coli* DH10b and DH5&alpha. For the assay, we used *E
 {{< /eng-slide >}}
 
 {{< eng-slide stage="Test" >}}
-We followed a slightly modified protocol as detailed in Dr. Bouveret’s review <a class=”ref” href="#ref3">[3]</a>, Dr. Wallner's BACTH protocol and the protocol part of Euromedex’s BACTH kit. The only difference from these protocols is that we didn’t let the transformation plates incubate for 48 hours but 24 hours. 
+We followed a slightly modified protocol as detailed in Dr. Bouveret’s review <a class="ref" href="#ref3">[3]</a>, Dr. Wallner's BACTH protocol and the protocol part of Euromedex’s BACTH kit. The only difference from these protocols is that we didn’t let the transformation plates incubate for 48 hours but 24 hours. 
 The [results](/freiburg/results/#h4) show that the BACTH selection system is capable of detecting an interaction between the *Repebodies* and mCherry, but not eGFP. To confirm these results, we verified the expression of the constructs in two functional combinations, by performing a dot blot. It showed that the *Repebodies*, mCherry and eGFP were correctly expressed. 
 {{< /eng-slide >}}
 
@@ -530,8 +530,8 @@ The results from the experiments are inconclusive. Theoretically, all colonies g
 {{< /eng-slider-container >}}
 
 ## References {#re}
-[1] <a class=”ref” name="ref1"></a> McDonnell, S., Floyd Principe, R., Soares Zamprognio, M., & Whelan, J. (2023). Challenges and Emerging Technologies in Biomanufacturing of Monoclonal Antibodies (mAbs). IntechOpen. https://doi.org/10.5772/intechopen.108565
+[1] <a class="ref" name="ref1"></a> McDonnell, S., Floyd Principe, R., Soares Zamprognio, M., & Whelan, J. (2023). Challenges and Emerging Technologies in Biomanufacturing of Monoclonal Antibodies (mAbs). IntechOpen. https://doi.org/10.5772/intechopen.108565
 
-[2] <a class=”ref” name="ref2"></a> Justin K.H. Liu, The history of monoclonal antibody development – Progress, remaining challenges and future innovations,Annals of Medicine and Surgery,Volume 3, Issue 4,2014, Pages 113-116,ISSN 2049-0801, https://doi.org/10.1016/j.amsu.2014.09.00
+[2] <a class="ref" name="ref2"></a> Justin K.H. Liu, The history of monoclonal antibody development – Progress, remaining challenges and future innovations,Annals of Medicine and Surgery,Volume 3, Issue 4,2014, Pages 113-116,ISSN 2049-0801, https://doi.org/10.1016/j.amsu.2014.09.00
 
-[3] <a class=”ref” name="ref1"></a> Battesti, A., & Bouveret, E. (2012). The bacterial two-hybrid system based on adenylate cyclase reconstitution in Escherichia coli. *Methods, 58*(4), 325–334. 
+[3] <a class="ref" name="ref1"></a> Battesti, A., & Bouveret, E. (2012). The bacterial two-hybrid system based on adenylate cyclase reconstitution in Escherichia coli. *Methods, 58*(4), 325–334. 
