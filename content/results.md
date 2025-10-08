@@ -206,13 +206,13 @@ As a result, the following [plasmids](/freiburg/protocols/#h2-2) were used in su
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/concentration-curves/mcherry-standard-curve.webp"
 alt=""
-caption="**Figure 11:** Standard curve showing the fluorescence intensity of serially diluted mCherry-TEV-10xHis protein measured ranging from 0 to 0.12 mg/mL. The curve establishes a quantitative relationship between protein concentration and fluorescence."
+caption="**Figure 10:** Standard curve showing the fluorescence intensity of serially diluted mCherry-TEV-10xHis protein measured ranging from 0 to 0.12 mg/mL. The curve establishes a quantitative relationship between protein concentration and fluorescence."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/concentration-curves/egfp-standard-curve.webp"
 alt=""
-caption="**Figure 12:** Standard curve showing the fluorescence intensity of serially diluted EGFP-TEV-10xHis protein measured ranging from 0 to 0.14 mg/mL. The curve establishes a quantitative relationship between protein concentration and fluorescence signal."
+caption="**Figure 11:** Standard curve showing the fluorescence intensity of serially diluted EGFP-TEV-10xHis protein measured ranging from 0 to 0.14 mg/mL. The curve establishes a quantitative relationship between protein concentration and fluorescence signal."
 >}}
 
 ##### Conclusion
@@ -233,18 +233,18 @@ Quantitatively compare the affinities of the ssDNA-*Repebody* binding to mCherry
 This experiment will be using the concentrations of mCherry-HA and EGFP-HA to attempt a quantitative evaluation of the relative binding affinity of the *Repebody*. The basic experimental setup is comparable to the pulldown with co-expressed samples. Here, the three proteins used for this binding assay were expressed individually in *E. coli* BL21 (DE3) cells with the [plasmids](/freiburg/protocols/#h2-2) pIG25-110, pIG25-111 and [pIG25-108](/freiburg/plasmid-design/#srbexp). In total, eight different input conditions were prepared to test binding across a range of target protein concentrations. The inputs were adjusted to give a final volume of 120 µL with PBS. Inputs 1-6 were designed to have increasing amounts of protein for the *Repebody* to bind to, whereas inputs 7 and 8 served as negative controls to assess the background binding of HA-tagged proteins to the Ni-NTA resin.
 
 ##### Results
-Western blotting was used to analyze the elution and flow-through fraction for His- and HA-tagged proteins, respectively (Figure 13). Anti-His staining confirmed the presence of the *Repebody* in the elution fractions across all samples.
+Western blotting was used to analyze the elution and flow-through fraction for His- and HA-tagged proteins, respectively (Figure 12). Anti-His staining confirmed the presence of the *Repebody* in the elution fractions across all samples.
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/sds-page/qpulldown1.webp"
 alt="Western Blot of elution fraction (anti-HA and anti-His) and flow-through fractions (anti-HA)."
-caption="**Figure 13:** Western Blot of elution fraction (anti-HA and anti-His) and flow-through fractions (anti-HA), Elutions were loaded undiluted, flow-through samples were loaded at 1:2 dilution."
+caption="**Figure 12:** Western Blot of elution fraction (anti-HA and anti-His) and flow-through fractions (anti-HA), Elutions were loaded undiluted, flow-through samples were loaded at 1:2 dilution."
 >}}
 
 ##### Conclusion
-The anti-HA staining of the elution fraction revealed the presence of mCherry-HA when co-loaded onto the column with the *Repebody*, indicating interaction between the two proteins (Figure 13). Some background binding of HA-tagged proteins to the Ni-NTA column was observed (visible in control lanes 7 and 8). But the signal intensity of lanes containing both *Repebody* and mCherry-HA (inputs 1–3) was substantially stronger than in the negative control (input 7). Interestingly, input 1, containing five times less mCherry-HA than input 7, still yielded a stronger signal. This suggests that the detected mCherry-HA was retained through interaction with the *Repebody* rather than non-specific binding to the resin.
+The anti-HA staining of the elution fraction revealed the presence of mCherry-HA when co-loaded onto the column with the *Repebody*, indicating interaction between the two proteins (Figure 12). Some background binding of HA-tagged proteins to the Ni-NTA column was observed (visible in control lanes 7 and 8). But the signal intensity of lanes containing both *Repebody* and mCherry-HA (inputs 1–3) was substantially stronger than in the negative control (input 7). Interestingly, input 1, containing five times less mCherry-HA than input 7, still yielded a stronger signal. This suggests that the detected mCherry-HA was retained through interaction with the *Repebody* rather than non-specific binding to the resin.
 
-EGFP-HA was only detected in the elution fractions at higher input volumes (inputs 5 and 6), which indicates weaker binding compared to mCherry-HA (Figure 13). The observation that input 6 produced a slightly stronger band than input 8 (despite equal loading volumes) suggests that EGFP may also bind to the *Repebody*, albeit less efficiently than mCherry.
+EGFP-HA was only detected in the elution fractions at higher input volumes (inputs 5 and 6), which indicates weaker binding compared to mCherry-HA (Figure 12). The observation that input 6 produced a slightly stronger band than input 8 (despite equal loading volumes) suggests that EGFP may also bind to the *Repebody*, albeit less efficiently than mCherry.
 
 The anti-HA western blotting of the flow-through fractions revealed residual mCherry-HA and EGFP-HA that did not bind to the *Repebody* or the Ni-NTA resin. As expected, the intensity of the flow-through bands increased with higher input volumes of each protein, reflecting the proportion of unbound protein passing through the column. This observation confirms that not all available mCherry-HA or EGFP-HA molecules interact with the *Repebody* under the tested conditions. Specifically, the stronger retention of mCherry-HA in the elutions corresponded with its reduced presence in the flow-through compared to EGFP-HA. This is consistent with the higher affinity binding of the *Repebody* to mCherry.
 
@@ -266,7 +266,7 @@ To analyze the binding between two proteins, each protein was first applied to t
 The proteins analyzed were the ssDNA-*Repebody*, the unmodified-*Repebody*, and also mCherry-TEV-10xHis, EGFP-TEV-10xHis and mTagBFP2-10xHis. These were purified via immobilized metal affinity chromatography (IMAC) and gel filtration, yielding large amounts of highly pure proteins. (The purification via IMAC of these samples was performed by our secondary PI, Dr Salavei, as was every gel filtration shown).
 
 ##### Results
-Purified mCherry-TEV-10×His eluted at approximately 17 mL under the given chromatographic conditions (Figure 14). When mixed with the ssDNA-*Repebody*, two distinct peaks were observed at 280 nm, corresponding to the absorbance of both *Repebody* and mCherry (Figure 15). The peak with elution volume at ~17 ml represents unbound *Repebody*, while the peak with elution volume at ~15.5 ml corresponds to the *Repebody*–mCherry complex. The shift of this peak toward a lower elution volume reflects an increase in hydrodynamic size, indicating complex formation.
+Purified mCherry-TEV-10×His eluted at approximately 17 mL under the given chromatographic conditions (Figure 13). When mixed with the ssDNA-*Repebody*, two distinct peaks were observed at 280 nm, corresponding to the absorbance of both *Repebody* and mCherry (Figure 14). The peak with elution volume at ~17 ml represents unbound *Repebody*, while the peak with elution volume at ~15.5 ml corresponds to the *Repebody*–mCherry complex. The shift of this peak toward a lower elution volume reflects an increase in hydrodynamic size, indicating complex formation.
 
 At 587 nm, where absorbance specifically corresponds to mCherry (red trace), the elution profile further confirms complex formation. The observed shift in mCherry’s elution volume upon addition of the ssDNA-*Repebody* demonstrates an increase in hydrodynamic size due to binding. Notably, no residual mCherry peak is visible at the original elution volume (~17 mL), suggesting that all mCherry molecules were bound by *Repebody* under these conditions. In contrast, a second peak corresponding to free *Repebody* remains detectable at 280 nm, consistent with excess unbound *Repebody* in the mixture. From these results, it can be concluded that two moles of *Repebody* are sufficient to fully bind one mole of mCherry under the experimental conditions used and most likely one molecule of mCherry binds only one molecule of *Repebody*.
 
@@ -278,73 +278,73 @@ To assess the specificity of the *Repebody*, the same experimental setup was rep
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/alone/mcherry.webp"
 alt="Gel filtration with purified mCherry-TEV-10xHis."
-caption="**Figure 14:** Gel filtration with purified mCherry-TEV-10xHis. Absorbance is measured at 280 nm (black) and at the excitation maximum of mCherry, 587 nm (red). Peak at around ~17 mL."
+caption="**Figure 13:** Gel filtration with purified mCherry-TEV-10xHis. Absorbance is measured at 280 nm (black) and at the excitation maximum of mCherry, 587 nm (red). Peak at around ~17 mL."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/combined/srb-mcherry-combined.webp"
 alt="Gel filtration with mixture of mCherry-TEV-10xHis and ssDNA-*Repebody* (molar ratio 1:2)."
-caption="**Figure 15:** Gel filtration with mixture of mCherry-TEV-10xHis and ssDNA-*Repebody* (molar ratio 1:2). The graph shows absorbance at 280 nm (black) and at the excitation maximum of mCherry, 587 nm (red). "
+caption="**Figure 14:** Gel filtration with mixture of mCherry-TEV-10xHis and ssDNA-*Repebody* (molar ratio 1:2). The graph shows absorbance at 280 nm (black) and at the excitation maximum of mCherry, 587 nm (red). "
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/alone/srb.webp"
 alt="Gel filtration with purified ssDNA-*Repebody*."
-caption="**Figure 16:** Gel filtration with purified ssDNA-*Repebody*. Absorbance is measured at 280 nm (black). Peak at around ~17 mL."
+caption="**Figure 15:** Gel filtration with purified ssDNA-*Repebody*. Absorbance is measured at 280 nm (black). Peak at around ~17 mL."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/alone/urb.webp"
 alt="Gel filtration with purified unmodified-*Repebody*."
-caption="**Figure 17:** Gel filtration with purified unmodified-*Repebody*. Absorbance is measured at 280 nm (black). Peak at around ~17 mL."
+caption="**Figure 16:** Gel filtration with purified unmodified-*Repebody*. Absorbance is measured at 280 nm (black). Peak at around ~17 mL."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/overlays/srb-mcherry-overlay.webp"
 alt="Overlay of gel filtrations of ssDNA-*Repebody* and mCherry."
-caption="**Figure 18:** Overlay of gel filtration chromatograms recorded at 587 nm. The black trace represents mCherry alone, while the red trace shows the mixture of ssDNA-*Repebody* and mCherry (2:1 molar ratio). The mixture exhibits an earlier elution peak, indicating complex formation."
+caption="**Figure 17:** Overlay of gel filtration chromatograms recorded at 587 nm. The black trace represents mCherry alone, while the red trace shows the mixture of ssDNA-*Repebody* and mCherry (2:1 molar ratio). The mixture exhibits an earlier elution peak, indicating complex formation."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/overlays/urb-mcherry-overlay.webp"
 alt="Overlay of gel filtrations of unmodified-*Repebody* and mCherry."
-caption="**Figure 19:** Overlay of gel filtration chromatograms recorded at 587 nm. The black trace represents mCherry alone, while the red trace shows the mixture of unmodifed-*Repebody* and mCherry (2:1 molar ratio). The mixture exhibits an earlier elution peak, indicating complex formation."
+caption="**Figure 18:** Overlay of gel filtration chromatograms recorded at 587 nm. The black trace represents mCherry alone, while the red trace shows the mixture of unmodifed-*Repebody* and mCherry (2:1 molar ratio). The mixture exhibits an earlier elution peak, indicating complex formation."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/alone/egfp.webp"
 alt="Gel filtration with purified EGFP-TEV-10xHis."
-caption="**Figure 20:** Gel filtration with purified EGFP-TEV-10xHis. Absorbance is measured at 280 nm (black) and at the excitation maximum of EGFP, 488 nm (red). Peak at around ~17 ml"
+caption="**Figure 19:** Gel filtration with purified EGFP-TEV-10xHis. Absorbance is measured at 280 nm (black) and at the excitation maximum of EGFP, 488 nm (red). Peak at around ~17 ml"
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/combined/srb-egfp-combined.webp"
 alt="Gel filtration with purified EGFP-TEV-10xHis and ssDNA-*Repebody*."
-caption="**Figure 21:** Gel filtration with purified EGFP-TEV-10xHis and ssDNA-*Repebody*. Absorbance is measured at 280 nm (black) and at the excitation maximum of EGFP 488 nm (green). Peak at around ~17 mL."
+caption="**Figure 20:** Gel filtration with purified EGFP-TEV-10xHis and ssDNA-*Repebody*. Absorbance is measured at 280 nm (black) and at the excitation maximum of EGFP 488 nm (green). Peak at around ~17 mL."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/combined/urb-egfp-combined.webp"
 alt="Chromatogram of gel filtration with purified EGFP-TEV-10xHis and unmodified-*Repebody*."
-caption="**Figure 22:** Chromatogram of gel filtration with purified EGFP-TEV-10xHis and unmodified-*Repebody*. Absorbance is measured at 280 nm (black) and at the excitation maximum of EGFP 488 nm (green). Peak at around ~17 mL."
+caption="**Figure 21:** Chromatogram of gel filtration with purified EGFP-TEV-10xHis and unmodified-*Repebody*. Absorbance is measured at 280 nm (black) and at the excitation maximum of EGFP 488 nm (green). Peak at around ~17 mL."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/alone/mtagbfp2.webp"
 alt="Gel filtration with purified mTagBFP2-TEV-10xHis."
-caption="**Figure 23:** Gel filtration with purified mTagBFP2-TEV-10xHis. Absorbance is measured at 280 nm (black) and at the excitation maximum of mTagBFP2, 399 nm (blue). Peak at around ~16.5 mL."
+caption="**Figure 22:** Gel filtration with purified mTagBFP2-TEV-10xHis. Absorbance is measured at 280 nm (black) and at the excitation maximum of mTagBFP2, 399 nm (blue). Peak at around ~16.5 mL."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/combined/mtagbfp2-srb-combined.webp"
 alt="Gel filtration with purified mTagBFP2-TEV-10xHis and ssDNA-*Repebody*."
-caption="**Figure 24:** Gel filtration with purified mTagBFP2-TEV-10xHis and ssDNA-*Repebody*. Absorbance is measured at 280 nm (black) and at the excitation maximum of mTagBFP2, 399 nm (blue). Peak at around ~16.5 mL."
+caption="**Figure 23:** Gel filtration with purified mTagBFP2-TEV-10xHis and ssDNA-*Repebody*. Absorbance is measured at 280 nm (black) and at the excitation maximum of mTagBFP2, 399 nm (blue). Peak at around ~16.5 mL."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/combined/mtagbfp2-urb-combined.webp"
 alt="Gel filtration with purified mTagBFP2-TEV-10xHis and unmodified-*Repebody*."
-caption="**Figure 25:** Gel filtration with purified mTagBFP2-TEV-10xHis and unmodified-*Repebody*. Absorbance is measured at 280 nm (black) and 399nm (blue). Peak at around ~16.5 mL."
+caption="**Figure 24:** Gel filtration with purified mTagBFP2-TEV-10xHis and unmodified-*Repebody*. Absorbance is measured at 280 nm (black) and 399nm (blue). Peak at around ~16.5 mL."
 >}}
 
 ##### Conclusion
@@ -356,14 +356,14 @@ The standard Western Blot relies on antibodies to specifically detect proteins a
 
 Our project aims to explore *Repebodies* as an alternative to antibodies. *Repebodies* can be produced recombinantly in *E. coli*, far easier and also without the use of animals.
 
-In order to test the potential of the *Repebody* to replace standard antibodies for methods like Western blotting, we performed a Far Western blot (Figure 26).
+In order to test the potential of the *Repebody* to replace standard antibodies for methods like Western blotting, we performed a Far Western blot (Figure 25).
 
 Having established the binding of the *Repebody* to mCherry, this modification to the standard western blot was intended as a proof-of-concept for using *Repebodies* in protein detection workflows. In our case, we use *Repebodies* instead of a primary antibody for target recognition. As our *Repebody* is labeled with a His-tag, it can then be detected with an anti-His antibody, which in turn are recognized by a standard anti-mouse-HRP-antibody, fused to a horseradish peroxidase for imaging via chemiluminescence. This detection sandwich, consisting of *Repebody* that binds the target protein, an anti-His antibody that binds the *Repebody*, and a secondary antibody that binds the anti-His antibody, serves as a proof of concept for the potential applications of the *Repebody* in a staple method of molecular biology, the western blot.
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/repebody/westernblot.svg"
 alt="Schematic of a far western blot."
-caption="**Figure 26:** Schematic of a far western blot. Uses standard western blot principles, but applies the Repebody first, which gets detected by an anti-His antibody, allowing detection by HRP-conjugated secondary antibodies."
+caption="**Figure 25**: Schematic of a far western blot. Uses standard western blot principles, but applies the Repebody first, which gets detected by an anti-His antibody, allowing detection by HRP-conjugated secondary antibodies."
 >}}
 
 ##### Experimental design
@@ -373,36 +373,36 @@ The ssDNA-*Repebody* was expressed in *E. coli* BL21 (DE3) cells using the plasm
 
 ##### Results
 ###### Experiment 1
-Despite the presence of some nonspecific bands most likely from endogenous proteins (Figure 27), the first far-western blot represents a promising initial step toward employing the *Repebody* as an antibody-like reagent in standard western blotting. Notably, mCherry-HA produced a detectable signal, indicating that the *Repebody* can recognize its target in a blotting format.
+Despite the presence of some nonspecific bands most likely from endogenous proteins (Figure 26), the first far-western blot represents a promising initial step toward employing the *Repebody* as an antibody-like reagent in standard western blotting. Notably, mCherry-HA produced a detectable signal, indicating that the *Repebody* can recognize its target in a blotting format.
 
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/sds-page/farwb1.webp"
 alt="First attempt at a far-western blot."
-caption="**Figure 27:** First attempt at a far-western blot. (A) Membrane incubated with the *Repebody* blotting solution, followed by primary anti-His and HRP-conjugated secondary antibodies. (B) Control western blot probed with anti-His antibodies only. Lysates containing mCherry-HA and EGFP-HA were loaded onto SDS gel in undiluted form and at an 8-fold dilution."
+caption="**Figure 26:** First attempt at a far-western blot. (A) Membrane incubated with the *Repebody* blotting solution, followed by primary anti-His and HRP-conjugated secondary antibodies. (B) Control western blot probed with anti-His antibodies only. Lysates containing mCherry-HA and EGFP-HA were loaded onto SDS gel in undiluted form and at an 8-fold dilution."
 >}}
 
 ###### Experiment 2
 To validate the results, the experiment was repeated with Ponceau S staining prior membrane blocking and incubation with *Repebody* and antibodies, and the *Repebody* blotting solution was loaded in the last lane as a negative control.
 
-Increasing the Tween-20 concentration in *Repebody* blotting solution improved binding specificity of the *Repebody*. However, a substantial loss of native proteins during transfer reduced the detectable signal (Figure 28). The appearance of signal for both mCherry-HA and EGFP-HA in the negative controls (Figures 29 and 30) limited the interpretability of these results. Although unintended, this observation may reflect structural similarities between mCherry and EGFP that promote weak cross-reactivity.
+Increasing the Tween-20 concentration in *Repebody* blotting solution improved binding specificity of the *Repebody*. However, a substantial loss of native proteins during transfer reduced the detectable signal (Figure 27). The appearance of signal for both mCherry-HA and EGFP-HA in the negative controls (Figures 29 and 30) limited the interpretability of these results. Although unintended, this observation may reflect structural similarities between mCherry and EGFP that promote weak cross-reactivity.
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/sds-page/farwb2-ponceau.webp"
 alt="Ponceau S staining of the membrane prior to incubation with any blotting solution."
-caption="**Figure 28:** Ponceau S staining of the membrane prior to incubation with any blotting solution. The upper panel shows denatured samples. The thick bands correspond in size to mCherry-HA and EGFP-HA. The lower panel shows native samples prepared with SDS-PAGE loading buffer but kept on ice instead of being heated."
+caption="**Figure 27**: Ponceau S staining of the membrane prior to incubation with any blotting solution. The upper panel shows denatured samples. The thick bands correspond in size to mCherry-HA and EGFP-HA. The lower panel shows native samples prepared with SDS-PAGE loading buffer but kept on ice instead of being heated."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/sds-page/farwb2-denatured.webp"
 alt="Far western blot against denatured targets."
-caption="**Figure 29 (denatured samples):** (A) Far-western blot using the *Repebody* blotting solution. (B) Anti-HA staining confirming the presence of both mCherry-HA and EGFP-HA. (C) Anti-His staining used as a control."
+caption="**Figure 28 (denatured samples):** (A) Far-western blot using the *Repebody* blotting solution. (B) Anti-HA staining confirming the presence of both mCherry-HA and EGFP-HA. (C) Anti-His staining used as a control."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/sds-page/farwb2-native.webp"
 alt="Far western blot against native targets."
-caption="**Figure 30 (native samples):**  (A) Far-western blot using the *Repebody* blotting solution. (B) Anti-HA staining confirming the presence of both mCherry-HA and EGFP-HA. (C) Anti-His staining used as a control."
+caption="**Figure 29 (native samples):**  (A) Far-western blot using the *Repebody* blotting solution. (B) Anti-HA staining confirming the presence of both mCherry-HA and EGFP-HA. (C) Anti-His staining used as a control."
 >}}
 
 ###### Experiment 5
@@ -413,13 +413,13 @@ This further improved experimental reliability. Negative controls behaved as exp
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/sds-page/farwb3-denatured.webp"
 alt="Far western blot against denatured targets."
-caption="**Figure 31 (denatured samples):** (A) Far-western blot using the *Repebody* blotting solution. (B) Anti-HA staining confirming the presence of both mCherry-HA and EGFP-HA. (C) Anti-His staining used as a control."
+caption="**Figure 30 (denatured samples):** (A) Far-western blot using the *Repebody* blotting solution. (B) Anti-HA staining confirming the presence of both mCherry-HA and EGFP-HA. (C) Anti-His staining used as a control."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/sds-page/farwb3-native.webp"
 alt="Far western blot against native targets."
-caption="**Figure 32 (native samples):** (A) Far-western blot using the *Repebody* blotting solution. (B) Anti-HA staining confirming the presence of both mCherry-HA and EGFP-HA. (C) Anti-His staining used as a control."
+caption="**Figure 31 (native samples):** (A) Far-western blot using the *Repebody* blotting solution. (B) Anti-HA staining confirming the presence of both mCherry-HA and EGFP-HA. (C) Anti-His staining used as a control."
 >}}
 
 ###### Experiment 4
@@ -428,13 +428,13 @@ The transfer time was reduced further (by an additional 33%), however even sampl
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/sds-page/farwb4-denatured.webp"
 alt="Far western blot against denatured targets."
-caption="**Figure 33 (denatured samples):** (A) Far-western blot using the *Repebody* blotting solution. (B) Anti-HA staining confirming the presence of both mCherry-HA and EGFP-HA. (C) Anti-His staining used as a control."
+caption="**Figure 32 (denatured samples):** (A) Far-western blot using the *Repebody* blotting solution. (B) Anti-HA staining confirming the presence of both mCherry-HA and EGFP-HA. (C) Anti-His staining used as a control."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/sds-page/farwb4-denatured.webp"
 alt="Far western blot against native targets."
-caption="**Figure 34 (native samples):** (A) Far-western blot using the *Repebody* blotting solution. (B) Anti-HA staining confirming the presence of both mCherry-HA and EGFP-HA. (C) Anti-His staining used as a control."
+caption="**Figure 33 (native samples):** (A) Far-western blot using the *Repebody* blotting solution. (B) Anti-HA staining confirming the presence of both mCherry-HA and EGFP-HA. (C) Anti-His staining used as a control."
 >}}
 
 ##### Conclusion and Outlook
@@ -447,29 +447,196 @@ Overall, [ssDNA optimized](https://registry.igem.org/parts/bba-25iqcj3b) and [un
 ## Retrons {#h3}
 ### pCDFDuetIso {#h3-1}
 ##### Aim
-  I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
-  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
-##### Experimental design
-  I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
-  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
-##### Results
-  I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
-  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
-##### Conclusion
-  I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
+In order to allow us to efficiently mutate a gene of interest (GOI) using our retron system, we had to ensure that the GOI would always be replicated in the same direction during DNA replication. This is because the retron-generated ssDNA only binds to the lagging strand of the replication fork. To stabilize the direction our GOI is replicated in, we decided to move one of the multiple cloning sites (MCS) of pCDFDuetIso adjacent to the origin of replication (ORI). <br>
+Since we interfered directly with the expression machinery, it is natural to pose the question about how the plasmid’s expression characteristics were influenced by the changes made to the backbone. Keeping in mind that expression conditions are heavily dependent upon the genes being expressed, we wanted to set up a model in order to test the severity of the changes in expression rate, in absolute terms as well as in relative terms between the two operons of the duet plasmid, as well as determining the general trend of the changes.  
 
-### Restrons and qPCR {#h3-2}
-##### Aim
-  I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
-  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
 ##### Experimental design
-  I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
-  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
+Both pCDFDuetIso and pCDFDuet1 share a similar structure, featuring two MCS regions, each with their own lac-T7 promoters. Besides the difference of location, as described above, there is only one terminator in pCDFDuet1, since both MCS are adjacent, whereas each MCS in pCDFDuetIso has its own terminator (LINK to plasmid design / pCDFDuetIso). In order to determine how the expression rates of the multiple cloning sites between pCDFDuet1 and pCDFDuetIso differ, we cloned HA-tagged EGFP and His-tagged mCherry as transcriptional reporters into each site using the same inserts and enzymes between both plasmids for each fluorescent protein. For this experiment, we traced the fluorescence intensities of both proteins across time. We assumed that the amount of fluorescent protein is directly proportional to the fluorescence emission intensity.<br> 
+In two test runs, we induced cultures of BL21 cells containing the pCDFDuetIso-EGFP-mCherry and pCDFDuet1-EGFP-mCherry constructs by adding IPTG to a concentration of either 0.1, 0.4, 0.7, 1.0 millimoles per liter. Furthermore, negative controls were prepared by growing untransformed BL21 cells, as well as transformed cells without IPTG. The expression was run for six hours, and the cultures were sampled every hour to retrieve the cultures’ OD600 values, their EGFP fluorescence emission intensity, and mCherry fluorescence intensity. The measurable values we wanted to determine were expression throughput, and the ratio between the expression rates of both multiple cloning sites.
+ 
 ##### Results
-  I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
-  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
+Results from inducing pCDFDuet1 and pCDFDuetIso using IPTG, measured by hourly sampling and fluorescence analysis for EGFP (ex: 467 nm, em: 507 nm) and mCherry (ex: 570 nm, 610 nm), as well as the optical density (abs: 600 nm) of each sample. Multiple different expression conditions are rendered here, the concentration of IPTG for each sample is listed in the graph’s legend.
+
+{{< figure
+src="https://static.igem.wiki/teams/5672/figures/fluorescentcurves/egfp-excitation-linear.svg"
+alt="Normalized EGFP emission intensity"
+caption="**Figure 34**: normalized EGFP emission intensity, plotted for each reaction condition over time."
+>}}
+
+{{< figure
+src="https://static.igem.wiki/teams/5672/figures/fluorescentcurves/mcherry-excitation-linear.svg"
+alt="Normalized mCherry emission intensity"
+caption="**Figure 35**: Normalized mCherry emission intensity, plotted for each reaction condition over time."
+>}}
+
+{{< figure
+src="https://static.igem.wiki/teams/5672/figures/fluorescentcurves/egfp-emission-vs-mcherry-ratio-2-linear.svg"
+alt="Ratio between both fluorescent channels"
+caption="**Figure 36**: The ratio between both fluorescent channels was plotted against time for each sample. Control samples were omitted for clarity."
+>}}
+
+The measurement results from the induction cultures were plotted, and are displayed in figures 34-36. In graph A, It can be seen that there is a consistent increase in emission and therefore protein concentration, with most samples generating EGFP at a similar rate, with a relatively large datapoint spread. Similarly to the values from the EGFP measurement, there is a relatively large spread in the measurement values for the mCherry fluorescence intensity displayed in graph B. The fluorescence values from pCDFDuet1 samples seem to be greater on average than those from pCDFDuetIso, but this cannot be said with confidence due to the aforementioned value spread. Finally, the quotient between the fluorescence intensities for EGFP and mCherry was calculated for all measurements, the values of which are shown in graph C. While there appears to be an initially large spread in the fluorescence ratios (t < 4), the ratios converge on two values as time progresses (t => 4), with the exception of the DuetIso 0.1 mM sample.
+From the normalized mCherry and EGFP fluorescence we can see that for each fluorescent reporter both pCDFDuet1 and pCDFDuetIso are able to produce similar amounts of protein. However, the low accuracy of this measurement prevents us from making any strong statements about the exact differences for each reporter, and it is also difficult to identify an optimal concentration of IPTG for the expression. <br>
+On the other hand, the ratio of EGFP and mCherry emission strength, appears to converge between different induction conditions, and remains relatively stable over time. The ratios of EGFP and mCherry emission intensity for either pCDFDuet1-EGFP-mCherry and pCDFDuetIso-EGFP-mCherry approach different values. This indicates that the expression strengths of the promoters have been influenced by converting pCDFDuet1 to pCDFDuetIso. However, as the quotient between the emission ratios of the two plasmids is not particularly large, having a measured value around 1.4, and we found that this was reproducible when we re-ran the experiment. Therefore, it can be concluded with some confidence that the expression strength ratio is slightly affected by using pCDFDuetIso instead of pCDFDuet1, but that this effect is not particularly strong.
+
+
 ##### Conclusion
-  I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
+From these results, while it is certainly possible to draw some rough conclusions about our experiment, we hesitate in making a confident statement about the exact changes when comparing expression characteristics in pCDFDuet1 with those in pCDFDuetIso. This, however, still achieves the behavior we set out to elucidate, as we were primarily interested in a general trend instead of a concrete numeric result. This is because the optimal expression conditions of a plasmid depend strongly on the genes of interest being expressed, therefore these results would be difficult to apply to other pCDFDuetIso-based plasmid. Nonetheless, we were able to provide evidence for a functional expression system in pCDFDuetIso. <br>
+Another experiment, which would have helped to further characterize the expression behavior of pCDFDuetIso’s promoters compared to those in pCDFDuet1, would have been to swap the location of the fluorescent proteins used in this experiment. That way, we would have been able to make a more quantitative statement about the promoter’s expression rates, but as with the experiment described above, we unfortunately lacked the time to perform further experiments.
+
+
+### qPCR {#h3-2}
+Quantitative PCR (qPCR) is an extension of conventional PCR that enables monitoring of double-stranded DNA (dsDNA) amplification by using a dye that binds to double-stranded DNA. This enables a qPCR machine to read the increase in dsDNA amount every PCR cycle. The main output value that is used to analyze qPCR results, the Ct (cycle threshold) value, is inversely proportional to the logarithm of the DNA template concentration. Under ideal conditions, amplification efficiency approaches a theoretical doubling (2<sup>ⁿ</sup>) per cycle, which would be readable as the slope of the graph of Ct values plotted against the log of the concentration.
+
+##### Aim
+Our goal was to determine whether quantitative PCR (qPCR) could serve as a reliable method to detect retron-mediated genome editing events. Specifically, we aimed to test if retron-produced single-stranded DNA (ssDNA) donors could generate targeted mutations within plasmid DNA at detectable frequencies.
+
+##### Experimental design
+To study the retron-mediated mutation rate in plasmid DNA, we designed two plasmids, derived from [pMS366](/freiburg/plasmid-design/#pms) <a class=”ref” href=”#ref21”>[21]</a>: pMS366-RibojRet, containing the RiboJ ribozyme fused to a retron ([BBa_252J7V7J](https://registry.igem.org/parts/bba-252j7v7j)), and pMS-366-Ret, containing the same retron ([BBa_25RSWBY3](https://registry.igem.org/parts/bba-25rswby3)), without RiboJ. Both plasmid express their insert downstream of the single-stranded annealing protein CspRecT. The retron produces ssDNA designed to modify a primer binding sequence located adjacent to the origin of replication on pMS366. The RiboJ-Ret design includes the RiboJ ([BBa_K4216041](https://registry.igem.org/parts/bba-k4216041)) self-cleaving ribozyme, which we hypothesized could positively impact mutation efficiency.
+To monitor potential editing events, two qPCR primer pairs were designed:
+Target primer pair (q:mut): One primer overlaps the potential mutation site within the retron’s ssDNA target region and the reverse primer binds 140 bp upstream.
+Reference primer pair (q:ref): Binds to an unmodified region of the plasmid, serving as normalization control to confirm plasmid presence.
+If retron-mediated integration occurred, it would disrupt the q:mut primer binding site, preventing efficient amplification. This disruption would result in a higher cycle threshold (Ct) value for q:mut relative to q:ref. The magnitude of this Ct shift would allow estimation of the proportion of edited plasmid in the sample.
+
+##### Sub-Experiment 1: Annealing temperature optimization
+###### Aim
+First, we needed to test our primer pairs against a temperature gradient, aiming to find the optimal annealing temperature, where the Ct values of both primer pairs ([q:mut and q:ref](/freiburg/labbook/#h2-3) were as close as possible.
+
+###### Experimental Design
+To identify the optimal annealing temperature for the q:mut and q:ref primer pairs, a qPCR thermal gradient experiment was performed. The temperature gradient block on the qPCR instrument enabled simultaneous testing of a range of annealing temperatures in a single run. Identical reactions containing fixed primer concentrations and the same template DNA (pMS366) were prepared for each primer pair. <br>
+The tested annealing temperature range spanned approximately 55°C to 70°C, covering temperatures above and below the predicted melting temperature (Tm) of the primers. Ct values were recorded for each temperature, and amplification specificity was assessed by melt curve analysis and agarose gel electrophoresis.
+
+###### Results
+We only approximated the optimal annealing temperature with the unusually high temperature of 67˚C, where the Ct values of the two primer pairs were close, but still not equal.
+
+##### Sub-Experiment 2: Standard curve generation
+###### Aim
+Because qPCR Ct values depend on template concentration and reaction conditions, we generated standard curves for quantitative analysis. 
+
+###### Experimental Design
+To establish a qPCR standard curve based on a bacterial culture containing plasmid [pMS366](/freiburg/plasmid-design/#pms), an overnight culture was grown and serially diluted in sterile medium to create a range of bacterial concentrations. The dilutions spanned several orders of magnitude to cover a broad dynamic range of template abundance. Each dilution was used directly as a qPCR template. The Ct values obtained from these serial dilutions were plotted against the logarithm of the dilution factor. <br>
+Purified pMS366 plasmid DNA was serially diluted across a range from 10 ng to 0.001 ng per 10 µl reaction, with three technical replicates per dilution. Ct values were plotted against the logarithm of DNA concentration to determine amplification efficiency and sensitivity.
+
+###### Results
+s Ct values are highly sensitive to initial conditions and are largely arbitrary, we needed to establish standard curves using bacterial culture, containing pMS366 and purified pMS366 plasmid DNA, respectively. The mean Ct values of the technical replicates were plotted against the logarithmic concentration of the serial dilution of the sample. 
+Initially, it was our intention to use diluted pMS366 overnight culture as a template. However, this approach produced inconsistent and variable data.
+Miniprepped DNA provided consistent results. 
+
+{{< figure
+src="https://static.igem.wiki/teams/5672/figures/retrons/pms-366-standard-curve-from-liquid-culturecurves.svg"
+alt=""
+caption="**Figure X**: Differences in mean Ct values by differing amplification of q:mut (qT, mutation detecting primer pair) and q:ref (qR, reference primer pair) amplifying resuspended bacterial culture containing pMS_366 in different dilutions."
+>}}
+
+{{< figure
+src="https://static.igem.wiki/teams/5672/figures/retrons/pms-366-standard-curve-from-miniprepcurves.svg"
+alt=""
+caption="**Figure X+1**: Differences in mean Ct values by differing amplification of q:mut (qT, mutation detecting primer pair) and q:ref (qR, reference primer pair) amplifying miniprepped pMS_366 sample"
+>}}
+
+###### Conclusion
+We decided to only use miniprepped DNA for the qPCR experiments, because those yielded the most reliable results. Subsequent to the first standard curve, serial dilution of 2<sup>n</sup> was preferred and for each sample a technical quadruplicate was used ([see protocols](/freiburg/protocols)).
+
+##### Sub-Experiment 3: Induction of retron system
+###### Aim
+We aimed to use qPCR to detect retron-mediated plasmid editing. Successful integration of mutation inducing ssDNAs at this site was expected to disrupt primer binding, leading to a relative increase in Ct values for the target primer pair (q:mut) compared to a reference region (q:ref). This proportion can be used to calculate the editing rate of the plasmid.
+
+###### Experimental Design
+As our [pMS366](/freiburg/plasmid-design/#pms) based constructs have the pBAD promoter, they express [retron](https://registry.igem.org/parts/bba-25rswby3) RNA, reverse transcriptase, and CspRecT when induced with arabinose. These genes are necessary for retron based recombination. The retron ncRNA serves as a template for reverse transcription into ssDNA by the reverse transcriptase. CspRecT increases the annealing of the retron-produced ssDNA during replication.
+We prepared samples for each plasmid design (pMS366 and pMS366-RibojRet) and induced them according to our [induction protocol](/freiburg/protocols/#h1-2). 20 µL of the 50 mL pre-culture were diluted with 20 mL of LB media with chloramphenicol (25 µg/ml) and 0.2% arabinose. This was repeated once again after 24 hours to estimate the number of replications by doing a 1:1000  dilution twice. The liquid cultures were miniprepped after 48 hours of induction.
+
+###### Results/Conclusion
+We compared the resulting mean Ct values of diluted miniprepped plasmid DNA produced in *E. coli* bMS.346 to the linear regression of the standard curves. A larger gap between the q:mut and q:ref primers could be misinterpreted as retron activity, if it was analyzed with the pMS366 linear regression. 
+
+{{< figure
+src="https://static.igem.wiki/teams/5672/figures/retrons/pms-366curves.svg"
+alt=""
+caption="**Figure X+2**:  Differences in mean Ct values by differing amplification of q:mut(qT, mutation detecting primer pair) and q:ref(qR, reference primer pair) amplifying miniprepped pMS366 sample, compared to mean ct values of pMS366-RibojRet (pms_366RiRe) extracted from induced culture."
+>}}
+
+We falsely assumed that plasmids with and without retron inserts would amplify identically. This led to a misleading Ct gap between q:mut and q:ref, superficially resembling an editing signal despite no true mutation Figure[O1,O2].
+This revealed that structural differences including retron DNA sequences could inherently shift Ct values. Even uninduced samples displayed differences between q:mut and q:ref that cannot be accounted for by molar mass differences suggesting that observed variations reflected plasmid structure interference rather than actual mutation.
+
+{{< figure
+src="https://static.igem.wiki/teams/5672/figures/retrons/comparison-pms-366-based-plasmidscurves.svg"
+alt=""
+caption="**Figure X+3**: Differences in  standard curves with q:mut (qT, mutation detecting primer pair) and q:ref (qR, reference primer pair) amplifying different pMS366 based plasmids."
+>}}
+
+We also compared induced plasmids to the serial dilution of the same plasmids before induction.
+
+{{< figure
+src="https://static.igem.wiki/teams/5672/figures/retrons/pms-366-riboj-retroncurves.svg"
+alt=""
+caption="**Figure X+4**: Differences in mean Ct values by differing amplification of q:mut (qT, mutation detecting primer pair) and q:ref (qR, reference primer pair) amplifying miniprepped pMS366-RibojRet (pms_366RiRe):sample, compared to mean Ct values of pMS366-RibojRet (pms_366RiRe) extracted from induced culture."
+>}}
+
+{{< figure
+src="https://static.igem.wiki/teams/5672/figures/retrons/pms-366-retroncurves.svg"
+alt=""
+caption="**Figure X+5**:  Differences in mean Ct values by differing amplification of q:mut (qT, mutation detecting primer pair) and q:ref (qR, reference primer pair) amplifying miniprepped pMS366-Ret (pms366Re):sample, compared to mean ct values of pMS366-Ret (pms366Re) extracted from induced culture."
+>}}
+
+At least one sample per run was sent in for sequencing. The results showed an identical sequence compared with the negative control, without any uncertainty in mutation sites. This indicates low mutation rates or failure of mutagenesis in its entirety, which is consistent with the ambiguous qPCR results.
+
+##### Sub-Experiment 4: Single colony PCR
+###### Aim
+We decided that despite qPCR being viable to detect higher mutation rates, it is not reliable enough to detect low mutation rates. Instead we wanted to test the mutation, by screening induced bacteria by PCR. We would use the same primers, which anneal to specific unmodified plasmid sequences, that we used for qPCR experiments. A lack of bands on the resulting agarose gel would suggest successful mutation, which then would have to have been confirmed by sequencing.
+
+###### Experimental Design
+We followed a standard colony PCR protocol, using the target primer pair (q:mut), and a reference primer pair (q:ref), to avoid having false positives results.
+
+###### Results
+None of the more than 20 screened colonies exhibited detectable retron-induced mutations, as indicated by a PCR band of about 140 bp that was produced by primer binding (Figure O).
+
+{{< figure
+src="https://static.igem.wiki/teams/5672/figures/retrons/single-cols.webp"
+alt=""
+caption="**Figure X+5**: Different colonies screened with q:mut (qT, mutation detecting primer pair) and q:ref (qR, reference primer pair) showing amplification in all colonies."
+>}}
+
+###### Conclusion
+These findings, combined with qPCR data, indicated that our retron operon did not produce any observable mutations under the tested conditions. Therefore we would need to revise the design of the retron operon in order to make it functional.
+Given the absence of verified mutation, several possible explanations were considered, as discussed With [Alejandro Gonzáles-Delgado](/freiburg/human-practices/#ihp):
+1. The retron sequence was inserted downstream of CspRecT within a single pBAD-controlled operon. This arrangement may have disrupted proper retron RNA folding, inefficient transcriptional termination efficiency, or created structural hindrances that interfered with reverse transcription. Such interference could prevent the reverse transcriptase (RT) from synthesizing the ssDNA strand.
+2. The unused rpoB-targeting retron donor present in pMS366 could compete for reverse transcriptase activity or interfere with retron complex assembly.
+
+
+##### Sub-Experiment 5: Integration into the Repebody
+###### Aim
+Our objective was to assess whether retron-mediated integration could occur within the variable leucine rich repeats (LRRVs) of the ssDNA-optimized-mCherry-binding-*Repebody* ([BBa_25IQCJ3B](https://registry.igem.org/parts/bba-25iqcj3b)) gene.
+
+###### Experimental Design
+Instead of measuring Ct shifts by qPCR, we opted for a qualitative assay, without determining the efficiency, as a robust proof of concept. We tested for integration by PCR amplification of the *Repebody* region following induction. The goal was to detect sequence insertions generated by retron activity at specific repeats. <br>
+We co-expressed two distinct retron constructs ([BBa_25DCBAZ7](https://registry.igem.org/parts/bba-25dcbaz7),[BBa_254TXZJ8](https://registry.igem.org/parts/bba-254txzj8), in *E. coli* bMS.346. Each construct was designed to create a specific mutation in the LRRVs of the ssDNA-optimized-*Repebody* caused by ssDNA insertion into the *Repebody* gene. The *Repebody* itself was transformed into *E. coli* bMS.346 in the plasmid [pCDFDuetIso](/freiburg/plasmid-design/#iso), ensuring the positioning of the *Repebody* on the lagging strand during plasmid replication. This increases efficiency of retron integration. <br>
+After proper induction and plasmid miniprepping, we performed PCR of the sample using a set of primers. Four reference primers were used to amplify each of the unmodified variable repeats, serving as controls for unedited regions. In addition, two mutation-specific primer pairs were employed to amplify potential integration products. Successful retron-mediated insertion at one or both target sites would produce distinct PCR band patterns, reflecting modified repeats. The mutation-specific primers would then also bind to these modified repeats.
+
+{{< figure
+src="https://static.igem.wiki/teams/5672/figures/retron.svg"
+alt="missing"
+caption="**Figure X+6**: Schematic drawing of integration. Each ssDNA can bind into each one of the repeats. Enabling combinatorial mutations."
+>}}
+
+
+###### Results
+Before induction clear single bands per sample are visible (Figure X+7). This is consistent with the an inactive mutation system, as the retrons do not mutate the *Repebody* sequence at the primer binding site. 
+
+{{< figure
+src="https://static.igem.wiki/teams/5672/figures/retrons/preinduction.webp"
+alt=""
+caption="**Figure X+7:** Agarose gel image of PCR performed before induction with L-arabinose."
+>}}
+
+After induction both integration 1 and integration 2 show only unspecific primer binding also seen pre-induction. It was expected to see multiple bands, which would suggest that the retrons mutated the *Repebody* sequence enabling the primers to anneal. The absence of bands suggest that the mutation of the *Repebody* sequence did not function as intended.
+
+{{< figure
+src="https://static.igem.wiki/teams/5672/figures/retrons/postinduction.webp"
+alt=""
+caption="**Figure X+8**: Agarose gel image of PCR performed after induction with L-arabinose."
+>}}
+
+##### Final Conclusion
+Despite not having conclusive results by the time of lab freeze, the next steps to troubleshoot our designs are clear. To determine and minimize the interference of the RpoB donor on the expression efficiency of the retrons, the retrons ability to induce rifampicin-resistance by mutating the RNA-polymerase. Successful mutation would be analyzed by plating the cells onto LB plates with chloramphenicol and rifampicin. Many resistant colonies would indicate that our induction protocols are functional. Designs without the RpoB donor and our desired retron donor would be screened like before. A design with our desired retron donors upstream the reverse transcriptase should also be assessed. Additionally, a design with extended homology regions, from 27 to 30 bp, that introduces less substitution mutations should be tested.
 
 ## BACTH {#h4}
 Early into the research about bacterial two hybrid systems, we started focusing on the [BACTH system](/freiburg/description/#h5-1). 
@@ -1289,3 +1456,5 @@ https://pubs.acs.org/doi/full/10.1021/acssynbio.2c00058
 [20] <a class=”ref” name="ref20"></a>Mihara et al. (2022) Effects of Hydrophobic Residues on the Intracellular Self-Assembly of De Novo Designed Peptide Tags and Their Orthogonality. ACS Publications, 11(6)
 https://pubs.acs.org/doi/full/10.1021/acssynbio.2c00058
 </p>
+
+[21] <a class=”ref” name="ref21"></a>M.G. Schubert, D.B. Goodman, T.M. Wannier, D. Kaur, F. Farzadfard, T.K. Lu, S.L. Shipman, & G.M. Church, High-throughput functional variant screens via in vivo production of single-stranded DNA, Proc. Natl. Acad. Sci. U.S.A. 118 (18) e2018181118, https://doi.org/10.1073/pnas.2018181118 (2021). 
