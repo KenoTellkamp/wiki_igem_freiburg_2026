@@ -198,7 +198,7 @@ To show how our project has been shaped by dialogue and diverse perspectives, we
             </div>
         </button>
         {{< hp-sign-text text="TPD" rotation="-2.7" X="34.6" Y="23.55" link="/freiburg/description/#h6" >}}
-        {{< hp-sign-text text=*Repebody* rotation="-2.7" X="49.2" Y="23.4" link="/freiburg/description/#h3" >}}
+        {{< hp-sign-text text=Repebody rotation="-2.7" X="49.2" Y="23.4" link="/freiburg/description/#h3" >}}
         {{< hp-sign-text-meetup text="Münster" rotation="-2.7" X="75" Y="25.3" link="Münster" >}}
         {{< hp-sign-text-meetup text="BFH" rotation="-2.7" X="93.65" Y="26.2" link="BFH" >}}
         {{< hp-sign-text text="Selection" rotation="0" X="71.2" Y="38.4" link="/freiburg/description/#h5" >}}

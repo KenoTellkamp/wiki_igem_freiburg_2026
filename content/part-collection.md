@@ -288,7 +288,7 @@ toc:
         link = "bba-25eo6bec"
         id = "BBa_25EO6BEC"
         name = "mCherry - HA - GGS3 - T18"
-        description = "The T18 fragment of adenylate cyclase fused to mCherry** using a GGS3 - linker for increased flexibility. When the mCherry is bound by the *Repebody* fused to the other fragment (link part), the two subunits start a mechanism that indicates if the BACTH system is working. The HA-Tag is for experimental validation."
+        description = "The T18 fragment of adenylate cyclase fused to mCherry using a GGS3 - linker for increased flexibility. When the mCherry is bound by the *Repebody* fused to the other fragment (link part), the two subunits start a mechanism that indicates if the BACTH system is working. The HA-Tag is for experimental validation."
     >}}
 
 {{< part

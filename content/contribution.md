@@ -4,7 +4,7 @@ featured_image: 'https://static.igem.wiki/teams/5057/featuredimages/contribution
 omit_header_text: true
 description: Empowering Research with Practical Tools and Protocols.
 sidecontent: true
-sidebar: true
+sidebar: false
 leftRocks: true
 rightRocks: true
 headerTitle: true
@@ -15,15 +15,14 @@ toc:
 
 ---
 
-![Lamprey illustration for contribution section](https://static.igem.wiki/teams/5672/larrys/bfh-fig-lampray1isause-modified.svg)
+## Introduction
 
-Das Konzept der künstlichen Intelligenz <a class="ref" href="#ref2">[2]</a> ist nicht neu und wurde bereits Mitte des 20. Jahrhunderts erforscht<sup><a class="ref" href="#ref1">[2]</a></sup>. Spätere Arbeiten, wie die von Goodfellow et al.<sup><a class="ref" href="#ref2">2</a></sup>, revolutionierten dann das Teilgebiet des maschinellen Lernens.<a class="ref" href="#ref2">2</a>
+iGEM is widely known as one of the largest student competitions in synthetic biology. Often forgotten though, is that iGEM is not only a competition, but also a community. And a community is all about helping others. We ourselves have learned a lot from current and former iGEM participants, especially other teams and experts during meetups, as well as our advisors, who were all part of previous iGEM Freiburg teams. Now it is our turn to give back to the community, by contributing and teaching useful knowledge, for the next generation of iGEM teams to use.
+Here we present "How to (not) kill your cells - a beginners guide to cell culture", an introductory text on taking care of mammalian cell cultures, written through painful experiences in the lab.
 
-Hier haben wir verschiedene <a href="/freiburg/plasmid-design/" class="no-underline">Plasmide</a> verwendet.
 
-## Literaturverzeichnis
+{{< pdf-contribution
+link="https://static.igem.wiki/teams/5672/contribution/how-to-not-kill-your-cells-guide.pdf"
+>}}
+{{< /pdf-contribution >}}
 
-1.  <a name="ref1"></a> Russell, Stuart J.; Norvig, Peter (2020). *Artificial Intelligence: A Modern Approach*. Pearson.
-2.  <a name="ref2"></a> Goodfellow, Ian; Bengio, Yoshua; Courville, Aaron (2016). *Deep Learning*. MIT Press. Abgerufen von [https://www.deeplearningbook.org](https://www.deeplearningbook.org).
-
-[Wiki iGEM Freiburg 2025](https://2025.igem.wiki/freiburg/)

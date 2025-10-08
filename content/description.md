@@ -119,7 +119,7 @@ toc:
   To solve this problem, Lee, Sang-Chul et al. developed *Repebodies*, synthetic protein inspired by the VLR scaffold but optimized for bacterial expression <a class="ref" href="#repebodies-ref14">[14]</a>. A LRRV consensus sequence was generated from published sequences on the UniProt and the NCBI database to create a template scaffold. The N-terminal part of the VLR template was replaced with a segment from another naturally occurring LRR protein, Internalin B from *Listeria monocytogenes* <a class="ref" href="#repebodies-ref15">[15]</a>. In particular, the LRRNT as well as LRR1 and one of the LRRVs were exchanged. This modification lead to an increase in solubility, proper folding and higher yields, when expressed in *E. coli*. *Repebodies* keep the diversity and specificity of VLRs, while being easier and cheaper to produce.
 
   {{< figure
-  src="https://static.igem.wiki/teams/5672/figures/repebody/3d-repebody-horizontal.svg"
+  src="https://static.igem.wiki/teams/5672/figures/repebody/repebody.svg"
   alt="2D-projection of *Repebody* 3D-structure"
   caption="**Figure 3:** 2D-projection of *Repebody* 3D-structure. N-terminus on the left, C-terminus on the right. Variable leucine rich repeats (LRRVs) colored in light blue, yellow, red and orange. Adapted from PDB: 6HTF">}}
 
