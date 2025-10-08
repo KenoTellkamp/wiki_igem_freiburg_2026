@@ -74,7 +74,7 @@ caption="**Figure 1:** Western blot of soluble fraction of ssDNA-*Repebody* expr
 >}}
 
 {{< figure
-src=""
+src="https://static.igem.wiki/teams/5672/figures/bar-charts/pet303-srb-fiji-barchart-percell.webp"
 alt="Quantitative evaluation of protein amounts in western blot using FIJI"
 caption="**Figure 2:** Quantitative evaluation of protein amounts using FIJI. Band intensities of supernatant were normalized to loading control in order to determine which expression condition had the highest yield per cell."
 >}}
@@ -84,7 +84,7 @@ To obtain the protein amount per culture and not per cell, these values (Figure 
 This constitutes the following values:
 
 {{< figure
-src=""
+src="https://static.igem.wiki/teams/5672/figures/bar-charts/pet-srb-fiji-barchart-pervolume.webp"
 alt="Realitve proteins amounts per cell culture"
 caption="**Figure 3:** Displays protein amounts per cell culture by multiplying values shown in figure 2 by their respective final OD<sub>600</sub>."
 >}}
@@ -128,7 +128,7 @@ caption="**Figure 6:** Western blot of soluble fraction of ssDNA-*Repebody* expr
 >}}
 
 {{< figure
-src=""
+src="https://static.igem.wiki/teams/5672/figures/bar-charts/pcdf-duetiso-fiji-barchart.webp"
 alt="Quantitative evaluation of protein amounts in western blot using FIJI software."
 caption="**Figure 7:** Quantitative evaluation of protein amounts using FIJI software. Band intensities of supernatant were normalized to the loading control. Shown expression levels in the soluble fraction of pCDF-DuetIso-ssDNA-*Repebody*."
 >}}
@@ -202,13 +202,13 @@ As a result, the following plasmids were used in subsequent pulldown experiments
 ##### Results
 
 {{< figure
-src=""
+src="https://static.igem.wiki/teams/5672/figures/concentration-curves/mcherry-standard-curve.webp"
 alt=""
 caption="**Figure 11:** Standard curve showing the fluorescence intensity of serially diluted mCherry-TEV-10xHis protein measured ranging from 0 to 0.12 mg/mL. The curve establishes a quantitative relationship between protein concentration and fluorescence."
 >}}
 
 {{< figure
-src=""
+src="https://static.igem.wiki/teams/5672/figures/concentration-curves/egfp-standard-curve.webp"
 alt=""
 caption="**Figure 12:** Standard curve showing the fluorescence intensity of serially diluted EGFP-TEV-10xHis protein measured ranging from 0 to 0.14 mg/mL. The curve establishes a quantitative relationship between protein concentration and fluorescence signal."
 >}}

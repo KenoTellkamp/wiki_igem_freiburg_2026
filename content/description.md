@@ -211,22 +211,28 @@ toc:
 #### Magnetic selection {#h4-2-1}
   We are developing the magnetic selection system based on a publication by Aubrey et al. <a class=”ref” href="#selection-ref7">[23]</a> The magnetic *E. coli* cells were designed by overexpressing a fusion construct of mCherry and ferritin. 
   Ferritin from Pyroccocus Furiosus is a homo-24-meric protein central to iron storage. Ferritins exist in all domains of life and are mainly used to prevent hydroxyl radical formation by shielding the iron from hydrogen peroxide and storing it in the less reactive Fe(III) form <a class=”ref” href="#selection-ref9">[25]</a>. The subunits assemble into a hollow spherical structure, the center of which is used to store a ferrihydrite-like mineral core <a class=”ref” href="#selection-ref8">[24]</a>. Each subunit contains an active centre which can oxidize Fe2+ to Fe3+, using oxygen as the electron acceptor.
-  By fusing each of the ferritin subunits to mCherry and overexpressing the resulting construct, the proteins aggregate and begin to degrade, leading to the formation of magnetic iron oxide inclusion bodies. <a class=”ref” href="#selection-ref7">[23]</a><br>
+  By fusing each of the ferritin subunits to mCherry and overexpressing the resulting construct, the proteins aggregate and begin to degrade, leading to the formation of magnetic iron oxide inclusion bodies. <a class=”ref” href="#selection-ref7">[23]</a>
+
   {{< figure 
   src="https://static.igem.wiki/teams/5672/figures/surfacepresentation/ferritin1.svg" 
   alt="Basic structure of a VLR protein" 
   caption="**Fig. X-1**: Magnetic particle being pulled on by a magnet.">}}
+
   To implement a novel selection approach we plan to modify the magnetic *E. coli* described in this article by attaching the target antigen on their surface via a SpyTag/SpyCatcher-system. In turn, another strain of bacteria, expressing our randomized *Repebodies* on their surface, would be able to bind the target antigen, depending on their *Repebodies* binding affinity (see Fig. X below). 
+
   {{< figure 
   src="https://static.igem.wiki/teams/5672/figures/surfacepresentation/surface-display.svg" 
   alt="Basic structure of a VLR protein" 
   caption="**Figure X**: Only some of the *Repebodies* can bind the protein of interest (POI) attached to the magnetic bacteria">}}
+
   A mixture of magnetic bacteria presenting the target antigen and bacteria with a functional *Repebody* can then be pulled out of the culture using a magnet.
+
   {{< figure 
   src="https://static.igem.wiki/teams/5672/figures/surfacepresentation/ferritin2.svg" 
   alt="Basic structure of a VLR protein" 
   caption="**Figure X+1**: Magnetic bacteria with attached *Repebody*-presenting bacteria forming a pellet under the influence of a magnetic field."
   >}}
+  
   The *Repebody* presenting strain is then further selected from the mixture using antibiotic resistance. To select the optimal antigen-binding *Repebody*, we further assess  single colonies with our previously established assays. 
 
 
