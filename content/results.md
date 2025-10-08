@@ -160,10 +160,10 @@ Next, we focused on demonstrating the binding of both *Repebody* variants to mCh
 To test the interaction, we designed four expression [plasmids](/freiburg/protocols/#h2-2) based on the pCDFDuet1 backbone. 
 Each carries two coding sequences:
 <ul>
-<li><a href="/freiburg/plasmid-design/#coexp">plG-113</a>: ssDNA-*Repebody*-6xHis + mCherry-HA</li>
-<li>plG-114: ssDNA-*Repebody*-6xHis + EGFP-HA</li>
-<li>plG-116: unmodified-*Repebody*-6xHis + mCherry-HA</li>
-<li>plG-117: unmodified-*Repebody*-6xHis + EGFP-HA</li>
+<li><a href="/freiburg/plasmid-design/#coexp">plG-113</a>: ssDNA-<i>Repebody</i>-6xHis + mCherry-HA</li>
+<li>plG-114: ssDNA-<i>Repebody</i>-6xHis + EGFP-HA</li>
+<li>plG-116: unmodified-<i>Repebody</i>-6xHis + mCherry-HA</li>
+<li>plG-117: unmodified-<i>Repebody</i>-6xHis + EGFP-HA</li>
 </ul>
 
 All constructs were expressed under the optimized conditions previously identified (Figure 1, 25 °C, 0.4 mM IPTG, 16 h). After harvest by centrifugation, the cells were lysed by sonication, and the soluble fraction was applied to a Ni-NTA spin column to capture the His-tagged *Repebody*. If binding occurred, co-expressed [mCherry-HA](https://registry.igem.org/parts/bba-25gr2jdm) should be retained and detectable in the elution fractions by western blotting using an anti-HA antibody. [EGFP-HA](https://registry.igem.org/parts/bba-25t0ia49) served as a non-binding control.
