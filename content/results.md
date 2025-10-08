@@ -192,7 +192,7 @@ To compare the affinity of the *Repebody* to mCherry  and/versus EGFP via a bind
 
 As a result, the following [plasmids](/freiburg/protocols/#h2-2) were used in subsequent pulldown experiments:
 <ul>
-<li><a href="/freiburg/plasmid-design/#srbexp">pIG25-108</a>: pET303_ssDNA-*Repebody*-6xHis</li>
+<li><a href="/freiburg/plasmid-design/#srbexp">pIG25-108</a>: pET303_ssDNA-<i>Repebody</i>-6xHis</li>
 <li>pIG25-110: pET303_mCherry-HA</li>
 <li>pIG25-111: pET303_EGFP-HA</li>
 <li>pIG25-15: pET303_mCherry-TEV-10xHis</li>
