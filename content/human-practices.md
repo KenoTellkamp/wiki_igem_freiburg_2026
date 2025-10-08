@@ -183,7 +183,7 @@ To show how our project has been shaped by dialogue and diverse perspectives, we
         {{< hp-human-button firstname="Winfried" name="Römer" id="Römer2" X="61" Y="35.5" >}}
         {{< hp-human-button firstname="Hak-Sung" name="Kim" id="Kim" X="63.5" Y="27.4" >}}
         {{< hp-human-button firstname="Leon-Samuel" name="Icking" id="Icking" X="69.5" Y="33.8" >}}
-        {{< hp-human-button firstname="Alejandro" name="Gonzáles-Delgado" id="Gonzáles-Delgado" X="45.3" Y="45" >}}
+        {{< hp-human-button firstname="Alejandro" name="Gonzzáles-Delgado" id="Gonzáles-Delgado" X="45.3" Y="45" >}}
         {{< hp-human-button firstname="Hans-Georg" name="Koch" id="Koch" X="82.3" Y="45.3" >}}
         {{< hp-human-button firstname="Emanuelle" name="Bouveret" id="Bouveret" X="63.2" Y="56.7" >}}
         {{< hp-human-button firstname="Leon-Samuel" name="Icking" id="Icking2" X="83" Y="59.3" >}}
@@ -684,35 +684,35 @@ field_of_study="Plant Molecular Physiology" >}}
 
 
 {{< hp-popup name="Gonzáles-Delgado"
-fullname="Dr. Alejandro Gonzáles-Delgado"
+fullname="Dr. Alejandro Gonzzáles-Delgado"
 src="https://static.igem.wiki/teams/5672/humanpractices/pictures/alejandrogonzales-delgado.webp"
 institute="Gladstone institutes"
 field_of_study="Molecular Microbiology" >}}
 <header class="hp-ihp-multi-interact">First Interaction</header>
 <header>Purpose</header>
 <p>
-    Since we decided on retrons as the engine for the generation of different variants, we searched for literature concerning their design. The article “multi-site editing of individual bacterial genomes using multitrons" <a class=”ref” href="#ref2">[1]</a> by Dr. Alejandro Gonzáles-Delgado (et al.) describes a retron design with multiple donors connected in a chain, which can be applied to our project. We decided to contact the author to verify the feasibility of our project and optimize our cloning strategy as we were concerned about multiple MSD cassettes interfering with each other if they bind to the same site.
+    Since we decided on retrons as the engine for the generation of different variants, we searched for literature concerning their design. The article “multi-site editing of individual bacterial genomes using multitrons" <a class=”ref” href="#ref2">[1]</a> by Dr. Alejandro Gonzzáles-Delgado (et al.) describes a retron design with multiple donors connected in a chain, which can be applied to our project. We decided to contact the author to verify the feasibility of our project and optimize our cloning strategy as we were concerned about multiple MSD cassettes interfering with each other if they bind to the same site.
 </p>
 <header>Key takeaway</header>
 <p>
-    Dr. Alejandro Gonzáles-Delgado encouraged us to try our design out, stating that generally our retron design is plausible, though troubleshooting might still be needed to ensure its functionality.
+    Dr. Alejandro Gonzzáles-Delgado encouraged us to try our design out, stating that generally our retron design is plausible, though troubleshooting might still be needed to ensure its functionality.
 </p>
 <header>Contribution</header>
 <p>
-    After explaining our idea of a simpler retron design, he told us that a design based on separating the two components of the retron, the msr and the msd, would be the most efficient for our project, as it is more compact and versatile. He agreed that attempting to make a simple proof of concept first, before moving on to designs with multiple donors to eventually generate substantial diversity was the right decision. Additionally, we included a full msr-msd downstream of the recombinase CspRecT, to limit self competition, which Dr. Alejandro Gonzáles-Delgado said would be possible. He recommended using recJ- strains to increase retron integration rates. We asked about the pMS_366 plasmid that we are using and what it means for a plasmid to be curable, since we were unable to find concrete information. Regarding this, he explained that curing a plasmid describes the process of bacteria not replicating a plasmid at high temperatures. For pMS_366 plasmid it is the protein dependent pSC101 ORI which causes this reaction at around 37°C. He clarified that this does not completely remove the retron plasmid from a population, it only decreases the chance of replication. Finally, he recommended growing the bacteria at 34°C and encouraged us to experiment with different temperatures to determine the exact point at which the plasmid is cured, since this might be relevant to control the editing activity. 
+    After explaining our idea of a simpler retron design, he told us that a design based on separating the two components of the retron, the msr and the msd, would be the most efficient for our project, as it is more compact and versatile. He agreed that attempting to make a simple proof of concept first, before moving on to designs with multiple donors to eventually generate substantial diversity was the right decision. Additionally, we included a full msr-msd downstream of the recombinase CspRecT, to limit self competition, which Dr. Alejandro Gonzzáles-Delgado said would be possible. He recommended using recJ- strains to increase retron integration rates. We asked about the pMS_366 plasmid that we are using and what it means for a plasmid to be curable, since we were unable to find concrete information. Regarding this, he explained that curing a plasmid describes the process of bacteria not replicating a plasmid at high temperatures. For pMS_366 plasmid it is the protein dependent pSC101 ORI which causes this reaction at around 37°C. He clarified that this does not completely remove the retron plasmid from a population, it only decreases the chance of replication. Finally, he recommended growing the bacteria at 34°C and encouraged us to experiment with different temperatures to determine the exact point at which the plasmid is cured, since this might be relevant to control the editing activity. 
 </p>
 <header>Implementation</header>
 <p>
-    Thanks to Dr. Alejandro Gonzáles-Delgado, we were able to optimize our cloning strategy by increasing the temperature from 30°C to 34°C during incubation, leading to accelerated growth. We did not manage to determine the exact temperature at which the plasmid is cured.
+    Thanks to Dr. Alejandro Gonzzáles-Delgado, we were able to optimize our cloning strategy by increasing the temperature from 30°C to 34°C during incubation, leading to accelerated growth. We did not manage to determine the exact temperature at which the plasmid is cured.
 </p>
 <header>References</header>
 <p>
-    [1] <a class=”ref” name="ref2"></a> González-Delgado, A., Lopez, S. C., Rojas-Montero, M., Fishman, C. B., & Shipman, S. L. (2024). Simultaneous multi-site editing of individual genomes using retron arrays. Nature Chemical Biology, 20(11), 1482–1492. <a href="https://doi.org/10.1038/s41589-024-01665-7">https://doi.org/10.1038/s41589-024-01665-7</a>
+    [1] <a class=”ref” name="ref2"></a> Gonzzález-Delgado, A., Lopez, S. C., Rojas-Montero, M., Fishman, C. B., & Shipman, S. L. (2024). Simultaneous multi-site editing of individual genomes using retron arrays. Nature Chemical Biology, 20(11), 1482–1492. <a href="https://doi.org/10.1038/s41589-024-01665-7">https://doi.org/10.1038/s41589-024-01665-7</a>
 </p>
 <header class="hp-ihp-multi-interact">Second Interaction</header>
 <header>Purpose</header>
 <p>
-    After receiving inconclusive experimental results for our retron editing, indicating a lack, or more likely an undetectable rate of mutations, we reached out to Dr. Alejandro Gonzáles-Delgado to find future paths for troubleshooting our design. 
+    After receiving inconclusive experimental results for our retron editing, indicating a lack, or more likely an undetectable rate of mutations, we reached out to Dr. Alejandro Gonzzáles-Delgado to find future paths for troubleshooting our design. 
 </p>
 <header>Key takeaway</header>
 <p>
@@ -720,11 +720,11 @@ field_of_study="Molecular Microbiology" >}}
 </p>
 <header>Contribution</header>
 <p>
-    Dr. Alejandro Gonzáles-Delgado explained that while it is true that positioning the retron ncRNA in the end of the operon increases mutation efficiency in pUC plasmids, it does not in low copy plasmids like pMS_366.  Additionally, Dr. Alejandro Gonzales-Delgado explained that retron ssDNAs with 25 bp homology arms work 50% worse than 35 bp homology arms. Ultimately, there are several reasons as to why our editing might not be detectable. One possibility is the positioning of the ncRNA upstream of the reverse transcriptase - this could theoretically compete with the ncRNA that encodes for the donor of our target sequence which we cloned into pms_366.
+    Dr. Alejandro Gonzzáles-Delgado explained that while it is true that positioning the retron ncRNA in the end of the operon increases mutation efficiency in pUC plasmids, it does not in low copy plasmids like pMS_366.  Additionally, Dr. Alejandro Gonzzales-Delgado explained that retron ssDNAs with 25 bp homology arms work 50% worse than 35 bp homology arms. Ultimately, there are several reasons as to why our editing might not be detectable. One possibility is the positioning of the ncRNA upstream of the reverse transcriptase - this could theoretically compete with the ncRNA that encodes for the donor of our target sequence which we cloned into pms_366.
 </p>
 <header>Implementation</header>
 <p>
-    Due to time constraints it was not possible to adjust the retron design according to Dr. Alejandro González-Delgado. For future attempts, starting with testing the mutation frequency of the RNA polymerase B donor, as well as including longer homology arms into the ssDNA donor cassette would be advantageous. Additionally,  it is crucial to use a plasmid containing exclusively chosen donor sequences to limit possible interferences.
+    Due to time constraints it was not possible to adjust the retron design according to Dr. Alejandro Gonzzález-Delgado. For future attempts, starting with testing the mutation frequency of the RNA polymerase B donor, as well as including longer homology arms into the ssDNA donor cassette would be advantageous. Additionally,  it is crucial to use a plasmid containing exclusively chosen donor sequences to limit possible interferences.
 </p>
 {{< /hp-popup >}}
 
