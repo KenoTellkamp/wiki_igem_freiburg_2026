@@ -22,7 +22,7 @@ js: "plasmid-design.js"
 {{< plasmid-design id="iso" >}}
   {{< pd-carousel-item  
   Title="Backbone and resistance"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pcdfduetiso.svg"
   Plasmid-name="pIG25-102"
   href="/freiburg/protocols/#h2-2" >}}
   The pCDFDuet1 backbone is a widely used lac-inducible expression plasmid that encodes two multiple cloning sites (MCS) for expression of two separate coding sequences. Using the CloDF13 origin of replication, it allows us to have a low copy number, and its streptomycin/spectinomycin resistance permits its use in combination with the retron plasmids (pMS366 derivatives), which have a chloramphenicol resistance. For this reason, we decided to use this backbone to insert our gene of interest for retron-mediated mutation.
@@ -30,7 +30,7 @@ js: "plasmid-design.js"
 
   {{< pd-carousel-item 
   Title="Redesign"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp" 
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pcdfduetiso.svg" 
   Plasmid-name="pIG25-102"
   href="/freiburg/protocols/#h2-2" >}}
   To achieve an optimal mutation efficiency, we redesigned the vector as follows:
@@ -40,7 +40,7 @@ js: "plasmid-design.js"
 
   {{< pd-carousel-item 
   Title="Multiple Cloning Site & Operon Structure"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp" 
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pcdfduetiso.svg" 
   Plasmid-name="pIG25-102"
   href="/freiburg/protocols/#h2-2" >}}
   The two operons of this plasmid both share a common structure, and are not particularly unique compared to a prototypical operon. Each operon contains a lactose controlled T7 promoter, followed by a ribosome binding site (RBS). Shortly after the RBS, each operon features a different multiple cloning site, in order to allow for selective insertion of new genetic material into each operon. Finally, each operon has a T7 terminator.
@@ -50,7 +50,7 @@ js: "plasmid-design.js"
 {{< plasmid-design id="pms" >}}
   {{< pd-carousel-item 
   Title="Backbone and resistance"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp" 
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pms366-no-insert.svg" 
   Plasmid-name="plG25-22"
   href="/freiburg/protocols/#h2-2" >}}
   This plasmid is a low-copy, temperature sensitive backbone designed to allow retron-based recombineering. Since recombineering is not supposed to take place without regulation, the strict arabinose induction system is included in order to express the retron machinery. The low-copy pSC101 origin of replication is used for this plasmid, since it was determined <a class=”ref” href="#Ref1">[1]</a> that this is optimal for expressing the retron for recombineering. This ORI requires the Rep101 protein for copy number control, which denatures at around 37˚C, further drastically reducing the copy number of the plasmid. This plasmid is expressed in bMS.346 *E. coli* cells, in order to allow for optimal ssDNA and non-coding RNA (ncRNA) expression. 
@@ -58,7 +58,7 @@ js: "plasmid-design.js"
 
   {{< pd-carousel-item 
   Title="araBAD promoter, AraC"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp" 
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pms366-no-insert.svg" 
   Plasmid-name="plG25-22"
   href="/freiburg/protocols/#h2-2" >}}
   In the development of pMS366 by Schubert et al. <a class=”ref” href="#Ref1">[1]</a>, the araBAD expression system was chosen in order to express the retron cassette, consisting of the ncRNA, reverse transcriptase and single-strand annealing protein. According to their publication, this was done to enable tight control over the expression of the retron, both in repressing the editing system and in allowing for fine-grained control over its expression when desired <a class=”ref” href="#Ref1">[1]</a>. For our purposes, it also allows us to use an additional lac-induced expression system in parallel to this plasmid.
@@ -66,7 +66,7 @@ js: "plasmid-design.js"
 
   {{< pd-carousel-item 
   Title="ncRNA, RT and CspRecT"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp" 
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pms366-no-insert.svg" 
   Plasmid-name="plG25-22"
   href="/freiburg/protocols/#h2-2" >}}
   The generation of ssDNA using retrons requires both a reverse transcriptase, as well as an appropriate non-coding RNA. The sequence containing the ncRNA and the reverse transcriptase was originally isolated from the wild-type Eco1 retron, also known as Ec86, from *E. coli* (Schubert et al. <a class=”ref” href="#Ref1">[1]</a>). This ncRNA was modified in order to mutate the cell’s RNA polymerase to be resistant against the antibiotic Rifampicin for the above paper. In order to increase recombineering efficiency, the single-strand annealing protein CspRecT is included, which helps in annealing single-stranded DNA molecules.
@@ -74,7 +74,7 @@ js: "plasmid-design.js"
 
   {{< pd-carousel-item 
   Title="pMS366-RiboJRet"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp" 
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pms366-riboj-ret.svg" 
   Plasmid-name="plG25-22"
   href="/freiburg/protocols/#h2-2" >}}
   This variant of pMS366 was designed for two purposes. Firstly, to demonstrate the capability of the retron system to modify a specific DNA region. Secondly, to investigate the functionality of the [RiboJ self-cleaving ribozyme](https://registry.igem.org/parts/bba-k4216041) and its effect on the retron ssDNA’s recombination compared to a plasmid without RiboJ. The [retron ncRNA in this plasmid](https://registry.igem.org/parts/bba-25rswby3) is designed to generate a ssDNA fragment that anneals to a known non-coding region close to the ORI. We used this sequence as a primer binding site for our qPCR readout to [measure the strength of the retron recombineering system](/freiburg/results/#h3).
@@ -82,7 +82,7 @@ js: "plasmid-design.js"
 
   {{< pd-carousel-item 
   Title="pMS366-double"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp" 
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pms366-singe-double.svg" 
   Plasmid-name="plG25-22"
   href="/freiburg/protocols/#h2-2" >}}
   In order to test the retron recombineering system against our gene of interest, we engineered a pMS366 derivative containing retron ncRNAs that target the *Repebody*'s repeat region. This allows us to exchange one repeat variant with another. Here, we introduced two different ncRNA sequences, [LRRV targeting retron 1](https://registry.igem.org/parts/bba-25dcbaz7) and [LRRV targeting retron 2](https://registry.igem.org/parts/bba-254txzj8), each of which causes a mutation in the repeats and thereby generating  different *Repebody* variants. This particular setup is intended to demonstrate a key feature of our approach: the ability to introduce substantial variability into the *Repebody* by inserting a variable number of ncRNAs. With this we can create a vast library of possible *Repebodies*.  
@@ -186,26 +186,7 @@ js: "plasmid-design.js"
 {{< plasmid-design id="" >}}
   {{< pd-carousel-item  
   Title="Backbone"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
-  Plasmid-name="pIG25-11"
-  href="/freiburg/protocols/#h2-2" >}}
-  This backbone is a standard for expression of recombinant proteins in mammalian cells. It can be cultivated in bacteria due to its PBR322 origin of replication and ampicillin resistance, isolated and then used for transfection of mammalian cells. For stable expression and propagation, it uses the CMV promoter, bGH_PolyA terminator and the SV40 origin of replication. Additionally, this plasmid can confer the neomycin resistance with the SV40 promoter and SV40 polyA terminator, enabling antibiotic selection for mammalian cells as well.
-  {{< /pd-carousel-item>}}
-
-  {{< pd-carousel-item  
-  Title="Insert"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
-  Plasmid-name="pIG25-11"
-  href="/freiburg/protocols/#h2-2" >}}
-  Fusion construct of three proteins and an affinity tag. Intended for expression in mammalian cells using pcDNA3.1 backbone. Repebody binds mCherry, A1E binds endogenous p62, therefore recruiting any mCherry-labeled target into the lysosomal degradation pathway. Contains mTagBFP2 as a reporter protein for detection via microscopy and FACS, HA affinity tag can be used to perform Co-Immunoprecipitation binding assays checking Repebody and A1E binding and detection via western blot. Sequence includes 4GGS linkers upstream and downstream of mTagBFP2. Used in [experiments](/freiburg/Results/#h5)
-  to target mCherry-labeled proteins for lysosomal degradation.
-  {{< /pd-carousel-item>}}
-{{< /plasmid-design >}}
-
-{{< plasmid-design id="" >}}
-  {{< pd-carousel-item  
-  Title="Backbone"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pcdna3-1.svg"
   Plasmid-name="pIG25-141"
   href="/freiburg/protocols/#h2-2" >}}
   This backbone is a standard for expression of recombinant proteins in mammalian cells. It can be cultivated in bacteria due to its PBR322 origin of replication and ampicillin resistance, isolated and then used for transfection of mammalian cells. For stable expression and propagation, it uses the CMV promoter, bGH_PolyA terminator and the SV40 origin of replication. Additionally, this plasmid can confer the neomycin resistance with the SV40 promoter and SV40 polyA terminator, enabling antibiotic selection for mammalian cells as well.
@@ -224,7 +205,7 @@ js: "plasmid-design.js"
 {{< plasmid-design id="" >}}
   {{< pd-carousel-item  
   Title="Backbone"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pcdna3-1.svg"
   Plasmid-name="pIG25-142"
   href="/freiburg/protocols/#h2-2" >}}
   This backbone is a standard for expression of recombinant proteins in mammalian cells. It can be cultivated in bacteria due to its PBR322 origin of replication and ampicillin resistance, isolated and then used for transfection of mammalian cells. For stable expression and propagation, it uses the CMV promoter, bGH_PolyA terminator and the SV40 origin of replication. Additionally, this plasmid can confer the neomycin resistance with the SV40 promoter and SV40 polyA terminator, enabling antibiotic selection for mammalian cells as well.
@@ -243,7 +224,7 @@ js: "plasmid-design.js"
 {{< plasmid-design id="" >}}
   {{< pd-carousel-item  
   Title="Backbone"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pcdna3-1.svg"
   Plasmid-name="pIG25-129"
   href="/freiburg/protocols/#h2-2" >}}
   This backbone is a standard for expression of recombinant proteins in mammalian cells. It can be cultivated in bacteria due to its PBR322 origin of replication and ampicillin resistance, isolated and then used for transfection of mammalian cells. For stable expression and propagation, it uses the CMV promoter, bGH_PolyA terminator and the SV40 origin of replication. Additionally, this plasmid can confer the neomycin resistance with the SV40 promoter and SV40 polyA terminator, enabling antibiotic selection for mammalian cells as well.
@@ -261,7 +242,7 @@ js: "plasmid-design.js"
 {{< plasmid-design id="" >}}
   {{< pd-carousel-item  
   Title="Backbone"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pcdna3-1.svg"
   Plasmid-name="pIG25-130"
   href="/freiburg/protocols/#h2-2" >}}
   This backbone is a standard for expression of recombinant proteins in mammalian cells. It can be cultivated in bacteria due to its PBR322 origin of replication and ampicillin resistance, isolated and then used for transfection of mammalian cells. For stable expression and propagation, it uses the CMV promoter, bGH_PolyA terminator and the SV40 origin of replication. Additionally, this plasmid can confer the neomycin resistance with the SV40 promoter and SV40 polyA terminator, enabling antibiotic selection for mammalian cells as well.
@@ -279,7 +260,7 @@ js: "plasmid-design.js"
 {{< plasmid-design id="" >}}
   {{< pd-carousel-item  
   Title="Backbone"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pcdna3-1.svg"
   Plasmid-name="pIG25-119"
   href="/freiburg/protocols/#h2-2" >}}
   This backbone is a standard for expression of recombinant proteins in mammalian cells. It can be cultivated in bacteria due to its PBR322 origin of replication and ampicillin resistance, isolated and then used for transfection of mammalian cells. For stable expression and propagation, it uses the CMV promoter, bGH_PolyA terminator and the SV40 origin of replication. Additionally, this plasmid can confer the neomycin resistance with the SV40 promoter and SV40 polyA terminator, enabling antibiotic selection for mammalian cells as well.
@@ -297,7 +278,7 @@ js: "plasmid-design.js"
 {{< plasmid-design id="" >}}
   {{< pd-carousel-item  
   Title="Backbone"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pcdna3-1.svg"
   Plasmid-name="pIG25-120"
   href="/freiburg/protocols/#h2-2" >}}
   This backbone is a standard for expression of recombinant proteins in mammalian cells. It can be cultivated in bacteria due to its PBR322 origin of replication and ampicillin resistance, isolated and then used for transfection of mammalian cells. For stable expression and propagation, it uses the CMV promoter, bGH_PolyA terminator and the SV40 origin of replication. Additionally, this plasmid can confer the neomycin resistance with the SV40 promoter and SV40 polyA terminator, enabling antibiotic selection for mammalian cells as well.
@@ -333,7 +314,7 @@ js: "plasmid-design.js"
 {{< plasmid-design id="" >}}
   {{< pd-carousel-item  
   Title="Backbone"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pegfp-n1.svg"
   Plasmid-name="pIG25-21"
   href="/freiburg/protocols/#h2-2" >}}
   This backbone can be used for stable expression in mammalian cells, GFP is inserted already, intended to be fused with a protein of interest for fluorescent labeling. It can be cultivated in bacteria due to its pUC origin of replication and kanamycin resistance, isolated and then used for transfection of mammalian cells. For stable expression and propagation, it uses the CMV promoter and the SV40 origin of replication. Additionally, this plasmid can confer the neomycin resistance enabling antibiotic selection for mammalian cells as well.
@@ -351,7 +332,7 @@ js: "plasmid-design.js"
 {{< plasmid-design id="" >}}
   {{< pd-carousel-item  
   Title="Backbone"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pegfp-n1.svg"
   Plasmid-name="pIG25-25"
   href="/freiburg/protocols/#h2-2" >}}
   This backbone can be used for stable expression in mammalian cells, GFP is inserted already, intended to be fused with a protein of interest for fluorescent labeling. It can be cultivated in bacteria due to its pUC origin of replication and kanamycin resistance, isolated and then used for transfection of mammalian cells. For stable expression and propagation, it uses the CMV promoter and the SV40 origin of replication. Additionally, this plasmid can confer the neomycin resistance enabling antibiotic selection for mammalian cells as well.
