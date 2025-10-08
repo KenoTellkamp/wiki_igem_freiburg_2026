@@ -72,7 +72,7 @@ toc:
     text: "References"
 ---
 
-## Concave - evolutionizing protein targeting and degradation {#h1}
+## Concave - (R)evolutionizing protein targeting and degradation {#h1}
   Antibodies are among the most important tools not only for protein analytics, but also diagnostics and therapeutics. Antibodies evolved to be highly efficient and specific protein detectors and binders, playing an important role in the immune system of many vertebrates<a class=”ref” href="#overview-ref1">[1]</a>. 
   Yet antibody development suffers from multiple problems. It is not only expensive and time consuming<a class=”ref” href="#overview-ref2">[2]</a>, but also dependent on the use of animals<a class=”ref” href="#overview-ref3">[3]</a><a class=”ref” href="#overview-ref4">[4]</a>, which is why researchers have to rely on third parties for development. Furthermore, antibody based analytics, diagnostics and therapies struggle with targeting conserved mammalian proteins <a class=”ref” href="#overview-ref5">[5]</a>. A new universal protein binder could be the solution to many of these problems. 
 
