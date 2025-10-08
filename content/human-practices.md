@@ -240,9 +240,9 @@ Looking ahead, these insights provide a clear path forward:
 Developing *Repebodies* with **improved biocompatibility**, integrating **computational design methods**, and maintaining an open, ethical approach to innovation. Our Integrated Human Practices have shown us that progress emerges through dialogue - each new perspective brings us closer to **making science more inclusive, adaptable, and impactful**.
 
 #### References
-[1] <a class="ref" name="ref101"></a>
+[1] <a class="ref" name="ref101"></a>Thermo Fisher Scientific. (n.d.). Custom monoclonal antibody production. Thermo Fisher Scientific. https://www.thermofisher.com/de/de/home/life-science/antibodies/custom-antibodies/custom-antibody-production/custom-monoclonal-antibody-production.html, retrieved on October 6, 2025
 
-[2] <a class="ref" name="ref102"></a>
+[2] <a class="ref" name="ref102"></a>Thermo Fisher Scientific. (n.d.). Custom polyclonal antibody production. Thermo Fisher Scientific. https://www.thermofisher.com/de/de/home/life-science/antibodies/custom-antibodies/custom-antibody-production/custom-polyclonal-antibody-production.html, retrieved on October 6, 2025
 
 [3] <a class="ref" name="ref103"></a>Barroso, J., Halder, M., & Whelan, M. (2020). EURL ECVAM recommendation on non-animal-derived antibodies (EUR 30185 EN). Publications Office of the European Union. https://doi.org/10.2760/80554 
 
