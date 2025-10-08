@@ -170,7 +170,7 @@ This plasmid is missing one link
   img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
   Plasmid-name="pUT18"
   href="../" >}}
-  The first part of the two-hybrid system consists of an mCherry-carrying plasmid. The set-up is very similar to how we cloned the *Repebody* plasmids. Again, we used two slightly different backbones, shown here and on the next slide, with an example plasmid on the third slide. The pUT18 backbone has a wild-type lac promoter and no terminator. It contains the high-copy number origin of replication ColE1 and an ampicillin resistance gene (ampR) controlled by an amp promoter, used to verify cloning and validate our experiments.  This plasmid encodes for the T18 subunit, which is the other fragment of CyaA. As shown in the picture on the left, on this backbone, the MCS is on the N-terminal side of the T18 subunit.
+  The second half of the two-hybrid system consists of an mCherry-carrying plasmid. The set-up is very similar to how we cloned the *Repebody* plasmids. Again, we used two slightly different backbones, shown here and on the next slide, with an example plasmid on the third slide. The pUT18 backbone has a wild-type lac promoter and no terminator. It contains the high-copy number origin of replication ColE1 and an ampicillin resistance gene (ampR) controlled by an amp promoter, used to verify cloning and validate our experiments.  This plasmid encodes for the T18 subunit, which is the other fragment of CyaA. As shown in the picture on the left, on this backbone, the MCS is on the N-terminal side of the T18 subunit.
   {{< /pd-carousel-item>}}
 
   {{< pd-carousel-item  
