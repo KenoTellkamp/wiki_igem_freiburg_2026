@@ -22,7 +22,7 @@ js: "plasmid-design.js"
 {{< plasmid-design id="iso" >}}
   {{< pd-carousel-item  
   Title="Backbone and resistance"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pcdfduetiso.svg"
   Plasmid-name="pIG25-102"
   href="/freiburg/protocols/#h2-2" >}}
   The pCDFDuet1 backbone is a widely used lac-inducible expression plasmid that encodes two multiple cloning sites (MCS) for expression of two separate coding sequences. Using the CloDF13 origin of replication, it allows us to have a low copy number, and its streptomycin/spectinomycin resistance permits its use in combination with the retron plasmids (pMS366 derivatives), which have a chloramphenicol resistance. For this reason, we decided to use this backbone to insert our gene of interest for retron-mediated mutation.
@@ -30,7 +30,7 @@ js: "plasmid-design.js"
 
   {{< pd-carousel-item 
   Title="Redesign"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp" 
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pcdfduetiso.svg" 
   Plasmid-name="pIG25-102"
   href="/freiburg/protocols/#h2-2" >}}
   To achieve an optimal mutation efficiency, we redesigned the vector as follows:
@@ -40,7 +40,7 @@ js: "plasmid-design.js"
 
   {{< pd-carousel-item 
   Title="Multiple Cloning Site & Operon Structure"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp" 
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pcdfduetiso.svg" 
   Plasmid-name="pIG25-102"
   href="/freiburg/protocols/#h2-2" >}}
   The two operons of this plasmid both share a common structure, and are not particularly unique compared to a prototypical operon. Each operon contains a lactose controlled T7 promoter, followed by a ribosome binding site (RBS). Shortly after the RBS, each operon features a different multiple cloning site, in order to allow for selective insertion of new genetic material into each operon. Finally, each operon has a T7 terminator.
@@ -50,7 +50,7 @@ js: "plasmid-design.js"
 {{< plasmid-design id="pms" >}}
   {{< pd-carousel-item 
   Title="Backbone and resistance"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp" 
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pms366-no-insert.svg" 
   Plasmid-name="plG25-22"
   href="/freiburg/protocols/#h2-2" >}}
   This plasmid is a low-copy, temperature sensitive backbone designed to allow retron-based recombineering. Since recombineering is not supposed to take place without regulation, the strict arabinose induction system is included in order to express the retron machinery. The low-copy pSC101 origin of replication is used for this plasmid, since it was determined <a class=”ref” href="#Ref1">[1]</a> that this is optimal for expressing the retron for recombineering. This ORI requires the Rep101 protein for copy number control, which denatures at around 37˚C, further drastically reducing the copy number of the plasmid. This plasmid is expressed in bMS.346 *E. coli* cells, in order to allow for optimal ssDNA and non-coding RNA (ncRNA) expression. 
@@ -58,7 +58,7 @@ js: "plasmid-design.js"
 
   {{< pd-carousel-item 
   Title="araBAD promoter, AraC"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp" 
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pms366-no-insert.svg" 
   Plasmid-name="plG25-22"
   href="/freiburg/protocols/#h2-2" >}}
   In the development of pMS366 by Schubert et al. <a class=”ref” href="#Ref1">[1]</a>, the araBAD expression system was chosen in order to express the retron cassette, consisting of the ncRNA, reverse transcriptase and single-strand annealing protein. According to their publication, this was done to enable tight control over the expression of the retron, both in repressing the editing system and in allowing for fine-grained control over its expression when desired <a class=”ref” href="#Ref1">[1]</a>. For our purposes, it also allows us to use an additional lac-induced expression system in parallel to this plasmid.
@@ -66,7 +66,7 @@ js: "plasmid-design.js"
 
   {{< pd-carousel-item 
   Title="ncRNA, RT and CspRecT"
-  img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp" 
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pms366-no-insert.svg" 
   Plasmid-name="plG25-22"
   href="/freiburg/protocols/#h2-2" >}}
   The generation of ssDNA using retrons requires both a reverse transcriptase, as well as an appropriate non-coding RNA. The sequence containing the ncRNA and the reverse transcriptase was originally isolated from the wild-type Eco1 retron, also known as Ec86, from *E. coli* (Schubert et al. <a class=”ref” href="#Ref1">[1]</a>). This ncRNA was modified in order to mutate the cell’s RNA polymerase to be resistant against the antibiotic Rifampicin for the above paper. In order to increase recombineering efficiency, the single-strand annealing protein CspRecT is included, which helps in annealing single-stranded DNA molecules.
