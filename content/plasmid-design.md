@@ -157,7 +157,7 @@ This plasmid is missing one link
   {{< pd-carousel-item  
   Title="Plasmid"
   img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
-  Plasmid-name="pKNT25 - ssDNA-optimized-mCherry-binding Repebody - 6xHis - GGS"
+  Plasmid-name="pKNT25 - ssDNA-optimized-mCherry-binding *Repebody* - 6xHis - GGS"
   href="../" >}}
   The pKNT25 - ssDNA-optimized-mCherry-binding *Repebody* - 6xHis - GGS plasmid is one of the before-mentioned constructs. Here, it serves as an example to show all the different features. The ssDNA-optimized-mCherry-binding *Repebody* with a His-Tag, cloned into the backbone on the N-terminal side of the T25 subunit. In between you can see the GGS-linker.
   {{< /pd-carousel-item>}}

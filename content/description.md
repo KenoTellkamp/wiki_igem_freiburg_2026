@@ -209,7 +209,7 @@ toc:
 
 ### Cell-Surface presentation {#h4-2}
 #### Magnetic selection {#h4-2-1}
-  We are developing the magnetic selection system based on a publication by Aubrey et al. <a class=”ref” href="#selection-ref7">[23]</a> The magnetic *E.coli* cells were designed by overexpressing a fusion construct of mCherry and ferritin. 
+  We are developing the magnetic selection system based on a publication by Aubrey et al. <a class=”ref” href="#selection-ref7">[23]</a> The magnetic *E. coli* cells were designed by overexpressing a fusion construct of mCherry and ferritin. 
   Ferritin from Pyroccocus Furiosus is a homo-24-meric protein central to iron storage. Ferritins exist in all domains of life and are mainly used to prevent hydroxyl radical formation by shielding the iron from hydrogen peroxide and storing it in the less reactive Fe(III) form <a class=”ref” href="#selection-ref9">[25]</a>. The subunits assemble into a hollow spherical structure, the center of which is used to store a ferrihydrite-like mineral core <a class=”ref” href="#selection-ref8">[24]</a>. Each subunit contains an active centre which can oxidize Fe2+ to Fe3+, using oxygen as the electron acceptor.
   By fusing each of the ferritin subunits to mCherry and overexpressing the resulting construct, the proteins aggregate and begin to degrade, leading to the formation of magnetic iron oxide inclusion bodies. <a class=”ref” href="#selection-ref7">[23]</a><br>
   {{< figure 
@@ -234,14 +234,13 @@ toc:
   Developed in correspondence with Sebastian Cocioba, we planned this system as an alternative to magnetic selection in case the magnetic force exerted on the bacteria was too weak to efficiently separate them. 
   In this system, the target antigen is fused to a [cellulose binding domain (CBD)](https://parts.igem.org/Part:BBa_K4380000) from *Clostridium Thermocellum*, which then binds it to the fibres of a cellulose gel. 
   This cellulose gel can be produced from dissolved and reprecipitated cellulose from Schweizer’s reagent (tetraammine copper(II) hydroxide) <a class=”ref” href="#selection-ref10">[26]</a>
-  . After thorough washing, the gel can be treated with the CBD-target fusion construct and used as the stationary phase in cell chromatography, where the cells use the Repebody presented on their surface to bind to the gel.
+  . After thorough washing, the gel can be treated with the CBD-target fusion construct and used as the stationary phase in cell chromatography, where the cells use the *Repebody* presented on their surface to bind to the gel.
   This method has the added advantage over magnetic selection, that the selection isn’t just qualitative. In this method, the stronger the binding strength, the slower the bacteria move through the column, meaning that later fractions bind stronger to the target antigen than previous fractions.
 
 
 ## Targeted protein degradation {#h5}
 No text here yet
 
-  
 ## Implementation  {#h6}
 ### The idea {#h6-1}
   Now the question stands: What do we envision Concave to be?
@@ -259,12 +258,12 @@ No text here yet
 ### Where we are at. {#h6-2}
   We managed to assemble the mCherry-binding-*Repebody* ([BBa_25X0LA8K](https://registry.igem.org/parts/bba-25x0la8k)), as well as a *Repebody*, which is optimized to be mutated by single-stranded DNA pieces ([BBa_25IQCJ3B](https://registry.igem.org/parts/bba-25iqcj3b)). We have proven both *Repebodies* to be capable of specifically binding mCherry, while not interacting with eGFP. 
   We managed to replicate the mutation of a section of DNA using the retron system, confirming their functionality.
-  We also explored different selection systems. In the case of the BACTH system, we showed that it is capable of detecting the interaction between a Repebody and its specific target. 
+  We also explored different selection systems. In the case of the BACTH system, we showed that it is capable of detecting the interaction between a *Repebody* and its specific target. 
   On the TPD side, we have successfully shown expression of our target proteins and the degrader construct containing the *Repebody* in mammalian cells (HeLa and U2OS). For a more detailed breakdown of our results have a look at our [results page](/freiburg/results). Visit our [engineering success](/freiburg/engineering) page to see how we got our results. 
 
 ### What’s missing? {#h6-3}
   We managed to lay the foundation for a complete toolbox that allows for the creation, selection and application of *Repebodies*. We have proven the functionality of *Repebodies* and showed the basic functions of the mutation and selection systems. The Concave toolbox however is not finished yet. Critical components are still missing. The implementation of the *Repebody*, mutation and selection system were impossible, due to the time constraints we experienced. We would also need to characterize the mutation of the *Repebodies* further, to give more solid predictions on how large the potential library would be and how long it would take to develop a custom *Repebody*. Furthermore, the selection systems would need optimization and refinement. They were not tested in conjunction with the mutation system, so we couldn’t explore their limitations.
-  All parts would need to be assembled into a system of plasmids, including the *Repebody* and at least parts of the selection system on an integrative plasmid, to guarantee only one Repebody species per bacterial cell. Finally an *E. coli* strain with all necessary mutations, required by the mutation and selection system (e.g. cya<sup>-</sup>, recJ<sup>-</sup>, exoI<sup>-</sup>) needs to be engineered. 
+  All parts would need to be assembled into a system of plasmids, including the *Repebody* and at least parts of the selection system on an integrative plasmid, to guarantee only one *Repebody* species per bacterial cell. Finally an *E. coli* strain with all necessary mutations, required by the mutation and selection system (e.g. cya<sup>-</sup>, recJ<sup>-</sup>, exoI<sup>-</sup>) needs to be engineered. 
   Unfortunately we fell short of confirming degradation using the *Repebody*, as the complex nature of mammalian cell expression and behaviour has resulted in several experimental challenges that must be addressed through iterative refinements regarding the design and execution of the experiments.
   Only if all these parts are successfully built and functional, the Concave toolbox can be considered finished. 
 
@@ -272,34 +271,25 @@ No text here yet
 
 ## Outlook {#h7}
 ### Artifical intelligence {#h7-1}
-  I started painting as a hobby when I was little. I didn't know I had any talent. I believe talent is just a pursued interest. 
-  Anybody can do what I do. Just go back and put one little more happy tree in there. Everybody's different. Trees are different. 
-  Let them all be individuals. We'll put some happy little leaves here and there. These things happen automatically.
-  All you have to do is just let them happen. Everyone wants to enjoy the good parts - but you have to build the framework first. 
-  Let's do that again. I'm gonna start with a little Alizarin crimson and a touch of Prussian blue. 
-  The very fact that you're aware of suffering is enough reason to be overjoyed that you're alive and can experience it. If you do too much it's going to lose its effectiveness. 
-  If you don't think every day is a good day - try missing a few. You'll see. In life you need colors. Fluff it up a little and hypnotize it. We can fix anything. Automatically, 
-  all of these beautiful, beautiful things will happen. There we go. Look at them little <a id="stickbug" href="https://www.youtube.com/watch?v=rsDTJpsjxgs"title=";)">rascals</a>.
-  <br>
-  <br>
-  Let's do a winter scene. Use your imagination, maybe there's a happy little tree...
-  he lives right there. Just sorta stir it up, don't overdo -- just enough to bring 
+  When thinking about implementing AI in our project, the general idea was to use it to generate or optimize *Repebody* sequences. To develop a more targeted approach to the topic, we contacted [Dr. Gabriel Kalweit](/freiburg/human-practices/#ihp), whose research background in bioinformatics includes the generation of antibody sequences. There are advantages and disadvantages to *Repebodies* compared to antibodies when working with AI. 
+  On one hand, there is no large database for *Repebodies* to train the AI. On the other hand, the number of variables and subsequently the number of possible sequences is significantly lower. There are different approaches, one of which seems well suited for our project, because a pre-existing database is not required. 
+  Instead, the sequences would be generated by constructing a physical model through fixed sequence blocks. By implementing this AI pipeline, we could generate *Repebody*-diversity more efficiently. Instead of creating random variants and subsequently selecting promising candidates, the AI could directly propose viable sequences specific to a given target. These could then be synthesized and experimentally validated, therefore skipping the step of generating diversity via *in-vivo* mutation.
 
 ### Applications {#h7-2}
-  Let's do a winter scene. Use your imagination, maybe there's a happy little tree...
-  he lives right there. Just sorta stir it up, don't overdo -- just enough to bring 
+  The *Repebodies* chemical and biological properties make them viable to be used in many different applications in analytics, diagnostics and therapeutics. 
 
 ### Analytics {#h7-3}
-  Let's do a winter scene. Use your imagination, maybe there's a happy little tree...
-  he lives right there. Just sorta stir it up, don't overdo -- just enough to bring 
+  As a part of our project we already developed a possible application of *Repebodies* for analytical purposes. Targeted protein degradation with a *Repebody* could be used to study the functions of proteins in live cells, by degrading them. From the resulting reaction of the cell the protein's function could be deduced. 
+  But other applications are possible. During the BACTH assays we managed to prove that domains and even proteins can be fused N- and C-terminally to the *Repebody* without impeding its functionality. This opens the possibility to replace antibodies in protein analysis assays such as western blots or ELISA, since common reporters, such as HRP or fluorophors, could be fused to a *Repebody*. 
 
 ### Diagnostics {#h7-4}
-  Let's do a winter scene. Use your imagination, maybe there's a happy little tree...
-  he lives right there. Just sorta stir it up, don't overdo -- just enough to bring 
+  Instead of detecting certain proteins of interest for analytical purposes, it is also possible to use them for diagnosing diseases.The targeted protein could be spike proteins of viruses, certain antibodies or other pathogen associated molecules. The Concave toolbox could make development of such diagnostics assays easier and more accessible.
 
 ### Therapeutics {#h7-5}
-  Let's do a winter scene. Use your imagination, maybe there's a happy little tree...
-  he lives right there. Just sorta stir it up, don't overdo -- just enough to bring 
+  Targeted Protein Degradation with *Repebodies* could not only be used for analytical applications, but also therapeutics. With the right delivery system, TPD could degrade for example viral proteins in human cells and thereby act as an antiviral drug. 
+  [Prof. Schäfer](/freiburg/human-practices/#ihp) also gave us the idea that you could potentially use *Repebodies* as a clotting agent, by allowing them to accumulate in place, where bleeding occurs. 
+  The unique binding properties of *Repebodies* also make them exceptionally interesting for combating cancer. [Prof. Römer](/freiburg/human-practices/#ihp) told us that detecting specific glyco-motives could help identify cancerous cells. The ability of *Repebodies* to detect those, opens the possibility to use them as markers to enable the body's immune system to detect transformed cells more easily. There already exist multiple *Repebodies* that can detect certain types of cancer. The Concave toolbox could make research in this direction significantly easier.
+
 
 
 ## References {#re}
