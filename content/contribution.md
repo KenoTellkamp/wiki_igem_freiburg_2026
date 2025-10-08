@@ -24,7 +24,7 @@ Here we present "How to (not) kill your cells - a beginners guide to cell cultur
 #### How to (not) kill your cells - a beginners guide to cell culture.
 
 {{< pdf-contribution
-link="https://static.igem.wiki/teams/5672/contribution/how-to-not-kill-your-cells-guide.pdf"
+link="https://static.igem.wiki/teams/5672/contribution/how-to-not-kill-your-cells.pdf"
 >}}
 {{< /pdf-contribution >}}
 
