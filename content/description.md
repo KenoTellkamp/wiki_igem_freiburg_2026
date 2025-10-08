@@ -45,7 +45,15 @@ toc:
     text: "TPD"
     subpoints:
       - id: "h5-1"
-        text: ""
+        text: "Historical Background"
+      - id: "h5-2"
+        text: "Ubiquitin–Proteasome System–Based Approaches"
+      - id: "h5-3"
+        text: "Autophagy–Lysosomal Pathway (ALP)"
+      - id: "h5-4"
+        text: "The Nanobody-based P62 Degradation Factory (PDF-Bin)"
+      - id: "h5-5"
+        text: "Tackling the challenges - Our project"
   - id: "h6"
     text: "Implementation"
     subpoints:
@@ -245,7 +253,51 @@ toc:
 
 
 ## Targeted protein degradation {#h5}
-No text here yet
+
+### Historical Background of Targeted Protein Degradation {#h5-1}
+The development of therapeutic agents has traditionally focused on regulating protein activity. However, the efficacy of these approaches is highly limited to proteins with accessible enzymatic or binding domains. In 1999, the establishment of Targeted Protein Degradation (TPD) shifted the focus toward event-driven pharmacology. Instead of inhibiting protein function, TPD aims to leverage the cell's native quality control machinery to eliminate specific disease-associated proteins <a class=”ref” href="#ref1">[1]</a>.
+The mechanism underlying this concept is based on proteostasis. The term encompasses the network that governs protein synthesis, folding, transport, and degradation, which is essential for cellular vitality. In eukaryotic cells, there are two major interconnected pathways for degradation: the ubiquitin-proteasome system (UPS) and the autophagy-lysosomal pathway (ALP) <a class=”ref” href="#ref2">[2]</a>.
+
+### Ubiquitin–Proteasome System–Based Approaches {#h5-2}
+The ubiquitin-proteasome system (UPS) mainly degrades short-lived, soluble proteins. This process is dictated by a sequential enzymatic cascade involving E1 (activating), E2 (conjugating), and E3 (ligase) enzymes, which culminates as polyubiquitination (Figure 1)<a class=”ref” href="#ref1">[1]</a>. Early targeted protein degradation (TPD) approaches focused on utilizing the UPS system. First published methods like PROteolysis TArgeting Chimeras (PROTACs) are synthetic, heterobifunctional molecules composed of three parts: a ligand that binds to the target protein (protein of interest, POI), a ligand recruiting an E3 ubiquitin ligase, and a flexible linker that connects the two. By bringing the POI and the E3 ligase together, PROTACs induce ubiquitination and subsequent proteasomal degradation of the target protein. Their modular design allows different E3 ligases to be linked to diverse targets that lack traditional druggable sites. Moreover, they have proven to be highly effective in overcoming drug resistance caused by target mutations or overexpression. These features provide a new spectrum in drug discovery <a class=”ref” href="#ref4">[4]</a>.
+
+{{< figure
+src="https://static.igem.wiki/teams/5672/figures/background-tpd/proteasomaldegradation.svg"
+alt="Protein degredation"
+caption="**Figure 1:** Protein degradation via the ubiquitin-proteasome system (UPS). Proteins undergo ubiquitin-dependent degradation by a suite of three enzymes. E1 interacts with E2, and transfers the ubiquitin molecule to E2. E2 interacts with E3-binding substrate and transfers the ubiquitin molecule to the substrate. Repetition of these processes results in polyubiquitination of the substrate, which is subsequently degraded by the 26S proteasome. Adapted from Targeted protein degradation: mechanisms, strategies and application."
+>}}
+
+Despite their therapeutic promises, they have high molecular weights (700-1000 Da), which can limit oral bioavailability and cell permeability <a class=”ref” href="#ref5">[5]</a>. To resolve these issues, molecular glues (MGs) were developed. They stabilize the interaction between a ubiquitin ligase and a protein of interest (POI) without a linker (Figure 2) <a class=”ref” href="#ref6">[6]</a>.  Although MGs offer a solution to the size problem, issues exist in designing them. This is because the binding interface between the two proteins was not pre-existing as in PROTACs, but emerges only when the glue is bound. Therefore, the binding energy arises from a ternary complex instead of binary binding, making the interface or induced structural rearrangement hard to predict computationally. Moreover, the limited repertoire of E3 ligases restricts the available chemical space for targeted degradation, reducing target specificity and ultimately hindering the development of UPS-based degraders for the majority of disease-associated proteins <a class=”ref” href="#ref1">[1]</a>. These limitations demonstrate the necessity of alternatives to expand the applicability of TPD. As a result, strategies utilizing the autophagy-lysosomal pathway (ALP) were explored.
+
+{{< figure
+src="https://static.igem.wiki/teams/5672/figures/background-tpd/typesoftpd.svg"
+alt="PPROTAC and Molecular Glue"
+caption="**Figure 2:** Schematic representation of PROTAC and Molecular Glue. a A PROTAC molecule consists of an E3 ligase-targeting ligand, a linker, and a POI-binding ligand. It simultaneously binds to the POI and the E3 ubiquitin ligase, and induces the polyubiquitination and degradation of the POI. b Molecular glue induces the interaction between a POI and an E3 ubiquitin ligase via binding to the E3 ubiquitin ligase, as illustrated, or the POI. Relative to PROTAC molecules, molecular glues do not have a linker and have a lower MW. Adapted from Targeted protein degradation: mechanisms, strategies and application."
+>}}
+
+### Autophagy–Lysosomal Pathway (ALP) {#h5-3}
+The autophagy-lysosomal pathway (ALP) is responsible for the degradation of long-lived proteins, macromolecular complexes, and even damaged organelles. This system is essential for addressing proteinopathies that the proteasome cannot manage. The ALP encompasses three distinct modes: macroautophagy, microautophagy, and chaperone-mediated autophagy (CMA)(Figure 3) <a class=”ref” href="#ref1">[1]</a>.
+
+{{< figure
+src="https://static.igem.wiki/teams/5672/figures/background-tpd/typesofautophagy.svg"
+alt="autophagy–lysosome pathway"
+caption="**Figure 3:** Misfolded or aggregated proteins, damaged organelles, and intracellular pathogens, are removed by the autophagy–lysosome pathway. There are three different forms of autophagy: macroautophagy, microautophagy, and chaperone-mediated autophagy.Adapted from Targeted protein degradation: mechanisms, strategies and application."
+>}}
+
+The first ALP-based approach, lysosome-targeting chimeras (LYTACs), targets extracellular and membrane proteins via the endosome-lysosome pathway. These proteins represent approximately 40% of the encoded proteome and play key roles in many diseases. A LYTAC molecule works by simultaneously binding a protein of interest (POI) outside the cell and a cell-surface lysosome-targeting receptor (LTR). This creates a ternary complex that is then internalized through clathrin-mediated endocytosis, sending the POI to the lysosome for degradation<a class=”ref” href="#ref3">[3]</a>. Beyond LYTACs, other lysosomal targeted proteins employing specialized scaffolds have also shown therapeutic potential. Examples include AbTACs (antibody-based PROTACs) <a class=”ref” href="#ref7">[7]</a>, bispecific aptamer chimeras <a class=”ref” href="#ref8">[8]</a>, and GlueTACs <a class=”ref” href="#ref9">[9]</a>. Furthermore, strategies that recruit the autophagy machinery have proven effective in targeting diverse proteins. These include: AUTAC (autophagy-targeting chimera) <a class=”ref” href="#ref10">[10]</a>, ATTEC (autophagosome tethering compound) <a class=”ref” href="#ref11">[11]</a>, AUTOTAC (p62-mediated degradation) <a class=”ref” href="#ref12">[12]</a>, and CMA-based degraders  <a class=”ref” href="#ref13">[13]</a>.Nevertheless, these peptide-based degraders still face significant burdens regarding stability and intracellular delivery efficiency.
+
+### The Nanobody-based P62 Degradation Factory (PDF-Bin) {#h5-4}
+To overcome the size constraints of full antibodies and the pathway limitations of small-molecule TPDs, researchers further explored p62-induced degradation. p62 is a multifunctional adaptor protein that plays a central role in selective autophagy. It acts as a scaffold, linking polyubiquitinated proteins to the autophagic machinery, and therefore, bridging autophagy to the ubiquitin-proteasome system (UPS) <a class=”ref” href="#ref14">[14]</a>. Using the highly modular bispecific nanobodies, the PDF-Bin system comprises a nanobody against p62 and a nanobody against the POI (protein of interest)(Figure 4).  This approach is capable of dynamically engaging multiple degradation pathways and reduces reliance on any single E3 ligase or LTR route while enabling the targeting of complex and elusive proteins <a class=”ref” href="#ref15">[15]</a>.
+
+{{< figure
+src="https://static.igem.wiki/teams/5672/figures/background-tpd/chimera.svg"
+alt="PDF-Bin construct"
+caption="**Figure 4:** Demonstration of PDF-Bin construct. The PDF-Bin system compromises a nanobody against p62 and a nanobody against the PO1. Upon binding, the construct undergoes p62-induced degradation. Adapted from An all-in-one targeted protein degradation platform guided by degradation condensates-bridging bi-specific nanobodies."
+>}}
+
+### Tackling the challenges - Our project {#h5-5}
+Advancements in TPD have demonstrated the transformative potential of event-driven pharmacology in addressing real-world disease challenges—particularly in areas where traditional inhibitors have failed. Nevertheless, issues regarding bioavailability, accessibility, and flexibility while maintaining affinity and sensitivity must still be resolved for TPD to achieve its full therapeutic potential. Therefore, in our iGEM project, we address these challenges by using Repebodies as modular binding domains to guide targeted protein degradation (TPD) in mammalian cells. This design aims to improve degradation specificity, increase intracellular accessibility, and expand the toolkit for programmable protein-based therapeutics.
+
 
 ## Implementation  {#h6}
 ### The idea {#h6-1}
@@ -366,3 +418,33 @@ No text here yet
 
 [26] <a class=”ref” name="selection-ref10"></a> Yasmin J. Dias, Alexander Kolbasov, Suman Sinha-Ray, Behnam Pourdeyhimi, Alexander L. Yarin. Theoretical and experimental study of dissolution mechanism of cellulose. Journal of Molecular Liquids, Volume 312, 2020, 113450, ISSN 0167-7322, https://doi.org/10.1016/j.molliq.2020.113450.
 
+[1] <a class=”ref” name="ref1"></a> Zhao, L., Zhao, J., Zhong, K. et al. Targeted protein degradation: mechanisms, strategies and application. Sig Transduct Target Ther 7, 113 (2022). https://doi.org/10.1038/s41392-022-00966-4
+
+[2] <a class=”ref” name="ref2"></a> Shukla, M., Narayan, M. Proteostasis and Its Role in Disease Development. Cell Biochem Biophys 83, 1725–1741 (2025). https://doi.org/10.1007/s12013-024-01581-6
+
+[3] <a class=”ref” name="ref3"></a> Banik, S.M., Pedram, K., Wisnovsky, S. et al. Lysosome-targeting chimaeras for degradation of extracellular proteins. Nature 584, 291–297 (2020). https://doi.org/10.1038/s41586-020-2545-9
+
+[4] <a class=”ref” name="ref4"></a> Wang, C., Zhang, Y., Chen, W. et al. New-generation advanced PROTACs as potential therapeutic agents in cancer therapy. Mol Cancer 23, 110 (2024). https://doi.org/10.1186/s12943-024-02024-9
+
+[5] <a class=”ref” name="ref5"></a>  Aishwarya L. Saraswat, Richa Vartak, Rehab Hegazy, Akanksha Patel, Ketan Patel, Drug delivery challenges and formulation aspects of proteolysis targeting chimera (PROTACs),Drug Discovery Today,Volume 28, Issue 1, 2023, 103387, ISSN 1359-6446, https://doi.org/10.1016/j.drudis.2022.103387.
+
+[6] <a class=”ref” name="ref6"></a> Stoeckli E. T. (2014). Protocadherins: not just neuron glue, more too!. Developmental cell, 30(6), 643–644. https://doi.org/10.1016/j.devcel.2014.09.008
+
+[7] <a class=”ref” name="ref7"></a> Cotton, A. D. et al. Development of antibody-based PROTACs for the degradation of the cell-surface immune checkpoint protein PD-L1. J. Am. Chem. Soc. 143,593–598 (2021). DOI: 10.1021/jacs.0c10008
+
+[8] <a class=”ref” name="ref8"></a> Miao, Y., Gao, Q., Mao, M., Zhang, C., Yang, L., Yang, Y., & Han, D. (2021). Bispecific Aptamer Chimeras Enable Targeted Protein Degradation on Cell Membranes. Angewandte Chemie (International ed. in English), 60(20), 11267–11271. https://doi.org/10.1002/anie.202102170
+
+[9] <a class=”ref” name="ref9"></a> Zhang, H., Han, Y., Yang, Y., Lin, F., Li, K., Kong, L., Liu, H., Dang, Y., Lin, J., & Chen, P. R. (2021). Covalently Engineered Nanobody Chimeras for Targeted Membrane Protein Degradation. Journal of the American Chemical Society, 143(40), 16377–16382. https://doi.org/10.1021/jacs.1c08521
+
+[10] <a class=”ref” name="ref10"></a>Takahashi, D., Moriyama, J., Nakamura, T., Miki, E., Takahashi, E., Sato, A., Akaike, T., Itto-Nakama, K., & Arimoto, H. (2019). AUTACs: Cargo-Specific Degraders Using Selective Autophagy. Molecular cell, 76(5), 797–810.e10. https://doi.org/10.1016/j.molcel.2019.09.009
+
+[11] <a class=”ref” name="ref11"></a> Li, Z., Zhu, C., Ding, Y., Fei, Y., & Lu, B. (2020). ATTEC: a potential new approach to target proteinopathies. Autophagy, 16(1), 185–187. https://doi.org/10.1080/15548627.2019.1688556
+
+[12] <a class=”ref” name="ref12"></a> Ji, C. H., Kim, H. Y., Lee, M. J., Heo, A. J., Park, D. Y., Lim, S., Shin, S., Ganipisetti, S., Yang, W. S., Jung, C. A., Kim, K. Y., Jeong, E. H., Park, S. H., Bin Kim, S., Lee, S. J., Na, J. E., Kang, J. I., Chi, H. M., Kim, H. T., Kim, Y. K., … Kwon, Y. T. (2022). The AUTOTAC chemical biology platform for targeted protein degradation via the autophagy-lysosome system. Nature communications, 13(1), 904. https://doi.org/10.1038/s41467-022-28520-4
+
+[13] <a class=”ref” name="ref13"></a> Fan, X., Jin, W. Y., Lu, J., Wang, J., & Wang, Y. T. (2014). Rapid and reversible knockdown of endogenous proteins by peptide-directed lysosomal degradation. Nature neuroscience, 17(3), 471–480.
+https://doi.org/10.1038/nn.3637
+
+[14] <a class=”ref” name="ref14"></a> Cha-Molstad, H., Yu, J. E., Feng, Z., Lee, S. H., Kim, J. G., Yang, P., Han, B., Sung, K. W., Yoo, Y. D., Hwang, J., McGuire, T., Shim, S. M., Song, H. D., Ganipisetti, S., Wang, N., Jang, J. M., Lee, M. J., Kim, S. J., Lee, K. H., Hong, J. T., … Kim, B. Y. (2017). p62/SQSTM1/Sequestosome-1 is an N-recognin of the N-end rule pathway which modulates autophagosome biogenesis. Nature communications, 8(1), 102. https://doi.org/10.1038/s41467-017-00085-7
+
+[15] <a class=”ref” name="ref15"></a> Jia, W., Li, W., Li, Z. et al. An all-in-one targeted protein degradation platform guided by degradation condensates-bridging bi-specific nanobodies. Cell Res 34, 389–392 (2024). https://doi.org/10.1038/s41422-024-00942-3.
