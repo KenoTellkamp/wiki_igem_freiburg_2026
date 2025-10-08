@@ -21,8 +21,8 @@ iGEM is widely known as one of the largest student competitions in synthetic bio
 Here we present "How to (not) kill your cells - a beginners guide to cell culture", an introductory text on taking care of mammalian cell cultures, written through painful experiences in the lab.
 
 
-{{< pdf
-name=""
+{{< pdf-contribution
+link="https://static.igem.wiki/teams/5672/contribution/how-to-not-kill-your-cells-guide.pdf"
 >}}
-{{< /pdf >}}
+{{< /pdf-contribution >}}
 
