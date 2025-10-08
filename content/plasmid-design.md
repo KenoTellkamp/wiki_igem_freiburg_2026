@@ -48,7 +48,6 @@ js: "plasmid-design.js"
 {{< /plasmid-design >}}
 
 {{< plasmid-design id="" >}}
-This plasmid is missing one link
   {{< pd-carousel-item 
   Title="Backbone and resistance"
   img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp" 
@@ -78,7 +77,7 @@ This plasmid is missing one link
   img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp" 
   Plasmid-name="plG25-22"
   href="/freiburg/protocols/#h2-2" >}}
-  This variant of pMS366 was designed for two purposes. Firstly, to demonstrate the capability of the retron system to modify a specific DNA region. Secondly, to investigate the functionality of the RiboJ self-cleaving ribozyme and its effect on the retron ssDNA’s recombination compared to a plasmid without RiboJ. The retron ncRNA in this plasmid is designed to generate a ssDNA fragment that anneals to a known non-coding region close to the ORI. We used this sequence as a primer binding site for our qPCR readout to measure the strength of the retron recombineering system. (LINK to results?)
+  This variant of pMS366 was designed for two purposes. Firstly, to demonstrate the capability of the retron system to modify a specific DNA region. Secondly, to investigate the functionality of the [RiboJ self-cleaving ribozyme](https://registry.igem.org/parts/bba-k4216041) and its effect on the retron ssDNA’s recombination compared to a plasmid without RiboJ. The [retron ncRNA in this plasmid](https://registry.igem.org/parts/bba-25rswby3) is designed to generate a ssDNA fragment that anneals to a known non-coding region close to the ORI. We used this sequence as a primer binding site for our qPCR readout to [measure the strength of the retron recombineering system](/freiburg/results/#h3).
   {{< /pd-carousel-item>}}
 
   {{< pd-carousel-item 
@@ -86,28 +85,27 @@ This plasmid is missing one link
   img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp" 
   Plasmid-name="plG25-22"
   href="/freiburg/protocols/#h2-2" >}}
-  In order to test the retron recombineering system against our gene of interest, we engineered a pMS366 derivative containing retron ncRNAs that target the *Repebody*'s repeat region. This allows us to exchange one repeat variant with another. Here, we introduced two different ncRNA sequences, each of which causes a mutation in the repeats and thereby generating  different *Repebody* variants. This particular setup is intended to demonstrate a key feature of our approach: the ability to introduce substantial variability into the *Repebody* by inserting a variable number of ncRNAs. With this we can create a vast library of possible *Repebodies*.  
+  In order to test the retron recombineering system against our gene of interest, we engineered a pMS366 derivative containing retron ncRNAs that target the *Repebody*'s repeat region. This allows us to exchange one repeat variant with another. Here, we introduced two different ncRNA sequences, [LRRV targeting retron 1](https://registry.igem.org/parts/bba-25dcbaz7) and [LRRV targeting retron 2](https://registry.igem.org/parts/bba-254txzj8), each of which causes a mutation in the repeats and thereby generating  different *Repebody* variants. This particular setup is intended to demonstrate a key feature of our approach: the ability to introduce substantial variability into the *Repebody* by inserting a variable number of ncRNAs. With this we can create a vast library of possible *Repebodies*.  
   {{< /pd-carousel-item>}}
 {{< /plasmid-design >}}
 
 ## *Repebody*
 
 {{< plasmid-design id="srbexp" >}}
-  This plasmid is missing some links
   {{< pd-carousel-item  
-  Title="Backbone and Resistance, T7 promoter, T7 terminator, LacO, LacI, RBS"
+  Title="Backbone"
   img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
   Plasmid-name="pIG25-108"
   href="/freiburg/protocols/#h2-2" >}}
-  This plasmid was created for the characterization of our ssDNA optimized mCherry-binding *Repebody* <!-- link to part registry -->. It was designed to inducibly express the ssDNA optimized *Repebody* along with a 6xHis-tag (<!-- link to composite part -->). For this, we used a pET303 bacterial expression backbone. It contains an AmpR gene, encoding for beta-lactamase, which confers resistance to ampicillin. This is used to select transformed bacteria in the lab. The gene of interest is expressed using a T7 promoter and terminator, transcribed by the T7 polymerase. It is regulated by the lactose controlled operon lacO, with the inhibitor protein being expressed by the gene lacI. The backbone also contains a ribosome binding site (RBS), needed for translation of the encoded protein We are expressing this plasmid in the *Escherichia coli* strain BL21 (DE3), which contains a T7 polymerase also controlled by a lactose operon. This way, the gene of interest is only transcribed after induction of the bacterial culture with Isopropyl-β-D-thiogalactopyranoside (IPTG). <!-- link to expression experiments -->
+  This plasmid was created for the characterization of our [ssDNA optimized mCherry-binding *Repebody*](https://registry.igem.org/parts/bba-25iqcj3b). It was designed to inducibly express the ssDNA optimized *Repebody* along with a [6xHis-tag](https://registry.igem.org/parts/bba-k4790077). For this, we used a pET303 bacterial expression backbone. It contains an AmpR gene, encoding for beta-lactamase, which confers resistance to ampicillin. This is used to select transformed bacteria in the lab. The gene of interest is expressed using a T7 promoter and terminator, transcribed by the T7 polymerase. It is regulated by the lactose controlled operon lacO, with the inhibitor protein being expressed by the gene lacI. The backbone also contains a ribosome binding site (RBS), needed for translation of the encoded protein We are expressing this plasmid in the *Escherichia coli* strain BL21 (DE3), which contains a T7 polymerase also controlled by a lactose operon. This way, the gene of interest is only transcribed after induction of the bacterial culture with Isopropyl-β-D-thiogalactopyranoside (IPTG).
   {{< /pd-carousel-item>}}
 
   {{< pd-carousel-item  
-  Title="*Repebody*, 6xHis"
+  Title="ssDNA optimized mCherry-binding *Repebody*, 6xHis"
   img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
   Plasmid-name="pIG25-108"
   href="/freiburg/protocols/#h2-2" >}}
-  The multiple cloning site (MCS) transcribed by the T7 polymerase contains our ssDNA optimized mCherry-binding *Repebody* (<!-- Link to registry part -->), a short XhoI restriction enzyme scar, and a 6xHis-tag <!-- link to registry part -->). The XhoI restriction enzyme was used in our cloning strategy to insert the ssDNA optimized *Repebody* into the vector. The 6xHis-tag is used to detect and purify the ssDNA optimized *Repebody* in our experiments.  
+  The multiple cloning site (MCS) transcribed by the T7 polymerase contains our [ssDNA optimized mCherry-binding *Repebody*](https://registry.igem.org/parts/bba-25iqcj3b), a short XhoI restriction enzyme scar, and a [6xHis-tag](https://registry.igem.org/parts/bba-k4790077). The XhoI restriction enzyme was used in our cloning strategy to insert the ssDNA optimized *Repebody* into the vector. The 6xHis-tag is used to detect and purify the ssDNA optimized *Repebody* in our [experiments](/freiburg/results/#h2).  
   {{< /pd-carousel-item>}}
 {{< /plasmid-design >}}
 
@@ -118,7 +116,7 @@ This plasmid is missing one link
   img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
   Plasmid-name="pIG-113"
   href="/freiburg/protocols/#h2-2" >}}
-  This plasmid was created for the characterization of our ssDNA optimized mCherry-binding *Repebody* <!-- link to part registry -->. It was designed to inducibly express the ssDNA optimized *Repebody* along with a 6xHis-tag (<!-- link to composite part -->). For this, we used a pET303 bacterial expression backbone. It contains an AmpR gene, encoding for beta-lactamase, which confers resistance to ampicillin. This is used to select transformed bacteria in the lab. The gene of interest is expressed using a T7 promoter and terminator, transcribed by the T7 polymerase. It is regulated by the lactose controlled operon lacO, with the inhibitor protein being expressed by the gene lacI. The backbone also contains a ribosome binding site (RBS), needed for translation of the encoded protein We are expressing this plasmid in the *Escherichia coli* strain BL21 (DE3), which contains a T7 polymerase also controlled by a lactose operon. This way, the gene of interest is only transcribed after induction of the bacterial culture with Isopropyl-β-D-thiogalactopyranoside (IPTG). <!-- link to expression experiments -->. 
+  This plasmid was created for the characterization of our [ssDNA optimized mCherry-binding *Repebody*](https://registry.igem.org/parts/bba-25iqcj3b). It was designed to inducibly express the ssDNA optimized *Repebody* along with a [6xHis-tag](https://registry.igem.org/parts/bba-k4790077). For this, we used a pET303 bacterial expression backbone. It contains an AmpR gene, encoding for beta-lactamase, which confers resistance to ampicillin. This is used to select transformed bacteria in the lab. The gene of interest is expressed using a T7 promoter and terminator, transcribed by the T7 polymerase. It is regulated by the lactose controlled operon lacO, with the inhibitor protein being expressed by the gene lacI. The backbone also contains a ribosome binding site (RBS), needed for translation of the encoded protein We are expressing this plasmid in the *Escherichia coli* strain BL21 (DE3), which contains a T7 polymerase also controlled by a lactose operon. This way, the gene of interest is only transcribed after induction of the bacterial culture with Isopropyl-β-D-thiogalactopyranoside (IPTG).
   {{< /pd-carousel-item>}}
 
   {{< pd-carousel-item  
@@ -126,7 +124,7 @@ This plasmid is missing one link
   img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
   Plasmid-name="pIG-113"
   href="/freiburg/protocols/#h2-2" >}}
-  The first multiple cloning site (MCS) transcribed by the T7 polymerase contains our ssDNA optimized mCherry-binding *Repebody* (<!-- Link to registry part -->), a short XhoI restriction enzyme scar, and a 6xHis-tag <!-- link to registry part -->). The XhoI restriction enzyme was used in our cloning strategy to insert the ssDNA optimized *Repebody* into the vector. The 6xHis-tag is used to detect and purify the ssDNA optimized *Repebody* in our experiments. The second MCS contains mCherry (<!-- Link to registry part -->) and an HA-tag (<!-- link to registry part -->). The HA-tag is used to detect mCherry in our experiments.
+  The first multiple cloning site (MCS) transcribed by the T7 polymerase contains our [ssDNA optimized mCherry-binding *Repebody*](https://registry.igem.org/parts/bba-25iqcj3b), a short XhoI restriction enzyme scar, and a [6xHis-tag](https://registry.igem.org/parts/bba-k4790077). The XhoI restriction enzyme was used in our cloning strategy to insert the ssDNA optimized *Repebody* into the vector. The 6xHis-tag is used to detect and purify the ssDNA optimized *Repebody* in our [experiments](/freiburg/results/#h2-2). The second MCS contains [mCherry and an HA-tag](https://registry.igem.org/parts/bba-25gr2jdm). The HA-tag is used to detect mCherry in our [experiments](/freiburg/results/#h2-2).
   {{< /pd-carousel-item>}}
 {{< /plasmid-design >}}
 
@@ -138,7 +136,7 @@ This plasmid is missing one link
   {{< pd-carousel-item  
   Title="pKNT25 Backbone"
   img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
-  Plasmid-name="pKNT25"
+  Plasmid-name="plG25-30"
   href="/freiburg/protocols/#h2-2" >}}
   The first part of the two-hybrid system consists of a *Repebody*-carrying plasmid. For those we used two slightly different backbones, shown here and on the next slide. The pKNT25 backbone has a wild-type lac promoter and no terminator. Besides the p15A origin of replication, originating from the natural *E. coli* plasmid p15A and generating a medium number of replications, it carries a neomycin resistance gene (neoR), controlled by an nptII promoter.  The resistance gene also works against kanamycin, because both of the antibiotics belong to the aminoglycosides. Therefore, in this instance, their structural differences are negligible, allowing us to use kanamycin as a way to verify successful cloning and as experimental validation in the laboratory. Additionally, the plasmid encodes for the T25 subunit, which is a fragment of the *Bordetella pertussis* adenylate cyclase toxin (CyaA). As shown in the picture on the left, on this backbone, the MCS is on the N-terminal side of the T25 subunit.
   {{< /pd-carousel-item>}}
@@ -146,7 +144,7 @@ This plasmid is missing one link
   {{< pd-carousel-item  
   Title="pKT25 Backbone"
   img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
-  Plasmid-name="pKT25"
+  Plasmid-name="plG25-31"
   href="/freiburg/protocols/#h2-2" >}}
   The pKT25 backbone is very similar to pKNT25. The main difference is that the MCS is now on the C-terminal side of the T25 subunit. Both *Repebodies* (the unmodified mCherry-binding and the ssDNA-optimized mCherry-binding variant) were cloned individually into the multiple cloning sites of the *Repebody* plasmids. They both have a His-Tag for experimental validation via [dot-blot](/freiburg/results/#h4-2). For each combination, we additionally cloned a plasmid with a GGS-linker between the fusion protein and the T25-subunit. This was done to increase the flexibility of the *Repebody*, resulting in 8 different constructs. Four constructs with pKNT25 as backbone, and four with pKT25.
   {{< /pd-carousel-item>}}
@@ -154,9 +152,9 @@ This plasmid is missing one link
   {{< pd-carousel-item  
   Title="Plasmid"
   img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
-  Plasmid-name="pKNT25 - ssDNA-optimized-mCherry-binding *Repebody* - 6xHis - GGS"
+  Plasmid-name="plG25-152"
   href="/freiburg/protocols/#h2-2" >}}
-  The pKNT25 - ssDNA-optimized-mCherry-binding *Repebody* - 6xHis - GGS plasmid is one of the before-mentioned constructs. Here, it serves as an example to show all the different features. The ssDNA-optimized-mCherry-binding *Repebody* with a His-Tag, cloned into the backbone on the N-terminal side of the T25 subunit. In between you can see the GGS-linker.
+  The pKNT25 - ssDNA-optimized-mCherry-binding *Repebody* - 6xHis - GGS plasmid is one of the before-mentioned constructs. Here, it serves as an example to show all the different features. The ssDNA-optimized-mCherry-binding *Repebody* with a His-Tag, cloned into the backbone on the N-terminal side of the T25 subunit. In between you can see the GGS-linker. This plasmid is one of the constructs used in our [selection experiments](/freiburg/results/#h4).
   {{< /pd-carousel-item>}}
 {{< /plasmid-design >}}
 
@@ -165,7 +163,7 @@ This plasmid is missing one link
   {{< pd-carousel-item  
   Title="pUT18 Backbone"
   img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
-  Plasmid-name="pUT18"
+  Plasmid-name="plG25-32"
   href="/freiburg/protocols/#h2-2" >}}
   The second half of the two-hybrid system consists of an mCherry-carrying plasmid. The set-up is very similar to how we cloned the *Repebody* plasmids. Again, we used two slightly different backbones, shown here and on the next slide, with an example plasmid on the third slide. The pUT18 backbone has a wild-type lac promoter and no terminator. It contains the high-copy number origin of replication ColE1 and an ampicillin resistance gene (ampR) controlled by an amp promoter, used to verify cloning and validate our experiments.  This plasmid encodes for the T18 subunit, which is the other fragment of CyaA. As shown in the picture on the left, on this backbone, the MCS is on the N-terminal side of the T18 subunit.
   {{< /pd-carousel-item>}}
@@ -173,7 +171,7 @@ This plasmid is missing one link
   {{< pd-carousel-item  
   Title="pUT18C Backbone"
   img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
-  Plasmid-name="pUT18C"
+  Plasmid-name="plG25-33"
   href="/freiburg/protocols/#h2-2" >}}
   As with the *Repebody* plasmids, the main difference between the pUT18 and pUT18C backbones is the position of the fusion protein relative to the respective subunit. Here, the MCS is on the C-terminal side of T18. We cloned both mCherry and eGFP individually into the multiple cloning sites of the two plasmids. The mCherry is to be bound by the mCherry-binding *Repebody*, enabling the two CyaA fragments to interact, and the eGFP serves as a negative control. They both have an HA-Tag for experimental validation via [dot-blot](/freiburg/results/#h4-2). For each combination, we additionally cloned a plasmid with a GGS-linker between the fusion protein and the T18-subunit. This was done to increase the flexibility of the fluorescent protein and assess whether it impacts the interaction between the CyaA subunits, resulting in 8 different constructs. Four constructs with pUT18 as backbone, and four with pUT18C.
   {{< /pd-carousel-item>}}
@@ -181,9 +179,9 @@ This plasmid is missing one link
   {{< pd-carousel-item  
   Title="Plasmid"
   img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
-  Plasmid-name="pUT18C - mCherry - HA - GGS"
+  Plasmid-name="plG25-158"
   href="/freiburg/protocols/#h2-2" >}}
-  The pUT18C - mCherry - HA - GGS plasmid is one of the before-mentioned constructs. Here, it serves as an example to show all the different features. mCherry with an HA-Tag, cloned into the backbone on the C-terminal side of the T18 subunit. In between you can see the GGS-linker.
+  The pUT18C - mCherry - HA - GGS plasmid is one of the before-mentioned constructs. Here, it serves as an example to show all the different features. mCherry with an HA-Tag, cloned into the backbone on the C-terminal side of the T18 subunit. In between you can see the GGS-linker. This plasmid is one of the constructs used in our [selection experiments](/freiburg/results/#h4).
   {{< /pd-carousel-item>}}
 {{< /plasmid-design >}}
 
@@ -542,7 +540,6 @@ This plasmid is missing one link
   img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
   Plasmid-name="pIG25-19"
   href="/freiburg/protocols/#h2-2" >}}
-  Used for inducible expression in E.coli Bl21 (DE3) cells. Lac-repressor expressed from lacI gene inhibits transcription by binding lac operon downstream of tac-promotor. IPTG binds and inactivates the repressor, inducing expression. Beta-lactamase gene confers resistance to Ampicillin.
   Used for inducible expression in *E. coli* Bl21 (DE3) cells. Lac-repressor expressed from lacI gene inhibits transcription by binding lac operon downstream of tac-promotor. IPTG binds and inactivates the repressor, inducing expression. Beta-lactamase gene confers resistance to Ampicillin.
   {{< /pd-carousel-item>}}
 
