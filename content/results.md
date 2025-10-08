@@ -1270,7 +1270,7 @@ alt="missing"
 caption="**Figure 59**: Degradation ability via quantification of mTagBFP2 positive cells (y-axis, % of parent, single cell, living population). Two different targets were transfected, each co-transfected with empty vector pcDNA3.1 (left), Repebody-mTagBFP2-HA (middle) or Repebody-mTagBFP2-HA-A1E (right). For each condition shown on the x-axis, one sample was treated with EBBS starvation for 2 hours. "
 >}}
 
-epebody-mTagBFP2-HA exhibits a strong mTagBFP2 fluorescence signal throughout all four samples, indicating successful expression of the construct. In contrast, Repebody-mTagBFP2-HA-A1E displays a markedly reduced mTagBFP2 intensity compared to Repebody-mTagBFP2-HA. Nonetheless, the mTagBFP2 signal of Repebody-mTagBFP2-HA-A1E remains higher than that observed in the target-only control, confirming expression of the construct. (Figure X+12)
+epebody-mTagBFP2-HA exhibits a strong mTagBFP2 fluorescence signal throughout all four samples, indicating successful expression of the construct. In contrast, Repebody-mTagBFP2-HA-A1E displays a markedly reduced mTagBFP2 intensity compared to Repebody-mTagBFP2-HA. Nonetheless, the mTagBFP2 signal of Repebody-mTagBFP2-HA-A1E remains higher than that observed in the target-only control, confirming expression of the construct (Figure 59). 
 The minor fluctuations seen when comparing samples at 0 and 2 hours of EBSS treatment suggest that starvation did not lead to an altered degradation and thus mTagBFP2 amount. 
 
 {{< figure
@@ -1326,7 +1326,7 @@ caption="**Figure 64**: Western blot for degradation Two different targets were 
 >}}
 
 The Western blot results suggest non-specific binding of the antibodies, as we failed to detect a clear band corresponding to our Repebody-mTagBFP2-HA constructs at the expected molecular weight of 57 kDa. This is further supported by the slightly higher signal observed on the right side of the blot (b), which should have been devoid of any HA-tagged proteins. <br>
-Therefore,in conclusion, although flow cytometry confirmed the presence of the degrader construct via mTagBFP2 fluorescence, detection using the HA-tag failed entirely. A plausible explanation for this is the inaccessibility of the HA epitope in the Repebody-mTagBFP2-HA construct for anti-HA-antibody. Notably, the Repebody-degrader construct (Repebody-mTagBFP2-HA-A1E) includes a linker positioned between mTagBFP2 and the HA tag, which leads us to believe that the multiple bands presented in (Figure X+16) for the degrader construct might due to protein degradation and not unspecific binding of antibody.
+Therefore,in conclusion, although flow cytometry confirmed the presence of the degrader construct via mTagBFP2 fluorescence, detection using the HA-tag failed entirely. A plausible explanation for this is the inaccessibility of the HA epitope in the Repebody-mTagBFP2-HA construct for anti-HA-antibody. Notably, the Repebody-degrader construct (Repebody-mTagBFP2-HA-A1E) includes a linker positioned between mTagBFP2 and the HA tag, which leads us to believe that the multiple bands presented in (Figure 63) for the degrader construct might due to protein degradation and not unspecific binding of antibody.
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/tpdresult/tpd-result-figure-19.avif"
@@ -1340,7 +1340,7 @@ alt="missing"
 caption="**Figure 66 : Evaluation of degradation ability of *Repebody*-mTagBFP2-HA-A1E via Western Blot.** Two different targets were expressed, each were co-transfected with the Repebody-degrader (c) and with pcDNA3.1 (d) as a negative control. Additionally, each construct is treated with EBSS medium for 0 or 2 hr to starve the cells and potentially induce or increase degradation rate. This image shows the staining with anti-mCherry antibodies, detecting the targets with the Repebody-degrader present, and with an empty vector-pcDNA3.1."
 >}}
 
-When looking into western blot for Repebody-degraders and pcDNA probed with Anti-mCherry (Figure X+19) and compare the two side (c.) and (d.), there’s a reduction of the EGFP-mCherry target samples under different EBSS treatment time. This by itself can’t claim to be a successful degradation, as simply the increased metabolic burden from expressing the Repebody-degrader could also result in this. To confirm whether this is from the degradation, we have to look into the anti-mCherry staining of the non-degrading negative control, Repebody-mTagBFP2-HA (Figure X+20), and see if the same reduction is observed.
+When looking into western blot for Repebody-degraders and pcDNA probed with Anti-mCherry (Figure 66) and compare the two side (c.) and (d.), there’s a reduction of the EGFP-mCherry target samples under different EBSS treatment time. This by itself can’t claim to be a successful degradation, as simply the increased metabolic burden from expressing the Repebody-degrader could also result in this. To confirm whether this is from the degradation, we have to look into the anti-mCherry staining of the non-degrading negative control, Repebody-mTagBFP2-HA (Figure 67), and see if the same reduction is observed.
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/tpdresult/tpd-result-figure-21.avif"
