@@ -110,7 +110,6 @@ js: "plasmid-design.js"
 {{< /plasmid-design >}}
 
 {{< plasmid-design id="coexp" >}}
-  This plasmid is missing some links
   {{< pd-carousel-item  
   Title="Backbone and Resistance, T7 promoter, T7 terminator, LacO, LacI, RBS"
   img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
@@ -132,7 +131,6 @@ js: "plasmid-design.js"
 ## Selection
 
 {{< plasmid-design id="" >}}
-  This plasmid is missing some links
   {{< pd-carousel-item  
   Title="pKNT25 Backbone"
   img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
@@ -159,7 +157,6 @@ js: "plasmid-design.js"
 {{< /plasmid-design >}}
 
 {{< plasmid-design id="" >}}
-  This plasmid is missing some links
   {{< pd-carousel-item  
   Title="pUT18 Backbone"
   img="https://static.igem.wiki/teams/5672/membersintroduction/stare2.webp"
