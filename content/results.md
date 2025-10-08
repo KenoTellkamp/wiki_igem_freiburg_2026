@@ -1087,7 +1087,7 @@ Few cells expressing the degrader constructs were found during imaging. However,
 Finally, the fixation process can also interfere with the signal of fluorescent proteins. Therefore, we could try exploring live cell imaging for microscopy in the future <a class=”ref” href="#ref17">[17]</a>.
 
 
-### Degradation ability via flow cytometry [experiments](/freiburg/Labbook/#h5) 
+### Degradation ability via flow cytometry [experiments](/freiburg/labbook/#h5) 
 #### Aim
 Assess potential degradation of soluble target EGFP-mCherry and the mitochondrial-anchored target mCherry-EGFP-Fis1 by Repebody-mediated autophagy under nutrient starvation.
 
