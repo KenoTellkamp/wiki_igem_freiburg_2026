@@ -206,13 +206,13 @@ As a result, the following [plasmids](/freiburg/protocols/#h2-2) were used in su
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/concentration-curves/mcherry-standard-curve.webp"
 alt=""
-caption="**Figure 11:** Standard curve showing the fluorescence intensity of serially diluted mCherry-TEV-10xHis protein measured ranging from 0 to 0.12 mg/mL. The curve establishes a quantitative relationship between protein concentration and fluorescence."
+caption="**Figure 10:** Standard curve showing the fluorescence intensity of serially diluted mCherry-TEV-10xHis protein measured ranging from 0 to 0.12 mg/mL. The curve establishes a quantitative relationship between protein concentration and fluorescence."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/concentration-curves/egfp-standard-curve.webp"
 alt=""
-caption="**Figure 12:** Standard curve showing the fluorescence intensity of serially diluted EGFP-TEV-10xHis protein measured ranging from 0 to 0.14 mg/mL. The curve establishes a quantitative relationship between protein concentration and fluorescence signal."
+caption="**Figure 11:** Standard curve showing the fluorescence intensity of serially diluted EGFP-TEV-10xHis protein measured ranging from 0 to 0.14 mg/mL. The curve establishes a quantitative relationship between protein concentration and fluorescence signal."
 >}}
 
 ##### Conclusion
@@ -233,18 +233,18 @@ Quantitatively compare the affinities of the ssDNA-*Repebody* binding to mCherry
 This experiment will be using the concentrations of mCherry-HA and EGFP-HA to attempt a quantitative evaluation of the relative binding affinity of the *Repebody*. The basic experimental setup is comparable to the pulldown with co-expressed samples. Here, the three proteins used for this binding assay were expressed individually in *E. coli* BL21 (DE3) cells with the [plasmids](/freiburg/protocols/#h2-2) pIG25-110, pIG25-111 and [pIG25-108](/freiburg/plasmid-design/#srbexp). In total, eight different input conditions were prepared to test binding across a range of target protein concentrations. The inputs were adjusted to give a final volume of 120 µL with PBS. Inputs 1-6 were designed to have increasing amounts of protein for the *Repebody* to bind to, whereas inputs 7 and 8 served as negative controls to assess the background binding of HA-tagged proteins to the Ni-NTA resin.
 
 ##### Results
-Western blotting was used to analyze the elution and flow-through fraction for His- and HA-tagged proteins, respectively (Figure 13). Anti-His staining confirmed the presence of the *Repebody* in the elution fractions across all samples.
+Western blotting was used to analyze the elution and flow-through fraction for His- and HA-tagged proteins, respectively (Figure 12). Anti-His staining confirmed the presence of the *Repebody* in the elution fractions across all samples.
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/sds-page/qpulldown1.webp"
 alt="Western Blot of elution fraction (anti-HA and anti-His) and flow-through fractions (anti-HA)."
-caption="**Figure 13:** Western Blot of elution fraction (anti-HA and anti-His) and flow-through fractions (anti-HA), Elutions were loaded undiluted, flow-through samples were loaded at 1:2 dilution."
+caption="**Figure 12:** Western Blot of elution fraction (anti-HA and anti-His) and flow-through fractions (anti-HA), Elutions were loaded undiluted, flow-through samples were loaded at 1:2 dilution."
 >}}
 
 ##### Conclusion
-The anti-HA staining of the elution fraction revealed the presence of mCherry-HA when co-loaded onto the column with the *Repebody*, indicating interaction between the two proteins (Figure 13). Some background binding of HA-tagged proteins to the Ni-NTA column was observed (visible in control lanes 7 and 8). But the signal intensity of lanes containing both *Repebody* and mCherry-HA (inputs 1–3) was substantially stronger than in the negative control (input 7). Interestingly, input 1, containing five times less mCherry-HA than input 7, still yielded a stronger signal. This suggests that the detected mCherry-HA was retained through interaction with the *Repebody* rather than non-specific binding to the resin.
+The anti-HA staining of the elution fraction revealed the presence of mCherry-HA when co-loaded onto the column with the *Repebody*, indicating interaction between the two proteins (Figure 12). Some background binding of HA-tagged proteins to the Ni-NTA column was observed (visible in control lanes 7 and 8). But the signal intensity of lanes containing both *Repebody* and mCherry-HA (inputs 1–3) was substantially stronger than in the negative control (input 7). Interestingly, input 1, containing five times less mCherry-HA than input 7, still yielded a stronger signal. This suggests that the detected mCherry-HA was retained through interaction with the *Repebody* rather than non-specific binding to the resin.
 
-EGFP-HA was only detected in the elution fractions at higher input volumes (inputs 5 and 6), which indicates weaker binding compared to mCherry-HA (Figure 13). The observation that input 6 produced a slightly stronger band than input 8 (despite equal loading volumes) suggests that EGFP may also bind to the *Repebody*, albeit less efficiently than mCherry.
+EGFP-HA was only detected in the elution fractions at higher input volumes (inputs 5 and 6), which indicates weaker binding compared to mCherry-HA (Figure 12). The observation that input 6 produced a slightly stronger band than input 8 (despite equal loading volumes) suggests that EGFP may also bind to the *Repebody*, albeit less efficiently than mCherry.
 
 The anti-HA western blotting of the flow-through fractions revealed residual mCherry-HA and EGFP-HA that did not bind to the *Repebody* or the Ni-NTA resin. As expected, the intensity of the flow-through bands increased with higher input volumes of each protein, reflecting the proportion of unbound protein passing through the column. This observation confirms that not all available mCherry-HA or EGFP-HA molecules interact with the *Repebody* under the tested conditions. Specifically, the stronger retention of mCherry-HA in the elutions corresponded with its reduced presence in the flow-through compared to EGFP-HA. This is consistent with the higher affinity binding of the *Repebody* to mCherry.
 
@@ -266,7 +266,7 @@ To analyze the binding between two proteins, each protein was first applied to t
 The proteins analyzed were the ssDNA-*Repebody*, the unmodified-*Repebody*, and also mCherry-TEV-10xHis, EGFP-TEV-10xHis and mTagBFP2-10xHis. These were purified via immobilized metal affinity chromatography (IMAC) and gel filtration, yielding large amounts of highly pure proteins. (The purification via IMAC of these samples was performed by our secondary PI, Dr Salavei, as was every gel filtration shown).
 
 ##### Results
-Purified mCherry-TEV-10×His eluted at approximately 17 mL under the given chromatographic conditions (Figure 14). When mixed with the ssDNA-*Repebody*, two distinct peaks were observed at 280 nm, corresponding to the absorbance of both *Repebody* and mCherry (Figure 15). The peak with elution volume at ~17 ml represents unbound *Repebody*, while the peak with elution volume at ~15.5 ml corresponds to the *Repebody*–mCherry complex. The shift of this peak toward a lower elution volume reflects an increase in hydrodynamic size, indicating complex formation.
+Purified mCherry-TEV-10×His eluted at approximately 17 mL under the given chromatographic conditions (Figure 13). When mixed with the ssDNA-*Repebody*, two distinct peaks were observed at 280 nm, corresponding to the absorbance of both *Repebody* and mCherry (Figure 14). The peak with elution volume at ~17 ml represents unbound *Repebody*, while the peak with elution volume at ~15.5 ml corresponds to the *Repebody*–mCherry complex. The shift of this peak toward a lower elution volume reflects an increase in hydrodynamic size, indicating complex formation.
 
 At 587 nm, where absorbance specifically corresponds to mCherry (red trace), the elution profile further confirms complex formation. The observed shift in mCherry’s elution volume upon addition of the ssDNA-*Repebody* demonstrates an increase in hydrodynamic size due to binding. Notably, no residual mCherry peak is visible at the original elution volume (~17 mL), suggesting that all mCherry molecules were bound by *Repebody* under these conditions. In contrast, a second peak corresponding to free *Repebody* remains detectable at 280 nm, consistent with excess unbound *Repebody* in the mixture. From these results, it can be concluded that two moles of *Repebody* are sufficient to fully bind one mole of mCherry under the experimental conditions used and most likely one molecule of mCherry binds only one molecule of *Repebody*.
 
@@ -278,73 +278,73 @@ To assess the specificity of the *Repebody*, the same experimental setup was rep
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/alone/mcherry.webp"
 alt="Gel filtration with purified mCherry-TEV-10xHis."
-caption="**Figure 14:** Gel filtration with purified mCherry-TEV-10xHis. Absorbance is measured at 280 nm (black) and at the excitation maximum of mCherry, 587 nm (red). Peak at around ~17 mL."
+caption="**Figure 13:** Gel filtration with purified mCherry-TEV-10xHis. Absorbance is measured at 280 nm (black) and at the excitation maximum of mCherry, 587 nm (red). Peak at around ~17 mL."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/combined/srb-mcherry-combined.webp"
 alt="Gel filtration with mixture of mCherry-TEV-10xHis and ssDNA-*Repebody* (molar ratio 1:2)."
-caption="**Figure 15:** Gel filtration with mixture of mCherry-TEV-10xHis and ssDNA-*Repebody* (molar ratio 1:2). The graph shows absorbance at 280 nm (black) and at the excitation maximum of mCherry, 587 nm (red). "
+caption="**Figure 14:** Gel filtration with mixture of mCherry-TEV-10xHis and ssDNA-*Repebody* (molar ratio 1:2). The graph shows absorbance at 280 nm (black) and at the excitation maximum of mCherry, 587 nm (red). "
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/alone/srb.webp"
 alt="Gel filtration with purified ssDNA-*Repebody*."
-caption="**Figure 16:** Gel filtration with purified ssDNA-*Repebody*. Absorbance is measured at 280 nm (black). Peak at around ~17 mL."
+caption="**Figure 15:** Gel filtration with purified ssDNA-*Repebody*. Absorbance is measured at 280 nm (black). Peak at around ~17 mL."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/alone/urb.webp"
 alt="Gel filtration with purified unmodified-*Repebody*."
-caption="**Figure 17:** Gel filtration with purified unmodified-*Repebody*. Absorbance is measured at 280 nm (black). Peak at around ~17 mL."
+caption="**Figure 16:** Gel filtration with purified unmodified-*Repebody*. Absorbance is measured at 280 nm (black). Peak at around ~17 mL."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/overlays/srb-mcherry-overlay.webp"
 alt="Overlay of gel filtrations of ssDNA-*Repebody* and mCherry."
-caption="**Figure 18:** Overlay of gel filtration chromatograms recorded at 587 nm. The black trace represents mCherry alone, while the red trace shows the mixture of ssDNA-*Repebody* and mCherry (2:1 molar ratio). The mixture exhibits an earlier elution peak, indicating complex formation."
+caption="**Figure 17:** Overlay of gel filtration chromatograms recorded at 587 nm. The black trace represents mCherry alone, while the red trace shows the mixture of ssDNA-*Repebody* and mCherry (2:1 molar ratio). The mixture exhibits an earlier elution peak, indicating complex formation."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/overlays/urb-mcherry-overlay.webp"
 alt="Overlay of gel filtrations of unmodified-*Repebody* and mCherry."
-caption="**Figure 19:** Overlay of gel filtration chromatograms recorded at 587 nm. The black trace represents mCherry alone, while the red trace shows the mixture of unmodifed-*Repebody* and mCherry (2:1 molar ratio). The mixture exhibits an earlier elution peak, indicating complex formation."
+caption="**Figure 18:** Overlay of gel filtration chromatograms recorded at 587 nm. The black trace represents mCherry alone, while the red trace shows the mixture of unmodifed-*Repebody* and mCherry (2:1 molar ratio). The mixture exhibits an earlier elution peak, indicating complex formation."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/alone/egfp.webp"
 alt="Gel filtration with purified EGFP-TEV-10xHis."
-caption="**Figure 20:** Gel filtration with purified EGFP-TEV-10xHis. Absorbance is measured at 280 nm (black) and at the excitation maximum of EGFP, 488 nm (red). Peak at around ~17 ml"
+caption="**Figure 19:** Gel filtration with purified EGFP-TEV-10xHis. Absorbance is measured at 280 nm (black) and at the excitation maximum of EGFP, 488 nm (red). Peak at around ~17 ml"
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/combined/srb-egfp-combined.webp"
 alt="Gel filtration with purified EGFP-TEV-10xHis and ssDNA-*Repebody*."
-caption="**Figure 21:** Gel filtration with purified EGFP-TEV-10xHis and ssDNA-*Repebody*. Absorbance is measured at 280 nm (black) and at the excitation maximum of EGFP 488 nm (green). Peak at around ~17 mL."
+caption="**Figure 20:** Gel filtration with purified EGFP-TEV-10xHis and ssDNA-*Repebody*. Absorbance is measured at 280 nm (black) and at the excitation maximum of EGFP 488 nm (green). Peak at around ~17 mL."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/combined/urb-egfp-combined.webp"
 alt="Chromatogram of gel filtration with purified EGFP-TEV-10xHis and unmodified-*Repebody*."
-caption="**Figure 22:** Chromatogram of gel filtration with purified EGFP-TEV-10xHis and unmodified-*Repebody*. Absorbance is measured at 280 nm (black) and at the excitation maximum of EGFP 488 nm (green). Peak at around ~17 mL."
+caption="**Figure 21:** Chromatogram of gel filtration with purified EGFP-TEV-10xHis and unmodified-*Repebody*. Absorbance is measured at 280 nm (black) and at the excitation maximum of EGFP 488 nm (green). Peak at around ~17 mL."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/alone/mtagbfp2.webp"
 alt="Gel filtration with purified mTagBFP2-TEV-10xHis."
-caption="**Figure 23:** Gel filtration with purified mTagBFP2-TEV-10xHis. Absorbance is measured at 280 nm (black) and at the excitation maximum of mTagBFP2, 399 nm (blue). Peak at around ~16.5 mL."
+caption="**Figure 22:** Gel filtration with purified mTagBFP2-TEV-10xHis. Absorbance is measured at 280 nm (black) and at the excitation maximum of mTagBFP2, 399 nm (blue). Peak at around ~16.5 mL."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/combined/mtagbfp2-srb-combined.webp"
 alt="Gel filtration with purified mTagBFP2-TEV-10xHis and ssDNA-*Repebody*."
-caption="**Figure 24:** Gel filtration with purified mTagBFP2-TEV-10xHis and ssDNA-*Repebody*. Absorbance is measured at 280 nm (black) and at the excitation maximum of mTagBFP2, 399 nm (blue). Peak at around ~16.5 mL."
+caption="**Figure 23:** Gel filtration with purified mTagBFP2-TEV-10xHis and ssDNA-*Repebody*. Absorbance is measured at 280 nm (black) and at the excitation maximum of mTagBFP2, 399 nm (blue). Peak at around ~16.5 mL."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/combined/mtagbfp2-urb-combined.webp"
 alt="Gel filtration with purified mTagBFP2-TEV-10xHis and unmodified-*Repebody*."
-caption="**Figure 25:** Gel filtration with purified mTagBFP2-TEV-10xHis and unmodified-*Repebody*. Absorbance is measured at 280 nm (black) and 399nm (blue). Peak at around ~16.5 mL."
+caption="**Figure 24:** Gel filtration with purified mTagBFP2-TEV-10xHis and unmodified-*Repebody*. Absorbance is measured at 280 nm (black) and 399nm (blue). Peak at around ~16.5 mL."
 >}}
 
 ##### Conclusion
