@@ -340,7 +340,7 @@ We began our binding studies by focusing on the GFP-binding protein (GBP), a wel
   {{< figure
   src="https://static.igem.wiki/teams/5672/figures/repebody/westernblot.svg"
   alt="Schematic of a far western blot."
-  caption="**Figure 11:** Schematic of a far western blot. Uses standard western blot principles, but applies the Repebody first, which gets detected by an anti-His antibody, allowing detection by HRP-conjugated secondary antibodies."
+  caption="**Figure 11:** Schematic of a far western blot. Uses standard western blot principles, but applies the *Repebody* first, which gets detected by an anti-His antibody, allowing detection by HRP-conjugated secondary antibodies."
   >}}
 
   {{< /eng-slide >}}
@@ -392,7 +392,7 @@ caption="**Figure 13:** Cell lysates of native (A) and denatured (B) mCherry-HA 
 {{< /eng-slide >}}
 
 {{< eng-slide stage="Learn" >}}
-  From the fluorescence reading, we could conclude that all mutants had a 10x decrease in fluorescence intensity compared to a EGFP positive control. However, we also realized that this method of testing the mutation rate would be very cumbersome to normalize, and difficult to run for multiple samples from the running mutation mix. Furthermore, the measurable report is very indirect if applied to measuring mutation rates as is planned in the final experiment, as in the final experiment we aim to measure the ratio of mutated genes by the expression of the protein coded by that gene.. Because of this, we decided to move away from fluorescent reporters. Instead, we landed on using qPCR directly with the Repebody as the mutagenic target, since this experiment would also be more representative of our desired system
+  From the fluorescence reading, we could conclude that all mutants had a 10x decrease in fluorescence intensity compared to a EGFP positive control. However, we also realized that this method of testing the mutation rate would be very cumbersome to normalize, and difficult to run for multiple samples from the running mutation mix. Furthermore, the measurable report is very indirect if applied to measuring mutation rates as is planned in the final experiment, as in the final experiment we aim to measure the ratio of mutated genes by the expression of the protein coded by that gene.. Because of this, we decided to move away from fluorescent reporters. Instead, we landed on using qPCR directly with the *Repebody* as the mutagenic target, since this experiment would also be more representative of our desired system
 {{< /eng-slide >}}
 {{< /eng-slider-container >}}
 
