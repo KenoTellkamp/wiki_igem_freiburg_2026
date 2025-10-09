@@ -1,5 +1,5 @@
 <div class="nested-copy-line-height lh-copy tj f4 nested-links box-with-shadow" style="width: 95%; padding: 1%; padding-right: 0">
-    <div style="display: grid; grid-template-columns: 200px 1fr 100px; column-gap: 3%; height: 43vh">
+    <div style="display: grid; grid-template-columns: 200px 1fr 100px; column-gap: 3%; height: 40vh">
         <div style="grid-column-start: 1; margin-left: 9%">
             <div style="overflow: hidden; border-radius: 50%; aspect-ratio: 1 / 1">
                 <img src={{ .Get "src" }} style="transform: scale({{ .Get "Zoom" }})"/>
@@ -7,11 +7,11 @@
             <div class="tc" style="font-size: 20px; font-weight: bold">{{ .Get "Name" }}</div>
         </div>
         <div style="grid-column-start: 2" class="hp-content">
-            <div class="speech-bubble hp-question" style="margin-top: 0.5%; margin-bottom: 1%; height: 17%; background-color: #a7dbd8; padding-left: 1%; padding-right: 1%">
+            <div class="speech-bubble hp-question" style="margin-top: 0.5%; margin-bottom: 1%; height: 17%; background-color: #a7dbd8">
                 {{ index (split (.Get "questions") "/") 0 }}
                 <div class="arrow-up" style="transform: rotate(90deg); right: -12px; top: 50%; border-bottom: 10px solid #a7dbd8"></div>
             </div>
-            <div class="speech-bubble hp-answer" style="height: 75%; padding-left: 1%; padding-right: 1%">
+            <div class="speech-bubble hp-answer" style="height: 75%">
                 {{ index (split (.Get "answers") "/") 0 }}
                 <div class="arrow-up" style="transform: rotate(-90deg); left: -12px; top: 25%"></div>
             </div>
