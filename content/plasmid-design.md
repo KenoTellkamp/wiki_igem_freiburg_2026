@@ -134,7 +134,7 @@ js: "plasmid-design.js"
   {{< /pd-carousel-item>}}
 {{< /plasmid-design >}}
 
-{{< plasmid-design id="" >}}
+{{< plasmid-design >}}
   {{< pd-carousel-item  
   Title="Backbone"
   img="https://static.igem.wiki/teams/5672/figures/plasmids/pet303-egfp-ha.svg"
@@ -226,7 +226,7 @@ js: "plasmid-design.js"
   {{< /pd-carousel-item>}}
 {{< /plasmid-design >}}
 
-{{< plasmid-design id="" >}}
+{{< plasmid-design >}}
   {{< pd-carousel-item  
   Title="Backbone"
   img="https://static.igem.wiki/teams/5672/figures/plasmids/pgex-gst-thrombin-mtagbfp2-gbp.svg"
@@ -236,9 +236,9 @@ js: "plasmid-design.js"
   {{< /pd-carousel-item>}}
 
   {{< pd-carousel-item  
-  Title="Inser"
-  img="https://static.igem.wiki/teams/5672/figures/plasmids/pgex-gst-thrombin-mtagbfp2-gbp.svg"
-  Plasmid-name="pIG25-19"
+  Title="Insert"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pgex-gst-thrombin-mtagbfp2-mgbp.svg"
+  Plasmid-name="pIG25-20"
   href="/freiburg/protocols/#h2-2" >}}
   GST as a tag that can be used for detection and purification, thrombin protease site can be used to cleave GST from the rest of the construct. Also contains mTagBFP2 as a standard reporter protein. mGBP is a mutated version of GBP (F103A, E104R) and intended as a negative control, this construct was used to evaluate [binding](/freiburg/Engineering/#h4-1) of GBP (pIG25-19) to EGFP-6xHis (pIG25-17).
   {{< /pd-carousel-item>}}
@@ -267,7 +267,7 @@ js: "plasmid-design.js"
 
 {{< plasmid-design id="iso" >}}
   {{< pd-carousel-item  
-  Title="Backbone and resistance"
+  Title="Backbone"
   img="https://static.igem.wiki/teams/5672/figures/plasmids/pcdfduetiso.svg"
   Plasmid-name="pIG25-102"
   href="/freiburg/protocols/#h2-2" >}}
@@ -295,7 +295,7 @@ js: "plasmid-design.js"
 
 {{< plasmid-design id="pms" >}}
   {{< pd-carousel-item 
-  Title="Backbone and resistance"
+  Title="Backbone"
   img="https://static.igem.wiki/teams/5672/figures/plasmids/pms366-no-insert.svg" 
   Plasmid-name="plG25-22"
   href="/freiburg/protocols/#h2-2" >}}
