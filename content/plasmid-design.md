@@ -337,7 +337,7 @@ js: "plasmid-design.js"
 
 ## Selection Plasmids {#h4}
 
-{{< plasmid-design id="" >}}
+{{< plasmid-design >}}
   {{< pd-carousel-item  
   Title="pKNT25 Backbone"
   img="https://static.igem.wiki/teams/5672/figures/plasmids/pknt25.svg"
@@ -355,7 +355,7 @@ js: "plasmid-design.js"
   {{< /pd-carousel-item>}}
 
   {{< pd-carousel-item  
-  Title="Plasmid"
+  Title="Example Construct"
   img="https://static.igem.wiki/teams/5672/figures/plasmids/pknt25-ssdna-optimized-repebody-6xhis-ggs3.svg"
   Plasmid-name="plG25-152"
   href="/freiburg/protocols/#h2-2" >}}
@@ -363,7 +363,7 @@ js: "plasmid-design.js"
   {{< /pd-carousel-item>}}
 {{< /plasmid-design >}}
 
-{{< plasmid-design id="" >}}
+{{< plasmid-design >}}
   {{< pd-carousel-item  
   Title="pUT18 Backbone"
   img="https://static.igem.wiki/teams/5672/figures/plasmids/put-18.svg"
@@ -381,7 +381,7 @@ js: "plasmid-design.js"
   {{< /pd-carousel-item>}}
 
   {{< pd-carousel-item  
-  Title="Plasmid"
+  Title="Example Construct"
   img="https://static.igem.wiki/teams/5672/figures/plasmids/put18c-mch-ha-ggs3.svg"
   Plasmid-name="plG25-158"
   href="/freiburg/protocols/#h2-2" >}}
@@ -390,7 +390,7 @@ js: "plasmid-design.js"
 {{< /plasmid-design >}}
 
 ## TPD Plasmids {#h5}
-{{< plasmid-design id="" >}}
+{{< plasmid-design >}}
   {{< pd-carousel-item  
   Title="Backbone"
   img="https://static.igem.wiki/teams/5672/figures/plasmids/pcdna3-1.svg"
@@ -401,7 +401,7 @@ js: "plasmid-design.js"
 
   {{< pd-carousel-item  
   Title="Insert"
-  img="https://static.igem.wiki/teams/5672/figures/plasmids/pcdna3-1rb-bfp-ha-a1e.svg"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pcdna3-1-rb-bfp-ha-a1e.svg"
   Plasmid-name="pIG25-141"
   href="/freiburg/protocols/#h2-2" >}}
   Fusion construct of three proteins and an affinity tag. Intended for expression in mammalian cells using pcDNA3.1 backbone. Repebody binds mCherry, A1E binds endogenous p62, therefore recruiting any mCherry-labeled target into the lysosomal degradation pathway. Contains mTagBFP2 as a reporter protein for detection via microscopy and FACS, HA affinity tag can be used to perform Co-Immunoprecipitation binding assays checking Repebody and A1E binding and detection via western blot. Sequence includes 4GGS linkers upstream and downstream of mTagBFP2. Used in [experiments](/freiburg/Results/#h5)
@@ -409,7 +409,7 @@ js: "plasmid-design.js"
   {{< /pd-carousel-item>}}
 {{< /plasmid-design >}}
 
-{{< plasmid-design id="" >}}
+{{< plasmid-design >}}
   {{< pd-carousel-item  
   Title="Backbone"
   img="https://static.igem.wiki/teams/5672/figures/plasmids/pcdna3-1.svg"
@@ -420,7 +420,7 @@ js: "plasmid-design.js"
 
   {{< pd-carousel-item  
   Title="Insert"
-  img="https://static.igem.wiki/teams/5672/figures/plasmids/pcdna3-1rb-bfp-ha.svg"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pcdna3-1-rb-bfp-ha.svg"
   Plasmid-name="pIG25-142"
   href="/freiburg/protocols/#h2-2" >}}
   Fusion construct of two proteins and an affinity tag. Intended for expression in mammalian cells using pcDNA3.1 backbone. Contains mTagBFP2 as a reporter protein for detection via microscopy and FACS, HA affinity tag can be used to perform Co-Immunoprecipitation binding assays checking Repebody binding and detection via western blot. Sequence includes 4GGS linker upstream of mTagBFP2. This construct is supposed to serve as a negative control for  [degradation](/freiburg/Results/#h5)
@@ -439,7 +439,7 @@ js: "plasmid-design.js"
 
   {{< pd-carousel-item  
   Title="Insert"
-  img="https://static.igem.wiki/teams/5672/figures/plasmids/pcdna3-1gbp-bfp-ha-a1e.svg"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pcdna3-1-gbp-bfp-ha-a1e.svg"
   Plasmid-name="pIG25-129"
   href="/freiburg/protocols/#h2-2" >}}
   Fusion construct of three proteins and an affinity tag. Intended for expression in mammalian cells using pcDNA3.1 backbone. GBP binds EGFP, A1E binds endogenous p62, therefore recruiting any EGFP-labeled target into the lysosomal degradation pathway. Contains mTagBFP2 as a reporter protein for detection via microscopy and FACS, HA affinity tag can be used to perform Co-Immunoprecipitation binding assays checking A1E and GBP binding and detection via western blot. Sequence includes 4GGS linkers upstream and downstream of mTagBFP2. Used in [experiments](/freiburg/Results/#h5) to target EGFP-labeled proteins for lysosomal degradation.
@@ -457,14 +457,14 @@ js: "plasmid-design.js"
 
   {{< pd-carousel-item  
   Title="Insert"
-  img="https://static.igem.wiki/teams/5672/figures/plasmids/pcdna3-1mgbp-bfp-ha-a1e.svg"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pcdna3-1-mgbp-bfp-ha-a1e.svg"
   Plasmid-name="pIG25-130"
   href="/freiburg/protocols/#h2-2" >}}
   Fusion construct of three proteins and an affinity tag. Intended for expression in mammalian cells using pcDNA3.1 backbone. mGBP is a non-binding mutated version of GBP., A1E binds endogenous p62, therefore recruiting this construct toward the lysosomal degradation pathway. Contains mTagBFP2 as a reporter protein for detection via microscopy and FACS, HA affinity tag can be used to perform Co-Immunoprecipitation binding assays checking A1E binding and detection via western blot. Sequence includes 4GGS linkers upstream and downstream of mTagBFP2. Used in [experiments](/freiburg/Results/#h5) as a negative control for targeting EGFP labeled proteins for lysosomal degradation.
   {{< /pd-carousel-item>}}
 {{< /plasmid-design >}}
 
-{{< plasmid-design id="" >}}
+{{< plasmid-design >}}
   {{< pd-carousel-item  
   Title="Backbone"
   img="https://static.igem.wiki/teams/5672/figures/plasmids/pcdna3-1.svg"
@@ -475,14 +475,14 @@ js: "plasmid-design.js"
 
   {{< pd-carousel-item  
   Title="Insert"
-  img="https://static.igem.wiki/teams/5672/figures/plasmids/pcdna3-1egfp-mch.svg"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pcdna3-1-egfp-mch.svg"
   Plasmid-name="pIG25-119"
   href="/freiburg/protocols/#h2-2" >}}
   Fusion construct of two staple fluorescent proteins, EGFP and mCherry. Intended to be expressed in mammalian cells using the pcDNA3.1 backbone, where the combination of EGFP and mCherry is intended to serve as a readout for ta. EGFP is pH-sensitive, causing its fluorescence to be quenched in the acidic environment of the lysosome. On the contrary, mCherry is unaffected by this environment, which allows the evaluation of lysosomal degradation via the ratio of EGFP fluorescence to mCherry fluorescence. Used in TPD [experiments](/freiburg/Results/#h5).
   {{< /pd-carousel-item>}}
 {{< /plasmid-design >}}
 
-{{< plasmid-design id="" >}}
+{{< plasmid-design >}}
   {{< pd-carousel-item  
   Title="Backbone"
   img="https://static.igem.wiki/teams/5672/figures/plasmids/pcdna3-1.svg"
@@ -493,17 +493,17 @@ js: "plasmid-design.js"
 
   {{< pd-carousel-item  
   Title="Insert"
-  img="https://static.igem.wiki/teams/5672/figures/plasmids/pcdna3-1mchegfpfis1.svg"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pcdna3-1-mchegfpfis1.svg"
   Plasmid-name="pIG25-120"
   href="/freiburg/protocols/#h2-2" >}}
   Fusion construct of two staple fluorescent proteins, EGFP and mCherry, and FIS1, a sequence causing localization to the outer mitochondrial membrane of mammalian cells. Serves the same function as the previously described EGFP-mCherry regarding its reporter function, but with the addition of FIS1 this construct is intended to be used for evaluation of mitochondrial [degradation](/freiburg/Results/#h5).
   {{< /pd-carousel-item>}}
 {{< /plasmid-design >}}
 
-{{< plasmid-design id="" >}}
+{{< plasmid-design >}}
   {{< pd-carousel-item  
   Title="Backbone"
-  img="https://static.igem.wiki/teams/5672/figures/plasmids/pgfp-mito.svg"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pgfpmito.svg"
   Plasmid-name="pIG25-26"
   href="/freiburg/protocols/#h2-2" >}}
   This backbone can be cultivated in bacteria due to its pUC origin of replication and kanamycin resistance, isolated and then used for transfection of mammalian cells. For stable expression and propagation, it uses the CMV promoter. Additionally, this plasmid can confer the neomycin resistance enabling antibiotic selection for mammalian cells as well.
@@ -511,7 +511,7 @@ js: "plasmid-design.js"
 
   {{< pd-carousel-item  
   Title="Insert"
-  img="https://static.igem.wiki/teams/5672/figures/plasmids/pgfp-mito.svg"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pgfpmito.svg"
   Plasmid-name="pIG25-26"
   href="/freiburg/protocols/#h2-2" >}}
   GFP fluorescent reporter protein fused to C-terminus of MTS mitochondria targeting sequence. Intended as a positive control for mCherry-EGFP-FIS1 mitochondria [labeling](/freiburg/Results/#h5). (pIG25-120).
@@ -521,7 +521,7 @@ js: "plasmid-design.js"
 {{< plasmid-design id="" >}}
   {{< pd-carousel-item  
   Title="Backbone"
-  img="https://static.igem.wiki/teams/5672/figures/plasmids/pegfp.svg"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/p-egfp.svg"
   Plasmid-name="pIG25-21"
   href="/freiburg/protocols/#h2-2" >}}
   This backbone can be used for stable expression in mammalian cells, GFP is inserted already, intended to be fused with a protein of interest for fluorescent labeling. It can be cultivated in bacteria due to its pUC origin of replication and kanamycin resistance, isolated and then used for transfection of mammalian cells. For stable expression and propagation, it uses the CMV promoter and the SV40 origin of replication. Additionally, this plasmid can confer the neomycin resistance enabling antibiotic selection for mammalian cells as well.
@@ -529,17 +529,17 @@ js: "plasmid-design.js"
 
   {{< pd-carousel-item  
   Title="Insert"
-  img="https://static.igem.wiki/teams/5672/figures/plasmids/p-mtagbfp2.svg"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pmtagbfp2.svg"
   Plasmid-name="pIG25-21"
   href="/freiburg/protocols/#h2-2" >}}
   Contains mTagBFP2 as a fluorescent reporter protein instead of EGFP, plasmid is equally designed for upstream insertion of coding sequence to generate fusion construct. Used in our [experiments](/freiburg/Results/#h5) as a control for cytosolic accumulation of mTagBFP2.
   {{< /pd-carousel-item>}}
 {{< /plasmid-design >}}
 
-{{< plasmid-design id="" >}}
+{{< plasmid-design >}}
   {{< pd-carousel-item  
   Title="Backbone"
-  img="https://static.igem.wiki/teams/5672/figures/plasmids/pegfp.svg"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/p-egfp.svg"
   Plasmid-name="pIG25-25"
   href="/freiburg/protocols/#h2-2" >}}
   This backbone can be used for stable expression in mammalian cells, GFP is inserted already, intended to be fused with a protein of interest for fluorescent labeling. It can be cultivated in bacteria due to its pUC origin of replication and kanamycin resistance, isolated and then used for transfection of mammalian cells. For stable expression and propagation, it uses the CMV promoter and the SV40 origin of replication. Additionally, this plasmid can confer the neomycin resistance enabling antibiotic selection for mammalian cells as well.
@@ -547,7 +547,7 @@ js: "plasmid-design.js"
 
   {{< pd-carousel-item  
   Title="Insert"
-  img="https://static.igem.wiki/teams/5672/figures/plasmids/p-mcherry.svg"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pmcherry.svg"
   Plasmid-name="pIG25-25"
   href="/freiburg/protocols/#h2-2" >}}
   Contains mCherry as a fluorescent reporter protein instead of EGFP, plasmid is equally designed for upstream insertion of coding sequence to generate fusion construct. Used in our [experiments](/freiburg/Results/#h5) as a control for cytosolic accumulation of mCherry.
@@ -557,7 +557,7 @@ js: "plasmid-design.js"
 {{< plasmid-design id="" >}}
   {{< pd-carousel-item  
   Title="Backbone"
-  img="https://static.igem.wiki/teams/5672/figures/plasmids/prb90-mch-p62-wt.svg"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/prb90-mch-p62.svg"
   Plasmid-name="pIG25-14"
   href="/freiburg/protocols/#h2-2" >}}
   This backbone has pBR322 origin of replication and ampicillin resistance for propagation in bacteria, from which it can be isolated and then used for transfection of mammalian cells. It uses the CMV promoter and the SV40 origin of replication in the mammalian cell. Additionally, this plasmid can confer hygromycin resistance enabling antibiotic selection for mammalian cells as well.
@@ -565,7 +565,7 @@ js: "plasmid-design.js"
 
   {{< pd-carousel-item  
   Title="Insert"
-  img="https://static.igem.wiki/teams/5672/figures/plasmids/prb90-mch-p62-wt.svg"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/prb90-mch-p62.svg"
   Plasmid-name="pIG25-14"
   href="/freiburg/protocols/#h2-2" >}}
   Codes for fusion construct of wild-type p62 and mCherry. This causes fluorescent labeling of p62, a mammalian protein involved in lysosomal degradation. Used in our [experiments](/freiburg/Results/#h5) as a control for lysosome formation.
