@@ -104,7 +104,7 @@ caption="**Figure 4**: Western blot of insoluble fraction of ssDNA-*Repebody* ex
 
 To assess whether the ssDNA modification affected protein expression, the ssDNA-*Repebody* and unmodified-*Repebody* were expressed under identical conditions in *E. coli* BL21(DE3) cells using the pET303 vector. Inductions were performed with IPTG concentrations ranging from 0.1 to 1.0 mM at either 18°C for 24 hours or 25°C for 16 hours. Soluble fractions obtained after cell lysis and centrifugation were analyzed by SDS–PAGE and Western blotting using an anti-His antibody for *Repebody* detection.
 
-Both constructs produced a protein band at approximately 30 kDA, consistent with the expected molecular weight of the *Repebody* (Figure 5). Comparing the different IPTG concentrations and the two incubation temperatures revealed no significant differences in expression pattern and signal intensities between ssDNA-*Repebody* and unmodified-*Repebody* in the soluble fraction. The pellet fractions were not evaluated.
+Both constructs produced a protein band at approximately 30 kDa, consistent with the expected molecular weight of the *Repebody* (Figure 5). Comparing the different IPTG concentrations and the two incubation temperatures revealed no significant differences in expression pattern and signal intensities between ssDNA-*Repebody* and unmodified-*Repebody* in the soluble fraction. The pellet fractions were not evaluated.
 This indicates that the [ssDNA modification](https://registry.igem.org/parts/bba-25iqcj3b) did not substantially alter the expression efficiency or solubility under the tested conditions.
 
 
