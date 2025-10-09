@@ -451,13 +451,13 @@ Initially, it was our intention to use diluted pMS366 overnight culture as a tem
 Miniprepped DNA provided consistent results (Figure 27). 
 
 {{< figure
-src="https://static.igem.wiki/teams/5672/figures/retrons/pms-366-standard-curve-from-liquid-culturecurves.svg"
+src="https://static.igem.wiki/teams/5672/figures/retrons/standard-curve-from-pms-366-liquid-culturecurves.svg"
 alt=""
 caption="**Figure 26**: Differences in mean Ct values by differing amplification of q:mut (qT, mutation detecting primer pair) and q:ref (qR, reference primer pair) amplifying resuspended bacterial culture containing pMS_366 in different dilutions."
 >}}
 
 {{< figure
-src="https://static.igem.wiki/teams/5672/figures/retrons/pms-366-standard-curve-from-miniprepcurves.svg"
+src="https://static.igem.wiki/teams/5672/figures/retrons/standard-curve-from-pms-366-miniprepcurves.svg"
 alt=""
 caption="**Figure 27**: Differences in mean Ct values by differing amplification of q:mut (qT, mutation detecting primer pair) and q:ref (qR, reference primer pair) amplifying miniprepped pMS_366 sample"
 >}}
@@ -518,7 +518,7 @@ We followed a standard colony PCR protocol, using the target primer pair (q:mut)
 None of the more than 20 screened colonies exhibited detectable retron-induced mutations, as indicated by a PCR band of about 140 bp that was produced by primer binding (Figure 34).
 
 {{< figure
-src="https://static.igem.wiki/teams/5672/figures/retrons/single-cols.webp"
+src="https://static.igem.wiki/teams/5672/figures/retrons/single-plasmid-mutation-fail.avif"
 alt=""
 caption="**Figure 32**: Different colonies screened with q:mut (qT, mutation detecting primer pair) and q:ref (qR, reference primer pair) showing amplification in all colonies."
 >}}
@@ -550,7 +550,7 @@ caption="**Figure 33**: Schematic drawing of integration. Each ssDNA can bind in
 Before induction clear single bands per sample are visible (Figure 34). This is consistent with the an inactive mutation system, as the retrons do not mutate the *Repebody* sequence at the primer binding site. 
 
 {{< figure
-src="https://static.igem.wiki/teams/5672/figures/retrons/preinduction.webp"
+src="https://static.igem.wiki/teams/5672/figures/retrons/rb-amplif.avif"
 alt=""
 caption="**Figure 34**: Agarose gel image of PCR performed before induction with L-arabinose."
 >}}
@@ -558,7 +558,7 @@ caption="**Figure 34**: Agarose gel image of PCR performed before induction with
 After induction both integration 1 and integration 2 show only unspecific primer binding also seen pre-induction. It was expected to see multiple bands, which would suggest that the retrons mutated the *Repebody* sequence enabling the primers to anneal. The absence of bands suggest that the mutation of the *Repebody* sequence did not function as intended.
 
 {{< figure
-src="https://static.igem.wiki/teams/5672/figures/retrons/postinduction.webp"
+src="https://static.igem.wiki/teams/5672/figures/retrons/rb-postinduction-pms.avif"
 alt=""
 caption="**Figure 35**: Agarose gel image of PCR performed after induction with L-arabinose."
 >}}

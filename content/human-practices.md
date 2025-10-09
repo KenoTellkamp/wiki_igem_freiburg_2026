@@ -88,7 +88,7 @@ The centralization of antibody production in companies reinforces the inequality
 
 <div class="flex">
 
-Joachim Boldt is a bioethicist at the University of Freiburg whose work explores the ethical dimensions of synthetic biology. He invited us to reflect about the values of bioethics, especially *Global Justice*, and had a major influence in our project.
+Joachim Boldt is a bioethicist at the University of Freiburg whose work explores the ethical dimensions of synthetic biology. He invited us to reflect about the values of bioethics, especially *Global Justice*, and had a major influence on our project.
 
 <img class="hp-value-image" src="https://static.igem.wiki/teams/5672/humanpractices/pictures/joachim-boldt.webp" alt="Picture of Joachim Boldt">
 </div>
