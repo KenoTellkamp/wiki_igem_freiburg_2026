@@ -451,7 +451,7 @@ In order to allow us to efficiently mutate a gene of interest (GOI) using our re
 Since we interfered directly with the expression machinery, it is natural to pose the question about how the plasmid’s expression characteristics were influenced by the changes made to the backbone. Keeping in mind that expression conditions are heavily dependent upon the genes being expressed, we wanted to set up a model in order to test the severity of the changes in expression rate, in absolute terms as well as in relative terms between the two operons of the duet plasmid, as well as determining the general trend of the changes.  
 
 ##### Experimental design
-Both pCDFDuetIso and pCDFDuet1 share a similar structure, featuring two MCS regions, each with their own lac-T7 promoters. Besides the difference of location, as described above, there is only one terminator in pCDFDuet1, since both MCS are adjacent, whereas each MCS in pCDFDuetIso has its own terminator (LINK to plasmid design / pCDFDuetIso). In order to determine how the expression rates of the multiple cloning sites between pCDFDuet1 and pCDFDuetIso differ, we cloned HA-tagged EGFP and His-tagged mCherry as transcriptional reporters into each site using the same inserts and enzymes between both plasmids for each fluorescent protein. For this experiment, we traced the fluorescence intensities of both proteins across time. We assumed that the amount of fluorescent protein is directly proportional to the fluorescence emission intensity.<br> 
+Both pCDFDuetIso and pCDFDuet1 share a similar structure, featuring two MCS regions, each with their own lac-T7 promoters. Besides the difference of location, as described above, there is only one terminator in pCDFDuet1, since both MCS are adjacent, whereas each MCS in [pCDFDuetIso](/freiburg/plasmid-design/#iso) has its own terminator. In order to determine how the expression rates of the multiple cloning sites between pCDFDuet1 and pCDFDuetIso differ, we cloned HA-tagged EGFP and His-tagged mCherry as transcriptional reporters into each site using the same inserts and enzymes between both plasmids for each fluorescent protein. For this experiment, we traced the fluorescence intensities of both proteins across time. We assumed that the amount of fluorescent protein is directly proportional to the fluorescence emission intensity.<br> 
 In two test runs, we induced cultures of BL21 cells containing the pCDFDuetIso-EGFP-mCherry and pCDFDuet1-EGFP-mCherry constructs by adding IPTG to a concentration of either 0.1, 0.4, 0.7, 1.0 millimoles per liter. Furthermore, negative controls were prepared by growing untransformed BL21 cells, as well as transformed cells without IPTG. The expression was run for six hours, and the cultures were sampled every hour to retrieve the cultures’ OD600 values, their EGFP fluorescence emission intensity, and mCherry fluorescence intensity. The measurable values we wanted to determine were expression throughput, and the ratio between the expression rates of both multiple cloning sites.
  
 ##### Results
@@ -498,26 +498,26 @@ Target primer pair (q:mut): One primer overlaps the potential mutation site with
 Reference primer pair (q:ref): Binds to an unmodified region of the plasmid, serving as normalization control to confirm plasmid presence.
 If retron-mediated integration occurred, it would disrupt the q:mut primer binding site, preventing efficient amplification. This disruption would result in a higher cycle threshold (Ct) value for q:mut relative to q:ref. The magnitude of this Ct shift would allow estimation of the proportion of edited plasmid in the sample.
 
-##### Sub-Experiment 1: Annealing temperature optimization
-###### Aim
-First, we needed to test our primer pairs against a temperature gradient, aiming to find the optimal annealing temperature, where the Ct values of both primer pairs ([q:mut and q:ref](/freiburg/labbook/#h2-3) were as close as possible.
+#### Sub-Experiment 1: Annealing temperature optimization
+##### Aim
+First, we needed to test our primer pairs against a temperature gradient, aiming to find the optimal annealing temperature, where the Ct values of both primer pairs [q:mut and q:ref](/freiburg/labbook/#h2-3) were as close as possible.
 
-###### Experimental Design
+##### Experimental Design
 To identify the optimal annealing temperature for the q:mut and q:ref primer pairs, a qPCR thermal gradient experiment was performed. The temperature gradient block on the qPCR instrument enabled simultaneous testing of a range of annealing temperatures in a single run. Identical reactions containing fixed primer concentrations and the same template DNA (pMS366) were prepared for each primer pair. <br>
 The tested annealing temperature range spanned approximately 55°C to 70°C, covering temperatures above and below the predicted melting temperature (Tm) of the primers. Ct values were recorded for each temperature, and amplification specificity was assessed by melt curve analysis and agarose gel electrophoresis.
 
-###### Results
+##### Results
 We only approximated the optimal annealing temperature with the unusually high temperature of 67˚C, where the Ct values of the two primer pairs were close, but still not equal.
 
-##### Sub-Experiment 2: Standard curve generation
-###### Aim
+#### Sub-Experiment 2: Standard curve generation
+##### Aim
 Because qPCR Ct values depend on template concentration and reaction conditions, we generated standard curves for quantitative analysis. 
 
-###### Experimental Design
+##### Experimental Design
 To establish a qPCR standard curve based on a bacterial culture containing plasmid [pMS366](/freiburg/plasmid-design/#pms), an overnight culture was grown and serially diluted in sterile medium to create a range of bacterial concentrations. The dilutions spanned several orders of magnitude to cover a broad dynamic range of template abundance. Each dilution was used directly as a qPCR template. The Ct values obtained from these serial dilutions were plotted against the logarithm of the dilution factor. <br>
 Purified pMS366 plasmid DNA was serially diluted across a range from 10 ng to 0.001 ng per 10 µl reaction, with three technical replicates per dilution. Ct values were plotted against the logarithm of DNA concentration to determine amplification efficiency and sensitivity.
 
-###### Results
+##### Results
 s Ct values are highly sensitive to initial conditions and are largely arbitrary, we needed to establish standard curves using bacterial culture, containing pMS366 and purified pMS366 plasmid DNA, respectively. The mean Ct values of the technical replicates were plotted against the logarithmic concentration of the serial dilution of the sample. 
 Initially, it was our intention to use diluted pMS366 overnight culture as a template. However, this approach produced inconsistent and variable data.
 Miniprepped DNA provided consistent results. 
@@ -534,18 +534,18 @@ alt=""
 caption="**Figure 38**: Differences in mean Ct values by differing amplification of q:mut (qT, mutation detecting primer pair) and q:ref (qR, reference primer pair) amplifying miniprepped pMS_366 sample"
 >}}
 
-###### Conclusion
+##### Conclusion
 We decided to only use miniprepped DNA for the qPCR experiments, because those yielded the most reliable results. Subsequent to the first standard curve, serial dilution of 2<sup>n</sup> was preferred and for each sample a technical quadruplicate was used ([see protocols](/freiburg/protocols)).
 
-##### Sub-Experiment 3: Induction of retron system
-###### Aim
+#### Sub-Experiment 3: Induction of retron system
+##### Aim
 We aimed to use qPCR to detect retron-mediated plasmid editing. Successful integration of mutation inducing ssDNAs at this site was expected to disrupt primer binding, leading to a relative increase in Ct values for the target primer pair (q:mut) compared to a reference region (q:ref). This proportion can be used to calculate the editing rate of the plasmid.
 
-###### Experimental Design
+##### Experimental Design
 As our [pMS366](/freiburg/plasmid-design/#pms) based constructs have the pBAD promoter, they express [retron](https://registry.igem.org/parts/bba-25rswby3) RNA, reverse transcriptase, and CspRecT when induced with arabinose. These genes are necessary for retron based recombination. The retron ncRNA serves as a template for reverse transcription into ssDNA by the reverse transcriptase. CspRecT increases the annealing of the retron-produced ssDNA during replication.
 We prepared samples for each plasmid design (pMS366 and pMS366-RibojRet) and induced them according to our [induction protocol](/freiburg/protocols/#h1-2). 20 µL of the 50 mL pre-culture were diluted with 20 mL of LB media with chloramphenicol (25 µg/ml) and 0.2% arabinose. This was repeated once again after 24 hours to estimate the number of replications by doing a 1:1000  dilution twice. The liquid cultures were miniprepped after 48 hours of induction.
 
-###### Results/Conclusion
+##### Results/Conclusion
 We compared the resulting mean Ct values of diluted miniprepped plasmid DNA produced in *E. coli* bMS.346 to the linear regression of the standard curves. A larger gap between the q:mut and q:ref primers could be misinterpreted as retron activity, if it was analyzed with the pMS366 linear regression. 
 
 {{< figure
@@ -579,14 +579,14 @@ caption="**Figure 42**:  Differences in mean Ct values by differing amplificatio
 
 At least one sample per run was sent in for sequencing. The results showed an identical sequence compared with the negative control, without any uncertainty in mutation sites. This indicates low mutation rates or failure of mutagenesis in its entirety, which is consistent with the ambiguous qPCR results.
 
-##### Sub-Experiment 4: Single colony PCR
-###### Aim
+#### Sub-Experiment 4: Single colony PCR
+##### Aim
 We decided that despite qPCR being viable to detect higher mutation rates, it is not reliable enough to detect low mutation rates. Instead we wanted to test the mutation, by screening induced bacteria by PCR. We would use the same primers, which anneal to specific unmodified plasmid sequences, that we used for qPCR experiments. A lack of bands on the resulting agarose gel would suggest successful mutation, which then would have to have been confirmed by sequencing.
 
-###### Experimental Design
+##### Experimental Design
 We followed a standard colony PCR protocol, using the target primer pair (q:mut), and a reference primer pair (q:ref), to avoid having false positives results.
 
-###### Results
+##### Results
 None of the more than 20 screened colonies exhibited detectable retron-induced mutations, as indicated by a PCR band of about 140 bp that was produced by primer binding (Figure 43).
 
 {{< figure
@@ -595,18 +595,18 @@ alt=""
 caption="**Figure 43**: Different colonies screened with q:mut (qT, mutation detecting primer pair) and q:ref (qR, reference primer pair) showing amplification in all colonies."
 >}}
 
-###### Conclusion
+##### Conclusion
 These findings, combined with qPCR data, indicated that our retron operon did not produce any observable mutations under the tested conditions. Therefore we would need to revise the design of the retron operon in order to make it functional.
 Given the absence of verified mutation, several possible explanations were considered, as discussed With [Alejandro Gonzáles-Delgado](/freiburg/human-practices/#ihp):
 1. The retron sequence was inserted downstream of CspRecT within a single pBAD-controlled operon. This arrangement may have disrupted proper retron RNA folding, inefficient transcriptional termination efficiency, or created structural hindrances that interfered with reverse transcription. Such interference could prevent the reverse transcriptase (RT) from synthesizing the ssDNA strand.
 2. The unused rpoB-targeting retron donor present in pMS366 could compete for reverse transcriptase activity or interfere with retron complex assembly.
 
 
-##### Sub-Experiment 5: Integration into the Repebody
-###### Aim
+#### Sub-Experiment 5: Integration into the Repebody
+##### Aim
 Our objective was to assess whether retron-mediated integration could occur within the variable leucine rich repeats (LRRVs) of the ssDNA-optimized-mCherry-binding-*Repebody* ([BBa_25IQCJ3B](https://registry.igem.org/parts/bba-25iqcj3b)) gene.
 
-###### Experimental Design
+##### Experimental Design
 Instead of measuring Ct shifts by qPCR, we opted for a qualitative assay, without determining the efficiency, as a robust proof of concept. We tested for integration by PCR amplification of the *Repebody* region following induction. The goal was to detect sequence insertions generated by retron activity at specific repeats. <br>
 We co-expressed two distinct retron constructs ([BBa_25DCBAZ7](https://registry.igem.org/parts/bba-25dcbaz7),[BBa_254TXZJ8](https://registry.igem.org/parts/bba-254txzj8), in *E. coli* bMS.346. Each construct was designed to create a specific mutation in the LRRVs of the ssDNA-optimized-*Repebody* caused by ssDNA insertion into the *Repebody* gene. The *Repebody* itself was transformed into *E. coli* bMS.346 in the plasmid [pCDFDuetIso](/freiburg/plasmid-design/#iso), ensuring the positioning of the *Repebody* on the lagging strand during plasmid replication. This increases efficiency of retron integration. <br>
 After proper induction and plasmid miniprepping, we performed PCR of the sample using a set of primers. Four reference primers were used to amplify each of the unmodified variable repeats, serving as controls for unedited regions. In addition, two mutation-specific primer pairs were employed to amplify potential integration products. Successful retron-mediated insertion at one or both target sites would produce distinct PCR band patterns, reflecting modified repeats. The mutation-specific primers would then also bind to these modified repeats.
@@ -618,7 +618,7 @@ caption="**Figure 44**: Schematic drawing of integration. Each ssDNA can bind in
 >}}
 
 
-###### Results
+##### Results
 Before induction clear single bands per sample are visible (Figure 45). This is consistent with the an inactive mutation system, as the retrons do not mutate the *Repebody* sequence at the primer binding site. 
 
 {{< figure
@@ -635,7 +635,7 @@ alt=""
 caption="**Figure 46**: Agarose gel image of PCR performed after induction with L-arabinose."
 >}}
 
-##### Final Conclusion
+### Final Conclusion
 Despite not having conclusive results by the time of lab freeze, the next steps to troubleshoot our designs are clear. To determine and minimize the interference of the RpoB donor on the expression efficiency of the retrons, the retrons ability to induce rifampicin-resistance by mutating the RNA-polymerase. Successful mutation would be analyzed by plating the cells onto LB plates with chloramphenicol and rifampicin. Many resistant colonies would indicate that our induction protocols are functional. Designs without the RpoB donor and our desired retron donor would be screened like before. A design with our desired retron donors upstream the reverse transcriptase should also be assessed. Additionally, a design with extended homology regions, from 27 to 30 bp, that introduces less substitution mutations should be tested.
 
 ## BACTH {#h4}

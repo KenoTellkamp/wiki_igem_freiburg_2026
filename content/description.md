@@ -236,7 +236,7 @@ For our project, this means that large libraries of [*Repebody*](/freiburg/descr
   src="https://static.igem.wiki/teams/5672/figures/surfacepresentation/ferritin1.svg" 
   alt="Basic structure of a VLR protein" 
   caption="**Figure 8**: Magnetic particle being pulled on by a magnet."
-  class="rotated-image">}}
+  >}}
 
   To implement a novel selection approach we plan to modify the magnetic *E. coli* described in this article by attaching the target antigen on their surface via a SpyTag/SpyCatcher-system. In turn, another strain of bacteria, expressing our randomized *Repebodies* on their surface, would be able to bind the target antigen, depending on their *Repebodies* binding affinity (see Fig. X below). 
 
@@ -248,7 +248,7 @@ For our project, this means that large libraries of [*Repebody*](/freiburg/descr
   A mixture of magnetic bacteria presenting the target antigen and bacteria with a functional *Repebody* can then be pulled out of the culture using a magnet.
 
   {{< figure 
-  src="https://static.igem.wiki/teams/5672/figures/surfacepresentation/ferritin2.svg" 
+  src="https://static.igem.wiki/teams/5672/figures/surfacepresentation/magnetic-e-coli.svg" 
   alt="Basic structure of a VLR protein" 
   caption="**Figure 10**: Magnetic bacteria with attached *Repebody*-presenting bacteria forming a pellet under the influence of a magnetic field."
   >}}
@@ -325,7 +325,7 @@ Advancements in TPD have demonstrated the transformative potential of event-driv
   We also wanted to test a pre-existing application using *Repebodies*, targeted protein degradation (TPD). This approach involves using a molecule possessing an affinity for a target and for proteins involved in protein degradation. The basic principle is that this bispecific-molecule would connect a target to the degradation machinery of a cell, causing it to selectively be degraded <a class="ref" href="#overview-ref7">[7]</a>. We intended to employ this principle by using the *Repebody* as the component of the bispecific molecule binding the target, mCherry.
 
 
-### Where we are at. {#h6-2}
+### Where we are at {#h6-2}
   We managed to assemble the mCherry-binding-*Repebody* ([BBa_25X0LA8K](https://registry.igem.org/parts/bba-25x0la8k)), as well as a *Repebody*, which is optimized to be mutated by single-stranded DNA pieces ([BBa_25IQCJ3B](https://registry.igem.org/parts/bba-25iqcj3b)). We have proven both *Repebodies* to be capable of specifically binding mCherry, while not interacting with eGFP. 
   We managed to replicate the mutation of a section of DNA using the retron system, confirming their functionality.
   We also explored different selection systems. In the case of the BACTH system, we showed that it is capable of detecting the interaction between a *Repebody* and its specific target. 
