@@ -587,7 +587,7 @@ field_of_study="Biochemistry" >}}
 
 {{< hp-popup name="Boehm"
 fullname="Prof. Dr. Thomas Boehm"
-src="https://static.igem.wiki/teams/5672/humanpractices/pictures/thomas-boehm.webp"
+src="https://static.igem.wiki/teams/5672/humanpractices/pictures/dr-thomas-boehm-photo-eric-anders.avif"
 institute="Max-Planck Institut Institute of Biology Tübingen"
 field_of_study="Immunology" >}}
 <header>Purpose</header>
