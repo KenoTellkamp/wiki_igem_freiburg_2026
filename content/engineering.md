@@ -77,7 +77,7 @@ We decided to use EGFP as a negative control for all our experiments, because it
 
     {{< /eng-slide >}}
     {{< eng-slide stage="Test">}}
- Using [various experimental setups](/freiburg/engineering/#h4), such as pull-downs, gel filtration and Far-Western blotting, we were able to show that both *Repebodies* have an affinity for mCherry, whereas EGFP gets recognized only within the framework of the Far-Western blot. We also worked on testing the [retron mutation system](/freiburg/engineering/#h5), the [selection system](/freiburg/engineering/#h6) and the implementation of *Repebodies* into [targeted protein degradation](/freiburg/results/#h5).
+ Using [various experimental setups](/freiburg/engineering/#h4), such as pulldowns, gel filtration and Far-Western blotting, we were able to show that both *Repebodies* have an affinity for mCherry, whereas EGFP gets recognized only within the framework of the Far-Western blot. We also worked on testing the [retron mutation system](/freiburg/engineering/#h5), the [selection system](/freiburg/engineering/#h6) and the implementation of *Repebodies* into [targeted protein degradation](/freiburg/results/#h5).
 
     {{< /eng-slide >}}
     {{< eng-slide stage="Learn">}}
@@ -275,7 +275,7 @@ We began our binding studies by focusing on the GFP-binding protein (GBP), a wel
 {{< /eng-slider-container >}}
 
 ### Cycle 3: Pulldown assays {#h4-3}
-  To confirm the results of the gel filtration assay, we performed pull-down assays that allow us to study protein-protein interactions in a cellular context. We used His-tag affinity binding of *Repebodies* incubated with mCherry or EGFP, to investigate the specificity and strength of binding. We improved our method by growing each protein separately in bacteria and mixing them in known amounts. This enabled us to measure the extent to which the *Repebody* prefers one protein over another. This process taught us how to make our tests more precise while keeping them close to biological conditions.
+  To confirm the results of the gel filtration assay, we performed pulldown assays that allow us to study protein-protein interactions in a cellular context. We used His-tag affinity binding of *Repebodies* incubated with mCherry or EGFP, to investigate the specificity and strength of binding. We improved our method by growing each protein separately in bacteria and mixing them in known amounts. This enabled us to measure the extent to which the *Repebody* prefers one protein over another. This process taught us how to make our tests more precise while keeping them close to biological conditions.
 
 {{< eng-slider-container title="Pulldowns" >}}
   {{< eng-slide stage="Design" >}}
@@ -305,7 +305,7 @@ We began our binding studies by focusing on the GFP-binding protein (GBP), a wel
 
   {{< /eng-slide >}}
   {{< eng-slide stage="Learn" >}}
-  The pull-down assay verified binding between *Repebody* and mCherry but introduced new uncertainties: the co-expression setup made it difficult to ensure that both bait proteins were available in equal concentrations. This is a problem, as mCherry and EGFP have to be loaded with the *Repebody* in the same amounts to compare affinities. Additionally, potential binding of mCherry or EGFP alone to the resin could not be ruled out as they are always co-loaded with the *Repebody*. These limitations indicated the need for separate protein expression to check unspecific background binding and achieve controlled molar exposures.
+  The pulldown assay verified binding between *Repebody* and mCherry but introduced new uncertainties: the co-expression setup made it difficult to ensure that both bait proteins were available in equal concentrations. This is a problem, as mCherry and EGFP have to be loaded with the *Repebody* in the same amounts to compare affinities. Additionally, potential binding of mCherry or EGFP alone to the resin could not be ruled out as they are always co-loaded with the *Repebody*. These limitations indicated the need for separate protein expression to check unspecific background binding and achieve controlled molar exposures.
 
   {{< /eng-slide >}}
   {{< eng-slide stage="Design" >}}
@@ -336,7 +336,7 @@ We began our binding studies by focusing on the GFP-binding protein (GBP), a wel
 
   {{< /eng-slide >}}
   {{< eng-slide stage="Learn" >}}
-  While the pull-down demonstrated qualitatively that the ssDNA-*Repebody* binds mCherry more strongly than EGFP, the limited quantitative precision of Western blotting and the imperfect negative control behavior made affinity estimation difficult. In order to properly assess whether and to what extent the ssDNA-*Repebody* interacts with EGFP, the interaction must be analyzed using truly quantitative methods, such as fluorescence polarization or biolayer interferometry (BLI). These methods can accurately measure binding strength and specificity.
+  While the pulldown demonstrated qualitatively that the ssDNA-*Repebody* binds mCherry more strongly than EGFP, the limited quantitative precision of Western blotting and the imperfect negative control behavior made affinity estimation difficult. In order to properly assess whether and to what extent the ssDNA-*Repebody* interacts with EGFP, the interaction must be analyzed using truly quantitative methods, such as fluorescence polarization or biolayer interferometry (BLI). These methods can accurately measure binding strength and specificity.
 
   Despite these constraints, our results provided valuable insight into the selective, but not entirely exclusive, binding of the*Repebod* to mCherry compared to similar fluorescent proteins. Encouragingly, we also found that the*Repebody`*-mCherry interaction is consistently detectable across multiple independent assay types.
 
@@ -374,7 +374,7 @@ We began our binding studies by focusing on the GFP-binding protein (GBP), a wel
   <li><strong>Attempt 1:</strong>mCherry-HA bands were detected, confirming binding. However, the signals were weak and there was high background noise. Anti-His controls showed no signal in the absence of the </i>Repebody</i>. Background reduction was prioritized.</li>
   <li><strong>Attempt 2:</strong>Tween was increased in the blotting and washing steps. A blotting solution control was included. Semi-native (not getting heated) and denatured proteins were tested. The anti-HA and Ponceau S staining were added as controls. Native mCherry and EGFP were detected, but the negative controls behaved unexpectedly, which undermined the validity of the results.</li>
   <li><strong>Attempt 3:</strong>The protein transfer time was shortened by half to improve the transfer efficiency of native protein. Native and denatured mCherry and native EGFP were successfully detected with stronger signals and proper control behavior.</li>
-  <li><strong>Attempt 4:</strong>The transfer time was reduced by a third, diluted samples fourfold and used quantified protein concentrations from previous pull-down assays. Normalized exposure times enabled more quantitative analysis. Even the diluted native samples showed detectable signals. Native EGFP was recognized, and mCherry was detected in both native and denatured forms (Figure 14).</li>
+  <li><strong>Attempt 4:</strong>The transfer time was reduced by a third, diluted samples fourfold and used quantified protein concentrations from previous pulldown assays. Normalized exposure times enabled more quantitative analysis. Even the diluted native samples showed detectable signals. Native EGFP was recognized, and mCherry was detected in both native and denatured forms (Figure 14).</li>
 </ul>
 
 {{< figure
