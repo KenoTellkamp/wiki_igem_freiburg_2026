@@ -325,7 +325,7 @@ Advancements in TPD have demonstrated the transformative potential of event-driv
   We also wanted to test a pre-existing application using *Repebodies*, targeted protein degradation (TPD). This approach involves using a molecule possessing an affinity for a target and for proteins involved in protein degradation. The basic principle is that this bispecific-molecule would connect a target to the degradation machinery of a cell, causing it to selectively be degraded <a class="ref" href="#overview-ref7">[7]</a>. We intended to employ this principle by using the *Repebody* as the component of the bispecific molecule binding the target, mCherry.
 
 
-### Where we are at. {#h6-2}
+### Where we are at {#h6-2}
   We managed to assemble the mCherry-binding-*Repebody* ([BBa_25X0LA8K](https://registry.igem.org/parts/bba-25x0la8k)), as well as a *Repebody*, which is optimized to be mutated by single-stranded DNA pieces ([BBa_25IQCJ3B](https://registry.igem.org/parts/bba-25iqcj3b)). We have proven both *Repebodies* to be capable of specifically binding mCherry, while not interacting with eGFP. 
   We managed to replicate the mutation of a section of DNA using the retron system, confirming their functionality.
   We also explored different selection systems. In the case of the BACTH system, we showed that it is capable of detecting the interaction between a *Repebody* and its specific target. 
