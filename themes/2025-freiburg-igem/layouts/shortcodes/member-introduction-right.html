@@ -7,11 +7,11 @@
         <div style="grid-column-start: 2" class="hp-content">
             <div class="speech-bubble hp-question" style="margin-top: 0.5%; margin-bottom: 1%; height: 17%; background-color: #a7dbd8; padding-left: 1%; padding-right: 1%">
                 {{ index (split (.Get "questions") "/") 0 }}
-                <div class="arrow-up" style="transform: rotate(90deg); right: -12px; top: 50%; border-bottom: 10px solid #a7dbd8"></div>
+                <div class="arrow-up" style="transform: rotate(-90deg); left: -12px; top: 50%; border-bottom: 10px solid #a7dbd8"></div>
             </div>
             <div class="speech-bubble hp-answer" style="height: 75%; padding-left: 1%; padding-right: 1%">
                 {{ index (split (.Get "answers") "/") 0 }}
-                <div class="arrow-up" style="transform: rotate(-90deg); left: -12px; top: 25%"></div>
+                <div class="arrow-up" style="transform: rotate(90deg); right: -12px; top: 25%"></div>
             </div>
         </div>
         <div style="grid-column-start: 3; margin-right: 9%">
