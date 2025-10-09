@@ -537,6 +537,8 @@ The results from the experiments are inconclusive. Theoretically, all colonies g
 {{< /eng-slider-container >}}
 
 ## References {#re}
+<span class="references">
+
 [1] <a class="ref" name="ref1"></a> McDonnell, S., Floyd Principe, R., Soares Zamprognio, M., & Whelan, J. (2023). Challenges and Emerging Technologies in Biomanufacturing of Monoclonal Antibodies (mAbs). IntechOpen. https://doi.org/10.5772/intechopen.108565
 
 [2] <a class="ref" name="ref2"></a> Justin K.H. Liu, The history of monoclonal antibody development – Progress, remaining challenges and future innovations,Annals of Medicine and Surgery,Volume 3, Issue 4,2014, Pages 113-116,ISSN 2049-0801, https://doi.org/10.1016/j.amsu.2014.09.00
@@ -548,3 +550,5 @@ The results from the experiments are inconclusive. Theoretically, all colonies g
 [5] <a class=”ref” name="ref5"></a> Kim, H.-Y., Lee, J.-J., Kim, N., Heo, W. D., & Kim, H.-S. (2016). Tracking protein–protein interaction and localization in living cells using a high-affinity molecular binder. *Biochemical and Biophysical Research Communications, 470*(4), 857–863. [https://doi.org/10.1016/j.bbrc.2016.01.129](https://doi.org/10.1016/j.bbrc.2016.01.129)
 
 [6] <a class="ref" name="ref6"></a> Fu, J. L., Kanno, T., Liang, S.-C., Matzke, A. J. M., & Matzke, M. (2015). GFP Loss-of-Function Mutations in Arabidopsis thaliana. G3 Genes|Genomes|Genetics, 5(9), 1849–1855. https://doi.org/10.1534/g3.115.019604
+
+</span>

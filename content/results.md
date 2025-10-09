@@ -1408,7 +1408,8 @@ To definitively test whether low degrader signal is due to rapid turnover, we ca
 
 
 ## References {#re}
-<p>
+<span class="references">
+
 <!-- Repebody characterization -->
 [1]: Kim et al. (2016). https://doi.org/10.1016/j.bbrc.2016.01.129
 
@@ -1460,3 +1461,5 @@ https://pubs.acs.org/doi/full/10.1021/acssynbio.2c00058
 </p>
 
 [21] <a class=”ref” name="ref21"></a>M.G. Schubert, D.B. Goodman, T.M. Wannier, D. Kaur, F. Farzadfard, T.K. Lu, S.L. Shipman, & G.M. Church, High-throughput functional variant screens via in vivo production of single-stranded DNA, Proc. Natl. Acad. Sci. U.S.A. 118 (18) e2018181118, https://doi.org/10.1073/pnas.2018181118 (2021). 
+
+</span>
