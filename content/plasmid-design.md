@@ -29,13 +29,13 @@ js: "plasmid-design.js"
   {{< pd-carousel-item  
   Title="Backbone"
   img="https://static.igem.wiki/teams/5672/figures/plasmids/pet303-ssdna-rb-his.svg"
-  Plasmid-name="pIG25-108"
+  Plasmid-name="pIG25-103"
   href="/freiburg/protocols/#h2-2" >}}
   This plasmid was created for the characterization of our [ssDNA optimized mCherry-binding *Repebody*](https://registry.igem.org/parts/bba-25iqcj3b). It was designed to inducibly express the ssDNA optimized *Repebody* along with a [6xHis-tag](https://registry.igem.org/parts/bba-k4790077). For this, we used a pET303 bacterial expression backbone. It contains an AmpR gene, encoding for beta-lactamase, which confers resistance to ampicillin. This is used to select transformed bacteria in the lab. The gene of interest is expressed using a T7 promoter and terminator, transcribed by the T7 polymerase. It is regulated by the lactose controlled operon lacO, with the inhibitor protein being expressed by the gene lacI. The backbone also contains a ribosome binding site (RBS), needed for translation of the encoded protein We are expressing this plasmid in the *Escherichia coli* strain BL21 (DE3), which contains a T7 polymerase also controlled by a lactose operon. This way, the gene of interest is only transcribed after induction of the bacterial culture with Isopropyl-β-D-thiogalactopyranoside (IPTG).
   {{< /pd-carousel-item>}}
 
   {{< pd-carousel-item  
-  Title="ssDNA optimized mCherry-binding *Repebody*-6xHis"
+  Title="ssDNA-optimized-mCherry-binding Repebody-6xHis"
   img="https://static.igem.wiki/teams/5672/figures/plasmids/pet303-ssdna-rb-his.svg"
   Plasmid-name="pIG25-108"
   href="/freiburg/protocols/#h2-2" >}}
@@ -53,7 +53,7 @@ js: "plasmid-design.js"
   {{< /pd-carousel-item>}}
 
   {{< pd-carousel-item  
-  Title="ssDNA optimized mCherry-binding *Repebody*-6xHis, mCherry-HA"
+  Title="ssDNA-optimized-mCherry-binding Repebody-6xHis, mCherry-HA"
   img="https://static.igem.wiki/teams/5672/figures/plasmids/pcdfduet-ssdna-mch.svg"
   Plasmid-name="pIG-113"
   href="/freiburg/protocols/#h2-2" >}}
@@ -134,7 +134,7 @@ js: "plasmid-design.js"
   {{< /pd-carousel-item>}}
 {{< /plasmid-design >}}
 
-{{< plasmid-design id="" >}}
+{{< plasmid-design >}}
   {{< pd-carousel-item  
   Title="Backbone"
   img="https://static.igem.wiki/teams/5672/figures/plasmids/pet303-egfp-ha.svg"
@@ -226,7 +226,7 @@ js: "plasmid-design.js"
   {{< /pd-carousel-item>}}
 {{< /plasmid-design >}}
 
-{{< plasmid-design id="" >}}
+{{< plasmid-design >}}
   {{< pd-carousel-item  
   Title="Backbone"
   img="https://static.igem.wiki/teams/5672/figures/plasmids/pgex-gst-thrombin-mtagbfp2-gbp.svg"
@@ -236,9 +236,9 @@ js: "plasmid-design.js"
   {{< /pd-carousel-item>}}
 
   {{< pd-carousel-item  
-  Title="Inser"
-  img="https://static.igem.wiki/teams/5672/figures/plasmids/pgex-gst-thrombin-mtagbfp2-gbp.svg"
-  Plasmid-name="pIG25-19"
+  Title="Insert"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pgex-gst-thrombin-mtagbfp2-mgbp.svg"
+  Plasmid-name="pIG25-20"
   href="/freiburg/protocols/#h2-2" >}}
   GST as a tag that can be used for detection and purification, thrombin protease site can be used to cleave GST from the rest of the construct. Also contains mTagBFP2 as a standard reporter protein. mGBP is a mutated version of GBP (F103A, E104R) and intended as a negative control, this construct was used to evaluate [binding](/freiburg/Engineering/#h4-1) of GBP (pIG25-19) to EGFP-6xHis (pIG25-17).
   {{< /pd-carousel-item>}}
@@ -267,7 +267,7 @@ js: "plasmid-design.js"
 
 {{< plasmid-design id="iso" >}}
   {{< pd-carousel-item  
-  Title="Backbone and resistance"
+  Title="Backbone"
   img="https://static.igem.wiki/teams/5672/figures/plasmids/pcdfduetiso.svg"
   Plasmid-name="pIG25-102"
   href="/freiburg/protocols/#h2-2" >}}
@@ -295,7 +295,7 @@ js: "plasmid-design.js"
 
 {{< plasmid-design id="pms" >}}
   {{< pd-carousel-item 
-  Title="Backbone and resistance"
+  Title="Backbone"
   img="https://static.igem.wiki/teams/5672/figures/plasmids/pms366-no-insert.svg" 
   Plasmid-name="plG25-22"
   href="/freiburg/protocols/#h2-2" >}}

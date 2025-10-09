@@ -377,8 +377,8 @@ button-id="buffers-and-media-list" >}}
 {{< plasmid-list-content
         number = "plG25-17"
         name = "pML52-6xHis-GFP"
-        backbone = "eGFP Clontech"
-        insert = "6xHis-EGFP"
+        backbone = "GFP Clontech"
+        insert = "6xHis-GFP"
         resistance = "Amp"
     >}}
 
@@ -400,7 +400,7 @@ button-id="buffers-and-media-list" >}}
 
 {{< plasmid-list-content
         number = "plG25-20"
-        name = "pHM193(GST-thrombin-BFP-GBP F103A E104R_pGEX-4T-1)"
+        name = "pHM193(GST-thrombin-BFP-mGBP F103A E104R_pGEX-4T-1)"
         backbone = "pGEX"
         insert = "GST-mTagBFP2-mGBP"
         resistance = "Amp"
