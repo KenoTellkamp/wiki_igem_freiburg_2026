@@ -32,7 +32,7 @@ Antibodies are indispensable tools in research, being widely used in antigen-bin
 
 <header class="hp-value-title-whatever">How are commercially available custom antibodies made?</header>
  
-It is important to examine how the commercially available antibodies are produced in order to understand the flaws of current systems and why alternative approaches are necessary. First, we must differentiate between monoclonal and polyclonal antibodies, as they diverge both in their production and applications for end-users <a class="ref" href="#ref101">[1]</a>.
+It is important to examine how the commercially available antibodies are produced in order to understand the flaws of current systems and why alternative approaches are necessary. First, we must differentiate between monoclonal and polyclonal antibodies, as they diverge both in their production and applications for end-users.
 
 <strong class="hp-value-strong">Custom polyclonal Antibodies (pAbs)</strong>
  
@@ -40,7 +40,7 @@ Polyclonal Antibodies originate from multiple B-cell clones and recognize severa
 
 <strong class="hp-value-strong">Custom Monoclonal Antibodies (mAbs)</strong>
  
-The production of Monoclonal Antibodies, in contrast, derives from a single B-cell and exhibits remarkable specificity by binding to one specific epitope on the target antigen.  Animals such as mice, rabbits, rats, hamsters, chickens, guinea pigs or goats are immunized through a series of injections over several weeks, and test bleeds are performed in order to assess immune response. The best responding animals are further boosted twice and their cells are then harvested for hybridoma fusion. In this step, antibody-producing B cells are fused with immortalized myeloma cells in vitro, creating a cell line able to produce antibodies indefinitely. This process takes around 6 months to be completed.
+The production of Monoclonal Antibodies, in contrast, derives from a single B-cell and exhibits remarkable specificity by binding to one specific epitope on the target antigen.  Animals such as mice, rabbits, rats, hamsters, chickens, guinea pigs or goats are immunized through a series of injections over several weeks, and test bleeds are performed in order to assess immune response. The best responding animals are further boosted twice and their cells are then harvested for hybridoma fusion. In this step, antibody-producing B cells are fused with immortalized myeloma cells in vitro, creating a cell line able to produce antibodies indefinitely. This process takes around 6 months to be completed <a class="ref" href="#ref101">[1]</a>.
 
 As raised by the *EU Reference Laboratory for alternatives to animal testing (EURL ECVAM) Recommendation on Non-Animal-Derived antibodies*, the current production of both monoclonal and polyclonal antibodies, still heavily relies on animal immunization, and is associated with sophisticated laboratory infrastructure and considerable costs <a class="ref" href="#ref103">[3]</a>. This situation led us to rethink antibody technologies and develop alternatives guided by three core values: Animal Welfare, Decentralized Bioeconomy and Open Science. 
 
