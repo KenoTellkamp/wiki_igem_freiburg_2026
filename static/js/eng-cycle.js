@@ -17,7 +17,7 @@ document.addEventListener('DOMContentLoaded', function() {
         cloneSlides.push(slidesAll[half]); //add first slide to end of clone slides for looping effect
 
         //define colors for slides
-        const colors = ["#5aaeae", "#6cbe95", "#F9C46C", "#fa907a", "#5aaeae", "#6cbe95", "#F9C46C", "#fa907a", "#5aaeae", "#6cbe95", "#F9C46C", "#fa907a", "#5aaeae", "#6cbe95", "#F9C46C", "#fa907a"];
+        const colors = ["#5aaeae", "#6cbe95", "#F9C46C", "#fa907a", "#5a92ae", "#7ebe6c", "#fad87d", "#faa87a", "#5aaeae", "#6cbe95", "#F9C46C", "#fa907a", "#5aaeae", "#6cbe95", "#F9C46C", "#fa907a"];
 
         //intial clone position
         cloneSlider.style.transform = `rotate(90deg)`;
@@ -79,13 +79,13 @@ document.addEventListener('DOMContentLoaded', function() {
             } else if (titleText === "Learn") {
                 cloneSlider.style.backgroundColor = colors[3];
             } else if (titleText === "Design 2") {
-                cloneSlider.style.backgroundColor = colors[0];
+                cloneSlider.style.backgroundColor = colors[4];
             } else if (titleText === "Build 2") {
-                cloneSlider.style.backgroundColor = colors[1];
+                cloneSlider.style.backgroundColor = colors[5];
             } else if (titleText === "Test 2") {
-                cloneSlider.style.backgroundColor = colors[2];
+                cloneSlider.style.backgroundColor = colors[6];
             } else if (titleText === "Learn 2") {
-                cloneSlider.style.backgroundColor = colors[3];
+                cloneSlider.style.backgroundColor = colors[7];
             }
         }
 
