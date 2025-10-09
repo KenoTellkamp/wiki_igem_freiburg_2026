@@ -239,112 +239,112 @@ toc:
         link = "bba-25h9d35l"
         id = "BBa_25H9D35L"
         name = "mCherry-binding_*Repebody* - 6xHis - GGS3 - T25"
-        description = "The T25 fragment of adenylate cyclase fused to the mCherry-binding *Repebody* using a GGS3 - linker for increased flexibility. When the *Repebody* binds mCherry fused to the other fragment (link part), the two subunits start a mechanism that indicates if the BACTH system is working. The His-Tag is for experimental validation."
+        description = "The T25 fragment of adenylate cyclase fused to the mCherry-binding *Repebody* using a GGS3 - linker for increased flexibility. When the *Repebody* binds mCherry fused to the other fragment, the two subunits start a mechanism that indicates if the BACTH system is working. The His-Tag is for experimental validation."
     >}}
 
 {{< part
         link = "bba-255qhyde"
         id = "BBa_255QHYDE"
         name = "mCherry-binding_*Repebody* - 6xHis - T25"
-        description = "The T25 fragment of adenylate cyclase fused to the mCherry-binding *Repebody*. When the *Repebody* binds mCherry bound to the other fragment (link part), the two subunits start a mechanism that indicates if the BACTH system is working. The His-Tag is for experimental validation."
+        description = "The T25 fragment of adenylate cyclase fused to the mCherry-binding *Repebody*. When the *Repebody* binds mCherry bound to the other fragment, the two subunits start a mechanism that indicates if the BACTH system is working. The His-Tag is for experimental validation."
     >}}
 
 {{< part
         link = "bba-25l4rpgj"
         id = "BBa_25L4RPGJ"
         name = "ssDNA-optimized-mCherry-binding_*Repebody* - 6xHis - GGS3 - T25"
-        description = "The T25 fragment of adenylate cyclase fused to the ssDNA-optimized-mCherry-binding *Repebody* using a GGS3 - linker for increased flexibility. When the *Repebody* binds mCherry fused to the other fragment (link part), the two subunits start a mechanism that indicates if the BACTH system is working. The His-Tag is for experimental validation."
+        description = "The T25 fragment of adenylate cyclase fused to the ssDNA-optimized-mCherry-binding *Repebody* using a GGS3 - linker for increased flexibility. When the *Repebody* binds mCherry fused to the other fragment, the two subunits start a mechanism that indicates if the BACTH system is working. The His-Tag is for experimental validation."
     >}}
 
 {{< part
         link = "bba-25qrq2fk"
         id = "BBa_25QRQ2FK"
         name = "ssDNA-optimized-mCherry-binding_*Repebody* - 6xHis - T25"
-        description = "The T25 fragment of adenylate cyclase fused to the ssDNA-optimized-mCherry-binding *Repebody*. When the *Repebody* binds mCherry fused to the other fragment (link part), the two subunits start a mechanism that indicates if the BACTH system is working. The His-Tag is for experimental validation."
+        description = "The T25 fragment of adenylate cyclase fused to the ssDNA-optimized-mCherry-binding *Repebody*. When the *Repebody* binds mCherry fused to the other fragment, the two subunits start a mechanism that indicates if the BACTH system is working. The His-Tag is for experimental validation."
     >}}
 
 {{< part
         link = "bba-25fkox5q"
         id = "BBa_25FKOX5Q"
         name = "T25 - GGS3 - mCherry-binding_*Repebody* - 6xHis"
-        description = "The T25 fragment of adenylate cyclase fused to the mCherry-binding *Repebody* using a GGS3 - linker for increased flexibility. When the *Repebody* binds mCherry fused to the other fragment (link part), the two subunits start a mechanism that indicates if the BACTH system is working. The His-Tag is for experimental validation."
+        description = "The T25 fragment of adenylate cyclase fused to the mCherry-binding *Repebody* using a GGS3 - linker for increased flexibility. When the *Repebody* binds mCherry fused to the other fragment, the two subunits start a mechanism that indicates if the BACTH system is working. The His-Tag is for experimental validation."
     >}}
 
 {{< part
         link = "bba-2540izie"
         id = "BBa_2540IZIE"
         name = "T25 - mCherry-binding_*Repebody* - 6xHis"
-        description = "The T25 fragment of adenylate cyclase fused to the mCherry-binding *Repebody*. When the *Repebody* binds mCherry fused to the other fragment (link part), the two subunits start a mechanism that indicates if the BACTH system is working. The His-Tag is for experimental validation."
+        description = "The T25 fragment of adenylate cyclase fused to the mCherry-binding *Repebody*. When the *Repebody* binds mCherry fused to the other fragment, the two subunits start a mechanism that indicates if the BACTH system is working. The His-Tag is for experimental validation."
     >}}
 
 {{< part
         link = "bba-252lebs1"
         id = "BBa_252LEBS1"
         name = "T25 - GGS3 - ssDNA-optimized-mCherry-binding_*Repebody* - 6xHis"
-        description = "The T25 fragment of adenylate cyclase fused to the ssDNA-optimized-mCherry-binding *Repebody* using a GGS3 - linker for increased flexibility. When the *Repebody* binds mCherry fused to the other fragment (link part), the two subunits start a mechanism that indicates if the BACTH system is working. The His-Tag is for experimental validation."
+        description = "The T25 fragment of adenylate cyclase fused to the ssDNA-optimized-mCherry-binding *Repebody* using a GGS3 - linker for increased flexibility. When the *Repebody* binds mCherry fused to the other fragment, the two subunits start a mechanism that indicates if the BACTH system is working. The His-Tag is for experimental validation."
     >}}
 
 {{< part
         link = "bba-25hk2h4o"
         id = "BBa_25HK2H4O"
         name = "T25 - ssDNA-optimized-mCherry-binding_*Repebody* - 6xHis"
-        description = "The T25 fragment of adenylate cyclase fused to the ssDNA-optimized-mCherry-binding *Repebody*. When the *Repebody* binds mCherry fused to the other fragment (link part), the two subunits start a mechanism that indicates if the BACTH system is working. The His-Tag is for experimental validation."
+        description = "The T25 fragment of adenylate cyclase fused to the ssDNA-optimized-mCherry-binding *Repebody*. When the *Repebody* binds mCherry fused to the other fragment, the two subunits start a mechanism that indicates if the BACTH system is working. The His-Tag is for experimental validation."
     >}}
 
 {{< part
         link = "bba-25eo6bec"
         id = "BBa_25EO6BEC"
         name = "mCherry - HA - GGS3 - T18"
-        description = "The T18 fragment of adenylate cyclase fused to mCherry using a GGS3 - linker for increased flexibility. When the mCherry is bound by the *Repebody* fused to the other fragment (link part), the two subunits start a mechanism that indicates if the BACTH system is working. The HA-Tag is for experimental validation."
+        description = "The T18 fragment of adenylate cyclase fused to mCherry using a GGS3 - linker for increased flexibility. When the mCherry is bound by the *Repebody* fused to the other fragment, the two subunits start a mechanism that indicates if the BACTH system is working. The HA-Tag is for experimental validation."
     >}}
 
 {{< part
         link = "bba-25tahase"
         id = "BBa_25TAHASE"
         name = "mCherry - HA - T18"
-        description = "The T18 fragment of adenylate cyclase fused to mCherry. When the mCherry is bound by the *Repebody* fused to the other fragment (link part), the two subunits start a mechanism that indicates if the BACTH system is working. The HA-Tag is for experimental validation."
+        description = "The T18 fragment of adenylate cyclase fused to mCherry. When the mCherry is bound by the *Repebody* fused to the other fragment, the two subunits start a mechanism that indicates if the BACTH system is working. The HA-Tag is for experimental validation."
     >}}
 
 {{< part
         link = "bba-259sswc8"
         id = "BBa_259SSWC8"
         name = "EGFP - HA - GGS3 - T18"
-        description = "The T18 fragment of adenylate cyclase fused to EGFP using a GGS3 - linker for increased flexibility. The EGFP should not be bound by the *Repebody* fused to the other fragment (link part), so the two subunits aren’t able to interact and start the indicating mechanism. Therefore the part acts as a negative control for the BACTH system. The HA-Tag is for experimental validation."
+        description = "The T18 fragment of adenylate cyclase fused to EGFP using a GGS3 - linker for increased flexibility. The EGFP should not be bound by the *Repebody* fused to the other fragment, so the two subunits aren’t able to interact and start the indicating mechanism. Therefore the part acts as a negative control for the BACTH system. The HA-Tag is for experimental validation."
     >}}
 
 {{< part
         link = "bba-253i2ytc"
         id = "BBa_253I2YTC"
         name = "EGFP - HA - T18"
-        description = "The T18 fragment of adenylate cyclase fused to EGFP. The EGFP should not be bound by the *Repebody* fused to the other fragment (link part), so the two subunits aren’t able to interact and start the indicating mechanism. Therefore the part acts as a negative control for the BACTH system. The HA-Tag is for experimental validation."
+        description = "The T18 fragment of adenylate cyclase fused to EGFP. The EGFP should not be bound by the *Repebody* fused to the other fragment, so the two subunits aren’t able to interact and start the indicating mechanism. Therefore the part acts as a negative control for the BACTH system. The HA-Tag is for experimental validation."
     >}}
 
 {{< part
         link = "bba-2584yq8n"
         id = "BBa_2584YQ8N"
         name = "T18 - GGS3 - mCherry - HA"
-        description = "The T18 fragment of adenylate cyclase fused to mCherry using a GGS3 - linker for increased flexibility. When the mCherry is bound by the *Repebody* fused to the other fragment (link part), the two subunits start a mechanism that indicates if the BACTH system is working. The HA-Tag is for experimental validation."
+        description = "The T18 fragment of adenylate cyclase fused to mCherry using a GGS3 - linker for increased flexibility. When the mCherry is bound by the *Repebody* fused to the other fragment, the two subunits start a mechanism that indicates if the BACTH system is working. The HA-Tag is for experimental validation."
     >}}
 
 {{< part
         link = "bba-25ttpmrp"
         id = "BBa_25TTPMRP"
         name = "T18 - mCherry - HA"
-        description = "The T18 fragment of adenylate cyclase fused to mCherry. When the mCherry is bound by the *Repebody* fused to the other fragment (link part), the two subunits start a mechanism that indicates if the BACTH system is working. The HA-Tag is for experimental validation."
+        description = "The T18 fragment of adenylate cyclase fused to mCherry. When the mCherry is bound by the *Repebody* fused to the other fragment, the two subunits start a mechanism that indicates if the BACTH system is working. The HA-Tag is for experimental validation."
     >}}
 
 {{< part
         link = "bba-25v2yryf"
         id = "BBa_25V2YRYF"
         name = "T18 - GGS3 - EGFP - HA"
-        description = "The T18 fragment of adenylate cyclase fused to EGFP using a GGS3 - linker for increased flexibility. The EGFP should not be bound by the *Repebody* fused to the other fragment (link part), so the two subunits aren’t able to interact and start the indicating mechanism. Therefore the part acts as a negative control for the BACTH system. The HA-Tag is for experimental validation."
+        description = "The T18 fragment of adenylate cyclase fused to EGFP using a GGS3 - linker for increased flexibility. The EGFP should not be bound by the *Repebody* fused to the other fragment, so the two subunits aren’t able to interact and start the indicating mechanism. Therefore the part acts as a negative control for the BACTH system. The HA-Tag is for experimental validation."
     >}}
 
 {{< part
         link = "bba-25h5ooe1"
         id = "BBa_25H5OOE1"
         name = "T18 - EGFP - HA"
-        description = "The T18 fragment of adenylate cyclase fused to EGFP. The EGFP should not be bound by the *Repebody* fused to the other fragment (link part), so the two subunits aren’t able to interact and start the indicating mechanism. Therefore the part acts as a negative control for the BACTH system. The HA-Tag is for experimental validation."
+        description = "The T18 fragment of adenylate cyclase fused to EGFP. The EGFP should not be bound by the *Repebody* fused to the other fragment, so the two subunits aren’t able to interact and start the indicating mechanism. Therefore the part acts as a negative control for the BACTH system. The HA-Tag is for experimental validation."
     >}}
 
 {{< part
