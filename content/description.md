@@ -91,7 +91,7 @@ toc:
 
   In the following sections, we will explore the theoretical background of every part employed in the Concave system, how we imagine the toolbox to work, and how far we have come with our research. Furthermore, we will give an overview over potential applications of *Repebodies*.
 
-## *Repebodies* {#h2}
+## VLRs and *Repebodies* {#h2}
   Variable lymphocyte receptors (VLRs) play an essential role in the adaptive immune system of jawless vertebrates. VLRs are proteins with variable sequences that recognize and bind to antigens during the adaptive immune response. Each lymphocyte cell expresses one unique  VLR sequence, formed by gene rearrangement during cell maturation. These proteins are the evolutionary counterpart to antibodies and T-cell receptors <a class="ref" href="#repebodies-ref1">[8,</a><a class="ref" href="#repebodies-ref2">9]</a>.
 
   ### Structure of VLRs {#h2-1}
