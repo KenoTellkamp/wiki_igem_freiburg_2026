@@ -814,7 +814,7 @@ The results of these experiments, shown in Table 3, were inconclusive. Around tw
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/bacth/bacth-fix-j-4.svg"
 alt="reults of serial dilution"
-caption="**Figure 38**:  LB replica plates, with X-Gal (40µg/ml), IPTG (0.5 mM), ampicillin (100 µg/ml) and kanamycin (25 µg/ml), of the serial dilution from selected construct combinations after approximately 18 hours of incubation at 30° C. pKT25-ssDNA-modified-*Repebody*  (C-ssDNA-*Repebody*) / pKT25-unmodified-*Repebody* (C-unmodified-*Repebody*) co-transformed with pUT18C-mCherry (C-mCherry) were diluted using the respective *Repebody* construct co-transformed with pUT18-EGFP, as the negative control. The positive control (pKT25-zip + pUT18C-zip) were diluted with pKNT25 + pUT18, as the negative control. In addition to the diluted samples, undiluted test construct and negative controls were plated. 
+caption="**Figure 38**:  LB replica plates, with X-Gal (40µg/ml), IPTG (0.5 mM), ampicillin (100 µg/ml) and kanamycin (25 µg/ml), of the serial dilution from selected construct combinations after approximately 18 hours of incubation at 30° C. pKT25-ssDNA-modified-*Repebody*  (C-ssDNA-*Repebody*) / pKT25-unmodified-*Repebody* (C-unmodified-*Repebody*) co-transformed with pUT18C-mCherry (C-mCherry) were diluted using the respective *Repebody* construct co-transformed with pUT18-EGFP, as the negative control. The positive control (pKT25-zip + pUT18C-zip) were diluted with pKNT25 + pUT18, as the negative control. In addition to the diluted samples, undiluted test construct and negative controls were plated." 
 >}}
 
 <br></br>
