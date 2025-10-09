@@ -569,7 +569,9 @@ Despite not having conclusive results by the time of lab freeze, the next steps 
 ## BACTH {#h4}
 Early into the research about bacterial two hybrid systems, we started focusing on the [BACTH system](/freiburg/description/#h5-1). 
 The BACTH system is based on the adenylate cyclase of the pathogenic bacterium *Bordetella pertussis*. Normally, this enzyme catalyzes the formation of cAMP from ATP in human cells targeted by the bacterium <a class=”ref” href="#ref1">[1]</a>. However, this adenylate cyclase can be split into three parts, a haemolytic domain, which is not used in the BACTH system, the active site (T25 subunit) and a calmodulin binding site (T18 subunit). If the active site and the calmodulin binding site are brought in spatial proximity, the activity of the enzyme is restored. In the BACTH system, this is achieved by fusing interacting proteins to each subunit. If the subunits are able to interact, a bacterium without an endogenous adenylate cyclase can survive on minimal media with added maltose or lactose <a class=”ref” href="#ref2">[2]</a> <a class=”ref” href="#ref3">[3]</a>. 
-Further information can be found in the [BACTH background](/freiburg/description/#h5-1) section of our description page. 
+Additionally it is then able to cleave X-Gal resulting in a blue color of the colony. 
+Further information can be found in the [BACTH background](/freiburg/description/#h5-1) section of our description page.
+ 
  
 
 ### Qualitative BACTH assay using the unmodified-*Repebody* and the ssDNA-optimized-*Repebody* as well as mCherry as the target {#h4-1}
