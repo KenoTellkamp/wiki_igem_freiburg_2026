@@ -149,18 +149,10 @@ td.sequence {
 
 #table-caption {
     font-size: clamp(0.75rem, 1vw, 1rem);
-    line-height: 1;
+    line-height: 1.5;
     margin-bottom: 0.5rem;
     margin-top: 2rem;
 }
-
-#table-caption {
-    font-size: clamp(0.75rem, 1vw, 1rem);
-    line-height: 1;
-    margin-bottom: 0.5rem;
-    margin-top: 2rem;
-}
-
 
 /* Default settings for texts ands stuff */
 @font-face {
