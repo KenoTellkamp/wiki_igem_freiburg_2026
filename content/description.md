@@ -318,7 +318,7 @@ Advancements in TPD have demonstrated the transformative potential of event-driv
   3. [Plasmids with multiple retron cassettes](/freiburg/plasmid-design/#pms), for the production of the mutating ssDNAs. Multiple plasmids with retrons cassettes, causing different types of mutations (e.g. a cassette that mostly encodes for hydrophilic amino acids), can be included.  
   4. All parts of the selection system, that would be required in addition to the custom strain. This could include a second custom strain or additional plasmids.
 
-  The Concave toolbox could either be used by research labs to create their own custom *Repebodies*, or by companies specialised on developing a vast array of different *Repebodies*. 
+  The Concave toolbox could either be used by research labs to create their own custom *Repebodies*, or by companies specialized on developing a vast array of different *Repebodies*. 
   We also wanted to test a pre-existing application using *Repebodies*, targeted protein degradation (TPD). This approach involves using a molecule possessing an affinity for a target and for proteins involved in protein degradation. The basic principle is that this bispecific-molecule would connect a target to the degradation machinery of a cell, causing it to selectively be degraded <a class=”ref” href="#overview-ref7">[7]</a>. We intended to employ this principle by using the *Repebody* as the component of the bispecific molecule binding the target, mCherry.
 
 ### Where we are at {#h6-2}
