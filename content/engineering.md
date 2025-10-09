@@ -256,9 +256,9 @@ We began our binding studies by focusing on the GFP-binding protein (GBP), a wel
 
 
   {{< figure
-  src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/overlays/6overlays-engcycle.webp"
+  src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/overlaysbfpbottom-letters.avif"
   alt="Overlay of gel filtration chromatograms recorded at the emission maxima of fluorescent proteins."
-  caption="**Figure 9:** Overlay of gel filtration chromatograms recorded at the emission maxima of fluorescent proteins. The black trace represents fluorescent protein alone, while the coloured trace shows the mixture of *Repebody* variant and fluorescent protein (2:1 molar ratio). Only the mixture with mCherry exhibits an earlier elution peak, indicating complex formation. "
+  caption="**Figure 9:** Overlay of gel filtration chromatograms recorded at the emission maxima of mCherry (578 nm), EGFP (488 nm) and mTagBFP2 (399 nm). The black trace represents each fluorescent protein alone, while the coloured trace shows the mixture of ssDNA-*Repebody* (A, C, E) or unmodified-*Repebody* (B, D, F)  with fluorescent protein (2:1 molar ratio). The mixtures with mCherry both exhibit an earlier elution peak, indicating complex formation. EGFP and mTagBFP2 do not show this behaviour."
   >}}
 
 
@@ -452,7 +452,7 @@ caption="**Figure 14:** Cell lysates of native (A) and denatured (B) mCherry-HA 
 ### Cycle 4: Measuring gene mutation rates instead of PCR/qPCR readout {#h5-4}
 {{< eng-slider-container title="Measurement" >}}
 {{< eng-slide stage="Design" >}}
-  In order to measure the rate of mutations, we attempted to use both qPCR and colony PCR, in order to verify the recombination of a retron-generated ssDNA with our primer binding site. For these experiments, we used pMS366-ret and pMS366-RiboJ-ret as both retron source and mutation target. For our PCR reactions, we used two sets of primers, one that binds to the retron target site, and the other binding to an unrelated region of DNA, which we used as a reference signal.
+  In order to measure the rate of mutations and verify the recombination of a retron-generated ssDNA with our primer binding site, we attempted to use both qPCR and colony PCR. For these experiments, we used pMS366-ret and pMS366-RiboJ-ret as both retron source and mutation target. For our PCR reactions, we used two sets of primers, one that binds to the retron target site, and the other binding to an unrelated region of DNA, which we used as a reference signal.
 {{< /eng-slide >}}
 
 {{< eng-slide stage="Build" >}}
