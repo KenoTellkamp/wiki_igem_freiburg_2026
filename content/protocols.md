@@ -185,6 +185,7 @@ button-id="pei-transfection" >}}
 
 {{< protocol-content 
 name="Cell preparation for FACS and WB" 
+id="cell-preparation-for-facs"
 button-id="cell-preparation-for-facs-and-wb" >}}
 {{< pdf name="tpd/general/cell-preparation-for-facs-and-wb">}}
 
