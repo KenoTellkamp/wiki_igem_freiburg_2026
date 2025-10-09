@@ -13,7 +13,7 @@ toc:
   - id: "h1"
     text: "Overview"
   - id: "h2"
-    text: <i>Repebodies</i>
+    text: <p>VLRs and <i>Repebodies</i></p>
     subpoints:
       - id: "h2-1"
         text: "Structure"
