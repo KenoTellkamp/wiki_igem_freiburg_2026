@@ -57,7 +57,7 @@ js: "team-members.js"
         Name="Jan Oliver" 
         src="https://static.igem.wiki/teams/5672/membersintroduction/introductionpictures/jan-o.webp" 
         questions="Why did you join iGEM?/What's your favorite way to procrastinate?" 
-        answers="Because I had time and it's interesting, plus I like synthetic biology/idk, I'll anwer this later" 
+        answers="Because I had time and it's interesting, plus I like synthetic biology/idk, I'll answer this later" 
         Zoom="1.6" >}}
         {{< member-introduction-right 
         Name="Keno Tellkamp" 
