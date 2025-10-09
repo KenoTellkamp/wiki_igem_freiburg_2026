@@ -451,13 +451,13 @@ Initially, it was our intention to use diluted pMS366 overnight culture as a tem
 Miniprepped DNA provided consistent results (Figure 27). 
 
 {{< figure
-src="https://static.igem.wiki/teams/5672/figures/retrons/pms-366-standard-curve-from-liquid-culturecurves.svg"
+src="https://static.igem.wiki/teams/5672/figures/retrons/standard-curve-from-pms-366-liquid-culturecurves.svg"
 alt=""
 caption="**Figure 26**: Differences in mean Ct values by differing amplification of q:mut (qT, mutation detecting primer pair) and q:ref (qR, reference primer pair) amplifying resuspended bacterial culture containing pMS_366 in different dilutions."
 >}}
 
 {{< figure
-src="https://static.igem.wiki/teams/5672/figures/retrons/pms-366-standard-curve-from-miniprepcurves.svg"
+src="https://static.igem.wiki/teams/5672/figures/retrons/standard-curve-from-pms-366-miniprepcurves.svg"
 alt=""
 caption="**Figure 27**: Differences in mean Ct values by differing amplification of q:mut (qT, mutation detecting primer pair) and q:ref (qR, reference primer pair) amplifying miniprepped pMS_366 sample"
 >}}
