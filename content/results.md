@@ -110,8 +110,8 @@ This indicates that the [ssDNA modification](https://registry.igem.org/parts/bba
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/sds-page/pet303-srb-urb-testexp.webp"
-alt="Western blot of soluble fraction of ssDNA-*Repebody* and unmod-*Repebody* expressed in *E. coli* BL21 (DE3) cells."
-caption="**Figure 5**: Western blot of soluble fraction of ssDNA-*Repebody* and unmod-*Repebody* expressed in *E. coli* BL21 (DE3) cells. Detection was performed with an anti-His antibody."
+alt="Western blot of soluble fraction of ssDNA-*Repebody* and unmodified-*Repebody* expressed in *E. coli* BL21 (DE3) cells."
+caption="**Figure 5**: Western blot of soluble fraction of ssDNA-*Repebody* and unmodified-*Repebody* expressed in *E. coli* BL21 (DE3) cells. Detection was performed with an anti-His antibody."
 >}}
 
 ###### Expression in pCDF-DuetIso backbone
