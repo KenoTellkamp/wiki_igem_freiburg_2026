@@ -707,7 +707,7 @@ pKT25-ssDNA-optimized-<i>Repebody</i> (C-ssDNA-<i>Repebdy</i>), were co-transfor
 
 <p id="table-caption">
 <strong>Table 2:</strong> Results of the BACTH assays of the general controls. pKNT25-unmodified-<i>Repebdy</i> (N-unmodified-<i>Repebdy</i>) pKT25-unmodified-<i>Repebdy</i> (C-unmodified-<i>Repebdy</i>), pKNT25-ssDNA-optimized-<i>Repebdy</i> (N-ssDNA-<i>Repebdy</i>),
-pKT25-ssDNA-optimized-<i>Repebdy</i> (C-ssDNA-<i>Repebdy</i>), pUT18-mCherry (N-mCherry), pUT18-EGFP (N-EGFP), pUT18C-mCherry (C-mCherry) and pUT18C-EGFP (C-EGFP), were co-transformed with pUT18C, pUT18, pKNT25 or pKNT25. A positive control with pKT25-zip and pUT18C-zip was made. ‘/’ suggests that no assay was performed with this combination.
+pKT25-ssDNA-optimized-<i>Repebdy</i> (C-ssDNA-<i>Repebdy</i>), pUT18-mCherry (N-mCherry), pUT18-EGFP (N-EGFP), pUT18C-mCherry (C-mCherry) and pUT18C-EGFP (C-EGFP), were co-transformed with pUT18, pKNT25 or pKNT25. A positive control with pKT25-zip and pUT18C-zip was made. ‘/’ suggests that no assay was performed with this combination.
 </p>
 <table>
 	<tr>
