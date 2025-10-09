@@ -2,7 +2,10 @@
   position: relative;
   background: #edffff; 
   border-radius: 1vh; 
-  padding: 1vh;
+  padding-left: 1vw;
+  padding-right: 1vw;
+  padding-top: 0.8vh;
+  padding-bottom: 1vh;
 }
 
 .arrow-up {

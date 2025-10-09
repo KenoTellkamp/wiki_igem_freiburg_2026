@@ -554,7 +554,7 @@ button-id="buffers-and-media-list" >}}
         number = "pIG25-108"
         name = "pET303_anti-mCh-Rb-6xHis"
         backbone = "pET303"
-        insert = "anti-mCherry-Repebody-6xHis"
+        insert = "anti-mCherry-*Repebody*-6xHis"
         resistance = "Amp"
     >}}
 
@@ -562,7 +562,7 @@ button-id="buffers-and-media-list" >}}
         number = "pIG25-109"
         name = "pET303_unmod_anti-mCh-Rb-6xHis"
         backbone = "pET303"
-        insert = "unmodified_anti-mCherry-Repebody-6xHis"
+        insert = "unmodified_anti-mCherry-*Repebody*-6xHis"
         resistance = "Amp"
     >}}
 
@@ -586,7 +586,7 @@ button-id="buffers-and-media-list" >}}
         number = "pIG25-112"
         name = "pCDFDuet_anti-mCh-Rb-6xHis"
         backbone = "pCDFDuet-1"
-        insert = "anti-mCherry-Repebody-6xHis"
+        insert = "anti-mCherry-*Repebody*-6xHis"
         resistance = "Spec"
     >}}
 
@@ -594,7 +594,7 @@ button-id="buffers-and-media-list" >}}
         number = "pIG25-113"
         name = "pCDFDuet_anti-mCh-Rb-6xHis_mCherry-HA"
         backbone = "pCDFDuet-1"
-        insert = "anti-mCherry-Repebody-6xHis (MCS1), mCherry-HA (MCS2)"
+        insert = "anti-mCherry-*Repebody*-6xHis (MCS1), mCherry-HA (MCS2)"
         resistance = "Spec"
     >}}
 
@@ -602,7 +602,7 @@ button-id="buffers-and-media-list" >}}
         number = "pIG25-114"
         name = "pCDFDuet_anti-mCh-Rb-6xHis_EGFP-HA"
         backbone = "pCDFDuet-1"
-        insert = "anti-mCherry-Repebody-6xHis (MCS1), EGFP-HA (MCS2)"
+        insert = "anti-mCherry-*Repebody*-6xHis (MCS1), EGFP-HA (MCS2)"
         resistance = "Spec"
     >}}
 
@@ -610,7 +610,7 @@ button-id="buffers-and-media-list" >}}
         number = "pIG25-115"
         name = "pCDFDuet_unmod_anti-mCh-Rb-6xHis"
         backbone = "pCDFDuet-1"
-        insert = "unmodified_anti-mCherry-Repebody-6xHis (MCS1)"
+        insert = "unmodified_anti-mCherry-*Repebody*-6xHis (MCS1)"
         resistance = "Spec"
     >}}
 
@@ -618,7 +618,7 @@ button-id="buffers-and-media-list" >}}
         number = "pIG25-116"
         name = "pCDFDuet_unmod_anti-mCh-Rb-6xHis_mCherry-HA"
         backbone = "pCDFDuet-1"
-        insert = "unmodified_anti-mCherry-Repebody-6xHis (MCS1), mCherry-HA (MCS2)"
+        insert = "unmodified_anti-mCherry-*Repebody*-6xHis (MCS1), mCherry-HA (MCS2)"
         resistance = "Spec"
     >}}
 
@@ -626,7 +626,7 @@ button-id="buffers-and-media-list" >}}
         number = "pIG25-117"
         name = "pCDFDuet_unmod_anti-mCh-Rb-6xHis_EGFP-HA"
         backbone = "pCDFDuet-1"
-        insert = "unmodified_anti-mCherry-Repebody-6xHis (MCS1), EGFP-HA (MCS2)"
+        insert = "unmodified_anti-mCherry-*Repebody*-6xHis (MCS1), EGFP-HA (MCS2)"
         resistance = "Spec"
     >}}
 
@@ -866,7 +866,7 @@ button-id="buffers-and-media-list" >}}
         number = "plG25-147"
         name = "pKNT25-unmodified-repebody-6xHis"
         backbone = "pKNT25"
-        insert = "unmodified-mCherry-bindig-Repebody with 6xHis"
+        insert = "unmodified-mCherry-bindig-*Repebody* with 6xHis"
         resistance = "Kan"
     >}}
 
@@ -874,7 +874,7 @@ button-id="buffers-and-media-list" >}}
         number = "plG25-148"
         name = "pKNT25-unmodified-repebody-6xHis-GGS3"
         backbone = "pKNT25"
-        insert = "unmodified-mCherry-bindig-Repebody with 6xHis and GGS3 linker"
+        insert = "unmodified-mCherry-bindig-*Repebody* with 6xHis and GGS3 linker"
         resistance = "Kan"
     >}}
 
@@ -882,7 +882,7 @@ button-id="buffers-and-media-list" >}}
         number = "plG25-149"
         name = "pKT25-unmodified-repebody-6xHis"
         backbone = "pKT25"
-        insert = "unmodified-mCherry-bindig-Repebody with 6xHis"
+        insert = "unmodified-mCherry-bindig-*Repebody* with 6xHis"
         resistance = "Kan"
     >}}
 
@@ -890,7 +890,7 @@ button-id="buffers-and-media-list" >}}
         number = "plG25-150"
         name = "pKT25-unmodified-repebody-6xHis-GGS3"
         backbone = "pKT25"
-        insert = "unmodified-mCherry-bindig-Repebody with 6xHis and GGS3 linker"
+        insert = "unmodified-mCherry-bindig-*Repebody* with 6xHis and GGS3 linker"
         resistance = "Kan"
     >}}
 
@@ -898,7 +898,7 @@ button-id="buffers-and-media-list" >}}
         number = "plG25-151"
         name = "pKNT25-ssDNA-optimized-repebody-6xHis"
         backbone = "pKNT25"
-        insert = "ssDNA-optimized-mCherry-bindig-Repebody with 6xHis"
+        insert = "ssDNA-optimized-mCherry-bindig-*Repebody* with 6xHis"
         resistance = "Kan"
     >}}
 
@@ -906,7 +906,7 @@ button-id="buffers-and-media-list" >}}
         number = "plG25-152"
         name = "pKNT25-ssDNA-optimized-repebody-6xHis-GGS3"
         backbone = "pKNT25"
-        insert = "ssDNA-optimized-mCherry-bindig-Repebody with 6xHis and GGS3 linker"
+        insert = "ssDNA-optimized-mCherry-bindig-*Repebody* with 6xHis and GGS3 linker"
         resistance = "Kan"
     >}}
 
@@ -914,7 +914,7 @@ button-id="buffers-and-media-list" >}}
         number = "plG25-153"
         name = "pKT25-ssDNA-optimized-repebody-6xHis"
         backbone = "pKT25"
-        insert = "ssDNA-optimized-mCherry-bindig-Repebody with 6xHis"
+        insert = "ssDNA-optimized-mCherry-bindig-*Repebody* with 6xHis"
         resistance = "Kan"
     >}}
 
@@ -922,7 +922,7 @@ button-id="buffers-and-media-list" >}}
         number = "plG25-154"
         name = "pKT25-ssDNA-optimized-repebody-6xHis-GGS3"
         backbone = "pKT25"
-        insert = "ssDNA-optimized-mCherry-bindig-Repebody with 6xHis and GGS3 linker"
+        insert = "ssDNA-optimized-mCherry-bindig-*Repebody* with 6xHis and GGS3 linker"
         resistance = "Kan"
     >}}
 
