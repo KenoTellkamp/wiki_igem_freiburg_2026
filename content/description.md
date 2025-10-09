@@ -200,7 +200,7 @@ For our project, this means that large libraries of [*Repebody*](/freiburg/descr
 
   The BACTH system uses only the catalytic domain and the calmodulin-binding site of the adenylate cyclase. The hemolytic domain of the toxin is excluded. It was discovered that the catalytic and calmodulin binding sites, also called T25 and T18 respectively, can be separated into two inactive subunits, inactivating the adenylate cyclase. If both subunits are put in close proximity the enzymatic activity is restored. The BACTH system takes advantage of this by fusing the two subunits to proteins of interest. If the proteins, also called ‘prey’ and ‘bait’, interact, functional complementation occurs and the adenylate cyclase synthesizes cAMP from ATP <a class="ref" href="#selection-ref2">[33]</a>.
 
-  In *E. coli*, cAMP can bind to the cAMP receptor protein (CRP), also known as catabolite activator protein (CAP). The cAMP-CRP complex can bind to specific DNA sequences and act as a transcription activator <a class="ref" href="#selection-ref3">[34]</a>. Among other processes, the cAMP-CRP complex can also activate the lactose and maltose operons, allowing for these sugars to be metabolized <a class="ref" href="#selection-ref2">[33]</a>. Therefore, one can monitor protein-protein interactions by assessing the ability of engineered E. coli cells, lacking their native adenylate cyclase, to metabolize sugars such as lactose or maltose.
+  In *E. coli*, cAMP can bind to the cAMP receptor protein (CRP), also known as catabolite activator protein (CAP). The cAMP-CRP complex can bind to specific DNA sequences and act as a transcription activator <a class="ref" href="#selection-ref3">[34]</a>. Among other processes, the cAMP-CRP complex can also activate the lactose and maltose operons, allowing for these sugars to be metabolized <a class="ref" href="#selection-ref2">[33]</a>. Therefore, one can monitor protein-protein interactions by assessing the ability of engineered *E. coli* cells, lacking their native adenylate cyclase, to metabolize sugars such as lactose or maltose.
 
   {{< figure 
   src="https://static.igem.wiki/teams/5672/figures/bacth/two-hybrid-system.svg" 
@@ -441,7 +441,7 @@ Advancements in TPD have demonstrated the transformative potential of event-driv
 
 [37] <a class="ref" name="selection-ref6"></a> X-Gal 1 g | Buy Online | Thermo ScientificTM | thermofisher.com. (n.d.). https://www.thermofisher.com/order/catalog/product/de/en/R0404
 
-[38] <a class="ref" name="selection-ref7"></a> Mary Aubry, Wei-An Wang, Yohan Guyodo, Eugénia Delacou, Jean-Michel Guigner, Olivier Espeli, Alice Lebreton, François Guyot, and Zoher Gueroui. Engineering E. coli for Magnetic Control and the Spatial Localization of Functions. ACS Synthetic Biology 2020 9 (11), 3030-3041. https://doi.org/10.1021/acssynbio.0c00286 
+[38] <a class="ref" name="selection-ref7"></a> Mary Aubry, Wei-An Wang, Yohan Guyodo, Eugénia Delacou, Jean-Michel Guigner, Olivier Espeli, Alice Lebreton, François Guyot, and Zoher Gueroui. Engineering *E. coli* for Magnetic Control and the Spatial Localization of Functions. ACS Synthetic Biology 2020 9 (11), 3030-3041. https://doi.org/10.1021/acssynbio.0c00286 
 
 [39] <a class="ref" name="selection-ref8"></a> Honarmand Ebrahimi, K., Hagedoorn, PL., Jongejan, J.A. et al. Catalysis of iron core formation in Pyrococcus furiosus ferritin. J Biol Inorg Chem 14, 1265–1274 (2009). https://doi.org/10.1007/s00775-009-0571-z
 
