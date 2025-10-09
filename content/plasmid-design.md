@@ -29,13 +29,13 @@ js: "plasmid-design.js"
   {{< pd-carousel-item  
   Title="Backbone"
   img="https://static.igem.wiki/teams/5672/figures/plasmids/pet303-ssdna-rb-his.svg"
-  Plasmid-name="pIG25-108"
+  Plasmid-name="pIG25-103"
   href="/freiburg/protocols/#h2-2" >}}
   This plasmid was created for the characterization of our [ssDNA optimized mCherry-binding *Repebody*](https://registry.igem.org/parts/bba-25iqcj3b). It was designed to inducibly express the ssDNA optimized *Repebody* along with a [6xHis-tag](https://registry.igem.org/parts/bba-k4790077). For this, we used a pET303 bacterial expression backbone. It contains an AmpR gene, encoding for beta-lactamase, which confers resistance to ampicillin. This is used to select transformed bacteria in the lab. The gene of interest is expressed using a T7 promoter and terminator, transcribed by the T7 polymerase. It is regulated by the lactose controlled operon lacO, with the inhibitor protein being expressed by the gene lacI. The backbone also contains a ribosome binding site (RBS), needed for translation of the encoded protein We are expressing this plasmid in the *Escherichia coli* strain BL21 (DE3), which contains a T7 polymerase also controlled by a lactose operon. This way, the gene of interest is only transcribed after induction of the bacterial culture with Isopropyl-β-D-thiogalactopyranoside (IPTG).
   {{< /pd-carousel-item>}}
 
   {{< pd-carousel-item  
-  Title="ssDNA optimized mCherry-binding *Repebody*-6xHis"
+  Title="ssDNA-optimized-mCherry-binding Repebody-6xHis"
   img="https://static.igem.wiki/teams/5672/figures/plasmids/pet303-ssdna-rb-his.svg"
   Plasmid-name="pIG25-108"
   href="/freiburg/protocols/#h2-2" >}}
@@ -53,7 +53,7 @@ js: "plasmid-design.js"
   {{< /pd-carousel-item>}}
 
   {{< pd-carousel-item  
-  Title="ssDNA optimized mCherry-binding *Repebody*-6xHis, mCherry-HA"
+  Title="ssDNA-optimized-mCherry-binding Repebody-6xHis, mCherry-HA"
   img="https://static.igem.wiki/teams/5672/figures/plasmids/pcdfduet-ssdna-mch.svg"
   Plasmid-name="pIG-113"
   href="/freiburg/protocols/#h2-2" >}}
