@@ -30,7 +30,7 @@ We hope it serves as a practical resource for fellow iGEMers, a guide on what no
 #### How to (not) kill your cells - a beginners guide to cell culture.
 
 {{< pdf-contribution
-link="https://static.igem.wiki/teams/5672/contribution/how-to-not-kill-your-cells.pdf"
+link="https://static.igem.wiki/teams/5672/contribution/3-how-to-not-kill-your-cells-pdf.pdf"
 >}}
 {{< /pdf-contribution >}}
 
