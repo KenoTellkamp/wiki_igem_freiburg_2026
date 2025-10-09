@@ -51,11 +51,11 @@ toc:
 ---
 
 ## *Repebody* characterization {#h2}
-Here we present the results characterizing the expression and binding of the original, unmodified mCherry-binding *Repebody* [BBa_25X0LA8K](https://registry.igem.org/parts/bba-25x0la8k) and our engineered derivative of it, [BBa_25IQCJ3B](https://registry.igem.org/parts/bba-25iqcj3b), the ssDNA optimized mCherry-binding *Repebody*. Various different methods and experimental setups were used to analyze their behaviours with emphasis being put on reliable soluble expression in *E. coli* Bl21 (DE3) cells and binding specificity. 
+Here we present the results characterizing the expression and binding of the original, unmodified mCherry-binding *Repebody* [BBa_25X0LA8K](https://registry.igem.org/parts/bba-25x0la8k) and our engineered derivative of it, [BBa_25IQCJ3B](https://registry.igem.org/parts/bba-25iqcj3b), the ssDNA optimized mCherry-binding *Repebody*. Various different methods and experimental setups were used to analyze their behaviours with emphasis being put on reliable soluble expression in *E. coli* BL21 (DE3) cells and binding specificity. 
 
 ### Expression {#h2-1}
 ##### Aim
-Determine optimal IPTG concentration and temperature for expression of the ssDNA optimized mCherry-binding *Repebody*, compare it to expression of unmodified mCherry-binding *Repebody* using *E. coli* Bl21 (DE3) cells.
+Determine optimal IPTG concentration and temperature for expression of the ssDNA optimized mCherry-binding *Repebody*, compare it to expression of unmodified mCherry-binding *Repebody* using *E. coli* BL21 (DE3) cells.
 The *Repebody* was cloned into the plasmid backbones pET303 and pCDF-DuetIso.
 
 ##### Experimental design
@@ -201,7 +201,7 @@ As a result, the following [plasmids](/freiburg/protocols#h2-2) were used in sub
 <li>pIG25-01: pET303_EGFP-TEV-10xHis</li>
 </ul>
 
-*E. coli* Bl21 (DE3) cells were used for expression, the soluble fractions were obtained via sonication and centrifugation. For pIG25-15 and pIG25-01, the bacteria were cultivated in 800 ml total culture volume. After sonication and centrifugation, soluble fractions were purified via immobilized metal affinity chromatography (IMAC) and gel filtration (this purification was done by our secondary PI, Dr. Salavei, as was every gel filtration shown by us). With large volumes of highly pure samples, the concentration was measured via nanodrop, and the fluorescence for each concentration in a dilution series was measured via a plate reader (Figures 10 and 11). This approach provides a specific range of fluorescence intensity, in which we can determine the concentration of fluorescing proteins with reasonable accuracy.
+*E. coli* BL21 (DE3) cells were used for expression, the soluble fractions were obtained via sonication and centrifugation. For pIG25-15 and pIG25-01, the bacteria were cultivated in 800 ml total culture volume. After sonication and centrifugation, soluble fractions were purified via immobilized metal affinity chromatography (IMAC) and gel filtration (this purification was done by our secondary PI, Dr. Salavei, as was every gel filtration shown by us). With large volumes of highly pure samples, the concentration was measured via nanodrop, and the fluorescence for each concentration in a dilution series was measured via a plate reader (Figures 10 and 11). This approach provides a specific range of fluorescence intensity, in which we can determine the concentration of fluorescing proteins with reasonable accuracy.
 
 ##### Results {#fluorstand}
 
