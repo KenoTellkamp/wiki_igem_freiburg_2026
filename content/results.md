@@ -596,7 +596,7 @@ alt="qualitative assay figure"
 caption="**Figure 36**: Selection of M63/Maltose plates used in BACTH essay after 48 hours of incubation at 30° C.  Only a single sample of the controls was plated. (A) Plate with triplicates of pKT25-unmodified-*Repebody* + pUT18C-mCherry (6) / pUT18C-eGFP (6n) and respective controls. (B) Plate with triplicates of pKT25-unmodified-*Repebody*-(GGS)3 + pUT18C-mCherry-(GGS)3 (8) / pUT18C-eGFP-(GGS)3 (8n) and respective controls. (C) Plate with triplicates of pKT25-ssDNA-optimized-*Repebody* + pUT18C-mCherry (14)  / pUT18C-eGFP (14n) and respective controls. (D) Plate with triplicates of pKT25-ssDNA-optimized-*Repebody*-(GGS)3 + pUT18C-mCherry-(GGS)3 / pUT18C-eGFP-(GGS)3 and respective controls. (E) sample A: control with different *Repebody*; sample B: control with different *Repebody*; sample C: pKNT25 + pUT18-mCherry; sample D: pKNT25 + pUT18C-mCherry; sample E: pKT25 + pUT18-eGFP; sample F: pKT25 + pUT18C-eGFP; sample G: pKNT25-ssDNA-optimized-*Repebody* + pUT18; sample H: pKT25-ssDNA-optimized-*Repebody* + pUT18; sample pos.: T18 and T25 with leucine zipper; sample neg.: plasmids with T25 and T18 sub units, without *Repebody* or mCherry."
 >}}
 
-The results of the BACTH assay are summarized in table 1: 
+The results of the BACTH assay are summarized in Table 1: 
 
 <p id="table-caption">
 <strong>Table 1:</strong> Results of the BACTH assays. pKNT25-unmodified-<i>Repebody</i> (N-unmodified-<i>Repebody</i>) pKT25-unmodified-<i>Repebody</i> (C-unmodified-<i>Repebody</i>), pKNT25-ssDNA-optimized-<i>Repebody</i> (N-ssDNA-<i>Repebdy</i>) and
@@ -762,7 +762,7 @@ pKT25-ssDNA-optimized-<i>Repebdy</i> (C-ssDNA-<i>Repebdy</i>), pUT18-mCherry (N-
 
 ##### Conclusion
 The results suggest that the combination of *Repebody* and mCherry fusion proteins could reconstitute adenylate cyclase activity, as seen in blue colonies. Such reconstitution was not observed with *Repebody* and eGFP pairs. 
-Interestingly, there is no clear trend indicating which combination yields better results. Incorporation of (GGS)3 linker does also not appear to affect the interaction efficiency. It is possible that the increased flexibility of the fusion proteins through a linker does not facilitate the interaction between the subunits, or that the (GGS)3 linker lacks the necessary length to influence the interaction capability. Both *Repebodies* appear to be functional, yet the ssDNA-optimized-*Repebody* seems to work better than the unmodified one, as more assays using it yield positive results (see table 2).
+Interestingly, there is no clear trend indicating which combination yields better results. Incorporation of (GGS)3 linker does also not appear to affect the interaction efficiency. It is possible that the increased flexibility of the fusion proteins through a linker does not facilitate the interaction between the subunits, or that the (GGS)3 linker lacks the necessary length to influence the interaction capability. Both *Repebodies* appear to be functional, yet the ssDNA-optimized-*Repebody* seems to work better than the unmodified one, as more assays using it yield positive results (see Table 1).
 
 Surprisingly, certain combinations yield positive results with the ssDNA-optimized-*Repebody*, but produce negative results with the unmodified variant. These combinations require more investigation and experiments to determine the reason for our results. Possible causes might be varying expression of the constructs, protein folding efficiency,  systematic error in the experiment or other unknown issues. 
 
@@ -779,7 +779,7 @@ We decided to use two construct combinations for the dot blot that had been show
 Overnight cultures (50 mL) from the same colonies used in the BACTH assay were lysed. The cell lysate was spotted  onto two membranes. One membrane was probed with anti-His antibodies, the other with anti-HA antibodies. Detection was performed with an HRP-linked secondary antibody. 
 
 ##### Results
-Signals were detected for all samples on both anti-HA (Figure 37) and anti-His blots (Table 3), except for the negative control, which confirmed the expression of the target and *Repebody* fusion proteins. However, the combinations containing eGFP appeared weaker compared to their mCherry counterparts. As expected, negative controls remained undetectable, thus confirming the specificity of the antibody signals and indicating no background expression.
+Signals were detected for all samples on both anti-HA and anti-His blots (Figure 37), except for the negative control, which confirmed the expression of the target and *Repebody* fusion proteins. However, the combinations containing eGFP appeared weaker compared to their mCherry counterparts. As expected, negative controls remained undetectable, thus confirming the specificity of the antibody signals and indicating no background expression.
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/bacth/results-figure-2.webp"
@@ -804,17 +804,12 @@ After demonstrating that the BACTH system is able to detect the interaction betw
 We used the same construct combination and cultures as in the dot blot experiment. The OD 600 of every culture was measured and then diluted to OD600 = 1. Then the *Repebody*-mCherry combinations were serially diluted until a ratio of 1:1,000,000 (*Repebody*-mCherry : *Repebody*-eGFP) was reached. The same was done with the positive BACTH control, which was diluted in the negative control. In addition to these dilutions, an undiluted sample and a negative control were included. All samples were then plated on M63/maltose plates containing ampicillin and kanamycin. These plates were kept at 30°C for around 60 hours. The plates were then replicated onto LB plates with X-Gal and IPTG, using autoclaved cotton velvet and a custom made rig. The LB plates were incubated at 30° C overnight. We expected a lot of blue colonies to appear on the plates with the undiluted functional *Repebody*-mCherry combination, with less blue colonies with increasing dilution. We anticipated not seeing any white colonies, since bacteria without a functional BACTH system would starve on the minimal media plates, due to their inability to use maltose as an energy source.
 
 ##### Results
-The results of these experiments, shown in Table 3, were inconclusive. Around two-thirds of the plates show blue colonies. Unexpectedly, many plates also had white colonies. Furthermore, some negative control plates showed blue colonies despite lacking positive interaction constructs. 
-
-
-<p id="table-caption">
-<strong>Table 3:</strong>  LB replica plates, with X-Gal (40µg/ml), IPTG (0.5 mM), ampicillin (100 µg/ml) and kanamycin (25 µg/ml), of the serial dilution from selected construct combinations after approximately 18 hours of incubation at 30° C. pKT25-unmodified-<i>Repebdy</i> (C-unmodified-<i>Repebdy</i>), pKT25-ssDNA-modified-<i>Repebdy</i>  (C-ssDNA-<i>Repebdy</i>), pUT18-mCherry (C-mCherry), pUT18-EGFP (C-EGFP) were used. As well as the positive control with a leucine zipper and the negative control.
-</p>
+The results of these experiments, shown in Figure 38, were inconclusive. Around two-thirds of the plates show blue colonies. Unexpectedly, many plates also had white colonies. Furthermore, some negative control plates showed blue colonies despite lacking positive interaction constructs. 
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/bacth/bacth-fix-j-4.svg"
 alt="reults of serial dilution"
-caption="**Figure 38**:  LB replica plates, with X-Gal (40µg/ml), IPTG (0.5 mM), ampicillin (100 µg/ml) and kanamycin (25 µg/ml), of the serial dilution from selected construct combinations after approximately 18 hours of incubation at 30° C. pKT25-ssDNA-modified-*Repebody*  (C-ssDNA-*Repebody*) / pKT25-unmodified-*Repebody* (C-unmodified-*Repebody*) co-transformed with pUT18C-mCherry (C-mCherry) were diluted using the respective *Repebody* construct co-transformed with pUT18-EGFP, as the negative control. The positive control (pKT25-zip + pUT18C-zip) were diluted with pKNT25 + pUT18, as the negative control. In addition to the diluted samples, undiluted test construct and negative controls were plated." 
+caption="**Figure 38**:  LB replica plates, with X-Gal (40µg/ml), IPTG (0.5 mM), ampicillin (100 µg/ml) and kanamycin (25 µg/ml), of the serial dilution from selected construct combinations after approximately 18 hours of incubation at 30° C. pKT25-ssDNA-modified-*Repebody*  (C-ssDNA-*Repebody*) / pKT25-unmodified-*Repebody* (C-unmodified-*Repebody*) co-transformed with pUT18C-mCherry (C-mCherry) were diluted using the respective *Repebody* construct co-transformed with pUT18-EGFP, as the negative control. The positive control (pKT25-zip + pUT18C-zip) were diluted with pKNT25 + pUT18, as the negative control. In addition to the diluted samples, undiluted test construct and negative controls were plated. X-Gal and IPTG were forgotten on the plates pKT25-zip + pUT18C-zip 1:10000 and C-unmodified-*Repebody* + C-mCherry 1:100." 
 >}}
 
 <br></br>
