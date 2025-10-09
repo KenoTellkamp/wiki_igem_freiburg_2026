@@ -65,23 +65,25 @@ Each cycle followed the design–build–test–learn framework, allowing us to 
 {{< eng-slider-container title="Concave">}}
     {{< eng-slide stage="Design">}}
   At the core of Concave is the idea to create a simple and accessible toolbox that allows scientists to design a protein binder matching their specific needs.
-  To make this development process cheap and time effective, we wanted to establish a system that autonomously creates a vast library of various protein binders and screens that library for the binder with the best affinity to a protein of interest. [*Repebodies*](/freiburg/description/#h3), whose binding affinity is conveyed by leucine-rich repeat modules <a class="ref" href="#ref3">[3,</a><a class="ref" href="#ref4">4]</a>, are the optimal choice. They are designed to be easily expressed in bacteria, which makes their production less expensive and they are compatible with our chosen diversification method. We wanted to employ a mutation system based on [retrons](/freiburg/description/#h4) to continuously mutate the *Repebodies* *in vivo* until the selection system recognizes the ideal one.
-  As a first step we decided to test the binding specificity of a mCherry-binding-*Repebody* <a class="ref" href="#ref5">[5]</a>. To confirm this interaction, we performed pulldowns, gel filtrations and a Far-Western blot.
+To make this development process cheap and time effective, we wanted to establish a system that autonomously creates a vast library of various protein binders and screens that library for the binder with the best affinity to a protein of interest. [*Repebodies*](/freiburg/description/#h2), whose binding affinity is conveyed by leucine-rich repeat modules <a class="ref" href="#ref3">[3,</a><a class="ref" href="#ref4">4]</a>, are the optimal choice. They are designed to be easily expressed in bacteria, which makes their production less expensive and they are compatible with our chosen diversification method. We wanted to employ a mutation system based on [retrons](/freiburg/description/#h4) to continuously mutate the *Repebodies* *in vivo* until the [selection system](/freiburg/description/#h3) recognizes the ideal one. 
+As a first step we decided to test the binding specificity of a mCherry-binding-*Repebody* <a class="ref" href="#ref5">[5]</a>. To confirm this interaction, we performed pulldowns, gel filtrations and a Far-Western blot.
 
     {{< /eng-slide >}}    
     {{< eng-slide stage="Build">}}
-  We created two versions of the mCherry-binding-*Repebody*:
-  The unmodified-mCherry-binding-*Repebody*, with an *E. coli* codon-optimized version of the original sequence.
-  The ssDNA-optimized-mCherry-binding-*Repebody*, which was specifically built to function with the retron mutation system. 
-  We decided to use EGFP as a negative control for all our experiments, because it has a very similar size and structure to mCherry, and no interactions between EGFP and the mCherry-binding-*Repebody* have been reported <a class="ref" href="#ref5">[5]</a>. The *Repebodies* were tagged with a 6xHis-tag and mCherry and EGFP with an HA-tag, to facilitate experiments such as pulldowns and Western blot. 
+We created two versions of the mCherry-binding-*Repebody*:
+The unmodified-mCherry-binding-*Repebody* ([BBa_25X0LA8K](https://registry.igem.org/parts/bba-25x0la8k)), with an *E.coli* codon-optimized version of the original sequence.
+The ssDNA-optimized-mCherry-binding-*Repebody* ([BBa_25IQCJ3B](https://registry.igem.org/parts/bba-25iqcj3b)), which was specifically built to function with the retron mutation system. 
+We decided to use EGFP as a negative control for all our experiments, because it has a very similar size and structure to mCherry, and no interactions between EGFP and the mCherry-binding-*Repebody* have been reported <a class="ref" href="#ref5">[5]</a>. The *Repebodies* were tagged with a 6xHis-tag and mCherry and EGFP with an HA-tag, to facilitate experiments such as pulldowns and Western blot. 
 
     {{< /eng-slide >}}
     {{< eng-slide stage="Test">}}
-  Using [various experimental setups](/freiburg/engineering/#h4), such as pull-downs, gel filtration and Far-Western blotting, we were able to show that both *Repebodies* have an affinity for mCherry, whereas EGFP gets recognized only within the framework of the Far-Western blot. We also worked on testing the [retron mutation system](/freiburg/engineering/#h5), the [selection system](/freiburg/engineering/#h6) and the implementation of *Repebodies* into [targeted protein degradation](/freiburg/description/#h6).
+ Using [various experimental setups](/freiburg/engineering/#h4), such as pull-downs, gel filtration and Far-Western blotting, we were able to show that both *Repebodies* have an affinity for mCherry, whereas EGFP gets recognized only within the framework of the Far-Western blot. We also worked on testing the [retron mutation system](/freiburg/engineering/#h5), the [selection system](/freiburg/engineering/#h6) and the implementation of *Repebodies* into [targeted protein degradation](/freiburg/results/#h5).
 
     {{< /eng-slide >}}
     {{< eng-slide stage="Learn">}}
-  During our project we managed to proof that our *Repebodies* bind specifically to mCherry and not to EGFP. We took the first steps of implementing the retron mutation system into the Concave toolbox. The BACTH system was successfully tested with the *Repebody*-mCherry combinations and we have moved towards creating the first *Repebody*-targeting-chimera for targeted protein degradation. See our [results](/freiburg/results) page for more detailed information.
+During our project we managed to proof that our *Repebodies* bind specifically to mCherry and not to EGFP. We took the first steps of implementing the retron mutation system into the Concave toolbox. The BACTH system was successfully tested with the *Repebody*-mCherry combinations and we have moved towards creating the first *Repebody*-targeting-chimera for targeted protein degradation. Have a look at our [results](/freiburg/results) page for more detailed information.
+We made significant progress towards a functional Concave toolbox and a viable, cheap, easily accessible and ethical antibody alternative. We think that Concave is the future of research. 
+
 
     {{< /eng-slide >}} 
 {{< /eng-slider-container >}}
