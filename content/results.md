@@ -116,7 +116,7 @@ caption="**Figure 5**: Western blot of soluble fraction of ssDNA-*Repebody* and 
 
 ###### Expression in pCDF-DuetIso backbone
 
-In order to evaluate the compatibility of the pCDF-DuetIso backbone for ssDNA-*Repebody* expression, the construct was subcloned into this vector and expressed in *E. coli* BL21(DE3) cells. The [pCDFDuetIso plasmid](/freiburg/plasmid-design/#iso) was specifically designed to function with the mutation system used to generate binding diversity variants. Expression tests were conducted under the same conditions as for the pET303 system, with varying IPTG concentrations (0.1–1.0 mM) and incubation temperatures (18°C for 24 hours and 25°C for 16 hours).
+In order to evaluate the compatibility of the pCDF-DuetIso backbone for ssDNA-*Repebody* expression, the construct was subcloned into this vector and expressed in *E. coli* BL21(DE3) cells. The [pCDFDuetIso plasmid](/freiburg/plasmid-design#iso) was specifically designed to function with the mutation system used to generate binding diversity variants. Expression tests were conducted under the same conditions as for the pET303 system, with varying IPTG concentrations (0.1–1.0 mM) and incubation temperatures (18°C for 24 hours and 25°C for 16 hours).
 
 Western blot analysis of the soluble fractions revealed a clear band at approximately 30 kDa under all tested induction conditions (Figure 6), confirming consistent expression of the ssDNA-*Repebody* from the pCDF-DuetIso construct. Densitometric quantification of band intensities using FIJI software indicated a minor increase in expression levels with higher IPTG concentrations at both induction temperatures (Figure 7).
 
@@ -159,10 +159,10 @@ To test the binding of both the [ssDNA-*Repebody*](https://registry.igem.org/par
 Next, we focused on demonstrating the binding of both *Repebody* variants to mCherry following co-expression in the same cell, and test whether they can also bind EGFP.
 
 ##### Experimental design
-To test the interaction, we designed four expression [plasmids](/freiburg/protocols/#h2-2) based on the pCDFDuet1 backbone. 
+To test the interaction, we designed four expression [plasmids](/freiburg/protocols#h2-2) based on the pCDFDuet1 backbone. 
 Each carries two coding sequences:
 <ul>
-<li><a href="/freiburg/plasmid-design/#coexp">plG-113</a>: ssDNA-<i>Repebody</i>-6xHis + mCherry-HA</li>
+<li><a href="/freiburg/plasmid-design#coexp">plG-113</a>: ssDNA-<i>Repebody</i>-6xHis + mCherry-HA</li>
 <li>plG-114: ssDNA-<i>Repebody</i>-6xHis + EGFP-HA</li>
 <li>plG-116: unmodified-<i>Repebody</i>-6xHis + mCherry-HA</li>
 <li>plG-117: unmodified-<i>Repebody</i>-6xHis + EGFP-HA</li>
@@ -192,9 +192,9 @@ Measure the concentration of mCherry-HA and EGFP-HA in their respective soluble 
 ##### Experimental design
 To compare the affinity of the *Repebody* to mCherry  and/versus EGFP via a binding assay, the *Repebody* must be exposed to the same amount of molecules for both potential binding partners. Otherwise, no quantitative evaluation about the relative affinity, and thus the specificity, can be made.
 
-As a result, the following [plasmids](/freiburg/protocols/#h2-2) were used in subsequent pulldown experiments:
+As a result, the following [plasmids](/freiburg/protocols#h2-2) were used in subsequent pulldown experiments:
 <ul>
-<li><a href="/freiburg/plasmid-design/#srbexp">pIG25-108</a>: pET303_ssDNA-<i>Repebody</i>-6xHis</li>
+<li><a href="/freiburg/plasmid-design#srbexp">pIG25-108</a>: pET303_ssDNA-<i>Repebody</i>-6xHis</li>
 <li>pIG25-110: pET303_mCherry-HA</li>
 <li>pIG25-111: pET303_EGFP-HA</li>
 <li>pIG25-15: pET303_mCherry-TEV-10xHis</li>
@@ -232,7 +232,7 @@ As these values differ by only ~2%, and mCherry and EGFP have almost the same mo
 Quantitatively compare the affinities of the ssDNA-*Repebody* binding to mCherry and EGFP, respectively.
 
 ##### Experimental design
-This experiment will be using the concentrations of mCherry-HA and EGFP-HA to attempt a quantitative evaluation of the relative binding affinity of the *Repebody*. The basic experimental setup is comparable to the pulldown with co-expressed samples. Here, the three proteins used for this binding assay were expressed individually in *E. coli* BL21 (DE3) cells with the [plasmids](/freiburg/protocols/#h2-2) pIG25-110, pIG25-111 and [pIG25-108](/freiburg/plasmid-design/#srbexp). In total, eight different input conditions were prepared to test binding across a range of target protein concentrations. The inputs were adjusted to give a final volume of 120 µL with PBS. Inputs 1-6 were designed to have increasing amounts of protein for the *Repebody* to bind to, whereas inputs 7 and 8 served as negative controls to assess the background binding of HA-tagged proteins to the Ni-NTA resin.
+This experiment will be using the concentrations of mCherry-HA and EGFP-HA to attempt a quantitative evaluation of the relative binding affinity of the *Repebody*. The basic experimental setup is comparable to the pulldown with co-expressed samples. Here, the three proteins used for this binding assay were expressed individually in *E. coli* BL21 (DE3) cells with the [plasmids](/freiburg/protocols#h2-2) pIG25-110, pIG25-111 and [pIG25-108](/freiburg/plasmid-design#srbexp). In total, eight different input conditions were prepared to test binding across a range of target protein concentrations. The inputs were adjusted to give a final volume of 120 µL with PBS. Inputs 1-6 were designed to have increasing amounts of protein for the *Repebody* to bind to, whereas inputs 7 and 8 served as negative controls to assess the background binding of HA-tagged proteins to the Ni-NTA resin.
 
 ##### Results
 Western blotting was used to analyze the elution and flow-through fraction for His- and HA-tagged proteins, respectively (Figure 12). Anti-His staining confirmed the presence of the *Repebody* in the elution fractions across all samples.
@@ -295,7 +295,7 @@ caption="**Figure 14**: Schematic of a far western blot. Uses standard western b
 >}}
 
 ##### Experimental design
-The target proteins immobilized on the membrane were mCherry-HA and EGFP-HA from clarified lysates. The lysates were prepared following expression in *E. coli* BL21 (DE3) cells harboring the [plasmids]((/freiburg/protocols/#h2-2)) pIG25-110 and pIG25-111, respectively. After expression, the cells were sonicated and centrifuged to obtain clarified lysates.
+The target proteins immobilized on the membrane were mCherry-HA and EGFP-HA from clarified lysates. The lysates were prepared following expression in *E. coli* BL21 (DE3) cells harboring the [plasmids]((/freiburg/protocols#h2-2)) pIG25-110 and pIG25-111, respectively. After expression, the cells were sonicated and centrifuged to obtain clarified lysates.
 
 The ssDNA-*Repebody* was expressed in *E. coli* BL21 (DE3) cells using the plasmid pIG25-108 under optimized conditions (Figure 1; 25 °C, 0.4 mM IPTG, 16 h). The protein was purified via Ni-NTA spin column chromatography, and the elution fraction was used to prepare the blotting solution (PBS containing 3% BSA, 0.1% Tween 20, and 0.1% sodium azide) at a final protein concentration of approximately 1.1 mg/mL.
 
@@ -351,7 +351,7 @@ caption="**Figure 20 (native samples)**: (A) Far-western blot using the *Repebod
 >}}
 
 ###### Experiment 4
-The transfer time was reduced further (by an additional 33%), however even samples diluted 1:4 showed a detectable signal under native conditions and a strong signal when denatured (Figures 21 and 22). With all controls functioning properly, this final experiment supports the reproducibility of the previous results and benefits from the use of samples with known concentrations [(Figures 10 and 11)](/freiburg/results/#fluorstand), allowing for semi-quantitative estimation of *Repebody* affinities toward mCherry and EGFP.
+The transfer time was reduced further (by an additional 33%), however even samples diluted 1:4 showed a detectable signal under native conditions and a strong signal when denatured (Figures 21 and 22). With all controls functioning properly, this final experiment supports the reproducibility of the previous results and benefits from the use of samples with known concentrations [(Figures 10 and 11)](/freiburg/results#fluorstand), allowing for semi-quantitative estimation of *Repebody* affinities toward mCherry and EGFP.
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/sds-page/farwb4-denatured.webp"
@@ -379,7 +379,7 @@ In order to allow us to efficiently mutate a gene of interest (GOI) using our re
 Since we interfered directly with the expression machinery, it is natural to pose the question about how the plasmid’s expression characteristics were influenced by the changes made to the backbone. Keeping in mind that expression conditions are heavily dependent upon the genes being expressed, we wanted to set up a model in order to test the severity of the changes in expression rate, in absolute terms as well as in relative terms between the two operons of the duet plasmid, as well as determining the general trend of the changes.  
 
 ##### Experimental design
-Both pCDFDuetIso and pCDFDuet1 share a similar structure, featuring two MCS regions, each with their own lac-T7 promoters. Besides the difference of location, as described above, there is only one terminator in pCDFDuet1, since both MCS are adjacent, whereas each MCS in [pCDFDuetIso](/freiburg/plasmid-design/#iso) has its own terminator. In order to determine how the expression rates of the multiple cloning sites between pCDFDuet1 and pCDFDuetIso differ, we cloned HA-tagged EGFP and His-tagged mCherry as transcriptional reporters into each site using the same inserts and enzymes between both plasmids for each fluorescent protein. For this experiment, we traced the fluorescence intensities of both proteins across time. We assumed that the amount of fluorescent protein is directly proportional to the fluorescence emission intensity.<br> 
+Both pCDFDuetIso and pCDFDuet1 share a similar structure, featuring two MCS regions, each with their own lac-T7 promoters. Besides the difference of location, as described above, there is only one terminator in pCDFDuet1, since both MCS are adjacent, whereas each MCS in [pCDFDuetIso](/freiburg/plasmid-design#iso) has its own terminator. In order to determine how the expression rates of the multiple cloning sites between pCDFDuet1 and pCDFDuetIso differ, we cloned HA-tagged EGFP and His-tagged mCherry as transcriptional reporters into each site using the same inserts and enzymes between both plasmids for each fluorescent protein. For this experiment, we traced the fluorescence intensities of both proteins across time. We assumed that the amount of fluorescent protein is directly proportional to the fluorescence emission intensity.<br> 
 In two test runs, we induced cultures of BL21 cells containing the pCDFDuetIso-EGFP-mCherry and pCDFDuet1-EGFP-mCherry constructs by adding IPTG to a concentration of either 0.1, 0.4, 0.7, 1.0 millimoles per liter. Furthermore, negative controls were prepared by growing untransformed BL21 cells, as well as transformed cells without IPTG. The expression was run for six hours, and the cultures were sampled every hour to retrieve the cultures’ OD600 values, their EGFP fluorescence emission intensity, and mCherry fluorescence intensity. The measurable values we wanted to determine were expression throughput, and the ratio between the expression rates of both multiple cloning sites.
  
 ##### Results
@@ -420,7 +420,7 @@ Quantitative PCR (qPCR) is an extension of conventional PCR that enables monitor
 Our goal was to determine whether quantitative PCR (qPCR) could serve as a reliable method to detect retron-mediated genome editing events by measuring the mutation-induced disruption of primer binding sites in plasmid DNA. Specifically, we aimed to test if retron-produced single-stranded DNA (ssDNA) donors could generate targeted mutations within plasmid DNA at detectable frequencies.
 
 ##### Experimental design
-To study the retron-mediated mutation rate in plasmid DNA, we designed two plasmids, derived from [pMS366](/freiburg/plasmid-design/#pms) <a class=”ref” href=”#ref21”>[21]</a>: pMS366-RibojRet, containing the RiboJ ribozyme fused to a retron ([BBa_252J7V7J](https://registry.igem.org/parts/bba-252j7v7j)), and pMS-366-Ret, containing the same retron ([BBa_25RSWBY3](https://registry.igem.org/parts/bba-25rswby3)), without RiboJ. 
+To study the retron-mediated mutation rate in plasmid DNA, we designed two plasmids, derived from [pMS366](/freiburg/plasmid-design#pms) <a class=”ref” href=”#ref21”>[21]</a>: pMS366-RibojRet, containing the RiboJ ribozyme fused to a retron ([BBa_252J7V7J](https://registry.igem.org/parts/bba-252j7v7j)), and pMS-366-Ret, containing the same retron ([BBa_25RSWBY3](https://registry.igem.org/parts/bba-25rswby3)), without RiboJ. 
 The construct RiboJ-Ret design includes the RiboJ ([BBa_K4216041](https://registry.igem.org/parts/bba-k4216041)) self-cleaving ribozyme, which we hypothesized could positively impact mutation efficiency.
 
 Both plasmid express their insert downstream of the single-stranded annealing protein CspRecT. The retron produces ssDNA designed to modify a primer binding sequence located adjacent to the origin of replication on pMS366. The RiboJ-Ret design includes the RiboJ ([BBa_K4216041](https://registry.igem.org/parts/bba-k4216041)) self-cleaving ribozyme, which we hypothesized could positively impact mutation efficiency.
@@ -435,7 +435,7 @@ The two retron constructs, pMS366-Ret and pMS366-RibojRet, were used to compare 
 
 #### Sub-Experiment 1: Annealing temperature optimization
 ##### Aim
-First, we needed to test our primer pairs against a temperature gradient, aiming to find the optimal annealing temperature. At his temperature, the Ct values of both primer pairs [q:mut and q:ref](/freiburg/labbook/#h2-3) should be as close as possible.
+First, we needed to test our primer pairs against a temperature gradient, aiming to find the optimal annealing temperature. At his temperature, the Ct values of both primer pairs [q:mut and q:ref](/freiburg/labbook#h2-3) should be as close as possible.
 
 ##### Experimental Design
 To identify the optimal annealing temperature for the q:mut and q:ref primer pairs, a qPCR thermal gradient experiment was performed. The temperature gradient block on the qPCR instrument enabled us to test of a range of annealing temperatures simultaneous in a single run. Identical reactions containing fixed primer concentrations and the same template DNA (pMS366) were prepared for each primer pair.
@@ -1013,7 +1013,7 @@ Few cells expressing the degrader constructs were found during imaging. However,
 Finally, the fixation process can also interfere with the signal of fluorescent proteins. Therefore, we could try exploring live cell imaging for microscopy in the future <a class=”ref” href="#ref17">[17]</a>.
 
 
-### Degradation ability via flow cytometry [experiments](/freiburg/labbook/#h5) {#h5-3}
+### Degradation ability via flow cytometry [experiments](/freiburg/labbook#h5) {#h5-3}
 #### Aim
 Assess potential degradation of soluble target EGFP-mCherry and the mitochondrial-anchored target mCherry-EGFP-Fis1 by *Repebody*-mediated autophagy under nutrient starvation.
 
