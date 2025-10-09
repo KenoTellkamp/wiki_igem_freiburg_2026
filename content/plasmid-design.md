@@ -130,7 +130,7 @@ js: "plasmid-design.js"
   img="https://static.igem.wiki/teams/5672/figures/plasmids/pet303-mcherry-ha.svg"
   Plasmid-name="pIG25-110"
   href="/freiburg/protocols/#h2-2" >}}
-  mCherry, standard fluorescent reporter protein. HA affinity tag for detection, can also be used for purification of recombinant protein. Used in [pulldowns](/freiburg/Results/#results-3) and [far western blot](/freiburg/Results/#h2-5) to analyze binding behaviour of the Repebody.
+  mCherry, standard fluorescent reporter protein. HA affinity tag for detection, can also be used for purification of recombinant protein. Used in [pulldowns](/freiburg/Results/#results-3) and [far western blot](/freiburg/Results/#h2-5) to analyze binding behaviour of the *Repebody*.
   {{< /pd-carousel-item>}}
 {{< /plasmid-design >}}
 
@@ -148,7 +148,7 @@ js: "plasmid-design.js"
   img="https://static.igem.wiki/teams/5672/figures/plasmids/pet303-egfp-ha.svg"
   Plasmid-name="pIG25-111"
   href="/freiburg/protocols/#h2-2" >}}
-  EGFP, standard fluorescent reporter protein. HA affinity tag for detection, can also be used for purification of recombinant protein. Used in [pulldowns](/freiburg/Results/#results-3) and [far western blot](/freiburg/Results/#h2-5) blot to analyze binding behaviour of the Repebody.
+  EGFP, standard fluorescent reporter protein. HA affinity tag for detection, can also be used for purification of recombinant protein. Used in [pulldowns](/freiburg/Results/#results-3) and [far western blot](/freiburg/Results/#h2-5) blot to analyze binding behaviour of the *Repebody*.
   {{< /pd-carousel-item>}}
 {{< /plasmid-design >}}
 
@@ -404,7 +404,7 @@ js: "plasmid-design.js"
   img="https://static.igem.wiki/teams/5672/figures/plasmids/pcdna3-1-rb-bfp-ha-a1e.svg"
   Plasmid-name="pIG25-141"
   href="/freiburg/protocols/#h2-2" >}}
-  Fusion construct of three proteins and an affinity tag. Intended for expression in mammalian cells using pcDNA3.1 backbone. Repebody binds mCherry, A1E binds endogenous p62, therefore recruiting any mCherry-labeled target into the lysosomal degradation pathway. Contains mTagBFP2 as a reporter protein for detection via microscopy and FACS, HA affinity tag can be used to perform Co-Immunoprecipitation binding assays checking Repebody and A1E binding and detection via western blot. Sequence includes 4GGS linkers upstream and downstream of mTagBFP2. Used in [experiments](/freiburg/Results/#h5)
+  Fusion construct of three proteins and an affinity tag. Intended for expression in mammalian cells using pcDNA3.1 backbone. *Repebody* binds mCherry, A1E binds endogenous p62, therefore recruiting any mCherry-labeled target into the lysosomal degradation pathway. Contains mTagBFP2 as a reporter protein for detection via microscopy and FACS, HA affinity tag can be used to perform Co-Immunoprecipitation binding assays checking *Repebody* and A1E binding and detection via western blot. Sequence includes 4GGS linkers upstream and downstream of mTagBFP2. Used in [experiments](/freiburg/Results/#h5)
   to target mCherry-labeled proteins for lysosomal degradation.
   {{< /pd-carousel-item>}}
 {{< /plasmid-design >}}
@@ -423,7 +423,7 @@ js: "plasmid-design.js"
   img="https://static.igem.wiki/teams/5672/figures/plasmids/pcdna3-1-rb-bfp-ha.svg"
   Plasmid-name="pIG25-142"
   href="/freiburg/protocols/#h2-2" >}}
-  Fusion construct of two proteins and an affinity tag. Intended for expression in mammalian cells using pcDNA3.1 backbone. Contains mTagBFP2 as a reporter protein for detection via microscopy and FACS, HA affinity tag can be used to perform Co-Immunoprecipitation binding assays checking Repebody binding and detection via western blot. Sequence includes 4GGS linker upstream of mTagBFP2. This construct is supposed to serve as a negative control for  [degradation](/freiburg/Results/#h5)
+  Fusion construct of two proteins and an affinity tag. Intended for expression in mammalian cells using pcDNA3.1 backbone. Contains mTagBFP2 as a reporter protein for detection via microscopy and FACS, HA affinity tag can be used to perform Co-Immunoprecipitation binding assays checking *Repebody* binding and detection via western blot. Sequence includes 4GGS linker upstream of mTagBFP2. This construct is supposed to serve as a negative control for  [degradation](/freiburg/Results/#h5)
   regarding pIG25-141 as it lacks A1E, the p62-nanobody which would target a construct for lysosomal degradation.
   {{< /pd-carousel-item>}}
 {{< /plasmid-design >}}
