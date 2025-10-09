@@ -88,8 +88,8 @@ js: "team-members.js"
         {{< member-introduction-left 
         Name="Nicole Gensch"
         src="https://static.igem.wiki/teams/5672/membersintroduction/introductionpictures/nicole-g.webp" 
-        questions="Why did you join iGEM?/How do you get motivated for difficulat tasks?" 
-        answers="I enjoy supportiing students as they explore research, work independently, and face the ups and downs of a project. Teaching methods, watching them gain skills, and seeing everyone have fun and grow together over the summer is truly rewarding./Once I overcome procrastination, I start with small, manageable tasks. Taking regular breaks and keeping a positive routine helps me maintain energy and focus, making it easier to tackle difficult tasks step by step." 
+        questions="Why did you join iGEM?/How do you get motivated for difficult tasks?" 
+        answers="I enjoy supporting students as they explore research, work independently, and face the ups and downs of a project. Teaching methods, watching them gain skills, and seeing everyone have fun and grow together over the summer is truly rewarding./Once I overcome procrastination, I start with small, manageable tasks. Taking regular breaks and keeping a positive routine helps me maintain energy and focus, making it easier to tackle difficult tasks step by step." 
         Zoom="1.5" >}}
         {{< member-introduction-right Name="Pavel Salavei" 
         src="https://static.igem.wiki/teams/5672/membersintroduction/introductionpictures/pavel.webp" 
