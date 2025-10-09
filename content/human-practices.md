@@ -32,7 +32,7 @@ Antibodies are indispensable tools in research, being widely used in antigen-bin
 
 <header class="hp-value-title-whatever">How are commercially available custom antibodies made?</header>
  
-It is important to examine how the commercially available antibodies are produced in order to understand the flaws of current systems and why alternative approaches are necessary. First, we must differentiate between monoclonal and polyclonal antibodies, as they diverge both in their production and applications for end-users <a class="ref" href="#ref101">[1]</a>.
+It is important to examine how the commercially available antibodies are produced in order to understand the flaws of current systems and why alternative approaches are necessary. First, we must differentiate between monoclonal and polyclonal antibodies, as they diverge both in their production and applications for end-users.
 
 <strong class="hp-value-strong">Custom polyclonal Antibodies (pAbs)</strong>
  
@@ -40,7 +40,7 @@ Polyclonal Antibodies originate from multiple B-cell clones and recognize severa
 
 <strong class="hp-value-strong">Custom Monoclonal Antibodies (mAbs)</strong>
  
-The production of Monoclonal Antibodies, in contrast, derives from a single B-cell and exhibits remarkable specificity by binding to one specific epitope on the target antigen.  Animals such as mice, rabbits, rats, hamsters, chickens, guinea pigs or goats are immunized through a series of injections over several weeks, and test bleeds are performed in order to assess immune response. The best responding animals are further boosted twice and their cells are then harvested for hybridoma fusion. In this step, antibody-producing B cells are fused with immortalized myeloma cells in vitro, creating a cell line able to produce antibodies indefinitely. This process takes around 6 months to be completed.
+The production of Monoclonal Antibodies, in contrast, derives from a single B-cell and exhibits remarkable specificity by binding to one specific epitope on the target antigen.  Animals such as mice, rabbits, rats, hamsters, chickens, guinea pigs or goats are immunized through a series of injections over several weeks, and test bleeds are performed in order to assess immune response. The best responding animals are further boosted twice and their cells are then harvested for hybridoma fusion. In this step, antibody-producing B cells are fused with immortalized myeloma cells in vitro, creating a cell line able to produce antibodies indefinitely. This process takes around 6 months to be completed <a class="ref" href="#ref101">[1]</a>.
 
 As raised by the *EU Reference Laboratory for alternatives to animal testing (EURL ECVAM) Recommendation on Non-Animal-Derived antibodies*, the current production of both monoclonal and polyclonal antibodies, still heavily relies on animal immunization, and is associated with sophisticated laboratory infrastructure and considerable costs <a class="ref" href="#ref103">[3]</a>. This situation led us to rethink antibody technologies and develop alternatives guided by three core values: Animal Welfare, Decentralized Bioeconomy and Open Science. 
 
@@ -81,14 +81,14 @@ Jana Wilken is a science communicator and spokesperson for *Tierversuche Versteh
 
 ## Bioeconomy
 The production of antibodies is currently highly centralized and relies heavily on large companies with specialized infrastructure. This dependency limits the autonomy of individual researchers and institutions, as they cannot produce novel antibodies themselves and must instead rely on ordering them from external providers. 
-In conversation with Prof. Dr. Joachin Boldt, it became clear that we must always think about the challenges in biology on a global scale, particularly through the bioethical principle of *Global Justice*. As described by Dr. Joseph Millium and Dr. Ezekiel J. Emanuel in their book *Global Justice and Bioethics*, fairness and equity in distributing the benefits and burdens in biological research are essential.
+In conversation with Prof. Dr. Joachin Boldt, it became clear that we must always think about the challenges in biology on a global scale, particularly through the bioethical principle of *Global Justice*. As described by Dr. Joseph Millium and Dr. Ezekiel J. Emanuel in their book *Global Justice and Bioethics*, fairness and equity in distributing the benefits and burdens in biological research are essential <a class="ref" href="#ref106">[6]</a>.
 The centralization of antibody production in companies reinforces the inequality in the scientific landscape, as only laboratories with sufficient investment can afford to order the needed antibodies. Since discovery in research is linked to the available technologies, the centralization of resources feeds a cycle of inequality that limits global scientific practice. 
 
 <strong class="hp-value-strong">More about Joachim Boldt</strong>
 
 <div class="flex">
 
-Joachim Boldt is a bioethicist at the University of Freiburg whose work explores the ethical dimensions of synthetic biology. He invited us to reflect about the values of bioethics, especially *Global Justice*, and had a major influence in our project.
+Joachim Boldt is a bioethicist at the University of Freiburg whose work explores the ethical dimensions of synthetic biology. He invited us to reflect about the values of bioethics, especially *Global Justice*, and had a major influence on our project.
 
 <img class="hp-value-image" src="https://static.igem.wiki/teams/5672/humanpractices/pictures/joachim-boldt.webp" alt="Picture of Joachim Boldt">
 </div>
@@ -249,6 +249,8 @@ Developing *Repebodies* with **improved biocompatibility**, integrating **comput
 [4] <a class="ref" name="ref104"></a>European Parliament & Council of the European Union. (2010, September 22). Directive 2010/63/EU on the protection of animals used for scientific purposes (OJ L 276, pp. 33–79). https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2010:276:0033:0079:en:PDF 
 
 [5] <a class="ref" name="ref105"></a>Deutsches Zentrum zum Schutz von Versuchstieren (Bf3R). (2023). Zahlen 2023 – Tabelle 14: Anzahl der Tiere in der Routineproduktion. In Versuchstierzahlen 2023. https://www.bf3r.de/angebote/versuchstierzahlen/versuchstierzahlen-2023/ 
+
+[6] <a class="ref" name="ref106"></a>Millum, J., & Emanuel, E. J. (Eds.). (2012). A Global justice and bioethics. Oxford University Press.
 
 
 
