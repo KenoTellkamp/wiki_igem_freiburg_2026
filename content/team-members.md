@@ -13,6 +13,8 @@ js: "team-members.js"
 ---
 
 <div style="position: relative; width: 90%; left: 5%">
+    <div class="section-header">Our Team</div>
+    <img style="position: relative; border: 0.5vw solid #a7dbd8; border-radius: 1vw; width: 70%; left: 15%" src="https://static.igem.wiki/teams/5672/membersintroduction/group-picture-cropped.avif" />
     <div class="section-header">Team Members</div>
     <div style="width: 100%">
         {{< member-introduction-left 
