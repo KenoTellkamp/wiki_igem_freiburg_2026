@@ -431,7 +431,7 @@ To monitor potential editing events, two qPCR primer pairs were designed:
 
 If retron-mediated integration occurred, it would disrupt the q:mut primer binding site, preventing efficient amplification. This disruption would result in a higher cycle threshold (Ct) value for q:mut relative to q:ref. The magnitude of this Ct shift would allow estimation of the proportion of edited plasmid in the sample.
 
-The two retron constructs, pMS366-ret and pMS366-RiboJ-ret, were used to compare mutation outcomes.
+The two retron constructs, pMS366-Ret and pMS366-RibojRet, were used to compare mutation outcomes.
 
 #### Sub-Experiment 1: Annealing temperature optimization
 ##### Aim
@@ -523,10 +523,10 @@ At least one sample per run was sent in for sequencing. The results showed an id
 
 #### Sub-Experiment 4: Single colony PCR
 ##### Aim
-We decided that despite qPCR being viable to detect higher mutation rates, it is not reliable enough to detect low mutation rates. Instead we wanted to test the mutation, by screening induced bacteria by PCR. We would use the same primers, which anneal to specific unmodified plasmid sequences, that we used for qPCR experiments. A lack of bands on the resulting agarose gel would suggest successful mutation, which then would have to have been confirmed by sequencing.
+We decided that despite qPCR being viable to detect higher mutation rates, it is not reliable enough to detect low mutation rates. Instead, we aim to test the mutation, by screening induced bacteria by PCR. We will use the same primers, that anneal to specific unmodified plasmid sequences, that we used for qPCR experiments. The absence of bands on the resulting agarose gel would suggest a successful mutation, which then would have to have been confirmed by sequencing.
 
 ##### Experimental Design
-We followed a standard colony PCR protocol, using the target primer pair (q:mut), and a reference primer pair (q:ref), to avoid having false positives results.
+We followed a standard colony PCR protocol, using the target primer pair (q:mut), and the reference primer pair (q:ref), to avoid having false positives results. After 48 hours of induction and growth, we isolated and processed the plasmid DNA for colony PCR.
 
 ##### Results
 None of the more than 20 screened colonies exhibited detectable retron-induced mutations, as indicated by a PCR band of about 140 bp that was produced by primer binding (Figure 34).
@@ -538,10 +538,22 @@ caption="**Figure 32**: Different colonies screened with q:mut (qT, mutation det
 >}}
 
 ##### Conclusion
-These findings, combined with qPCR data, indicated that our retron operon did not produce any observable mutations under the tested conditions. Therefore we would need to revise the design of the retron operon in order to make it functional.
-Given the absence of verified mutation, several possible explanations were considered, as discussed With [Alejandro Gonzáles-Delgado](/freiburg/human-practices/#ihp):
-1. The retron sequence was inserted downstream of CspRecT within a single pBAD-controlled operon. This arrangement may have disrupted proper retron RNA folding, inefficient transcriptional termination efficiency, or created structural hindrances that interfered with reverse transcription. Such interference could prevent the reverse transcriptase (RT) from synthesizing the ssDNA strand.
-2. The unused rpoB-targeting retron donor present in pMS366 could compete for reverse transcriptase activity or interfere with retron complex assembly.
+The experimentally determined  PCR-efficiencies of the q:mut primer pair range around 86%, while the efficiency of amplification using the q:ref primer pair remained at around 100%. 
+- pcr efficiency of [pms366](/freiburg/plasmid-design/#pms) with qR primer pair: 111 +/- 1.3  %
+- pcr efficiency of [pms366](/freiburg/plasmid-design/#pms) with qT primer pair: 86 +/- 0.5  %
+- pcr efficiency of [pms366-Ret](/freiburg/protocols/#h2) with qR primer pair: 109+/- 1.8%
+- pcr efficiency of [pms366-Ret](/freiburg/protocols/#h2) with qT primer pair: 92  +/-  2.4 %
+- pcr efficiency of [pms366-RibojRet](/freiburg/protocols/#h2) with qR primer pair: 94  +/-  1.7 %
+- pcr efficiency of [pms366-RibojRet](/freiburg/protocols/#h2) with qT primer pair: 80 +/-  0.8 %
+
+This presents a sub-par experimental setup as the analysis of qPCR results benefits greatly from close to equal PCR-efficiencies between the primer pairs.
+
+
+Combined with qPCR data, these findings suggest that our retron operon did not produce any observable mutations under the tested conditions. Therefore, we need to redesign the retron operon in order to make it functional.
+In the absence of a verified mutation, we considered several possible explanation, as discussed with [Alejandro Gonzáles-Delgado](/freiburg/human-practices/#ihp):
+1. The retron sequence was inserted downstream of CspRecT within a single pBAD-controlled operon. This arrangement may have disrupted proper retron RNA folding, resulting in inefficient transcriptional termination efficiency, or it may have created structural hindrances that interfered with reverse transcription. Such interference could prevent the reverse transcriptase (RT) from synthesizing the ssDNA strand.
+2. The presence of an unused rpoB-targeting retron donor present in pMS366 could compete with reverse transcriptase activity or interfere with retron complex assembly.
+
 
 
 #### Sub-Experiment 5: Integration into the *Repebody*
@@ -550,7 +562,7 @@ Our objective was to assess whether retron-mediated integration could occur with
 
 ##### Experimental Design
 Instead of measuring Ct shifts by qPCR, we opted for a qualitative assay, without determining the efficiency, as a robust proof of concept. We tested for integration by PCR amplification of the *Repebody* region following induction. The goal was to detect sequence insertions generated by retron activity at specific repeats. <br>
-We co-expressed two distinct retron constructs ([BBa_25DCBAZ7](https://registry.igem.org/parts/bba-25dcbaz7),[BBa_254TXZJ8](https://registry.igem.org/parts/bba-254txzj8), in *E. coli* bMS.346. Each construct was designed to create a specific mutation in the LRRVs of the ssDNA-optimized-*Repebody* caused by ssDNA insertion into the *Repebody* gene. The *Repebody* itself was transformed into *E. coli* bMS.346 in the plasmid [pCDFDuetIso](/freiburg/plasmid-design/#iso), ensuring the positioning of the *Repebody* on the lagging strand during plasmid replication. This increases efficiency of retron integration. <br>
+We co-expressed two distinct retron constructs [BBa_25DCBAZ7](https://registry.igem.org/parts/bba-25dcbaz7),[BBa_254TXZJ8](https://registry.igem.org/parts/bba-254txzj8), in *E. coli* bMS.346. Each construct was designed to create a specific mutation in the LRRVs of the ssDNA-optimized-*Repebody* caused by ssDNA insertion into the *Repebody* gene. The *Repebody* itself was transformed into *E. coli* bMS.346 in the plasmid [pCDFDuetIso](/freiburg/plasmid-design/#iso), ensuring the positioning of the *Repebody* on the lagging strand during plasmid replication. This increases efficiency of retron integration. <br>
 After proper induction and plasmid miniprepping, we performed PCR of the sample using a set of primers. Four reference primers were used to amplify each of the unmodified variable repeats, serving as controls for unedited regions. In addition, two mutation-specific primer pairs were employed to amplify potential integration products. Successful retron-mediated insertion at one or both target sites would produce distinct PCR band patterns, reflecting modified repeats. The mutation-specific primers would then also bind to these modified repeats.
 
 {{< figure
