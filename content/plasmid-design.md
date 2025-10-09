@@ -154,7 +154,7 @@ js: "plasmid-design.js"
   img="https://static.igem.wiki/teams/5672/figures/plasmids/pgex-gst-thrombin-mtagbfp2-gbp.svg"
   Plasmid-name="pIG25-19"
   href="/freiburg/protocols/#h2-2" >}}
-  Used for inducible expression in *E. coli* Bl21 (DE3) cells. Lac-repressor expressed from lacI gene inhibits transcription by binding lac operon downstream of tac-promotor. IPTG binds and inactivates the repressor, inducing expression. Beta-lactamase gene confers resistance to Ampicillin.
+  Used for inducible expression in *E. coli* BL21 (DE3) cells. Lac-repressor expressed from lacI gene inhibits transcription by binding lac operon downstream of tac-promotor. IPTG binds and inactivates the repressor, inducing expression. Beta-lactamase gene confers resistance to Ampicillin.
   {{< /pd-carousel-item>}}
 
   {{< pd-carousel-item  
@@ -172,7 +172,7 @@ js: "plasmid-design.js"
   img="https://static.igem.wiki/teams/5672/figures/plasmids/pgex-gst-thrombin-mtagbfp2-gbp.svg"
   Plasmid-name="pIG25-19"
   href="/freiburg/protocols/#h2-2" >}}
-  Used for inducible expression in *E. coli* Bl21 (DE3) cells. Lac-repressor expressed from lacI gene inhibits transcription by binding lac operon downstream of tac-promotor. IPTG binds and inactivates the repressor, inducing expression. Beta-lactamase gene confers resistance to Ampicillin.
+  Used for inducible expression in *E. coli* BL21 (DE3) cells. Lac-repressor expressed from lacI gene inhibits transcription by binding lac operon downstream of tac-promotor. IPTG binds and inactivates the repressor, inducing expression. Beta-lactamase gene confers resistance to Ampicillin.
   {{< /pd-carousel-item>}}
 
   {{< pd-carousel-item  
@@ -190,7 +190,7 @@ js: "plasmid-design.js"
   img="https://static.igem.wiki/teams/5672/figures/plasmids/pgex-gst-thrombin-mtagbfp2.svg"
   Plasmid-name="pIG25-24"
   href="/freiburg/protocols/#h2-2" >}}
-  Used for inducible expression in *E. coli* Bl21 (DE3) cells. Lac-repressor expressed from lacI gene inhibits transcription by binding lac operon downstream of tac-promotor. IPTG binds and inactivates the repressor, inducing expression. Beta-lactamase gene confers resistance to Ampicillin.
+  Used for inducible expression in *E. coli* BL21 (DE3) cells. Lac-repressor expressed from lacI gene inhibits transcription by binding lac operon downstream of tac-promotor. IPTG binds and inactivates the repressor, inducing expression. Beta-lactamase gene confers resistance to Ampicillin.
   {{< /pd-carousel-item>}}
 
   {{< pd-carousel-item  
