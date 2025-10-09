@@ -1,7 +1,7 @@
 <div class="protocol-wrapper pa0">
   <div class="protocol-container ma2" id="{{ .Get "id" }}">
     <button class="protocol-button ma0 pa0" onclick="showProtocol('{{ .Get "button-id" }}')">
-        <h3 class="protocol-name ma0 pa0 tl-ns">{{ .Get "name" | markdownify }}</h3>
+        <h3 class="protocol-name ma0 pa0 tl-ns"><p style="margin: 0;">{{ .Get "name" | markdownify }}</p></h3>
         <img src="https://static.igem.wiki/teams/5672/symbols/down-arrow-dark-blue.svg" class="protocol-arrow">
     </button>
     <div id="{{ .Get "button-id" }}" class="protocol-content">
