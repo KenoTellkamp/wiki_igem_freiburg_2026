@@ -1107,7 +1107,7 @@ Transfect and assess the expression of the target constructs EGFP-mCherry and mC
 
 #### Experimental Setup
 The properly localizing target constructs EGFP-mCherry and mCherry-EGFP-Fis1 were transiently transfected together with empty pcDNA3.1 in HeLa cells. <br> 
-At 38 hours pos-transfection, samples were prepared and measured using flow cytometry, as described in (Protocol link) 
+At 38 hours pos-transfection, samples were prepared and measured using flow cytometry, as described in [the protocol "Cell preparation for FACS and WB"](../protocols#h1-4)
 
 #### Results
 {{< figure
