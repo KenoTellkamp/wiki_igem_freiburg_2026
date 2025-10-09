@@ -140,7 +140,7 @@ A key challenge in synthetic biology that we are confronting is generating targe
 
 We want something simpler.  A stand-alone system that exploits the benefits of *E. coli* as a genetically-tractable, fast growing, experimental workhorse.
 
-Since early on in the project, we were motivated to design a platform to create confined variability within specific regions of a consensus sequence. mimicking the results of immune system processes, but using prokaryote-friendly machinery.
+Since early on in the project, we were motivated to design a platform to create confined variability within specific regions of a consensus sequence, mimicking the results of immune system processes, but using prokaryote-friendly machinery.
 
 Conceptually this meant maintaining conserved structural sites, while allowing delimitated regions to vary between individual bacteria. For scaffolds such as *Repebodies*, composed of repeating modular motifs as long as a controllable system for site-specific mutagenesis can be found there is potential that by targeting a repeating sequence a scalable mechanism to generate large combinatorial libraries becomes possible.
 
