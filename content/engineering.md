@@ -256,8 +256,8 @@ We began our binding studies by focusing on the GFP-binding protein (GBP), a wel
 
   {{< figure
   src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/overlaysbfpbottom-letters.avif"
-  alt="Overlay of gel filtration chromatograms recorded at the emission maxima of fluorescent proteins."
-  caption="**Figure 9:** Overlay of gel filtration chromatograms recorded at the emission maxima of mCherry (578 nm), EGFP (488 nm) and mTagBFP2 (399 nm). The black trace represents each fluorescent protein alone, while the coloured trace shows the mixture of ssDNA-*Repebody* (A, C, E) or unmodified-*Repebody* (B, D, F)  with fluorescent protein (2:1 molar ratio). The mixtures with mCherry both exhibit an earlier elution peak, indicating complex formation. EGFP and mTagBFP2 do not show this behaviour."
+  alt="Overlay of gel filtration chromatograms recorded at the excitation of fluorescent proteins."
+  caption="**Figure 9:** Overlay of gel filtration chromatograms recorded at the excitation of mCherry (578 nm), EGFP (488 nm) and mTagBFP2 (399 nm). The black trace represents each fluorescent protein alone, while the coloured trace shows the mixture of ssDNA-*Repebody* (A, C, E) or unmodified-*Repebody* (B, D, F)  with fluorescent protein (2:1 molar ratio). The mixtures with mCherry both exhibit an earlier elution peak, indicating complex formation. EGFP and mTagBFP2 do not show this behaviour."
   >}}
 
 
