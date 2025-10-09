@@ -248,7 +248,7 @@ For our project, this means that large libraries of [*Repebody*](/freiburg/descr
   A mixture of magnetic bacteria presenting the target antigen and bacteria with a functional *Repebody* can then be pulled out of the culture using a magnet.
 
   {{< figure 
-  src="https://static.igem.wiki/teams/5672/figures/surfacepresentation/ferritin2.svg" 
+  src="https://static.igem.wiki/teams/5672/figures/surfacepresentation/magnetic-e-coli.svg" 
   alt="Basic structure of a VLR protein" 
   caption="**Figure 10**: Magnetic bacteria with attached *Repebody*-presenting bacteria forming a pellet under the influence of a magnetic field."
   >}}
