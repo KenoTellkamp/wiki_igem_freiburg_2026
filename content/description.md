@@ -256,8 +256,7 @@ For our project, this means that large libraries of [*Repebody*](/freiburg/descr
 #### Cellulose-Gel selection {#h4-2-2}
   Developed in correspondence with Sebastian Cocioba, we planned this system as an alternative to magnetic selection in case the magnetic force exerted on the bacteria was too weak to efficiently separate them. 
   In this system, the target antigen is fused to a [cellulose binding domain (CBD)](https://parts.igem.org/Part:BBa_K4380000) from *Clostridium Thermocellum*, which then binds it to the fibres of a cellulose gel. 
-  This cellulose gel can be produced from dissolved and reprecipitated cellulose from Schweizer’s reagent (tetraammine copper(II) hydroxide) <a class="ref" href="#selection-ref10">[41]</a>
-  . After thorough washing, the gel can be treated with the CBD-target fusion construct and used as the stationary phase in cell chromatography, where the cells use the *Repebody* presented on their surface to bind to the gel.
+  This cellulose gel can be produced from dissolved and reprecipitated cellulose from Schweizer’s reagent (tetraammine copper(II) hydroxide) <a class="ref" href="#selection-ref10">[41]</a>. After thorough washing, the gel can be treated with the CBD-target fusion construct and used as the stationary phase in cell chromatography, where the cells use the *Repebody* presented on their surface to bind to the gel.
   This method has the added advantage over magnetic selection, that the selection isn’t just qualitative. In this method, the stronger the binding strength, the slower the bacteria move through the column, meaning that later fractions bind stronger to the target antigen than previous fractions.
 
 
