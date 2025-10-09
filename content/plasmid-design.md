@@ -65,124 +65,64 @@ js: "plasmid-design.js"
 {{< plasmid-design >}}
   {{< pd-carousel-item  
   Title="Backbone"
-  img="https://static.igem.wiki/teams/5672/figures/plasmids/pet303-egfp-tev10xhis.svg"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pet303-egfptev10xhis.svg"
   Plasmid-name="pIG25-01"
   href="/freiburg/protocols/#h2-2" >}}
   The gene of interest is expressed using a T7 promoter and terminator, transcribed by the T7 polymerase. It is regulated by the lactose controlled operon lacO, with the inhibitor protein being expressed by the gene lacI. We are expressing this plasmid in the *Escherichia coli* strain BL21 (DE3), which contains a T7 polymerase also controlled by a lactose operon. This way, the gene of interest is only transcribed after induction of the bacterial culture with Isopropyl-β-D-thiogalactopyranoside (IPTG).
   {{< /pd-carousel-item>}}
 
   {{< pd-carousel-item  
-  Title="Insert"
-  img="https://static.igem.wiki/teams/5672/figures/plasmids/pet303-egfp-tev10xhis.svg"
+  Title="Insert - EGFP-TEV-10xHis"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pet303-egfptev10xhis.svg"
   Plasmid-name="pIG25-01"
   href="/freiburg/protocols/#h2-2" >}}
   EGFP, standard fluorescent reporter protein. 10xHis affinity tag for detection and purification of recombinant protein. TEV protease site can be used to detach His-tag from EGFP for elution in the affinity column. Used in [gel filtrations](/freiburg/Results/#h2-4) assays to analyze binding behaviour of the *Repebody* and for obtaining a [standard curve](/freiburg/Results/#results-2) relating fluorescence to protein concentration
   {{< /pd-carousel-item>}}
-{{< /plasmid-design >}}
-
-{{< plasmid-design id="" >}}
-  {{< pd-carousel-item  
-  Title="Backbone"
-  img="https://static.igem.wiki/teams/5672/figures/plasmids/pet303-mch-tev10xhis.svg"
-  Plasmid-name="pIG25-15"
-  href="/freiburg/protocols/#h2-2" >}}
-  The gene of interest is expressed using a T7 promoter and terminator, transcribed by the T7 polymerase. It is regulated by the lactose controlled operon lacO, with the inhibitor protein being expressed by the gene lacI. We are expressing this plasmid in the *Escherichia coli* strain BL21 (DE3), which contains a T7 polymerase also controlled by a lactose operon. This way, the gene of interest is only transcribed after induction of the bacterial culture with Isopropyl-β-D-thiogalactopyranoside (IPTG).
-  {{< /pd-carousel-item>}}
 
   {{< pd-carousel-item  
-  Title="Insert"
-  img="https://static.igem.wiki/teams/5672/figures/plasmids/pet303-mch-tev10xhis.svg"
+  Title="Insert - mCherry-TEV-10xHis"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pet303-mchtev10xhis.svg"
   Plasmid-name="pIG25-15"
   href="/freiburg/protocols/#h2-2" >}}
   mCherry, standard fluorescent reporter protein. 10xHis affinity tag for detection and purification of recombinant protein. TEV protease site can be used to detach His-tag from mCherry for elution in the affinity column. Used in [gel filtrations](/freiburg/Results/#h2-4) assays to analyze binding behaviour of the *Repebody* and for obtaining a [standard curve](/freiburg/Results/#results-2) relating fluorescence to protein concentration
   {{< /pd-carousel-item>}}
-{{< /plasmid-design >}}
-
-{{< plasmid-design id="" >}}
-  {{< pd-carousel-item  
-  Title="Backbone"
-  img="https://static.igem.wiki/teams/5672/figures/plasmids/pet303-mtagbfp2tev-10xhis.svg"
-  Plasmid-name="pIG25-23"
-  href="/freiburg/protocols/#h2-2" >}}
-  The gene of interest is expressed using a T7 promoter and terminator, transcribed by the T7 polymerase. It is regulated by the lactose controlled operon lacO, with the inhibitor protein being expressed by the gene lacI. We are expressing this plasmid in the *Escherichia coli* strain BL21 (DE3), which contains a T7 polymerase also controlled by a lactose operon. This way, the gene of interest is only transcribed after induction of the bacterial culture with Isopropyl-β-D-thiogalactopyranoside (IPTG).
-  {{< /pd-carousel-item>}}
 
   {{< pd-carousel-item  
-  Title="Insert"
-  img="https://static.igem.wiki/teams/5672/figures/plasmids/pet303-mtagbfp2tev-10xhis.svg"
+  Title="Insert - mTagBFP2-TEV-10xHis"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pet303-mtagbfp2tev10xhis.svg"
   Plasmid-name="pIG25-23"
   href="/freiburg/protocols/#h2-2" >}}
   mTagBFP2, standard fluorescent reporter protein. 10xHis affinity tag for detection and purification of recombinant protein. TEV protease site can be used to detach His-tag from mTagBFP2 for elution in the affinity column. Used in [gel filtrations](/freiburg/Results/#h2-4) assays to analyze binding behaviour of the *Repebody* and for obtaining a [standard curve](/freiburg/Results/#results-2) relating fluorescence to protein concentration
   {{< /pd-carousel-item>}}
-{{< /plasmid-design >}}
-
-{{< plasmid-design id="" >}}
-  {{< pd-carousel-item  
-  Title="Backbone"
-  img="https://static.igem.wiki/teams/5672/figures/plasmids/pet303-mcherry-ha.svg"
-  Plasmid-name="pIG25-110"
-  href="/freiburg/protocols/#h2-2" >}}
-  The gene of interest is expressed using a T7 promoter and terminator, transcribed by the T7 polymerase. It is regulated by the lactose controlled operon lacO, with the inhibitor protein being expressed by the gene lacI. We are expressing this plasmid in the *Escherichia coli* strain BL21 (DE3), which contains a T7 polymerase also controlled by a lactose operon. This way, the gene of interest is only transcribed after induction of the bacterial culture with Isopropyl-β-D-thiogalactopyranoside (IPTG).
-  {{< /pd-carousel-item>}}
 
   {{< pd-carousel-item  
-  Title="Insert"
-  img="https://static.igem.wiki/teams/5672/figures/plasmids/pet303-mcherry-ha.svg"
+  Title="Insert - mCherry-HA"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pet303mcherry-ha.svg"
   Plasmid-name="pIG25-110"
   href="/freiburg/protocols/#h2-2" >}}
   mCherry, standard fluorescent reporter protein. HA affinity tag for detection, can also be used for purification of recombinant protein. Used in [pulldowns](/freiburg/Results/#results-3) and [far western blot](/freiburg/Results/#h2-5) to analyze binding behaviour of the *Repebody*.
   {{< /pd-carousel-item>}}
-{{< /plasmid-design >}}
-
-{{< plasmid-design >}}
-  {{< pd-carousel-item  
-  Title="Backbone"
-  img="https://static.igem.wiki/teams/5672/figures/plasmids/pet303-egfp-ha.svg"
-  Plasmid-name="pIG25-111"
-  href="/freiburg/protocols/#h2-2" >}}
-  The gene of interest is expressed using a T7 promoter and terminator, transcribed by the T7 polymerase. It is regulated by the lactose controlled operon lacO, with the inhibitor protein being expressed by the gene lacI. We are expressing this plasmid in the *Escherichia coli* strain BL21 (DE3), which contains a T7 polymerase also controlled by a lactose operon. This way, the gene of interest is only transcribed after induction of the bacterial culture with Isopropyl-β-D-thiogalactopyranoside (IPTG).
-  {{< /pd-carousel-item>}}
 
   {{< pd-carousel-item  
-  Title="Insert"
-  img="https://static.igem.wiki/teams/5672/figures/plasmids/pet303-egfp-ha.svg"
+  Title="Insert - EGFP-HA"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pet303egfp-ha.svg"
   Plasmid-name="pIG25-111"
   href="/freiburg/protocols/#h2-2" >}}
   EGFP, standard fluorescent reporter protein. HA affinity tag for detection, can also be used for purification of recombinant protein. Used in [pulldowns](/freiburg/Results/#results-3) and [far western blot](/freiburg/Results/#h2-5) blot to analyze binding behaviour of the *Repebody*.
   {{< /pd-carousel-item>}}
-{{< /plasmid-design >}}
-
-{{< plasmid-design id="" >}}
-  {{< pd-carousel-item  
-  Title="Backbone"
-  img="https://static.igem.wiki/teams/5672/figures/plasmids/pet303-gbp-10xhis.svg"
-  Plasmid-name="pIG25-138"
-  href="/freiburg/protocols/#h2-2" >}}
-  The gene of interest is expressed using a T7 promoter and terminator, transcribed by the T7 polymerase. It is regulated by the lactose controlled operon lacO, with the inhibitor protein being expressed by the gene lacI. We are expressing this plasmid in the *Escherichia coli* strain BL21 (DE3), which contains a T7 polymerase also controlled by a lactose operon. This way, the gene of interest is only transcribed after induction of the bacterial culture with Isopropyl-β-D-thiogalactopyranoside (IPTG).
-  {{< /pd-carousel-item>}}
 
   {{< pd-carousel-item  
-  Title="Insert"
-  img="https://static.igem.wiki/teams/5672/figures/plasmids/pet303-gbp-10xhis.svg"
+  Title="Insert - GBP-10xHis"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pet303gbp-10xhis.svg"
   Plasmid-name="pIG25-138"
   href="/freiburg/protocols/#h2-2" >}}
   GBP, GFP binding nanobody. 10xHis affinity tag for detection and purification. Sequence includes GGSGG linker between GBP and 10xHis-tag.
   Used to check expression in *E. coli* and [binding](/freiburg/Engineering/#h4-1) to EGFP (pIG25-111)
   {{< /pd-carousel-item>}}
-{{< /plasmid-design >}}
-
-{{< plasmid-design >}}
-  {{< pd-carousel-item  
-  Title="Backbone"
-  img="https://static.igem.wiki/teams/5672/figures/plasmids/pet303-mgbp-10xhis.svg"
-  Plasmid-name="pIG25-139"
-  href="/freiburg/protocols/#h2-2" >}}
-  The gene of interest is expressed using a T7 promoter and terminator, transcribed by the T7 polymerase. It is regulated by the lactose controlled operon lacO, with the inhibitor protein being expressed by the gene lacI. We are expressing this plasmid in the *Escherichia coli* strain BL21 (DE3), which contains a T7 polymerase also controlled by a lactose operon. This way, the gene of interest is only transcribed after induction of the bacterial culture with Isopropyl-β-D-thiogalactopyranoside (IPTG).
-  {{< /pd-carousel-item>}}
 
   {{< pd-carousel-item  
-  Title="Insert"
-  img="https://static.igem.wiki/teams/5672/figures/plasmids/pet303-mgbp-10xhis.svg"
+  Title="Insert - mGBP-10xHis"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pet303mgbp-10xhis.svg"
   Plasmid-name="pIG25-139"
   href="/freiburg/protocols/#h2-2" >}}
   mGBP, a mutated version of GBP (F103A, E104R), serves as a non-binding negative control. 10xHis affinity tag for detection and purification. Sequence includes GGSGG linker between mGBP and 10xHis-tag.
@@ -190,7 +130,7 @@ js: "plasmid-design.js"
   {{< /pd-carousel-item>}}
 {{< /plasmid-design >}}
 
-{{< plasmid-design id="" >}}
+{{< plasmid-design >}}
   {{< pd-carousel-item  
   Title="Backbone"
   img="https://static.igem.wiki/teams/5672/figures/plasmids/pml52-6xhis-egfp.svg"
