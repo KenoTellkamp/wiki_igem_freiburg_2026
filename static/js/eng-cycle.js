@@ -78,6 +78,14 @@ document.addEventListener('DOMContentLoaded', function() {
                 cloneSlider.style.backgroundColor = colors[2];
             } else if (titleText === "Learn") {
                 cloneSlider.style.backgroundColor = colors[3];
+            } else if (titleText === "Design 2") {
+                cloneSlider.style.backgroundColor = colors[0];
+            } else if (titleText === "Build 2") {
+                cloneSlider.style.backgroundColor = colors[1];
+            } else if (titleText === "Test 2") {
+                cloneSlider.style.backgroundColor = colors[2];
+            } else if (titleText === "Learn 2") {
+                cloneSlider.style.backgroundColor = colors[3];
             }
         }
 

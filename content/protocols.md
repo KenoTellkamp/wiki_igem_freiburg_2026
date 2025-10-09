@@ -1956,317 +1956,317 @@ button-id="buffers-and-media-list" >}}
         sequence = "CTACTCAGGAGAGCGTTCAC"
     >}}
 
-{{< primer-list-content 
-        number = "1160"
-        name = "TB676"
-        sequence = "GTCGTCAGGATGTCGTCGTC"
-    >}}
+{{< primer-list-content
+number = "1160"
+name = "for:(m)GBP/pET303"
+sequence = "GTTTAACTTTAAGAAGGAGGTCTAGAATGGTGCAGCTGGTGGAGTC"
+>}}
 
-{{< primer-list-content 
-        number = "1161"
-        name = "TB677"
-        sequence = "GAGGAGGAGGAGGAGGAGGA"
-    >}}
+{{< primer-list-content
+number = "1161"
+name = "q:rb-1_fwd"
+sequence = "CGTACCTCAATCTGGGTCAG"
+>}}
 
-{{< primer-list-content 
-        number = "1162"
-        name = "TB678"
-        sequence = "CGCGCGCGCGCGCGCGCGCG"
-    >}}
+{{< primer-list-content
+number = "1162"
+name = "q:rb-2_fwd"
+sequence = "GAAGGAACTCCAACTGTGGG"
+>}}
 
-{{< primer-list-content 
-        number = "1163"
-        name = "TB679"
-        sequence = "TATATATATATATATATATA"
-    >}}
+{{< primer-list-content
+number = "1163"
+name = "q:rb-3_fwd"
+sequence = "GACGTACCTCAATCTGGCG"
+>}}
 
-{{< primer-list-content 
-        number = "1164"
-        name = "TB680"
-        sequence = "GCTAGCTAGCTAGCTAGCTA"
-    >}}
+{{< primer-list-content
+number = "1164"
+name = "q:rb-4_fwd"
+sequence = "CGGAACTCGATCTGAGCTATAACC"
+>}}
 
-{{< primer-list-content 
-        number = "1165"
-        name = "TB681"
-        sequence = "GATCGATCGATCGATCGATC"
-    >}}
+{{< primer-list-content
+number = "1165"
+name = "q::rb_rev"
+sequence = "AGACGCAGGTCTTTCAGTTG"
+>}}
 
-{{< primer-list-content 
-        number = "1166"
-        name = "TB682"
-        sequence = "TCTAGATCTAGATCTAGATC"
-    >}}
+{{< primer-list-content
+number = "1166"
+name = "rev:GBP/GGSGG-10xHis-TAA/pET"
+sequence = "GTGGTGGTGGTGGTGCTCGAGTTAATGATGATGATGGTGATGGTGATGATGATGACCGCCGCTACCGCCTGAGGAGACGGTGACCTG"
+>}}
 
-{{< primer-list-content 
-        number = "1167"
-        name = "TB683"
-        sequence = "AGCTAGCTAGCTAGCTAGCT"
-    >}}
+{{< primer-list-content
+number = "1167"
+name = "rev:GBP/GGSGG-HA-TAA/pET"
+sequence = "GTGGTGGTGGTGGTGCTCGAGTTATGCATAATCCGGAACATCATACGGATAACCGCCGCTACCGCCTGAGGAGACGGTGACCTG"
+>}}
 
-{{< primer-list-content 
-        number = "1168"
-        name = "TB684"
-        sequence = "CGATCGATCGATCGATCGAT"
-    >}}
+{{< primer-list-content
+number = "1168"
+name = "long for mTagBFP2"
+sequence = "TCACCGTCTCCTCAGGCGGGAGCGGTGGAAGTGGCGGTAGCGGAGGTAGTATGAGCGAGCTGATTAAGG"
+>}}
 
-{{< primer-list-content 
-        number = "1169"
-        name = "TB685"
-        sequence = "TATATATATATATATATATA"
-    >}}
+{{< primer-list-content
+number = "1169"
+name = "long rev mTagBFP2"
+sequence = "ACATCATACGGATAACTACCACCGCTGCCGCCGCTACCACCGCTTCCGCCATTAAGCTTGTGCCCCAG"
+>}}
 
-{{< primer-list-content 
-        number = "1170"
-        name = "TB686"
-        sequence = "GCGCGCGCGCGCGCGCGCGC"
-    >}}
+{{< primer-list-content
+number = "1170"
+name = "for:A1E/pET"
+sequence = "GTTTAACTTTAAGAAGGAGGTCTAGAATGGAAGTGCAGCTGCAAGC"
+>}}
 
-{{< primer-list-content 
-        number = "1171"
-        name = "TB687"
-        sequence = "GAGAGAGAGAGAGAGAGAGA"
-    >}}
+{{< primer-list-content
+number = "1171"
+name = "rev:A1E/pET"
+sequence = "GTGGTGGTGGTGGTGCTCGAGTTATGCATAATCCGGAACATCATACGGATAACCGCCGCTACCGCCACTGGACACTGTCACCTG"
+>}}
 
-{{< primer-list-content 
-        number = "1172"
-        name = "TB688"
-        sequence = "CTCTCTCTCTCTCTCTCTCT"
-    >}}
+{{< primer-list-content
+number = "1172"
+name = "for:p62/pET"
+sequence = "GTTTAACTTTAAGAAGGAGGTCTAGAATGGCGTCGCTCACCG"
+>}}
 
-{{< primer-list-content 
-        number = "1173"
-        name = "TB689"
-        sequence = "CACACACACACACACACACA"
-    >}}
+{{< primer-list-content
+number = "1173"
+name = "rev:p62-2GGS-10xHis/pET"
+sequence = "GTGGTGGTGGTGGTGCTCGAGTTAATGATGATGATGGTGATGGTGATGATGATGACCGCCGCTACCGCCTCACAACGGCGGGGGATG"
+>}}
 
-{{< primer-list-content 
-        number = "1174"
-        name = "TB690"
-        sequence = "GTGTGTGTGTGTGTGTGTGT"
-    >}}
+{{< primer-list-content
+number = "1174"
+name = "Enzyme T25_mod_RB_for_XbaI"
+sequence = "ATTATATCTAGATATGGAGACTATCACTGTTTCCAC"
+>}}
 
-{{< primer-list-content 
-        number = "1175"
-        name = "TB691"
-        sequence = "ACACACACACACACACACAC"
-    >}}
+{{< primer-list-content
+number = "1175"
+name = "Enzyme pKT25_mod_RB_rev_6xHis_EcoRI"
+sequence = "TATAATGAATTCTTACTTACTTAGGTACCCGGGGATCCTTTAGTGGTGGTGGTGGTGGTGCGTCGGGCAGATAATGGAAC"
+>}}
 
-{{< primer-list-content 
-        number = "1176"
-        name = "TB692"
-        sequence = "TGTGTGTGTGTGTGTGTGTG"
-    >}}
+{{< primer-list-content
+number = "1176"
+name = "Enzyme pKT25_mod_RB_for_GGS3_XbaI"
+sequence = "ATTATATCTAGATGGTGGCTCGGGTGGGTCGGGCGGATCTATGGAGACTATCACTGTTTCCAC"
+>}}
 
-{{< primer-list-content 
-        number = "1177"
-        name = "TB693"
-        sequence = "AGAGAGAGAGAGAGAGAGAG"
-    >}}
+{{< primer-list-content
+number = "1177"
+name = "Enzyme pKNT25_mod_RB_rev_6xHis_GGS3_EcoRI"
+sequence = "TATAATGAATTCGTGGTGGTGGTGGTGGTGCGTCGGGCAGATAATGGAAC"
+>}}
 
-{{< primer-list-content 
-        number = "1178"
-        name = "TB694"
-        sequence = "CTCTCTCTCTCTCTCTCTCT"
-    >}}
+{{< primer-list-content
+number = "1178"
+name = "Enzyme pKNT25_mod_RB_rev_6xHis_EcoRI"
+sequence = "TATAATGAATTCAGATCCGCCCGACCCACCCGAGCCACCGTGGTGGTGGTGGTGGTGCGTCGGGCAGATAATGGAAC"
+>}}
 
-{{< primer-list-content 
-        number = "1179"
-        name = "TB695"
-        sequence = "GAGAGAGAGAGAGAGAGAGA"
-    >}}
+{{< primer-list-content
+number = "1179"
+name = "Enzyme pUT18C_eGFP_for_GGS3_SalI"
+sequence = "TATAATGTCGACGGTGGCTCGGGTGGGTCGGGCGGATCTATGGTCAGTAAAGGTGAAGAGC"
+>}}
 
-{{< primer-list-content 
-        number = "1180"
-        name = "TB696"
-        sequence = "TCTCTCTCTCTCTCTCTCTC"
-    >}}
+{{< primer-list-content
+number = "1180"
+name = "Enzyme pUT18C_eGFP_for_SalI"
+sequence = "TATAATGTCGACATGGTCAGTAAAGGTGAAGAGC"
+>}}
 
-{{< primer-list-content 
-        number = "1181"
-        name = "TB697"
-        sequence = "GCGCGCGCGCGCGCGCGCGC"
-    >}}
+{{< primer-list-content
+number = "1181"
+name = "Enzyme pUT18C_mCherry_for_GGS3_SalI"
+sequence = "TATAATGTCGACGGTGGCTCGGGTGGGTCGGGCGGATCTAGAATGGTGAGCAAGGGC"
+>}}
 
-{{< primer-list-content 
-        number = "1182"
-        name = "TB698"
-        sequence = "TATATATATATATATATATA"
-    >}}
+{{< primer-list-content
+number = "1182"
+name = "Enzyme pUT18C_mCherry_for_SalI"
+sequence = "TATAATGTCGACAGAATGGTGAGCAAGGGC"
+>}}
 
-{{< primer-list-content 
-        number = "1183"
-        name = "TB699"
-        sequence = "GATCGATCGATCGATCGATC"
-    >}}
+{{< primer-list-content
+number = "1183"
+name = "cPCR pKNT25_for"
+sequence = "GCTATGACCATGATTACGCC"
+>}}
 
-{{< primer-list-content 
-        number = "1184"
-        name = "TB700"
-        sequence = "GCTAGCTAGCTAGCTAGCTA"
-    >}}
+{{< primer-list-content
+number = "1184"
+name = "cPCR pKNT25_rev"
+sequence = "CCTTGATGCCATCGAGTAC"
+>}}
 
-{{< primer-list-content 
-        number = "1185"
-        name = "TB701"
-        sequence = "AGCTAGCTAGCTAGCTAGCT"
-    >}}
+{{< primer-list-content
+number = "1185"
+name = "cPCR pKT25_for"
+sequence = "ATTCGGTGACCGATTACCTG"
+>}}
 
-{{< primer-list-content 
-        number = "1186"
-        name = "TB702"
-        sequence = "TCTAGATCTAGATCTAGATC"
-    >}}
+{{< primer-list-content
+number = "1186"
+name = "cPCR pKT25_rev"
+sequence = "TTTTCCCAGTCACGACGTTG"
+>}}
 
-{{< primer-list-content 
-        number = "1187"
-        name = "TB703"
-        sequence = "CGATCGATCGATCGATCGAT"
-    >}}
+{{< primer-list-content
+number = "1187"
+name = "cPCR pUT18_for"
+sequence = "GTGAGCGGATAACAATTTCACAC"
+>}}
 
-{{< primer-list-content 
-        number = "1188"
-        name = "TB704"
-        sequence = "GCGGATAACAATTTCACACAG"
-    >}}
+{{< primer-list-content
+number = "1188"
+name = "cPCR pUT18_rev"
+sequence = "TCCACAACAAGTCGATGCG"
+>}}
 
-{{< primer-list-content 
-        number = "1189"
-        name = "TB705"
-        sequence = "CTACTCAGGAGAGCGTTCAC"
-    >}}
+{{< primer-list-content
+number = "1189"
+name = "cPCR pUT18C_for"
+sequence = "GGATGTACTGGAAACGGTG"
+>}}
 
-{{< primer-list-content 
-        number = "1190"
-        name = "TB706"
-        sequence = "GTCGTCAGGATGTCGTCGTC"
-    >}}
+{{< primer-list-content
+number = "1190"
+name = "cPCR pUT18C_rev"
+sequence = "GGCATCAGAGCAGATTGTAC"
+>}}
 
-{{< primer-list-content 
-        number = "1191"
-        name = "TB707"
-        sequence = "GAGGAGGAGGAGGAGGAGGA"
-    >}}
+{{< primer-list-content
+number = "1191"
+name = "c::rinr_f"
+sequence = "GAACTCCAACTGTGGGCC"
+>}}
 
-{{< primer-list-content 
-        number = "1192"
-        name = "TB708"
-        sequence = "CGCGCGCGCGCGCGCGCGCG"
-    >}}
+{{< primer-list-content
+number = "1192"
+name = "c::rinrd_f"
+sequence = "GCTCCGCCTGAGAGTC"
+>}}
 
-{{< primer-list-content 
-        number = "1193"
-        name = "TB709"
-        sequence = "TATATATATATATATATATA"
-    >}}
+{{< primer-list-content
+number = "1193"
+name = "q-ramp_f"
+sequence = "GGCGAGGTGTTTTAATC"
+>}}
 
-{{< primer-list-content 
-        number = "1194"
-        name = "TB710"
-        sequence = "GCTAGCTAGCTAGCTAGCTA"
-    >}}
+{{< primer-list-content
+number = "1194"
+name = "q-ramp_r"
+sequence = "GCCAAAACAGCCAAG"
+>}}
 
-{{< primer-list-content 
-        number = "1195"
-        name = "TB711"
-        sequence = "GATCGATCGATCGATCGATC"
-    >}}
+{{< primer-list-content
+number = "1195"
+name = "new rev pET-p62-GGSGG-10xHis"
+sequence = "GTGGTGGTGGTGGTGCTCGAGTTAATGATGATGATGGTGATGGTGATGATGATGACCGCCGCTACCGCCCAACGGCGGGGGATG"
+>}}
 
-{{< primer-list-content 
-        number = "1196"
-        name = "TB712"
-        sequence = "TCTAGATCTAGATCTAGATC"
-    >}}
+{{< primer-list-content
+number = "1196"
+name = "Enzyme pUT18C_eGFP_for_GGS3_SalI v2"
+sequence = "TATAATGTCGACTGGTGGCTCGGGTGGGTCGGGCGGATCTATGGTCAGTAAAGGTGAAGAGC"
+>}}
 
-{{< primer-list-content 
-        number = "1197"
-        name = "TB713"
-        sequence = "AGCTAGCTAGCTAGCTAGCT"
-    >}}
+{{< primer-list-content
+number = "1197"
+name = "Enzyme pUT18C_eGFP_for_SalI v2"
+sequence = "TATAATGTCGACTATGGTCAGTAAAGGTGAAGAGC"
+>}}
 
-{{< primer-list-content 
-        number = "1198"
-        name = "TB714"
-        sequence = "CGATCGATCGATCGATCGAT"
-    >}}
+{{< primer-list-content
+number = "1198"
+name = "Enzyme pUT18C_mCherry_for_GGS3_SalI v2"
+sequence = "TATAATGTCGACTGGTGGCTCGGGTGGGTCGGGCGGATCTAGAATGGTGAGCAAGGGC"
+>}}
 
-{{< primer-list-content 
-        number = "1199"
-        name = "TB715"
-        sequence = "TATATATATATATATATATA"
-    >}}
+{{< primer-list-content
+number = "1199"
+name = "Enzyme pUT18C_mCherry_for_SalI v2"
+sequence = "TATAATGTCGACTAGAATGGTGAGCAAGGGC"
+>}}
 
-{{< primer-list-content 
-        number = "1200"
-        name = "TB716"
-        sequence = "GCGCGCGCGCGCGCGCGCGC"
-    >}}
+{{< primer-list-content
+number = "1200"
+name = "cPCR eGFP_for v2"
+sequence = "ATGGTCAGTAAAGGTGAAGAGC"
+>}}
 
-{{< primer-list-content 
-        number = "1201"
-        name = "TB717"
-        sequence = "GAGAGAGAGAGAGAGAGAGA"
-    >}}
+{{< primer-list-content
+number = "1201"
+name = "cPCR eGFP_rev v2"
+sequence = "TTTATACAGCTCGTCCATACCC"
+>}}
 
-{{< primer-list-content 
-        number = "1202"
-        name = "TB718"
-        sequence = "CTCTCTCTCTCTCTCTCTCT"
-    >}}
+{{< primer-list-content
+number = "1202"
+name = "cPCR mCherry_for v2"
+sequence = "AGAATGGTGAGCAAGGGC"
+>}}
 
-{{< primer-list-content 
-        number = "1203"
-        name = "TB719"
-        sequence = "CACACACACACACACACACA"
-    >}}
+{{< primer-list-content
+number = "1203"
+name = "cPCR mCherry_rev v2"
+sequence = "CTTGTACAGCTCGTCCATG"
+>}}
 
-{{< primer-list-content 
-        number = "1204"
-        name = "TB720"
-        sequence = "GTGTGTGTGTGTGTGTGTGT"
-    >}}
+{{< primer-list-content
+number = "1204"
+name = "cPCR RB_for v2"
+sequence = "ATGGAAACCATCACCGTGAG"
+>}}
 
-{{< primer-list-content 
-        number = "1205"
-        name = "TB721"
-        sequence = "ACACACACACACACACACAC"
-    >}}
+{{< primer-list-content
+number = "1205"
+name = "cPCR RB_rev v2"
+sequence = "GGTGGGGCAGATGATGG"
+>}}
 
-{{< primer-list-content 
-        number = "1206"
-        name = "TB722"
-        sequence = "TGTGTGTGTGTGTGTGTGTG"
-    >}}
+{{< primer-list-content
+number = "1206"
+name = "cPCR ssDNA_RB_for v2"
+sequence = "ATGGAGACTATCACTGTTTCCAC"
+>}}
 
-{{< primer-list-content 
-        number = "1207"
-        name = "TB723"
-        sequence = "AGAGAGAGAGAGAGAGAGAG"
-    >}}
+{{< primer-list-content
+number = "1207"
+name = "cPCR ssDNA_RB_rev v2"
+sequence = "CGTCGGGCAGATAATGGAAC"
+>}}
 
-{{< primer-list-content 
-        number = "1208"
-        name = "TB724"
-        sequence = "CTCTCTCTCTCTCTCTCTCT"
-    >}}
+{{< primer-list-content
+number = "1208"
+name = "Enzyme pKNT25_mod_RB_rev_6xHis_EcoRI v2"
+sequence = "TATAATGAATTCATGTGGTGGTGGTGGTGGTGCGTCGGGCAGATAATGGAAC"
+>}}
 
-{{< primer-list-content 
-        number = "1209"
-        name = "TB725"
-        sequence = "GAGAGAGAGAGAGAGAGAGA"
-    >}}
+{{< primer-list-content
+number = "1209"
+name = "Enzyme pKNT25_mod_RB_rev_6xHis_GGS3_EcoRI v2"
+sequence = "TATAATGAATTCATAGATCCGCCCGACCCACCCGAGCCACCGTGGTGGTGGTGGTGGTGCGTCGGGCAGATAATGGAAC"
+>}}
 
-{{< primer-list-content 
-        number = "1210"
-        name = "TB726"
-        sequence = "TCTCTCTCTCTCTCTCTCTC"
-    >}}
+{{< primer-list-content
+number = "1210"
+name = "bGH-pA-Term seq"
+sequence = "CCAGTTTGGAACAAGAGTC"
+>}}
 
-{{< primer-list-content 
-        number = "1211"
-        name = "TB727"
-        sequence = "GCGCGCGCGCGCGCGCGCGC"
-    >}}
+{{< primer-list-content
+number = "1211"
+name = "pKNT25_unmod-RB_rev_6xHis_GGS3_EcoRI v2"
+sequence = "TATAATGAATTCCCAGATCCGCCCGACCCACCCGAGCCACCGTGGTGGTGGTGGTGGTGGGTGGGGCAGATGATGG"
+>}}
 
 
 {{< /primer-list >}}
