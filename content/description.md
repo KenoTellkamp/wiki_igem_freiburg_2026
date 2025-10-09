@@ -370,7 +370,7 @@ Advancements in TPD have demonstrated the transformative potential of event-driv
 
 [3] <a class="ref" name="overview-ref3"></a> Roche. (n.d.). *Antibody development: From discovery to therapeutic application*. Roche. [https://www.roche.com/stories/antibody-development](https://www.roche.com/stories/antibody-development), retrieved on: 07.09.2025.
 
-[4] <a class="ref" name="overview-ref4"></a> MBL. (n.d.). *Antibody development technology: Strengths of MBL*. MBL.[https://www.mblbio.com/e/company/strengths/antibody_development_technology02.html](https://www.mblbio.com/e/company/strengths/antibody_development_technology02.html), retrieved on: 07.09.2025.
+[4] <a class="ref" name="overview-ref4"></a> MBL. (n.d.). *Antibody development technology: Strengths of MBL*. MBL. [https://www.mblbio.com/e/company/strengths/antibody_development_technology02.html](https://www.mblbio.com/e/company/strengths/antibody_development_technology02.html), retrieved on: 07.09.2025.
 
 [5] <a class="ref" name="overview-ref5"></a> Zhou, Y., Zhang, Y., & Xu, W. (2023). Antibody engineering for infectious diseases: Advances and prospects. *mAbs, 15*(1), 2273018. https://doi.org/10.1080/19420862.2023.2273018
 
@@ -410,21 +410,21 @@ Advancements in TPD have demonstrated the transformative potential of event-driv
 
 [23] <a class="ref" name="repebodies-ref16"></a> Seo, H.-D., Lee, J., Kim, Y. J., Hantschel, O., Lee, S.-G., & Kim, H.-S. (2017). Alkaline phosphatase-fused *Repebody* as a new format of immuno-reagent for an immunoassay. Analytica Chimica Acta, 950, 184–191. https://doi.org/10.1016/j.aca.2016.11.013
 
-[24] <a class="ref" href=”#retref1”></a> Higgins, S. A., Ouonkap, S. V. Y., & Savage, D. F. (2017a). Rapid and Programmable Protein Mutagenesis Using Plasmid Recombineering. ACS Synthetic Biology, 6(10), 1825–1833. https://doi.org/10.1021/acssynbio.7b00112
+[24] <a class="ref" name=”retref1”></a> Higgins, S. A., Ouonkap, S. V. Y., & Savage, D. F. (2017a). Rapid and Programmable Protein Mutagenesis Using Plasmid Recombineering. ACS Synthetic Biology, 6(10), 1825–1833. https://doi.org/10.1021/acssynbio.7b00112
 
-[25] <a class="ref" href=”#retref2”></a> Caldwell, B. J., & Bell, C. E. (2019). Structure and mechanism of the Red recombination system of bacteriophage λ. Progress in Biophysics and Molecular Biology, 147, 33–46. https://doi.org/10.1016/j.pbiomolbio.2019.03.005
+[25] <a class="ref" name=”retref2”></a> Caldwell, B. J., & Bell, C. E. (2019). Structure and mechanism of the Red recombination system of bacteriophage λ. Progress in Biophysics and Molecular Biology, 147, 33–46. https://doi.org/10.1016/j.pbiomolbio.2019.03.005
 
-[26] <a class="ref" href=”#retref3”></a> Al-ramahi, Y., Nyerges, A., Margolles, Y., Cerdán, L., Ferenc, G., Pál, C., Fernández, L. Á., & de Lorenzo, V. (2021). ssDNA recombineering boosts in vivo evolution of nanobodies displayed on bacterial surfaces. Communications Biology, 4(1), 1169. https://doi.org/10.1038/s42003-021-02702-0
+[26] <a class="ref" name=”retref3”></a> Al-ramahi, Y., Nyerges, A., Margolles, Y., Cerdán, L., Ferenc, G., Pál, C., Fernández, L. Á., & de Lorenzo, V. (2021). ssDNA recombineering boosts in vivo evolution of nanobodies displayed on bacterial surfaces. Communications Biology, 4(1), 1169. https://doi.org/10.1038/s42003-021-02702-0
 
-[27] <a class="ref" href=”#retref5”></a> Zheng, X., Xing, X.-H., & Zhang, C. (2017). Targeted mutagenesis: A sniper-like diversity generator in microbial engineering. Synthetic and Systems Biotechnology, 2(2), 75–86. https://doi.org/10.1016/j.synbio.2017.07.001
+[27] <a class="ref" name=”retref5”></a> Zheng, X., Xing, X.-H., & Zhang, C. (2017). Targeted mutagenesis: A sniper-like diversity generator in microbial engineering. Synthetic and Systems Biotechnology, 2(2), 75–86. https://doi.org/10.1016/j.synbio.2017.07.001
 
-[28] <a class="ref" href=”#retref7”></a> Simon, A. J., Ellington, A. D., & Finkelstein, I. J. (2019). Retrons and their applications in genome engineering. Nucleic Acids Research, 47(21), 11007–11019. https://doi.org/10.1093/nar/gkz865
+[28] <a class="ref" name=”retref7”></a> Simon, A. J., Ellington, A. D., & Finkelstein, I. J. (2019). Retrons and their applications in genome engineering. Nucleic Acids Research, 47(21), 11007–11019. https://doi.org/10.1093/nar/gkz865
 
-[29] <a class="ref" href=”#retref9”></a> González-Delgado, A., Lopez, S. C., Rojas-Montero, M., Fishman, C. B., & Shipman, S. L. (2024). Simultaneous multi-site editing of individual genomes using retron arrays. Nature Chemical Biology, 20(11), 1482–1492. https://doi.org/10.1038/s41589-024-01665-7
+[29] <a class="ref" name=”retref9”></a> González-Delgado, A., Lopez, S. C., Rojas-Montero, M., Fishman, C. B., & Shipman, S. L. (2024). Simultaneous multi-site editing of individual genomes using retron arrays. Nature Chemical Biology, 20(11), 1482–1492. https://doi.org/10.1038/s41589-024-01665-7
 
-[30] <a class="ref" href=”#retref10”></a> Schubert, M. G., Goodman, D. B., Wannier, T. M., Kaur, D., Farzadfard, F., Lu, T. K., Shipman, S. L., & Church, G. M. (2021). High-throughput functional variant screens via in vivo production of single-stranded DNA. Proceedings of the National Academy of Sciences, 118(18), e2018181118. https://doi.org/10.1073/pnas.2018181118
+[30] <a class="ref" name=”retref10”></a> Schubert, M. G., Goodman, D. B., Wannier, T. M., Kaur, D., Farzadfard, F., Lu, T. K., Shipman, S. L., & Church, G. M. (2021). High-throughput functional variant screens via in vivo production of single-stranded DNA. Proceedings of the National Academy of Sciences, 118(18), e2018181118. https://doi.org/10.1073/pnas.2018181118
 
-[31] <a class="ref" href=”#retref11”></a> Ni, Y., Wang, Y., Shi, X., Yu, F., Ruan, Q., Tian, N., He, J., & Wang, X. (2024). Reducing competition between msd and genomic DNA improves retron editing efficiency. EMBO Reports, 25(12), 5316–5330. https://doi.org/10.1038/s44319-024-00311-6
+[31] <a class="ref" name=”retref11”></a> Ni, Y., Wang, Y., Shi, X., Yu, F., Ruan, Q., Tian, N., He, J., & Wang, X. (2024). Reducing competition between msd and genomic DNA improves retron editing efficiency. EMBO Reports, 25(12), 5316–5330. https://doi.org/10.1038/s44319-024-00311-6
 
 [32] <a class="ref" name="selection-ref1"></a> Karimova, G., Pidoux, J., Ullmann, A., & Ladant, D. (1998). A bacterial two-hybrid system based on a reconstituted signal transduction pathway. Proceedings of the National Academy of Sciences, 95(10), 5752–5756. https://doi.org/10.1073/pnas.95.10.5752
 

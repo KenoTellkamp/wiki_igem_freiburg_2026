@@ -2,6 +2,11 @@
     text-decoration: none;
 }
 
+a {
+  word-break: break-all;
+  overflow-wrap: anywhere;
+}
+
 .rotated-image {
   transform: rotateX(270deg);
 }
