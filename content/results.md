@@ -50,7 +50,7 @@ toc:
     text: "References"  
 ---
 
-## ssDNA optimized *Repebody* characterization {#h2}
+## *Repebody* characterization {#h2}
 Here we present the results characterizing the expression and binding of the original, unmodified mCherry-binding *Repebody* [BBa_25X0LA8K](https://registry.igem.org/parts/bba-25x0la8k) and our engineered derivative of it, [BBa_25IQCJ3B](https://registry.igem.org/parts/bba-25iqcj3b), the ssDNA optimized mCherry-binding *Repebody*. Various different methods and experimental setups were used to analyze their behaviours with emphasis being put on reliable soluble expression in *E. coli* Bl21 (DE3) cells and binding specificity. 
 
 ### Expression {#h2-1}
