@@ -66,30 +66,27 @@ toc:
   - id: "h7"
     text: "Outlook"
     subpoints:
+      - id: "h7-0"
+        text: "Mutation System"
       - id: "h7-1"
         text: "Artifical Intelligence"
       - id: "h7-2"
         text: "Applications"
-      - id: "h7-3"
-        text: "Analytics"
-      - id: "h7-4"
-        text: "Diagnostics"
-      - id: "h7-5"
-        text: "Therapeutics"
   - id: "re"
     text: "References"
 ---
 
 ## Concave - (R)evolutionizing protein targeting and degradation {#h1}
-  Antibodies are among the most important tools not only for protein analytics, but also diagnostics and therapeutics. Antibodies evolved to be highly efficient and specific protein detectors and binders, playing an important role in the immune system of many vertebrates<a class="ref" href="#overview-ref1">[1]</a>. 
-  Yet antibody development suffers from multiple problems. It is not only expensive and time consuming<a class="ref" href="#overview-ref2">[2]</a>, but also dependent on the use of animals<a class="ref" href="#overview-ref3">[3, </a><a class="ref" href="#overview-ref4">4]</a>, which is why researchers have to rely on third parties for development. Furthermore, antibody based analytics, diagnostics and therapies struggle with targeting conserved mammalian proteins <a class="ref" href="#overview-ref5">[5]</a>. A new universal protein binder could be the solution to many of these problems. 
+  Antibodies are among the most important tools not only for protein analytics, but also diagnostics and therapeutics. Antibodies evolved to be highly efficient and specific protein detectors and binders, playing an important role in the immune system of many vertebrates <a class=”ref” href="#ref1">[1]</a>. 
+  Yet antibody development suffers from multiple problems. It is not only expensive and time consuming <a class=”ref” href="#ref2">[2]</a>, but also dependent on the use of animals <a class=”ref” href="#ref3">[3,</a><a class=”ref” href="#ref4"> 4]</a>, which is why researchers have to rely on third parties for development. Furthermore, antibody based analytics, diagnostics and therapies struggle with targeting conserved mammalian proteins <a class=”ref” href="#ref5">[5]</a>. A new universal protein binder could be the solution to many of these problems. 
 
   This is where *Repebodies* come into play. 
-  Like antibodies, *Repebodies* are capable of detecting and binding specific proteins of interest (POI). *Repebodies* are derived from the antibody equivalent in jawless fish (‘*Agnatha*’), and ideal for expression in *E. coli*, greatly simplifying their production. However, *Repebody* development is based on rational design and similar approaches, making it cost and time intensive. These challenges are  only exacerbated by their compared novelty <a class="ref" href="#overview-ref6">[6]</a>.
-  With Concave we are working on a new way to dynamically create a vast library of variable *Repebodies*. Without any manual intervention, the system will also select for the *Repebody* best suited to the desired application. 
-  Additionally, we are exploring the possibility of applying *Repebodies* in targeted protein degradation (TPD). TPD uses a cell's own degradation machinery to degrade a specific protein <a class="ref" href="#overview-ref7">[7]</a>. It is a potent method to determine a protein's function in an organism or possibly even to combat disease.
+  Like antibodies, *Repebodies* are capable of detecting and binding specific proteins of interest (POI). *Repebodies* are derived from the antibody equivalent in jawless fish (‘*Agnatha*’), and ideal for expression in *E. coli*, greatly simplifying their production <a class=”ref” href="#ref6">[6]</a>. However, *Repebody* development is based on rational design and similar approaches, making it cost and time intensive. These challenges are  only exacerbated by their compared novelty.
+  With Concave we are working on a new way to [dynamically create](/freiburg/results/#h3) a vast library of variable [*Repebodies*](/freiburg/results/#h2). Without any manual intervention, the system will also [select for the *Repebody*](/freiburg/results/#h4) best suited to the desired application. 
+  Additionally, we are exploring the possibility of applying *Repebodies* in [targeted protein degradation (TPD)](/freiburg/results/#h5). TPD uses a cell's own degradation machinery to degrade a specific protein <a class=”ref” href="#ref7">[7]</a>. It is a potent method to determine a protein's function in an organism or possibly even to combat disease.
 
-  In the following sections, we will explore the theoretical background of every part employed in the Concave system, how we imagine the toolbox to work, and how far we have come with our research. Furthermore, we will give an overview over potential applications of *Repebodies*.
+  In the following sections we will explore the theoretical background of every part employed in the Concave system, how we imagine the toolbox to function, and how far we have come with our research. Furthermore, we will give an overview over potential applications of *Repebodies*.
+
 
 ## VLRs and *Repebodies* {#h2}
   Variable lymphocyte receptors (VLRs) play an essential role in the adaptive immune system of jawless vertebrates. VLRs are proteins with variable sequences that recognize and bind to antigens during the adaptive immune response. Each lymphocyte cell expresses one unique  VLR sequence, formed by gene rearrangement during cell maturation. These proteins are the evolutionary counterpart to antibodies and T-cell receptors <a class="ref" href="#repebodies-ref1">[8,</a><a class="ref" href="#repebodies-ref2">9]</a>.
@@ -316,46 +313,52 @@ Advancements in TPD have demonstrated the transformative potential of event-driv
   Now the question stands: What do we envision Concave to be?
   Concave is supposed to be an evolution of conventional antibodies. We intend it to be a reliable alternative to antibodies that is not only more ethical and sustainable, but also allows researchers access to a cheaper and more accessible protein binder, with their desired specifications. The Concave toolbox is supposed to also allow smaller companies and academic labs to develop their own *Repebodies*. For that application it would need to incorporate every part needed:
 
-  1. The toolbox needs a custom *E. coli* strain with all required mutations. This is not limited to mutations in the genome, to enable the functionality of the mutation and selection system, but also an integrated *Repebody*, for ease of selection, although this is not strictly necessary.  
-  2. The ssDNA-optimized-*Repebody* gene itself, ideally included in the strains genome. The *Repebody* can alternatively be located on a high copy plasmid in order to create the largest library possible. However, this would make selection more difficult and is more suitable for well equipped labs. 
-  3. Plasmids with multiple retron cassettes, for the production of the mutating ssDNAs. Multiple plasmids with retrons cassettes, causing different types of mutations (e.g. a cassette that mostly encodes for hydrophilic amino acids), can be included. 
+
+  1. The toolbox needs a custom [*E. coli* strain](/freiburg/description/#h6-3) with all required mutations. This is not limited to mutations in the genome, to enable the functionality of the mutation and selection system, but also an integrated *Repebody*, for ease of selection, although this is not strictly necessary.  
+  2. The ssDNA-optimized-*Repebody* ([BBa_25IQCJ3B](https://registry.igem.org/parts/bba-25iqcj3b)) gene itself, ideally included in the strains genome to ensure that every bacteria has only one *Repebody* gene. Thus the selection of the bacteria with the best *Repebody* and the purification of it is simplified. Alternatively, a plasmid with the *Repebody* gene can be introduced into the bacteria.
+  3. [Plasmids with multiple retron cassettes](/freiburg/plasmid-design/#pms), for the production of the mutating ssDNAs. Multiple plasmids with retrons cassettes, causing different types of mutations (e.g. a cassette that mostly encodes for hydrophilic amino acids), can be included.  
   4. All parts of the selection system, that would be required in addition to the custom strain. This could include a second custom strain or additional plasmids.
 
   The Concave toolbox could either be used by research labs to create their own custom *Repebodies*, or by companies specialised on developing a vast array of different *Repebodies*. 
-  We also wanted to test a pre-existing application using *Repebodies*, targeted protein degradation (TPD). This approach involves using a molecule possessing an affinity for a target and for proteins involved in protein degradation. The basic principle is that this bispecific-molecule would connect a target to the degradation machinery of a cell, causing it to selectively be degraded <a class="ref" href="#overview-ref7">[7]</a>. We intended to employ this principle by using the *Repebody* as the component of the bispecific molecule binding the target, mCherry.
-
+  We also wanted to test a pre-existing application using *Repebodies*, targeted protein degradation (TPD). This approach involves using a molecule possessing an affinity for a target and for proteins involved in protein degradation. The basic principle is that this bispecific-molecule would connect a target to the degradation machinery of a cell, causing it to selectively be degraded <a class=”ref” href="#ref7">[7]</a>. We intended to employ this principle by using the *Repebody* as the component of the bispecific molecule binding the target, mCherry.
 
 ### Where we are at {#h6-2}
-  We managed to assemble the mCherry-binding-*Repebody* ([BBa_25X0LA8K](https://registry.igem.org/parts/bba-25x0la8k)), as well as a *Repebody*, which is optimized to be mutated by single-stranded DNA pieces ([BBa_25IQCJ3B](https://registry.igem.org/parts/bba-25iqcj3b)). We have proven both *Repebodies* to be capable of specifically binding mCherry, while not interacting with eGFP. 
-  We managed to replicate the mutation of a section of DNA using the retron system, confirming their functionality.
-  We also explored different selection systems. In the case of the BACTH system, we showed that it is capable of detecting the interaction between a *Repebody* and its specific target. 
-  On the TPD side, we have successfully shown expression of our target proteins and the degrader construct containing the *Repebody* in mammalian cells (HeLa and U2OS). For a more detailed breakdown of our results have a look at our [results page](/freiburg/results). Visit our [engineering success](/freiburg/engineering) page to see how we got our results. 
+  We managed to assemble the mCherry-binding-*Repebody* ([BBa_25X0LA8K](https://registry.igem.org/parts/bba-25x0la8k)), as well as a *Repebody*, which is optimized to be mutated by single-stranded DNA pieces ([BBa_25IQCJ3B](https://registry.igem.org/parts/bba-25iqcj3b)). We have proven both *Repebodies* to be capable of specifically binding mCherry, while not interacting with eGFP (see [results page](/freiburg/results/#h2)). 
+  Despite not directly proving mutation of our *Repebody*, we developed a robust approach on how to troubleshoot and improve the proof of concept (see [results page](/freiburg/results/#h3)). 
+  We also explored different selection systems. In the case of the [BACTH system](/freiburg/results/#h4), we showed that it is capable of detecting the interaction between a *Repebody* and its specific target. 
+  On the [TPD side](/freiburg/results/#h5), we have successfully shown expression of our target proteins and the degrader construct containing the *Repebody* in mammalian cells (HeLa and U2OS). For a more detailed breakdown of our results have a look at our [results page](/freiburg/results). Visit our [engineering success](/freiburg/engineering) page to see how we got our results.
 
 ### What’s missing? {#h6-3}
-  We managed to lay the foundation for a complete toolbox that allows for the creation, selection and application of *Repebodies*. We have proven the functionality of *Repebodies* and showed the basic functions of the mutation and selection systems. The Concave toolbox however is not finished yet. Critical components are still missing. The implementation of the *Repebody*, mutation and selection system were impossible, due to the time constraints we experienced. We would also need to characterize the mutation of the *Repebodies* further, to give more solid predictions on how large the potential library would be and how long it would take to develop a custom *Repebody*. Furthermore, the selection systems would need optimization and refinement. They were not tested in conjunction with the mutation system, so we couldn’t explore their limitations.
-  All parts would need to be assembled into a system of plasmids, including the *Repebody* and at least parts of the selection system on an integrative plasmid, to guarantee only one *Repebody* species per bacterial cell. Finally an *E. coli* strain with all necessary mutations, required by the mutation and selection system (e.g. cya<sup>-</sup>, recJ<sup>-</sup>, exoI<sup>-</sup>) needs to be engineered. 
+  We managed to lay the foundation for a complete toolbox that allows for the creation, selection and application of *Repebodies*. The Concave toolbox however is not finished yet. Critical components are still missing. The implementation of the *Repebody*, mutation and selection system were impossible, due to the time constraints we experienced. We would also need to characterize the mutation of the *Repebodies* further, to give more solid predictions on how large the potential library would be and how long it would take to develop a custom *Repebody*. Furthermore, the selection systems would need optimization and refinement. They were not tested in conjunction with the mutation system, so we couldn’t explore their limitations.
+  All parts would need to be assembled into a system of plasmids, including the *Repebody* and at least parts of the selection system on an integrative plasmid, to guarantee only one Repebody species per bacterial cell. Finally an *E. coli* strain with all necessary mutations, required by the mutation and selection system (e.g. cya<sup>-</sup>, recJ<sup>-</sup>, exoI<sup>-</sup>) needs to be engineered. 
   Unfortunately we fell short of confirming degradation using the *Repebody*, as the complex nature of mammalian cell expression and behaviour has resulted in several experimental challenges that must be addressed through iterative refinements regarding the design and execution of the experiments.
   Only if all these parts are successfully built and functional, the Concave toolbox can be considered finished. 
+ 
 
 
 
 ## Outlook {#h7}
+### Mutation system {#h7-0}
+  To fix the problems with the mutation system we have encountered, a more established system for retron mutation, keeping the plasmid architecture intact, while only changing the ssDNA-donor sequence, should be employed.
+
 ### Artifical intelligence {#h7-1}
   When thinking about implementing AI in our project, the general idea was to use it to generate or optimize *Repebody* sequences. To develop a more targeted approach to the topic, we contacted [Dr. Gabriel Kalweit](/freiburg/human-practices/#ihp), whose research background in bioinformatics includes the generation of antibody sequences. There are advantages and disadvantages to *Repebodies* compared to antibodies when working with AI. 
   On one hand, there is no large database for *Repebodies* to train the AI. On the other hand, the number of variables and subsequently the number of possible sequences is significantly lower. There are different approaches, one of which seems well suited for our project, because a pre-existing database is not required. 
   Instead, the sequences would be generated by constructing a physical model through fixed sequence blocks. By implementing this AI pipeline, we could generate *Repebody*-diversity more efficiently. Instead of creating random variants and subsequently selecting promising candidates, the AI could directly propose viable sequences specific to a given target. These could then be synthesized and experimentally validated, therefore skipping the step of generating diversity via *in-vivo* mutation.
 
-### Applications {#h7-2}
-  The *Repebodies* chemical and biological properties make them viable to be used in many different applications in analytics, diagnostics and therapeutics. 
 
-### Analytics {#h7-3}
+### Applications {#h7-2}
+  The *Repebodies* chemical and biological properties make them viable to be used in many different applications in analytics, diagnostics and therapeutics.
+
+#### Analytics {#h7-3}
   As a part of our project we already developed a possible application of *Repebodies* for analytical purposes. Targeted protein degradation with a *Repebody* could be used to study the functions of proteins in live cells, by degrading them. From the resulting reaction of the cell the protein's function could be deduced. 
   But other applications are possible. During the BACTH assays we managed to prove that domains and even proteins can be fused N- and C-terminally to the *Repebody* without impeding its functionality. This opens the possibility to replace antibodies in protein analysis assays such as western blots or ELISA, since common reporters, such as HRP or fluorophors, could be fused to a *Repebody*. 
 
-### Diagnostics {#h7-4}
+
+#### Diagnostics {#h7-4}
   Instead of detecting certain proteins of interest for analytical purposes, it is also possible to use them for diagnosing diseases.The targeted protein could be spike proteins of viruses, certain antibodies or other pathogen associated molecules. The Concave toolbox could make development of such diagnostics assays easier and more accessible.
 
-### Therapeutics {#h7-5}
+#### Therapeutics {#h7-5}
   Targeted Protein Degradation with *Repebodies* could not only be used for analytical applications, but also therapeutics. With the right delivery system, TPD could degrade for example viral proteins in human cells and thereby act as an antiviral drug. 
   [Prof. Schäfer](/freiburg/human-practices/#ihp) also gave us the idea that you could potentially use *Repebodies* as a clotting agent, by allowing them to accumulate in place, where bleeding occurs. 
   The unique binding properties of *Repebodies* also make them exceptionally interesting for combating cancer. [Prof. Römer](/freiburg/human-practices/#ihp) told us that detecting specific glyco-motives could help identify cancerous cells. The ability of *Repebodies* to detect those, opens the possibility to use them as markers to enable the body's immune system to detect transformed cells more easily. There already exist multiple *Repebodies* that can detect certain types of cancer. The Concave toolbox could make research in this direction significantly easier.
