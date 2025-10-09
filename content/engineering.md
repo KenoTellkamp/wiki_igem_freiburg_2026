@@ -192,24 +192,10 @@ We began our binding studies by focusing on the GFP-binding protein (GBP), a wel
   caption="**Figure 3:** Coomassie staining of purified mCherry-TEV-10xHis and *Repebody* expressed at the following conditions: 30°C / 3 h and 16°C / 24 h. IPTG concentrations for induction were either 0.25 or 0.5 mM, resulting in a total of 4 expression conditions. The concentrations of all fractions were measured with a NanoDrop, the *Repebody* with the highest concentration was used for the gel filtrations."
   >}}
 
-  First, the *Repebody* and mCherry were run separately to observe their individual behavior in the column (Figures 3 and 4). Subsequently, they were run through the column together in order to detect a shift in the molecular weight resulting from heterodimer formation (Figure 5).
-
   {{< figure
-  src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/alone/early-urb.webp"
-  alt="Graph of a gel filtration with the purified *Repebody*."
-  caption="**Figure 3:** Graph of a gel filtration with the purified *Repebody* sample with the highest concentration (0.230 mg/ml). The peak at around 17 mL is assumed to correspond to the molecular weight of the *Repebody*, with the larger peak behind it (~21 mL) being assumed to be the imidazole that was used for elution."
-  >}}
-
-  {{< figure
-  src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/alone/early-mcherry.webp"
-  alt="Graph of a gel filtration with purified mCherry-TEV-10xHis."
-  caption="**Figure 4:** Graph of a gel filtration with purified mCherry-TEV-10xHis. The peak at around 17 ml is assumed to correspond to the molecular weight of mCherry. This graph includes two readouts, one measuring the absorbance at 280 nm (black) which is characteristic of proteins in general, and the other measuring the absorbance at the excitation maximum of mCherry (red). The peaks overlap, indicating the same protein is being detected by both measuring channels."
-  >}}
-
-  {{< figure
-  src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/combined/early-urb-mcherry-combined.webp"
+  src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/early-urb-mcherry-overlay.avif"
   alt="Gel filtration with both the *Repebody* and mCherry-TEV-10xHis."
-  caption="**Figure 5:** Gel filtration with both the *Repebody* and mCherry-TEV-10xHis. Both proteins are measured at 280 nm (black) and 585 nm (red)."
+  caption="**Figure 4:** Overlay of gel filtration chromatograms recorded at the excitation maximum of mCherry (578 nm). The black trace represents mCherry alone, while the coloured trace shows the mixture of unmodified-*Repebody* with mCherry. The mixture with mCherry exhibits an earlier elution peak, indicating complex formation."
   >}}
 
   {{< /eng-slide >}}
@@ -217,9 +203,9 @@ We began our binding studies by focusing on the GFP-binding protein (GBP), a wel
   Although the observed peak shift indicated binding, Coomassie staining showed multiple contaminant bands. Additionally, the *Repebody* was underrepresented compared to mCherry, which limited the visibility of interaction. These results emphasized the need for purer samples and sufficient concentrations to saturate the binding partners in order to achieve clearer chromatographic outcomes.
 
   {{< figure
-  src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/combined/early-urb-mcherry-combined.webp"
+  src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/early-urb-mcherry-overlay.avif"
   alt="Gel filtration with both the *Repebody* and mCherry-TEV-10xHis."
-  caption="**Figure 6:** Gel filtration with both the *Repebody* and mCherry-TEV-10xHis. Both proteins are measured at 280 nm (black) and 585 nm (red)."
+  caption="**Figure 4:** Overlay of gel filtration chromatograms recorded at the excitation maximum of mCherry (578 nm). The black trace represents mCherry alone, while the coloured trace shows the mixture of unmodified-*Repebody* with mCherry. The mixture with mCherry exhibits an earlier elution peak, indicating complex formation."
   >}}
 
   {{< /eng-slide >}}
@@ -230,20 +216,20 @@ We began our binding studies by focusing on the GFP-binding protein (GBP), a wel
 
   {{< /eng-slide >}}
   {{< eng-slide stage="Build 2" >}}
-  The expression test revealed which conditions were optimal to use for expression of the ssDNA-*Repebody* (Figure 7), which were then employed for expression of both *Repebody* variants and mCherry, and also EGFP and mTagBFP2 as negative controls. All these proteins were His-tagged, allowing for both detection via western blot and also purification.
+  The expression test revealed which conditions were optimal to use for expression of the ssDNA-*Repebody* (Figure 6), which were then employed for expression of both *Repebody* variants and mCherry, and also EGFP and mTagBFP2 as negative controls. All these proteins were His-tagged, allowing for both detection via western blot and also purification.
 
   {{< figure
   src="https://static.igem.wiki/teams/5672/figures/sds-page/pet303-srb-testexp-soluble.webp"
   alt="Western blot of soluble fraction of pET303-ssDNA-*Repebody*."
-  caption="**Figure 7:** Western blot of soluble fraction of pET303-ssDNA-*Repebody* expressed in *E. coli* BL21 (DE3) cells. Anti-RNA-polymerase was used as loading control (top), and the detection of the *Repebody* was performed with an anti-His antibody."
+  caption="**Figure 6:** Western blot of soluble fraction of pET303-ssDNA-*Repebody* expressed in *E. coli* BL21 (DE3) cells. Anti-RNA-polymerase was used as loading control (top), and the detection of the *Repebody* was performed with an anti-His antibody."
   >}}
 
-  After expression and collecting of the soluble fractions, they were purified with affinity columns and filtered via gel filtration to collect the fractions with the correct molecular weight (Figure 8).
+  After expression and collecting of the soluble fractions, they were purified with affinity columns and filtered via gel filtration to collect the fractions with the correct molecular weight (Figure 7).
 
   {{< figure
   src="https://static.igem.wiki/teams/5672/figures/sds-page/purification-2nd-gel-filtration-engcycle.webp"
   alt="Coomassie staining of samples purified via immobilized metal affinity chromatography (IMAC) and gel filtration."
-  caption="**Figure 8:** Coomassie staining of samples purified via immobilized metal affinity chromatography (IMAC) and gel filtration. Low level of background signal indicates high purity, weak lower bands could be due to degradation."
+  caption="**Figure 7:** Coomassie staining of samples purified via immobilized metal affinity chromatography (IMAC) and gel filtration. Low level of background signal indicates high purity, weak lower bands could be due to degradation."
   >}}
 
 
@@ -251,13 +237,13 @@ We began our binding studies by focusing on the GFP-binding protein (GBP), a wel
   {{< eng-slide stage="Test 2" >}}
   With large volumes of highly pure samples, the *Repebody* variants could be analyzed for their binding behavior and specificity by co-loading them in a 2:1 ratio with the fluorescent proteins mCherry, EGFP and mTagBFP2, respectively. 
 
-  The entire mCherry peak shifted toward a higher molecular weight when combined with each of the *Repebody* variants, whereas neither EGFP nor mTagBFP2 exhibited the same behavior (Figure 9).
+  The entire mCherry peak shifted toward a higher molecular weight when combined with each of the *Repebody* variants, whereas neither EGFP nor mTagBFP2 exhibited the same behavior (Figure 8).
 
 
   {{< figure
   src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/overlaysbfpbottom-letters.avif"
   alt="Overlay of gel filtration chromatograms recorded at the excitation of fluorescent proteins."
-  caption="**Figure 9:** Overlay of gel filtration chromatograms recorded at the excitation of mCherry (578 nm), EGFP (488 nm) and mTagBFP2 (399 nm). The black trace represents each fluorescent protein alone, while the coloured trace shows the mixture of ssDNA-*Repebody* (A, C, E) or unmodified-*Repebody* (B, D, F)  with fluorescent protein (2:1 molar ratio). The mixtures with mCherry both exhibit an earlier elution peak, indicating complex formation. EGFP and mTagBFP2 do not show this behaviour."
+  caption="**Figure 8:** Overlay of gel filtration chromatograms recorded at the excitation of mCherry (578 nm), EGFP (488 nm) and mTagBFP2 (399 nm). The black trace represents each fluorescent protein alone, while the coloured trace shows the mixture of ssDNA-*Repebody* (A, C, E) or unmodified-*Repebody* (B, D, F)  with fluorescent protein (2:1 molar ratio). The mixtures with mCherry both exhibit an earlier elution peak, indicating complex formation. EGFP and mTagBFP2 do not show this behaviour."
   >}}
 
 
@@ -294,12 +280,12 @@ We began our binding studies by focusing on the GFP-binding protein (GBP), a wel
 
   {{< /eng-slide >}}
   {{< eng-slide stage="Test" >}}
-  After loading the soluble fractions onto the Ni-NTA resin, washing away unspecific binding and collecting the bait and prey proteins, the samples were analyzed by Western blotting. This revealed mCherry-HA bands when expressed with each *Repebody* variant (Figure 10), indicating the interaction to not only be specific to mCherry, but also detectable via a pulldown assay.
+  After loading the soluble fractions onto the Ni-NTA resin, washing away unspecific binding and collecting the bait and prey proteins, the samples were analyzed by Western blotting. This revealed mCherry-HA bands when expressed with each *Repebody* variant (Figure 9), indicating the interaction to not only be specific to mCherry, but also detectable via a pulldown assay.
 
   {{< figure
   src="https://static.igem.wiki/teams/5672/figures/sds-page/coexp-pulldown.webp"
   alt="Western blot of *Repebody* and mCherry or EGFP coexpression pulldown"
-  caption="**Figure 10:** Western blot of elution fraction after a pulldown using a Ni-NTA spin column. The input cell lysates were diluted 1/10 before loading them onto the column, and the elution fractions were analyzed directly via SDS-PAGE and western blot."
+  caption="**Figure 9:** Western blot of elution fraction after a pulldown using a Ni-NTA spin column. The input cell lysates were diluted 1/10 before loading them onto the column, and the elution fractions were analyzed directly via SDS-PAGE and western blot."
 >}}
 
   {{< /eng-slide >}}
@@ -330,7 +316,7 @@ We began our binding studies by focusing on the GFP-binding protein (GBP), a wel
   {{< figure
   src="https://static.igem.wiki/teams/5672/figures/sds-page/qpulldown1.webp"
   alt=""
-  caption="**Figure 11:** Western Blot of elution fraction (anti-HA and anti-His) and flow-through fractions (anti-HA), Elutions were loaded undiluted, flow-through samples were loaded after 1:1 dilution."
+  caption="**Figure 10:** Western Blot of elution fraction (anti-HA and anti-His) and flow-through fractions (anti-HA), Elutions were loaded undiluted, flow-through samples were loaded after 1:1 dilution."
   >}}
 
   {{< /eng-slide >}}
@@ -354,7 +340,7 @@ We began our binding studies by focusing on the GFP-binding protein (GBP), a wel
   {{< figure
   src="https://static.igem.wiki/teams/5672/figures/repebody/westernblot.svg"
   alt="Schematic of a far western blot."
-  caption="**Figure 12:** Schematic of a far western blot. Uses standard western blot principles, but applies the Repebody first, which gets detected by an anti-His antibody, allowing detection by HRP-conjugated secondary antibodies."
+  caption="**Figure 11:** Schematic of a far western blot. Uses standard western blot principles, but applies the Repebody first, which gets detected by an anti-His antibody, allowing detection by HRP-conjugated secondary antibodies."
   >}}
 
   {{< /eng-slide >}}
@@ -364,7 +350,7 @@ We began our binding studies by focusing on the GFP-binding protein (GBP), a wel
   {{< figure
   src="https://static.igem.wiki/teams/5672/figures/sds-page/purifcation-farwb-blotting-solution-engcycle.webp"
   alt="Far western blot after purification."
-  caption="**Figure 13:** Purification of His-tagged proteins with Ni-NTA columns. ssDNA-*Repebody* was used for the blotting reagent."
+  caption="**Figure 12:** Purification of His-tagged proteins with Ni-NTA columns. ssDNA-*Repebody* was used for the blotting reagent."
   >}}
 
   {{< /eng-slide >}}
@@ -373,13 +359,13 @@ We began our binding studies by focusing on the GFP-binding protein (GBP), a wel
   <li><strong>Attempt 1:</strong>mCherry-HA bands were detected, confirming binding. However, the signals were weak and there was high background noise. Anti-His controls showed no signal in the absence of the </i>Repebody</i>. Background reduction was prioritized.</li>
   <li><strong>Attempt 2:</strong>Tween was increased in the blotting and washing steps. A blotting solution control was included. Semi-native (not getting heated) and denatured proteins were tested. The anti-HA and Ponceau S staining were added as controls. Native mCherry and EGFP were detected, but the negative controls behaved unexpectedly, which undermined the validity of the results.</li>
   <li><strong>Attempt 3:</strong>The protein transfer time was shortened by half to improve the transfer efficiency of native protein. Native and denatured mCherry and native EGFP were successfully detected with stronger signals and proper control behavior.</li>
-  <li><strong>Attempt 4:</strong>The transfer time was reduced by a third, diluted samples fourfold and used quantified protein concentrations from previous pulldown assays. Normalized exposure times enabled more quantitative analysis. Even the diluted native samples showed detectable signals. Native EGFP was recognized, and mCherry was detected in both native and denatured forms (Figure 14).</li>
+  <li><strong>Attempt 4:</strong>The transfer time was reduced by a third, diluted samples fourfold and used quantified protein concentrations from previous pulldown assays. Normalized exposure times enabled more quantitative analysis. Even the diluted native samples showed detectable signals. Native EGFP was recognized, and mCherry was detected in both native and denatured forms (Figure 13).</li>
 </ul>
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/sds-page/farwb4-eng-cycle.webp"
 alt=""
-caption="**Figure 14:** Cell lysates of native (A) and denatured (B) mCherry-HA and EGFP-HA loaded on SDS-PAGE and transferred to membrane. Left Far Western blot: membrane was treated with *Repebody* blotting solution, anti-His and HRP-conjugated secondary antibodies. Control Western blot with anti-HA antibody (middle), anti-His antibody (right) and HRP-conjugated secondary antibodies."
+caption="**Figure 13:** Cell lysates of native (A) and denatured (B) mCherry-HA and EGFP-HA loaded on SDS-PAGE and transferred to membrane. Left Far Western blot: membrane was treated with *Repebody* blotting solution, anti-His and HRP-conjugated secondary antibodies. Control Western blot with anti-HA antibody (middle), anti-His antibody (right) and HRP-conjugated secondary antibodies."
 >}}
 
   {{< /eng-slide >}}
@@ -511,7 +497,7 @@ The [results](/freiburg/results/#h4) show that the BACTH selection system is cap
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/bacth/results-figure-1.webp"
 alt="qualitative assay figure"
-caption="**Figure 15:** Selection of M63/Maltose plates used in BACTH essay after 48 hours of incubation at 30° C.  Only a single sample of the controls was plated. (A) Plate with triplicates of pKT25-unmodified-*Repebody* + pUT18C-mCherry (6) / pUT18C-eGFP (6n) and respective controls. (B) Plate with triplicates of pKT25-unmodified-*Repebody*-(GGS)3 + pUT18C-mCherry-(GGS)3 (8) / pUT18C-eGFP-(GGS)3 (8n) and respective controls. (C) Plate with triplicates of pKT25-ssDNA-optimized-*Repebody* + pUT18C-mCherry (14)  / pUT18C-eGFP (14n) and respective controls. (D) Plate with triplicates of pKT25-ssDNA-optimized-*Repebody*-(GGS)3 + pUT18C-mCherry-(GGS)3 / pUT18C-eGFP-(GGS)3 and respective controls. (E) sample A: control with different *Repebody*; sample B: control with different *Repebody*; sample C: pKNT25 + pUT18-mCherry; sample D: pKNT25 + pUT18C-mCherry; sample E: pKT25 + pUT18-eGFP; sample F: pKT25 + pUT18C-eGFP; sample G: pKNT25-ssDNA-optimized-*Repebody* + pUT18; sample H: pKT25-ssDNA-optimized-*Repebody* + pUT18; sample pos.: T18 and T25 with leucine zipper; sample neg.: plasmids with T25 and T18 sub units, without *Repebody* or mCherry."
+caption="**Figure 14:** Selection of M63/Maltose plates used in BACTH essay after 48 hours of incubation at 30° C.  Only a single sample of the controls was plated. (A) Plate with triplicates of pKT25-unmodified-*Repebody* + pUT18C-mCherry (6) / pUT18C-eGFP (6n) and respective controls. (B) Plate with triplicates of pKT25-unmodified-*Repebody*-(GGS)3 + pUT18C-mCherry-(GGS)3 (8) / pUT18C-eGFP-(GGS)3 (8n) and respective controls. (C) Plate with triplicates of pKT25-ssDNA-optimized-*Repebody* + pUT18C-mCherry (14)  / pUT18C-eGFP (14n) and respective controls. (D) Plate with triplicates of pKT25-ssDNA-optimized-*Repebody*-(GGS)3 + pUT18C-mCherry-(GGS)3 / pUT18C-eGFP-(GGS)3 and respective controls. (E) sample A: control with different *Repebody*; sample B: control with different *Repebody*; sample C: pKNT25 + pUT18-mCherry; sample D: pKNT25 + pUT18C-mCherry; sample E: pKT25 + pUT18-eGFP; sample F: pKT25 + pUT18C-eGFP; sample G: pKNT25-ssDNA-optimized-*Repebody* + pUT18; sample H: pKT25-ssDNA-optimized-*Repebody* + pUT18; sample pos.: T18 and T25 with leucine zipper; sample neg.: plasmids with T25 and T18 sub units, without *Repebody* or mCherry."
 >}}
 
 {{< /eng-slide >}}
