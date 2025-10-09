@@ -148,57 +148,37 @@ js: "plasmid-design.js"
   {{< /pd-carousel-item>}}
 {{< /plasmid-design >}}
 
-{{< plasmid-design id="" >}}
+{{< plasmid-design >}}
   {{< pd-carousel-item  
   Title="Backbone"
-  img="https://static.igem.wiki/teams/5672/figures/plasmids/pgex-gst-thrombin-mtagbfp2-gbp.svg"
-  Plasmid-name="pIG25-19"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pgex-gst-thrombin-mtagbfp2.svg"
+  Plasmid-name="pIG25-24"
   href="/freiburg/protocols/#h2-2" >}}
   Used for inducible expression in *E. coli* Bl21 (DE3) cells. Lac-repressor expressed from lacI gene inhibits transcription by binding lac operon downstream of tac-promotor. IPTG binds and inactivates the repressor, inducing expression. Beta-lactamase gene confers resistance to Ampicillin.
   {{< /pd-carousel-item>}}
 
   {{< pd-carousel-item  
-  Title="Insert"
+  Title="Insert - GST-thrombin-BFP"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/pgex-gst-thrombin-mtagbfp2.svg"
+  Plasmid-name="pIG25-24"
+  href="/freiburg/protocols/#h2-2" >}}
+  GST as a tag that can be used for detection and purification, thrombin protease site can be used to cleave GST from the rest of the construct. Also contains mTagBFP2 as a standard reporter protein. Was used in our experiments to test binding of (pIG25-19) to EGFP-6xHis (pIG25-17), where it served as a control that EGFP does not [binding](/freiburg/Engineering/#h4-1) GST or mTagBFP2.
+  {{< /pd-carousel-item>}}
+
+  {{< pd-carousel-item  
+  Title="Insert - GST-thrombin-BFP-GBP"
   img="https://static.igem.wiki/teams/5672/figures/plasmids/pgex-gst-thrombin-mtagbfp2-gbp.svg"
   Plasmid-name="pIG25-19"
   href="/freiburg/protocols/#h2-2" >}}
   GST as a tag that can be used for detection and purification, thrombin protease site can be used to cleave GST from the rest of the construct. Also contains mTagBFP2 as a standard reporter protein. GBP is a GFP binding nanobody, this construct was used to evaluate [binding](/freiburg/Engineering/#h4-1) to EGFP-6xHis (pIG25-17)
   {{< /pd-carousel-item>}}
-{{< /plasmid-design >}}
-
-{{< plasmid-design >}}
-  {{< pd-carousel-item  
-  Title="Backbone"
-  img="https://static.igem.wiki/teams/5672/figures/plasmids/pgex-gst-thrombin-mtagbfp2-gbp.svg"
-  Plasmid-name="pIG25-19"
-  href="/freiburg/protocols/#h2-2" >}}
-  Used for inducible expression in *E. coli* Bl21 (DE3) cells. Lac-repressor expressed from lacI gene inhibits transcription by binding lac operon downstream of tac-promotor. IPTG binds and inactivates the repressor, inducing expression. Beta-lactamase gene confers resistance to Ampicillin.
-  {{< /pd-carousel-item>}}
 
   {{< pd-carousel-item  
-  Title="Insert"
+  Title="Insert - GST-thrombin-BFP-mGBP"
   img="https://static.igem.wiki/teams/5672/figures/plasmids/pgex-gst-thrombin-mtagbfp2-mgbp.svg"
   Plasmid-name="pIG25-20"
   href="/freiburg/protocols/#h2-2" >}}
   GST as a tag that can be used for detection and purification, thrombin protease site can be used to cleave GST from the rest of the construct. Also contains mTagBFP2 as a standard reporter protein. mGBP is a mutated version of GBP (F103A, E104R) and intended as a negative control, this construct was used to evaluate [binding](/freiburg/Engineering/#h4-1) of GBP (pIG25-19) to EGFP-6xHis (pIG25-17).
-  {{< /pd-carousel-item>}}
-{{< /plasmid-design >}}
-
-{{< plasmid-design id="" >}}
-  {{< pd-carousel-item 
-  Title="Backbone"
-  img="https://static.igem.wiki/teams/5672/figures/plasmids/pgex-gst-thrombin-mtagbfp2.svg"
-  Plasmid-name="pIG25-24"
-  href="/freiburg/protocols/#h2-2" >}}
-  Used for inducible expression in *E. coli* Bl21 (DE3) cells. Lac-repressor expressed from lacI gene inhibits transcription by binding lac operon downstream of tac-promotor. IPTG binds and inactivates the repressor, inducing expression. Beta-lactamase gene confers resistance to Ampicillin.
-  {{< /pd-carousel-item>}}
-
-  {{< pd-carousel-item  
-  Title="Insert"
-  img="https://static.igem.wiki/teams/5672/figures/plasmids/pgex-gst-thrombin-mtagbfp2.svg"
-  Plasmid-name="pIG25-24"
-  href="/freiburg/protocols/#h2-2" >}}
-  GST as a tag that can be used for detection and purification, thrombin protease site can be used to cleave GST from the rest of the construct. Also contains mTagBFP2 as a standard reporter protein. Was used in our experiments to test binding of (pIG25-19) to EGFP-6xHis (pIG25-17), where it served as a control that EGFP does not [binding](/freiburg/Engineering/#h4-1) GST or mTagBFP2.
   {{< /pd-carousel-item>}}
 {{< /plasmid-design >}}
 
@@ -307,7 +287,7 @@ js: "plasmid-design.js"
 {{< plasmid-design >}}
   {{< pd-carousel-item  
   Title="pUT18 Backbone"
-  img="https://static.igem.wiki/teams/5672/figures/plasmids/put-18.svg"
+  img="https://static.igem.wiki/teams/5672/figures/plasmids/put18.svg"
   Plasmid-name="plG25-32"
   href="/freiburg/protocols/#h2-2" >}}
   The second half of the two-hybrid system consists of an mCherry-carrying plasmid. The set-up is very similar to how we cloned the *Repebody* plasmids. Again, we used two slightly different backbones, shown here and on the next slide, with an example plasmid on the third slide. The pUT18 backbone has a wild-type lac promoter and no terminator. It contains the high-copy number origin of replication ColE1 and an ampicillin resistance gene (ampR) controlled by an amp promoter, used to verify cloning and validate our experiments.  This plasmid encodes for the T18 subunit, which is the other fragment of CyaA. As shown in the picture on the left, on this backbone, the MCS is on the N-terminal side of the T18 subunit.
