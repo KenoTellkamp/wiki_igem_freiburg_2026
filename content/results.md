@@ -417,13 +417,18 @@ Another experiment, which would have helped to further characterize the expressi
 Quantitative PCR (qPCR) is an extension of conventional PCR that enables monitoring of double-stranded DNA (dsDNA) amplification by using a dye that binds to double-stranded DNA. This enables a qPCR machine to read the increase in dsDNA amount every PCR cycle. The main output value that is used to analyze qPCR results, the Ct (cycle threshold) value, is inversely proportional to the logarithm of the DNA template concentration. Under ideal conditions, amplification efficiency approaches a theoretical doubling (2<sup>ⁿ</sup>) per cycle, which would be readable as the slope of the graph of Ct values plotted against the log of the concentration.
 
 ##### Aim
-Our goal was to determine whether quantitative PCR (qPCR) could serve as a reliable method to detect retron-mediated genome editing events. Specifically, we aimed to test if retron-produced single-stranded DNA (ssDNA) donors could generate targeted mutations within plasmid DNA at detectable frequencies.
+Our goal was to determine whether quantitative PCR (qPCR) could serve as a reliable method to detect retron-mediated genome editing events by measuring the mutation-induced disruption of primer binding sites in plasmid DNA. Specifically, we aimed to test if retron-produced single-stranded DNA (ssDNA) donors could generate targeted mutations within plasmid DNA at detectable frequencies.
 
 ##### Experimental design
-To study the retron-mediated mutation rate in plasmid DNA, we designed two plasmids, derived from [pMS366](/freiburg/plasmid-design/#pms) <a class=”ref” href=”#ref21”>[21]</a>: pMS366-RibojRet, containing the RiboJ ribozyme fused to a retron ([BBa_252J7V7J](https://registry.igem.org/parts/bba-252j7v7j)), and pMS-366-Ret, containing the same retron ([BBa_25RSWBY3](https://registry.igem.org/parts/bba-25rswby3)), without RiboJ. Both plasmid express their insert downstream of the single-stranded annealing protein CspRecT. The retron produces ssDNA designed to modify a primer binding sequence located adjacent to the origin of replication on pMS366. The RiboJ-Ret design includes the RiboJ ([BBa_K4216041](https://registry.igem.org/parts/bba-k4216041)) self-cleaving ribozyme, which we hypothesized could positively impact mutation efficiency.
+To study the retron-mediated mutation rate in plasmid DNA, we designed two plasmids, derived from [pMS366](/freiburg/plasmid-design/#pms) <a class=”ref” href=”#ref21”>[21]</a>: pMS366-RibojRet, containing the RiboJ ribozyme fused to a retron ([BBa_252J7V7J](https://registry.igem.org/parts/bba-252j7v7j)), and pMS-366-Ret, containing the same retron ([BBa_25RSWBY3](https://registry.igem.org/parts/bba-25rswby3)), without RiboJ. 
+The construct RiboJ-Ret design includes the RiboJ ([BBa_K4216041](https://registry.igem.org/parts/bba-k4216041)) self-cleaving ribozyme, which we hypothesized could positively impact mutation efficiency.
+
+Both plasmid express their insert downstream of the single-stranded annealing protein CspRecT. The retron produces ssDNA designed to modify a primer binding sequence located adjacent to the origin of replication on pMS366. The RiboJ-Ret design includes the RiboJ ([BBa_K4216041](https://registry.igem.org/parts/bba-k4216041)) self-cleaving ribozyme, which we hypothesized could positively impact mutation efficiency.
+
 To monitor potential editing events, two qPCR primer pairs were designed:
-Target primer pair (q:mut): One primer overlaps the potential mutation site within the retron’s ssDNA target region and the reverse primer binds 140 bp upstream.
-Reference primer pair (q:ref): Binds to an unmodified region of the plasmid, serving as normalization control to confirm plasmid presence.
+- Target primer pair (q:mut): One primer overlaps the potential mutation site within the retron’s ssDNA target region and the reverse primer binds 140 bp upstream.
+- Reference primer pair (q:ref): Binds to an unmodified region of the plasmid, serving as normalization control to confirm plasmid presence.
+
 If retron-mediated integration occurred, it would disrupt the q:mut primer binding site, preventing efficient amplification. This disruption would result in a higher cycle threshold (Ct) value for q:mut relative to q:ref. The magnitude of this Ct shift would allow estimation of the proportion of edited plasmid in the sample.
 
 #### Sub-Experiment 1: Annealing temperature optimization
