@@ -59,8 +59,8 @@ Each cycle followed the design–build–test–learn framework, allowing us to 
 {{< eng-slider-container title="Concave">}}
     {{< eng-slide stage="Design">}}
   At the core of Concave is the idea to create a simple and accessible toolbox that allows scientists to design a protein binder matching their specific needs.
-  To make this development process cheap and time effective, we wanted to establish a system that autonomously creates a vast library of various protein binders and screens that library for the binder with the best affinity to a protein of interest. [*Repebodies*](/freiburg/description/#h3), whose binding affinity is conveyed by leucine-rich repeat modules<a class="ref" href="#ref3">[3,</a><a class="ref" href="#ref4">4]</a>, are the optimal choice. They are designed to be easily expressed in bacteria, which makes their production less expensive and they are compatible with our chosen diversification method. We wanted to employ a mutation system based on [retrons](/freiburg/description/#h4) to continuously mutate the *Repebodies* *in vivo* until the selection system recognizes the ideal one.
-  As a first step we decided to test the binding specificity of a mCherry-binding-*Repebody*<a class="ref" href="#ref5">[5]</a>. To confirm this interaction, we performed pulldowns, gelfiltrations and a Far-Western blot.
+  To make this development process cheap and time effective, we wanted to establish a system that autonomously creates a vast library of various protein binders and screens that library for the binder with the best affinity to a protein of interest. [*Repebodies*](/freiburg/description/#h3), whose binding affinity is conveyed by leucine-rich repeat modules <a class="ref" href="#ref3">[3,</a><a class="ref" href="#ref4">4]</a>, are the optimal choice. They are designed to be easily expressed in bacteria, which makes their production less expensive and they are compatible with our chosen diversification method. We wanted to employ a mutation system based on [retrons](/freiburg/description/#h4) to continuously mutate the *Repebodies* *in vivo* until the selection system recognizes the ideal one.
+  As a first step we decided to test the binding specificity of a mCherry-binding-*Repebody* <a class="ref" href="#ref5">[5]</a>. To confirm this interaction, we performed pulldowns, gel filtrations and a Far-Western blot.
 
     {{< /eng-slide >}}    
     {{< eng-slide stage="Build">}}
@@ -537,6 +537,8 @@ The results from the experiments are inconclusive. Theoretically, all colonies g
 {{< /eng-slider-container >}}
 
 ## References {#re}
+<span class="references">
+
 [1] <a class="ref" name="ref1"></a> McDonnell, S., Floyd Principe, R., Soares Zamprognio, M., & Whelan, J. (2023). Challenges and Emerging Technologies in Biomanufacturing of Monoclonal Antibodies (mAbs). IntechOpen. https://doi.org/10.5772/intechopen.108565
 
 [2] <a class="ref" name="ref2"></a> Justin K.H. Liu, The history of monoclonal antibody development – Progress, remaining challenges and future innovations,Annals of Medicine and Surgery,Volume 3, Issue 4,2014, Pages 113-116,ISSN 2049-0801, https://doi.org/10.1016/j.amsu.2014.09.00
@@ -548,3 +550,5 @@ The results from the experiments are inconclusive. Theoretically, all colonies g
 [5] <a class=”ref” name="ref5"></a> Kim, H.-Y., Lee, J.-J., Kim, N., Heo, W. D., & Kim, H.-S. (2016). Tracking protein–protein interaction and localization in living cells using a high-affinity molecular binder. *Biochemical and Biophysical Research Communications, 470*(4), 857–863. [https://doi.org/10.1016/j.bbrc.2016.01.129](https://doi.org/10.1016/j.bbrc.2016.01.129)
 
 [6] <a class="ref" name="ref6"></a> Fu, J. L., Kanno, T., Liang, S.-C., Matzke, A. J. M., & Matzke, M. (2015). GFP Loss-of-Function Mutations in Arabidopsis thaliana. G3 Genes|Genomes|Genetics, 5(9), 1849–1855. https://doi.org/10.1534/g3.115.019604
+
+</span>

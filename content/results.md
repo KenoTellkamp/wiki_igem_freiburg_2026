@@ -44,6 +44,8 @@ toc:
         text: "Degrader Expression"
       - id: "h5-3"
         text: "Degradation"
+      - id: "h5-4"
+        text: "Outlook"
   - id: "re"
     text: "References"  
 ---
@@ -70,13 +72,13 @@ We performed semi-quantitative densitometric analysis of the band intensities us
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/sds-page/pet303-srb-testexp-soluble.webp"
 alt="Western blot of soluble fraction of ssDNA-*Repebody* expressed in *E. coli* BL21 (DE3) cells."
-caption="**Figure 1:** Western blot of soluble fraction of ssDNA-*Repebody* expressed in *E. coli* BL21 (DE3) cells. Anti-RNA-polymerase was used as loading control (top), and the detection of the *Repebody* was performed with an anti-His antibody."
+caption="**Figure 1**: Western blot of soluble fraction of ssDNA-*Repebody* expressed in *E. coli* BL21 (DE3) cells. Anti-RNA-polymerase was used as loading control (top), and the detection of the *Repebody* was performed with an anti-His antibody."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/bar-charts/pet303-srb-fiji-barchart-percell.webp"
 alt="Quantitative evaluation of protein amounts in western blot using FIJI"
-caption="**Figure 2:** Quantitative evaluation of protein amounts using FIJI. Band intensities of supernatant were normalized to loading control in order to determine which expression condition had the highest yield per cell."
+caption="**Figure 2**: Quantitative evaluation of protein amounts using FIJI. Band intensities of supernatant were normalized to loading control in order to determine which expression condition had the highest yield per cell."
 >}}
 
 To obtain the protein amount per culture and not per cell, these values (Figure 2) must be multiplied by their respective final OD<sub>600</sub>.
@@ -86,7 +88,7 @@ This constitutes the following values:
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/bar-charts/pet-srb-fiji-barchart-pervolume.webp"
 alt="Realitve proteins amounts per cell culture"
-caption="**Figure 3:** Displays protein amounts per cell culture by multiplying values shown in figure 2 by their respective final OD<sub>600</sub>."
+caption="**Figure 3**: Displays protein amounts per cell culture by multiplying values shown in Figure 2 by their respective final OD<sub>600</sub>."
 >}}
 
 
@@ -95,7 +97,7 @@ These are the values most relevant for expressing large amounts of proteins, wit
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/sds-page/pet303-srb-testexp-pellet.webp"
 alt="Western blot of insoluble fraction of ssDNA-*Repebody* expressed in *E. coli* BL21 (DE3) cells."
-caption="**Figure 4:** Western blot of insoluble fraction of ssDNA-*Repebody* expressed in *E. coli* BL21 (DE3) cells. The detection of the *Repebody* was performed with an anti-His antibody."
+caption="**Figure 4**: Western blot of insoluble fraction of ssDNA-*Repebody* expressed in *E. coli* BL21 (DE3) cells. The detection of the *Repebody* was performed with an anti-His antibody."
 >}}
 
 ###### Comparison of ssDNA-*Repebody* to unmodified-*Repebody*
@@ -109,7 +111,7 @@ This indicates that the [ssDNA modification](https://registry.igem.org/parts/bba
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/sds-page/pet303-srb-urb-testexp.webp"
 alt="Western blot of soluble fraction of ssDNA-*Repebody* and unmod-*Repebody* expressed in *E. coli* BL21 (DE3) cells."
-caption="**Figure 5:** Western blot of soluble fraction of ssDNA-*Repebody* and unmod-*Repebody* expressed in *E. coli* BL21 (DE3) cells. Detection was performed with an anti-His antibody."
+caption="**Figure 5**: Western blot of soluble fraction of ssDNA-*Repebody* and unmod-*Repebody* expressed in *E. coli* BL21 (DE3) cells. Detection was performed with an anti-His antibody."
 >}}
 
 ###### Expression in pCDF-DuetIso backbone
@@ -125,19 +127,19 @@ Together these results demonstrate the successful expression of the ssDNA-*Repeb
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/sds-page/pcdf-duetiso-srb-testexp-soluble.webp"
 alt="Western blot of soluble fraction of ssDNA-*Repebody* expressed in pCDFDuetIso."
-caption="**Figure 6:** Western blot of soluble fraction of ssDNA-*Repebody* expressed in pCDFDuetIso. Anti-RNA-polymerase antibody as loading control (top), and anti-His antibody staining to confirm protein expression (bottom)."
+caption="**Figure 6**: Western blot of soluble fraction of ssDNA-*Repebody* expressed in pCDFDuetIso. Anti-RNA-polymerase antibody as loading control (top), and anti-His antibody staining to confirm protein expression (bottom)."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/bar-charts/pcdf-duetiso-fiji-barchart.webp"
 alt="Quantitative evaluation of protein amounts in western blot using FIJI software."
-caption="**Figure 7:** Quantitative evaluation of protein amounts using FIJI software. Band intensities of supernatant were normalized to the loading control. Shown expression levels in the soluble fraction of pCDFDuetIso-ssDNA-*Repebody*."
+caption="**Figure 7**: Quantitative evaluation of protein amounts using FIJI software. Band intensities of supernatant were normalized to the loading control. Shown expression levels in the soluble fraction of pCDFDuetIso-ssDNA-*Repebody*."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/sds-page/pcdf-duetiso-srb-testexp-pellet.webp"
 alt="Western blot of insoluble fraction of ssDNA-*Repebody* expressed in pCDFDuetIso."
-caption="**Figure 8:** Western blot of insoluble fraction of ssDNA-*Repebody* expressed in pCDFDuetIso. Anti-His antibody staining to confirm protein expression."
+caption="**Figure 8**: Western blot of insoluble fraction of ssDNA-*Repebody* expressed in pCDFDuetIso. Anti-His antibody staining to confirm protein expression."
 >}}
 
 Overall, western blotting confirmed consistent cytosolic expression of both *Repebody* variants in pET303 vector and also ssDNA-*Repebody*  in pCDFDuetIso vector, allowing further characterization and protein purification.
@@ -174,7 +176,7 @@ The HA blot (Figure 9) revealed the presence of mCherry-HA in the elution fracti
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/sds-page/coexp-pulldown.webp"
 alt="Western blot of the co-expression elution obtained after Ni-NTA spin column pulldown."
-caption="**Figure 9:** Western blot of the elution fractions obtained after Ni-NTA spin column pulldown. Detection of the *Repebody* was performed using an anti-His-tag antibody, while fluorescent proteins were detected using an anti-HA antibody."
+caption="**Figure 9**: Western blot of the elution fractions obtained after Ni-NTA spin column pulldown. Detection of the *Repebody* was performed using an anti-His-tag antibody, while fluorescent proteins were detected using an anti-HA antibody."
 >}}
 
 ##### Conclusion
@@ -206,13 +208,13 @@ As a result, the following [plasmids](/freiburg/protocols/#h2-2) were used in su
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/concentration-curves/mcherry-standard-curve.webp"
 alt=""
-caption="**Figure 10:** Standard curve showing the fluorescence intensity of serially diluted mCherry-TEV-10xHis protein measured ranging from 0 to 0.12 mg/mL. The curve establishes a quantitative relationship between protein concentration and fluorescence."
+caption="**Figure 10**: Standard curve showing the fluorescence intensity of serially diluted mCherry-TEV-10xHis protein measured ranging from 0 to 0.12 mg/mL. The curve establishes a quantitative relationship between protein concentration and fluorescence."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/concentration-curves/egfp-standard-curve.webp"
 alt=""
-caption="**Figure 11:** Standard curve showing the fluorescence intensity of serially diluted EGFP-TEV-10xHis protein measured ranging from 0 to 0.14 mg/mL. The curve establishes a quantitative relationship between protein concentration and fluorescence signal."
+caption="**Figure 11**: Standard curve showing the fluorescence intensity of serially diluted EGFP-TEV-10xHis protein measured ranging from 0 to 0.14 mg/mL. The curve establishes a quantitative relationship between protein concentration and fluorescence signal."
 >}}
 
 ##### Conclusion
@@ -238,7 +240,7 @@ Western blotting was used to analyze the elution and flow-through fraction for H
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/sds-page/qpulldown1.webp"
 alt="Western Blot of elution fraction (anti-HA and anti-His) and flow-through fractions (anti-HA)."
-caption="**Figure 12:** Western Blot of elution fraction (anti-HA and anti-His) and flow-through fractions (anti-HA), Elutions were loaded undiluted, flow-through samples were loaded at 1:2 dilution."
+caption="**Figure 12**: Western Blot of elution fraction (anti-HA and anti-His) and flow-through fractions (anti-HA), Elutions were loaded undiluted, flow-through samples were loaded at 1:2 dilution."
 >}}
 
 ##### Conclusion
@@ -278,73 +280,73 @@ To assess the specificity of the *Repebody*, the same experimental setup was rep
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/alone/mcherry.webp"
 alt="Gel filtration with purified mCherry-TEV-10xHis."
-caption="**Figure 13:** Gel filtration with purified mCherry-TEV-10xHis. Absorbance is measured at 280 nm (black) and at the excitation maximum of mCherry, 587 nm (red). Peak at around ~17 mL."
+caption="**Figure 13**: Gel filtration with purified mCherry-TEV-10xHis. Absorbance is measured at 280 nm (black) and at the excitation maximum of mCherry, 587 nm (red). Peak at around ~17 mL."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/combined/srb-mcherry-combined.webp"
 alt="Gel filtration with mixture of mCherry-TEV-10xHis and ssDNA-*Repebody* (molar ratio 1:2)."
-caption="**Figure 14:** Gel filtration with mixture of mCherry-TEV-10xHis and ssDNA-*Repebody* (molar ratio 1:2). The graph shows absorbance at 280 nm (black) and at the excitation maximum of mCherry, 587 nm (red). "
+caption="**Figure 14**: Gel filtration with mixture of mCherry-TEV-10xHis and ssDNA-*Repebody* (molar ratio 1:2). The graph shows absorbance at 280 nm (black) and at the excitation maximum of mCherry, 587 nm (red). "
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/alone/srb.webp"
 alt="Gel filtration with purified ssDNA-*Repebody*."
-caption="**Figure 15:** Gel filtration with purified ssDNA-*Repebody*. Absorbance is measured at 280 nm (black). Peak at around ~17 mL."
+caption="**Figure 15**: Gel filtration with purified ssDNA-*Repebody*. Absorbance is measured at 280 nm (black). Peak at around ~17 mL."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/alone/urb.webp"
 alt="Gel filtration with purified unmodified-*Repebody*."
-caption="**Figure 16:** Gel filtration with purified unmodified-*Repebody*. Absorbance is measured at 280 nm (black). Peak at around ~17 mL."
+caption="**Figure 16**: Gel filtration with purified unmodified-*Repebody*. Absorbance is measured at 280 nm (black). Peak at around ~17 mL."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/overlays/srb-mcherry-overlay.webp"
 alt="Overlay of gel filtrations of ssDNA-*Repebody* and mCherry."
-caption="**Figure 17:** Overlay of gel filtration chromatograms recorded at 587 nm. The black trace represents mCherry alone, while the red trace shows the mixture of ssDNA-*Repebody* and mCherry (2:1 molar ratio). The mixture exhibits an earlier elution peak, indicating complex formation."
+caption="**Figure 17**: Overlay of gel filtration chromatograms recorded at 587 nm. The black trace represents mCherry alone, while the red trace shows the mixture of ssDNA-*Repebody* and mCherry (2:1 molar ratio). The mixture exhibits an earlier elution peak, indicating complex formation."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/overlays/urb-mcherry-overlay.webp"
 alt="Overlay of gel filtrations of unmodified-*Repebody* and mCherry."
-caption="**Figure 18:** Overlay of gel filtration chromatograms recorded at 587 nm. The black trace represents mCherry alone, while the red trace shows the mixture of unmodifed-*Repebody* and mCherry (2:1 molar ratio). The mixture exhibits an earlier elution peak, indicating complex formation."
+caption="**Figure 18**: Overlay of gel filtration chromatograms recorded at 587 nm. The black trace represents mCherry alone, while the red trace shows the mixture of unmodifed-*Repebody* and mCherry (2:1 molar ratio). The mixture exhibits an earlier elution peak, indicating complex formation."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/alone/egfp.webp"
 alt="Gel filtration with purified EGFP-TEV-10xHis."
-caption="**Figure 19:** Gel filtration with purified EGFP-TEV-10xHis. Absorbance is measured at 280 nm (black) and at the excitation maximum of EGFP, 488 nm (red). Peak at around ~17 ml"
+caption="**Figure 19**: Gel filtration with purified EGFP-TEV-10xHis. Absorbance is measured at 280 nm (black) and at the excitation maximum of EGFP, 488 nm (red). Peak at around ~17 ml"
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/combined/srb-egfp-combined.webp"
 alt="Gel filtration with purified EGFP-TEV-10xHis and ssDNA-*Repebody*."
-caption="**Figure 20:** Gel filtration with purified EGFP-TEV-10xHis and ssDNA-*Repebody*. Absorbance is measured at 280 nm (black) and at the excitation maximum of EGFP 488 nm (green). Peak at around ~17 mL."
+caption="**Figure 20**: Gel filtration with purified EGFP-TEV-10xHis and ssDNA-*Repebody*. Absorbance is measured at 280 nm (black) and at the excitation maximum of EGFP 488 nm (green). Peak at around ~17 mL."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/combined/urb-egfp-combined.webp"
 alt="Chromatogram of gel filtration with purified EGFP-TEV-10xHis and unmodified-*Repebody*."
-caption="**Figure 21:** Chromatogram of gel filtration with purified EGFP-TEV-10xHis and unmodified-*Repebody*. Absorbance is measured at 280 nm (black) and at the excitation maximum of EGFP 488 nm (green). Peak at around ~17 mL."
+caption="**Figure 21**: Chromatogram of gel filtration with purified EGFP-TEV-10xHis and unmodified-*Repebody*. Absorbance is measured at 280 nm (black) and at the excitation maximum of EGFP 488 nm (green). Peak at around ~17 mL."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/alone/mtagbfp2.webp"
 alt="Gel filtration with purified mTagBFP2-TEV-10xHis."
-caption="**Figure 22:** Gel filtration with purified mTagBFP2-TEV-10xHis. Absorbance is measured at 280 nm (black) and at the excitation maximum of mTagBFP2, 399 nm (blue). Peak at around ~16.5 mL."
+caption="**Figure 22**: Gel filtration with purified mTagBFP2-TEV-10xHis. Absorbance is measured at 280 nm (black) and at the excitation maximum of mTagBFP2, 399 nm (blue). Peak at around ~16.5 mL."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/combined/mtagbfp2-srb-combined.webp"
 alt="Gel filtration with purified mTagBFP2-TEV-10xHis and ssDNA-*Repebody*."
-caption="**Figure 23:** Gel filtration with purified mTagBFP2-TEV-10xHis and ssDNA-*Repebody*. Absorbance is measured at 280 nm (black) and at the excitation maximum of mTagBFP2, 399 nm (blue). Peak at around ~16.5 mL."
+caption="**Figure 23**: Gel filtration with purified mTagBFP2-TEV-10xHis and ssDNA-*Repebody*. Absorbance is measured at 280 nm (black) and at the excitation maximum of mTagBFP2, 399 nm (blue). Peak at around ~16.5 mL."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/combined/mtagbfp2-urb-combined.webp"
 alt="Gel filtration with purified mTagBFP2-TEV-10xHis and unmodified-*Repebody*."
-caption="**Figure 24:** Gel filtration with purified mTagBFP2-TEV-10xHis and unmodified-*Repebody*. Absorbance is measured at 280 nm (black) and 399nm (blue). Peak at around ~16.5 mL."
+caption="**Figure 24**: Gel filtration with purified mTagBFP2-TEV-10xHis and unmodified-*Repebody*. Absorbance is measured at 280 nm (black) and 399nm (blue). Peak at around ~16.5 mL."
 >}}
 
 ##### Conclusion
@@ -379,7 +381,7 @@ Despite the presence of some nonspecific bands most likely from endogenous prote
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/sds-page/farwb1.webp"
 alt="First attempt at a far-western blot."
-caption="**Figure 26:** First attempt at a far-western blot. (A) Membrane incubated with the *Repebody* blotting solution, followed by primary anti-His and HRP-conjugated secondary antibodies. (B) Control western blot probed with anti-His antibodies only. Lysates containing mCherry-HA and EGFP-HA were loaded onto SDS gel in undiluted form and at an 8-fold dilution."
+caption="**Figure 26**: First attempt at a far-western blot. (A) Membrane incubated with the *Repebody* blotting solution, followed by primary anti-His and HRP-conjugated secondary antibodies. (B) Control western blot probed with anti-His antibodies only. Lysates containing mCherry-HA and EGFP-HA were loaded onto SDS gel in undiluted form and at an 8-fold dilution."
 >}}
 
 ###### Experiment 2
@@ -475,7 +477,7 @@ alt="Ratio between both fluorescent channels"
 caption="**Figure 36**: The ratio between both fluorescent channels was plotted against time for each sample. Control samples were omitted for clarity."
 >}}
 
-The measurement results from the induction cultures were plotted, and are displayed in figures 34-36. In graph A, It can be seen that there is a consistent increase in emission and therefore protein concentration, with most samples generating EGFP at a similar rate, with a relatively large datapoint spread. Similarly to the values from the EGFP measurement, there is a relatively large spread in the measurement values for the mCherry fluorescence intensity displayed in graph B. The fluorescence values from pCDFDuet1 samples seem to be greater on average than those from pCDFDuetIso, but this cannot be said with confidence due to the aforementioned value spread. Finally, the quotient between the fluorescence intensities for EGFP and mCherry was calculated for all measurements, the values of which are shown in graph C. While there appears to be an initially large spread in the fluorescence ratios (t < 4), the ratios converge on two values as time progresses (t => 4), with the exception of the DuetIso 0.1 mM sample.
+The measurement results from the induction cultures were plotted, and are displayed in Figures 34-36. In graph A, It can be seen that there is a consistent increase in emission and therefore protein concentration, with most samples generating EGFP at a similar rate, with a relatively large datapoint spread. Similarly to the values from the EGFP measurement, there is a relatively large spread in the measurement values for the mCherry fluorescence intensity displayed in graph B. The fluorescence values from pCDFDuet1 samples seem to be greater on average than those from pCDFDuetIso, but this cannot be said with confidence due to the aforementioned value spread. Finally, the quotient between the fluorescence intensities for EGFP and mCherry was calculated for all measurements, the values of which are shown in graph C. While there appears to be an initially large spread in the fluorescence ratios (t < 4), the ratios converge on two values as time progresses (t => 4), with the exception of the DuetIso 0.1 mM sample.
 From the normalized mCherry and EGFP fluorescence we can see that for each fluorescent reporter both pCDFDuet1 and pCDFDuetIso are able to produce similar amounts of protein. However, the low accuracy of this measurement prevents us from making any strong statements about the exact differences for each reporter, and it is also difficult to identify an optimal concentration of IPTG for the expression. <br>
 On the other hand, the ratio of EGFP and mCherry emission strength, appears to converge between different induction conditions, and remains relatively stable over time. The ratios of EGFP and mCherry emission intensity for either pCDFDuet1-EGFP-mCherry and pCDFDuetIso-EGFP-mCherry approach different values. This indicates that the expression strengths of the promoters have been influenced by converting pCDFDuet1 to pCDFDuetIso. However, as the quotient between the emission ratios of the two plasmids is not particularly large, having a measured value around 1.4, and we found that this was reproducible when we re-ran the experiment. Therefore, it can be concluded with some confidence that the expression strength ratio is slightly affected by using pCDFDuetIso instead of pCDFDuet1, but that this effect is not particularly strong.
 
@@ -554,7 +556,7 @@ alt=""
 caption="**Figure 39**:  Differences in mean Ct values by differing amplification of q:mut(qT, mutation detecting primer pair) and q:ref(qR, reference primer pair) amplifying miniprepped pMS366 sample, compared to mean ct values of pMS366-RibojRet (pms_366RiRe) extracted from induced culture."
 >}}
 
-We falsely assumed that plasmids with and without retron inserts would amplify identically. This led to a misleading Ct gap between q:mut and q:ref, superficially resembling an editing signal despite no true mutation figures 40-41.
+We falsely assumed that plasmids with and without retron inserts would amplify identically. This led to a misleading Ct gap between q:mut and q:ref, superficially resembling an editing signal despite no true mutation Figures 40-41.
 This revealed that structural differences including retron DNA sequences could inherently shift Ct values. Even uninduced samples displayed differences between q:mut and q:ref that cannot be accounted for by molar mass differences suggesting that observed variations reflected plasmid structure interference rather than actual mutation.
 
 {{< figure
@@ -624,7 +626,7 @@ Before induction clear single bands per sample are visible (Figure 45). This is 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/retrons/preinduction.webp"
 alt=""
-caption="**Figure 45:** Agarose gel image of PCR performed before induction with L-arabinose."
+caption="**Figure 45**: Agarose gel image of PCR performed before induction with L-arabinose."
 >}}
 
 After induction both integration 1 and integration 2 show only unspecific primer binding also seen pre-induction. It was expected to see multiple bands, which would suggest that the retrons mutated the *Repebody* sequence enabling the primers to anneal. The absence of bands suggest that the mutation of the *Repebody* sequence did not function as intended.
@@ -1090,18 +1092,17 @@ While unlikely, the appearance of white colonies on the LB plates and blue colon
 Further categorisation of the unexpected colonies, like replating them on fresh M63/maltose and LB plates with antibiotics, IPTG and X-Gal, and repetition of the experiment would be necessary to resolve these issues. However, due to time constraints, these additional experiments were not conducted. Consequently, we cannot conclusively demonstrate that the BACTH system can isolate single bacterial cells with functional protein interactions from a mixed culture. Further testing is required to obtain reliable  results. 
 
 ## Targeted protein degradation {#h5}
-### Introduction {#h5-1}
-#### Construct design {#h5-1-1}
-In this section of our project, we aim to test the functional capabilities of the Repebody-degrader to bind and target mCherry-fusion protein to lysosome for degradation. We decided to focus on the autophagy-lysosomal pathway by bringing the POI(Protein of interest) into close proximity with p62 via a multifunctional autophagy adaptor protein. <br>
-p62, also known as Sequestosome 1 (SQSTM1), is a crucial autophagy cargo receptor that mediates selective autophagy by sequestering ubiquitinated cargo and delivering it for degradation. This protein is fundamental in initiating the process. It facilitates the formation of the phagophore, the initial structure that ultimately becomes the autophagosome. Following by engulfment, the autophagosome fuses with the lysosome to form the autolysosome, where the cargo is degraded. (Figure 47). <a class=”ref” href="#ref5">[5,</a> <a class=”ref” href="#ref6">6,]</a> <a class=”ref” href="#ref7">7]</a>. p62-induced degradation encompasses a wide range of selective autophagy processes, including aggrephagy, mitophagy, xenophagy, ER-phagy, perophagy, lipophagy, and fluidophagy. In our project, we envisioned our degrader construct utilizing A1E, a recently developed anti-p62 nanobody, to bind to p62 for targeted protein degradation. <a class=”ref” href="#ref8">[8]</a>. 
+In this section of our project, we aim to test the functional capabilities of the *Repebody*-degrader to bind and target mCherry-fusion protein to lysosome for degradation. We decided to focus on the autophagy-lysosomal pathway by bringing the POI(Protein of interest) into close proximity with p62 via a multifunctional autophagy adaptor protein.
+
+p62, also known as Sequestosome 1 (SQSTM1), is a crucial autophagy cargo receptor that mediates selective autophagy by sequestering ubiquitinated cargo and delivering it for degradation. This protein is fundamental in initiating the process. It facilitates the formation of the phagophore, the initial structure that ultimately becomes the autophagosome. Following by engulfment, the autophagosome fuses with the lysosome to form the autolysosome, where the cargo is degraded. (Figure 47). <a class=”ref” href="#ref5">[5,</a> <a class=”ref” href="#ref6">6,</a> <a class=”ref” href="#ref7">7]</a>. p62-induced degradation encompasses a wide range of selective autophagy processes, including aggrephagy, mitophagy, xenophagy, ER-phagy, perophagy, lipophagy, and fluidophagy. In our project, we envisioned our degrader construct utilizing A1E, a recently developed anti-p62 nanobody, to bind to p62 for targeted protein degradation. <a class=”ref” href="#ref8">[8]</a>. 
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/autophagy.avif"
 alt="Autophagy"
-caption="**Figure 47**: Demonstration of the autophagy process.** From the formation of the phagophore (1), ultimately becoming the autophagosome (2). The autophagosome then fuses with the lysosome (3) to become the autolysosome (4). This is where degradation of the autophagy cargo takes place (5). Adapted from https://www.biorender.com/template/autophagy-process"
+caption="**Figure 47:** Demonstration of the autophagy process.** From the formation of the phagophore (1), ultimately becoming the autophagosome (2). The autophagosome then fuses with the lysosome (3) to become the autolysosome (4). This is where degradation of the autophagy cargo takes place (5). Adapted from https://www.biorender.com/template/autophagy-process"
 >}}
 
-To further investigate the efficacy range of our Repebody-degrader construct, we decided to quantify the degradation by implementing the mito-QC reporter system into our design. The mito-QC reporter system utilizes mCherry-GFP tag fused to targeted proteins to form the fusion protein. During autophagy, the fusion protein is exposed in the acidic environment. This results in the pH-sensitive GFP signal being quenched or degraded, while the pH-stable mCherry signal remains fluorescent. Therefore, by using different method such as confocal microscopy with FIJI or flow cytometry to analyze the ratio of mCherry to GFP fluorescent intensity, one can effectively quantify the degradation <a class=”ref” href="#ref9">[9]</a>. We then design two distinct substrate types of mCherry-fusion proteins. Respectively, they are EGFP -mCherry fusion protein as the soluble cytosolic protein and mCherry-EGFP-Fis1 that anchored to the mitochondria. In both fusion proteins, the mito-QC reporter system could be used to quantify degradation. 
+To further investigate the efficacy range of our *Repebody*-degrader construct, we decided to quantify the degradation by implementing the mito-QC reporter system into our design. The mito-QC reporter system utilizes mCherry-GFP tag fused to targeted proteins to form the fusion protein. During autophagy, the fusion protein is exposed in the acidic environment. This results in the pH-sensitive GFP signal being quenched or degraded, while the pH-stable mCherry signal remains fluorescent. Therefore, by using different method such as confocal microscopy with FIJI or flow cytometry to analyze the ratio of mCherry to GFP fluorescent intensity, one can effectively quantify the degradation <a class=”ref” href="#ref9">[9]</a>. We then design two distinct substrate types of mCherry-fusion proteins. Respectively, they are EGFP-mCherry fusion protein as the soluble cytosolic protein and mCherry-EGFP-Fis1 that anchored to the mitochondria. In both fusion proteins, the mito-QC reporter system could be used to quantify degradation. 
 
 
 #### Quantification of degradation {#5-1-2}
@@ -1112,19 +1113,19 @@ To quantify mitophagy, the selective lysosomal degradation of mitochondria by th
 To test the degrader's ability to selectively degrade soluble targets, we used a soluble mCherry-EGFP fusion protein. Since this soluble target is also delivered to the lysosome for degradation via the p62-autophagy pathway, we expect the same fluorescence readout as the mito-QC system. In essence, the mCherry to EGFP fluorescent ratio could serve as to quantify lysosomal degradation for the soluble targets.
 
 ### Design
-We employed a multi-faceted approach utilizing different techniques to analyze the efficiency and mechanism of the Repebody-degrader. <br>
+We employed a multi-faceted approach utilizing different techniques to analyze the efficiency and mechanism of the *Repebody*-degrader. <br>
 First, confocal microscopy was performed using U2OS cells, which were chosen for their large, flat morphology and strong adherence. This allows us to perform high-resolution imaging and precise analysis of fluorescent signal co-localization at the single-cell level. Secondly, flow cytometry using HeLa cells was implemented for high-throughput population analysis, enabling the accurate quantification of transfection efficiency and overall protein degradation across numerous cells. We ensured the data accuracy by gating first on live cells then single cells. Afterwards, we gated on EGFP and mCherry signals to track target protein behavior (e.g., lysosomal delivery) and mTagBFP2 fluorescence to monitor the presence of the degrader construct. Lastly, we performed western blot analysis for assessment of the total expression level of our construct and allowed for the detection of degradation intermediates, as evidenced by the presence of multiple bands.
 
 
-### Target expression via confocal microscopy
+### Target expression via confocal microscopy {#h5-1}
 #### Aim
 Proof expression of the target constructs EGFP-mCherry, EGFP-mCherry-Fis1 and mCherry-EGFP-Fis1 in mammalian cells. Assess the localization of the mitochondrial targets.
 
 #### Experimental Setup
-We designed the following mitochondrial targets: EGFP-mCherry-Fis1 and mCherry-EGFP-Fis1. We decided to use two constructs with different fluorophore order, as we did not know how the construct order with mCherry's accessibility could interfere with the ability of the Repebody to bind mCherry. To verify degradation of soluble proteins, we designed the EGFP-mCherry target. All target constructs, including the soluble EGFP-mCherry, were cloned into the pcDNA3.1 backbone. <br>
+We designed the following mitochondrial targets: EGFP-mCherry-Fis1 and mCherry-EGFP-Fis1. We decided to use two constructs with different fluorophore order, as we did not know how the construct order with mCherry's accessibility could interfere with the ability of the *Repebody* to bind mCherry. To verify degradation of soluble proteins, we designed the EGFP-mCherry target. All target constructs, including the soluble EGFP-mCherry, were cloned into the pcDNA3.1 backbone. <br>
 To verify the expression of these constructs in mammalian cells, we transfected the target constructs into U2OS cells for confocal microscopy imaging and into HeLa cells for flow cytometry. <br>
 U2OS cells were seeded onto coverslips previously coated with poly-L-lysine. The targets were then transiently transfected into U2OS cells via PEI transfection. After 36 hours, we fixed the samples with 2% PFA and stained the cells’ nuclei with DAPI. Finally, the samples were imaged using a Nikon C2 confocal microscope running on NIS-Elements as a software. Z-stacks of the blue, green and red channels were taken. <br>
-After imaging, an **average intensity projection (AIP)** was conducted on the z-stacks using ImageJ / Fiji. To make the figures colorblind friendly, the LUTs were adjusted to change blue to cyan, green to yellow, and red to magenta.
+After imaging, an **average intensity projection (AIP)** was conducted on the z-stacks using ImageJ / Fiji. To make the Figures colorblind friendly, the LUTs were adjusted to change blue to cyan, green to yellow, and red to magenta.
 
 #### Results
 The EGFP-mCherry was successfully expressed in mammalian cells (Figure 48). Compared to EGFP (Figure 49) and mCherry (Figure 50) single transfections, the construct is expressed cytosolically, including some signal in the nucleus.
@@ -1132,19 +1133,19 @@ The EGFP-mCherry was successfully expressed in mammalian cells (Figure 48). Comp
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/microscopy/egfp-cherry.avif"
 alt="missing"
-caption="**Figure 48**: Confocal microscopy reveals EGFP-mCherry expression in U2OS cells. The smaller left panels on the left show AIPs of DAPI (cyan), EGFP (yellow) and mCherry (magenta). The panel on the right shows the merge image. Scale bar = 10 µm."
+caption="**Figure 48:** Confocal microscopy reveals EGFP-mCherry expression in U2OS cells. The smaller left panels on the left show AIPs of DAPI (cyan), EGFP (yellow) and mCherry (magenta). The panel on the right shows the merge image. Scale bar = 10 µm."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/microscopy/egfp.avif"
 alt="missing"
-caption="**Figure 49**: Confocal microscopy reveals EGFP expression in U2OS cells. The smaller left panels on the left show AIPs of DAPI (cyan) and EGFP (yellow). The panel on the right shows the merge image. Scale bar = 10 µm."
+caption="**Figure 49:** Confocal microscopy reveals EGFP expression in U2OS cells. The smaller left panels on the left show AIPs of DAPI (cyan) and EGFP (yellow). The panel on the right shows the merge image. Scale bar = 10 µm."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/microscopy/mcherry.avif"
 alt="missing"
-caption="**Figure 50**: Confocal microscopy reveals mCherry expression in U2OS cells. The smaller left panels on the left show AIPs of DAPI (cyan) and mCherry (magenta). The panel on the right shows the merge image. Scale bar = 10 µm."
+caption="**Figure 50:** Confocal microscopy reveals mCherry expression in U2OS cells. The smaller left panels on the left show AIPs of DAPI (cyan) and mCherry (magenta). The panel on the right shows the merge image. Scale bar = 10 µm."
 >}}
 
 When observing the Fis1 mitochondrial targets, we compared the localization of mito-TurboGFP to our constructs. We observed that mCherry-EGFP-Fis1 localizes as expected (Figure 51), exhibiting a net-like structure similar to that of mito-TurboGFP (Figure 52). EGFP-mCherry-Fis1 however, did not localize as expected and was only distributed diffusely throughout the cytosol (Figure 53).
@@ -1152,19 +1153,19 @@ When observing the Fis1 mitochondrial targets, we compared the localization of m
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/microscopy/mcherry-egfp-fis1.avif"
 alt="missing"
-caption="**Figure 51**: Confocal microscopy reveals mCherry-EGFP-Fis1 expression in U2OS cells. The smaller left panels on the left show AIPs of DAPI (cyan), EGFP (yellow) and mCherry (magenta). The panel on the right shows the merge image. Scale bar = 10 µm."
+caption="**Figure 51:** Confocal microscopy reveals mCherry-EGFP-Fis1 expression in U2OS cells. The smaller left panels on the left show AIPs of DAPI (cyan), EGFP (yellow) and mCherry (magenta). The panel on the right shows the merge image. Scale bar = 10 µm."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/microscopy/mitoturbogfp.avif"
 alt="missing"
-caption="**Figure 52**: Confocal microscopy reveals mito-TurboGFP expression in U2OS cells. The smaller left panels on the left show AIPs of DAPI (cyan), TurboGFP (yellow) and mCherry (magenta). The panel on the right shows the merge image. Scale bar = 10 µm."
+caption="**Figure 52:** Confocal microscopy reveals mito-TurboGFP expression in U2OS cells. The smaller left panels on the left show AIPs of DAPI (cyan), TurboGFP (yellow) and mCherry (magenta). The panel on the right shows the merge image. Scale bar = 10 µm."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/microscopy/egfp-mcherry-fis1.avif"
 alt="missing"
-caption="**Figure 53**: Confocal microscopy reveals EGFP-mCherry-Fis1 mis-localization in U2OS cells. The smaller left panels on the left show AIPs of DAPI (cyan), EGFP (yellow) and mCherry (magenta). The panel on the right shows the merge image. Scale bar = 10 µm."
+caption="**Figure 53:** Confocal microscopy reveals EGFP-mCherry-Fis1 mis-localization in U2OS cells. The smaller left panels on the left show AIPs of DAPI (cyan), EGFP (yellow) and mCherry (magenta). The panel on the right shows the merge image. Scale bar = 10 µm."
 >}}
 
 #### Discussion and Conclusion
@@ -1186,7 +1187,7 @@ At 38 hours pos-transfection, samples were prepared and measured using flow cyto
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/facs-fused-targets.avif"
 alt="missing"
-caption="**Figure 54**: Flow cytometry analysis of EGFP and mCherry fluorescence of EGFP-mCherry (A) and mCherry-EGFP-Fis1 (B). Each dot in the presented dot plot represents one live single cell. X-axis: fluorescence intensity of EGFP (green channel). Y-axis: fluorescence intensity of mCherry (red channel). The plot is divided into four quadrants reflecting different expression profiles: Q3 (upper left) represents EGFP-negative, mCherry-positive cells (mCherry only); Q2 (upper right) represents EGFP-positive, mCherry-positive cells (co-expression of both fluorophores); Q1 (lower right) represents EGFP-positive, mCherry-negative cells (EGFP only); and Q4 (lower left) represents non-fluorescence."
+caption="**Figure 54:** Flow cytometry analysis of EGFP and mCherry fluorescence of EGFP-mCherry (A) and mCherry-EGFP-Fis1 (B). Each dot in the presented dot plot represents one live single cell. X-axis: fluorescence intensity of EGFP (green channel). Y-axis: fluorescence intensity of mCherry (red channel). The plot is divided into four quadrants reflecting different expression profiles: Q3 (upper left) represents EGFP-negative, mCherry-positive cells (mCherry only); Q2 (upper right) represents EGFP-positive, mCherry-positive cells (co-expression of both fluorophores); Q1 (lower right) represents EGFP-positive, mCherry-negative cells (EGFP only); and Q4 (lower left) represents non-fluorescence."
 >}}
 
 In both analyzed targets, a distinct continuous diagonal distribution extending from quadrant Q4 (non-fluorescent population) to quadrant Q2 (double-positive population) is observed. This pattern reflects the simultaneous detection of EGFP and mCherry fluorescence within the same cells. As the EGFP signal intensity increases, the mCherry signal shows a proportional rise, indicating that both fluorophores are functional and emitted in a consistent ratio as part of the same fusion protein. The minimal cell populations detected in quadrants Q1 and Q3 further confirm that the two fluorophores are expressed together, with no evidence of independent signal emission.
@@ -1196,20 +1197,22 @@ In both analyzed targets, a distinct continuous diagonal distribution extending 
 Based on this pattern, we can conclude that our degradation assay, which relies on comparing EGFP to mCherry fluorescence, can be employed using the cloned targets. 
 
 
-### Degrader expression via confocal microscopy
+### Degrader expression via confocal microscopy {#h5-2}
 #### Aim
 Prove expression of *Repebody* degrader construct on mammalian cells.
 
 #### Experimental Setup
 We verified that our degrader can be expressed in mammalian cell by transfecting the following constructs:
-- Repebody-mTagBFP2-HA-A1E
-- Repebody-mTagBFP2-HA
-We included the fluorescent protein mTagBFP2 in the constructs to observe expression via mTagBFP2 fluorescence. <br>
-To compare localization of the degrader constructs, we also conducted single transfections of mTagBFP2 and p62-mCherry, respectively. <br>
+
+- *Repebody*-mTagBFP2-HA-A1E
+- *Repebody*-mTagBFP2-HA
+
+We included the fluorescent protein mTagBFP2 in the constructs to observe expression via mTagBFP2 fluorescence. To compare localization of the degrader constructs, we also conducted single transfections of mTagBFP2 and p62-mCherry, respectively.
+
 A1E binds to p62 <a class=”ref” href="#ref13">[13]</a>, confocal imaging of the degrader construct should therefore reveal localization in autophagic puncta, similar to that of p62-mCherry. While the target without A1E should occur evenly distributed throughout the cytosol, as it does not have a target to bind to. <br>
 U2OS cells were seeded onto coverslips coated with poly-L-lysine. The constructs were then transiently transfected in U2OS cells using PEI transfection. After 36 hours, we fixed the samples with 2% PFA. DAPI staining was **not** conducted on the samples containing degrader constructs, since this would interfere with the mTagBFP2 fluorescence. This nuclei staining was only conducted on p62-mCherry samples. <br>
 Finally, the samples were imaged using a Nikon C2 confocal microscope running on NIS-Elements as a software. Z-stacks of the blue, green and red channels were taken. <br>
-After imaging, an *maximum intensity projection (MIP)* was conducted on the z-stacks using ImageJ / Fiji, as to better represent the autophagic puncta. To make the figures colorblind friendly, the LUTs were adjusted to change blue to cyan, green to yellow, and red to magenta.
+After imaging, an *maximum intensity projection (MIP)* was conducted on the z-stacks using ImageJ / Fiji, as to better represent the autophagic puncta. To make the Figures colorblind friendly, the LUTs were adjusted to change blue to cyan, green to yellow, and red to magenta.
 
 #### Results
 Confocal microscopy of the *Repebody* (RB) degrader construct without A1E (RB-mTagBFP2-HA, Figure 55) revealed no specific localization of this construct, similar to the expression of single-transfected soluble mTagBFP2 (Figure 56).
@@ -1217,13 +1220,13 @@ Confocal microscopy of the *Repebody* (RB) degrader construct without A1E (RB-mT
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/microscopy/rb-ha.avif"
 alt="missing"
-caption="**Figure 55**: Confocal microscopy reveals RB-mTagBFP2-HATag expression in U2OS cells. The smaller left panels on the left show MIPs of mTagBFP2 (cyan), EGFP (yellow) and mCherry (magenta). The panel on the right shows the merge image. Scale bar = 10 µm."
+caption="**Figure 55:** Confocal microscopy reveals RB-mTagBFP2-HATag expression in U2OS cells. The smaller left panels on the left show MIPs of mTagBFP2 (cyan), EGFP (yellow) and mCherry (magenta). The panel on the right shows the merge image. Scale bar = 10 µm."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/microscopy/mtagbfp2.avif"
 alt="missing"
-caption="**Figure 56**: Confocal microscopy reveals mTagBFP2 expression in U2OS cells. The smaller left panels on the left show MIPs of mTagBFP2 (cyan), EGFP (yellow) and mCherry (magenta). The panel on the right shows the merge image. Scale bar = 10 µm."
+caption="**Figure 56:** Confocal microscopy reveals mTagBFP2 expression in U2OS cells. The smaller left panels on the left show MIPs of mTagBFP2 (cyan), EGFP (yellow) and mCherry (magenta). The panel on the right shows the merge image. Scale bar = 10 µm."
 >}}
 
 When assessing proper expression and localization of our *Repebody* degrader (RB-mTagBFP2-HA-A1E), we additionally observed p62-mCherry expression and localization of autophagic puncta (Figure 57).
@@ -1231,7 +1234,7 @@ When assessing proper expression and localization of our *Repebody* degrader (RB
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/microscopy/p62-mcherry.avif"
 alt="missing"
-caption="**Figure 57**: Confocal microscopy reveals p62-mCherry expression in U2OS cells.  The smaller left panels on the left show MIPs of DAPI (cyan), EGFP (yellow) and mCherry (magenta). The panel on the right shows the merge image. Scale bar = 10 µm."
+caption="**Figure 57:** Confocal microscopy reveals p62-mCherry expression in U2OS cells.  The smaller left panels on the left show MIPs of DAPI (cyan), EGFP (yellow) and mCherry (magenta). The panel on the right shows the merge image. Scale bar = 10 µm."
 >}}
 
 Finally, we proved that our *Repebody* degrader construct RB-mTagBFP2-HA-A1E can successfully be expressed in mammalian cells. This construct also manifested a similar localization in autophagic puncta (Figure 58).
@@ -1239,26 +1242,26 @@ Finally, we proved that our *Repebody* degrader construct RB-mTagBFP2-HA-A1E can
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/microscopy/rb-a1e-compressed-transparent.avif"
 alt="missing"
-caption=" **Figure 58**: Confocal microscopy reveals RB-mTagBFP2-HA-A1E expression in U2OS cells. The smaller left panels on the left show MIPs of mTagBFP2 (cyan), EGFP (yellow) and mCherry (magenta). The panel on the right shows the merge image. Scale bar = 10 µm."
+caption=" **Figure 58:** Confocal microscopy reveals RB-mTagBFP2-HA-A1E expression in U2OS cells. The smaller left panels on the left show MIPs of mTagBFP2 (cyan), EGFP (yellow) and mCherry (magenta). The panel on the right shows the merge image. Scale bar = 10 µm."
 >}}
 
 In general, the mTagBFP2-containing samples were harder to image, since there was no DAPI staining to easily find the samples on the microscopy slides. With these constructs, the transfection rate was also low, as we were working with transiently transfected constructs using PEI.
 
 #### Discussion and Conclusion
 Our degrader constructs can be expressed in mammalian cells. However, the transfection method needs to be improved, as the transfection rate is very low. Transfection rate could be optimized in the future by generating a stable cell line, in which the expression of the degrader construct can be induced with tetracycline, via a Tet-On-System <a class=”ref” href="#ref7">[7]</a>. <br>
-p62-mCherry was localizing as expected, and similarly to the data reported in literature <a class=”ref” href="#ref14">[14,</a> <a class=”ref” href="#ref15">15]</a>. The Repebody-degrader construct containing A1E manifested a similar localization to p62-mCherry. This could indicate that this construct, more specifically A1E, is successfully binding to endogenous p62. <br>
+p62-mCherry was localizing as expected, and similarly to the data reported in literature <a class=”ref” href="#ref14">[14,</a> <a class=”ref” href="#ref15">15]</a>. The *Repebody*-degrader construct containing A1E manifested a similar localization to p62-mCherry. This could indicate that this construct, more specifically A1E, is successfully binding to endogenous p62. <br>
 Since the construct is binding to p62, it could also be targeted by the autophagy machinery and be degraded. This could explain why not many mTagBFP2-positive cells could be observed. <br>
 We observed the samples 36 hours after PEI transfection, as advised by our stakeholder (link to HP). But expression might take longer due to the large vector size <a class=”ref” href="#ref16">[16]</a>. <br>
 Few cells expressing the degrader constructs were found during imaging. However, these results could indicate that the degraders had already been degraded. <br>
 Finally, the fixation process can also interfere with the signal of fluorescent proteins. Therefore, we could try exploring live cell imaging for microscopy in the future <a class=”ref” href="#ref17">[17]</a>.
 
 
-### Degradation ability via flow cytometry [experiments](/freiburg/Labbook/#h5) 
+### Degradation ability via flow cytometry [experiments](/freiburg/Labbook/#h5) {#h5-3}
 #### Aim
-Assess potential degradation of soluble target EGFP-mCherry and the mitochondrial-anchored target mCherry-EGFP-Fis1 by Repebody-mediated autophagy under nutrient starvation.
+Assess potential degradation of soluble target EGFP-mCherry and the mitochondrial-anchored target mCherry-EGFP-Fis1 by *Repebody*-mediated autophagy under nutrient starvation.
 
 #### Experimental Setup
-The degrader construct Repebody-mTagBFP2-HA-A1E was transfected together with the target constructs EGFP-mCherry and mCherry-EGFP-Fis1 to assess possible degradation. As controls, the Repebody construct lacking the p62-nanobody (Repebody-mTagBFP2-HA) was transfected with both targets. Each target was also transfected with the empty vector pcDNA3.1 as an additional reference. <br>
+The degrader construct *Repebody*-mTagBFP2-HA-A1E was transfected together with the target constructs EGFP-mCherry and mCherry-EGFP-Fis1 to assess possible degradation. As controls, the *Repebody* construct lacking the p62-nanobody (*Repebody*-mTagBFP2-HA) was transfected with both targets. Each target was also transfected with the empty vector pcDNA3.1 as an additional reference. <br>
 For each double transfection, a mastermix was prepared and split to transfect two wells of a 6-well plate. <br>
 At 36 hours post-transfection, one well of each pair was subjected to starvation treatment by replacing DMEM with Earle's Balanced Salt Solution (EBSS) starvation medium. Two hours later, the second well of each pair was also switched to EBSS for 0 hours, ensuring both samples were treated the same way. <br>
 Following starvation, cells were harvested and each sample was split into two Falcon tubes. One aliquot was prepared for Western blot (WB) analysis, and the other for flow cytometry. The WB and Flow Cytometry samples are therefore identical in terms of transfection, treatment, and timing. (See Protocol)
@@ -1267,34 +1270,34 @@ Following starvation, cells were harvested and each sample was split into two Fa
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/bar-charts/mtagbfp2-facs.webp"
 alt="missing"
-caption="**Figure 59**: Degradation ability via quantification of mTagBFP2 positive cells (y-axis, % of parent, single cell, living population). Two different targets were transfected, each co-transfected with empty vector pcDNA3.1 (left), Repebody-mTagBFP2-HA (middle) or Repebody-mTagBFP2-HA-A1E (right). For each condition shown on the x-axis, one sample was treated with EBBS starvation for 2 hours. "
+caption="**Figure 59:** Degradation ability via quantification of mTagBFP2 positive cells (y-axis, % of parent, single cell, living population). Two different targets were transfected, each co-transfected with empty vector pcDNA3.1 (left), *Repebody*-mTagBFP2-HA (middle) or *Repebody*-mTagBFP2-HA-A1E (right). For each condition shown on the x-axis, one sample was treated with EBBS starvation for 2 hours. "
 >}}
 
-epebody-mTagBFP2-HA exhibits a strong mTagBFP2 fluorescence signal throughout all four samples, indicating successful expression of the construct. In contrast, Repebody-mTagBFP2-HA-A1E displays a markedly reduced mTagBFP2 intensity compared to Repebody-mTagBFP2-HA. Nonetheless, the mTagBFP2 signal of Repebody-mTagBFP2-HA-A1E remains higher than that observed in the target-only control, confirming expression of the construct (Figure 59). 
+epebody-mTagBFP2-HA exhibits a strong mTagBFP2 fluorescence signal throughout all four samples, indicating successful expression of the construct. In contrast, *Repebody*-mTagBFP2-HA-A1E displays a markedly reduced mTagBFP2 intensity compared to *Repebody*-mTagBFP2-HA. Nonetheless, the mTagBFP2 signal of *Repebody*-mTagBFP2-HA-A1E remains higher than that observed in the target-only control, confirming expression of the construct (Figure 59). 
 The minor fluctuations seen when comparing samples at 0 and 2 hours of EBSS treatment suggest that starvation did not lead to an altered degradation and thus mTagBFP2 amount. 
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/bar-charts/egfp-facs.webp"
 alt="missing"
-caption="**Figure 60**: Degradation ability via quantification of EGFP positive cells (y-axis, % of parent, single cell, living population). Two different targets were transiently transfected, each were co-transfected with empty vector pcDNA3.1 (left), Repebody-mTagBFP2-HA (middle) or Repebody-mTagBFP2-HA-A1E (right). For each condition shown on the x-axis, one sample was treated with EBBS starvation for 2 hours."
+caption="**Figure 60:** Degradation ability via quantification of EGFP positive cells (y-axis, % of parent, single cell, living population). Two different targets were transiently transfected, each were co-transfected with empty vector pcDNA3.1 (left), *Repebody*-mTagBFP2-HA (middle) or *Repebody*-mTagBFP2-HA-A1E (right). For each condition shown on the x-axis, one sample was treated with EBBS starvation for 2 hours."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/bar-charts/mcherry-facs.webp"
 alt="missing"
-caption="**Figure 61**: Degradation ability via quantification of mCherry  positive cells (y-axis, % of parent, single cell, living population). Two different targets were transiently transfected, each were co-transfected with empty vector pcDNA3.1 (left), Repebody-mTagBFP2-HA (middle) or Repebody-mTagBFP2-HA-A1E (right). For each condition shown on the x-axis, one sample was treated with EBBS starvation for 2 hours."
+caption="**Figure 61:** Degradation ability via quantification of mCherry  positive cells (y-axis, % of parent, single cell, living population). Two different targets were transiently transfected, each were co-transfected with empty vector pcDNA3.1 (left), *Repebody*-mTagBFP2-HA (middle) or *Repebody*-mTagBFP2-HA-A1E (right). For each condition shown on the x-axis, one sample was treated with EBBS starvation for 2 hours."
 >}}
 
-When comparing fluorescence detection of the targets across EGFP and mCherry channels, a consistently higher number of mCherry-positive cells was observed in all samples. Additionally, the overall fluorescence profiles of EGFP and mCherry followed similar trends. Notably, samples subjected to EBSS-induced starvation for 2 hours exhibited an increased number of fluorescently positive cells in both channels, with the exception of the co-transfected samples Repebody-mTagBFP2-HA + EGFP-mCherry and Repebody-mTagBFP2-HA-A1E + mCherry-EGFP-Fis1.
+When comparing fluorescence detection of the targets across EGFP and mCherry channels, a consistently higher number of mCherry-positive cells was observed in all samples. Additionally, the overall fluorescence profiles of EGFP and mCherry followed similar trends. Notably, samples subjected to EBSS-induced starvation for 2 hours exhibited an increased number of fluorescently positive cells in both channels, with the exception of the co-transfected samples *Repebody*-mTagBFP2-HA + EGFP-mCherry and Repebody-mTagBFP2-HA-A1E + mCherry-EGFP-Fis1.
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/bar-charts/mcherry-to-egfp-ratio-facs.webp"
 alt="missing"
-caption="**Figure 62**: Degradation ability via analysis of mCherry/EGFP mean fluorescence intensity ratio (y-axis).Two different targets were transiently transfected, each were co-transfected with empty vector pcDNA3.1 (left), Repebody-mTagBFP2-HA (middle) or Repebody-mTagBFP2-HA-A1E (right). For each condition shown on the x-axis, one sample was treated with EBBS starvation for 2 hours."
+caption="**Figure 62:** Degradation ability via analysis of mCherry/EGFP mean fluorescence intensity ratio (y-axis).Two different targets were transiently transfected, each were co-transfected with empty vector pcDNA3.1 (left), *Repebody*-mTagBFP2-HA (middle) or *Repebody*-mTagBFP2-HA-A1E (right). For each condition shown on the x-axis, one sample was treated with EBBS starvation for 2 hours."
 >}}
 
 When analyzing the mCherry/EGFP mean fluorescence intensity ratio (Figure 62), which serves as an indicator of lysosomal targeting through EGFP quenching, as described in the introduction, we observed relatively constant values across all samples. <br>
-No significant difference was detected between the target-only control constructs, Repebody-mTagBFP2-HA and Repebody-mTagBFP2-HA-A1E, whose bar chart profiles appeared nearly identical. The 2 hour EBSS starvation treatment also did not appear to affect the fluorescence ratio, as the 0 and 2 hour samples displayed comparable values. 
+No significant difference was detected between the target-only control constructs, *Repebody*-mTagBFP2-HA and *Repebody*-mTagBFP2-HA-A1E, whose bar chart profiles appeared nearly identical. The 2 hour EBSS starvation treatment also did not appear to affect the fluorescence ratio, as the 0 and 2 hour samples displayed comparable values. 
 
 #### Discussion and Conclusion
 We can therefore conclude that neither of the target constructs underwent detectable degradation. However, the consistently low mTagBFP2 emission observed for A1E remains intriguing and suggests that the construct may undergo rapid degradation prior to engaging with its intended binding partners.
@@ -1302,10 +1305,10 @@ We can therefore conclude that neither of the target constructs underwent detect
 
 ### Western blot of degradation  
 #### Aim
-Assess potential degradation of soluble target EGFP-mCherry and the mitochondrial-anchored target mCherry-EGFP-Fis1 by Repebody-mediated autophagy under nutrient starvation.
+Assess potential degradation of soluble target EGFP-mCherry and the mitochondrial-anchored target mCherry-EGFP-Fis1 by *Repebody*-mediated autophagy under nutrient starvation.
 
 #### Experimental Setup
-The degrader construct Repebody-mTagBFP2-HA-A1E was transfected together with the target constructs EGFP-mCherry and mCherry-EGFP-Fis1 to assess possible degradation. As controls, the Repebody construct lacking the p62-nanobody (Repebody-mTagBFP2-HA) was transfected with both targets. Each target was also transfected with the empty vector pcDNA3.1 as an additional reference. <br>
+The degrader construct *Repebody*-mTagBFP2-HA-A1E was transfected together with the target constructs EGFP-mCherry and mCherry-EGFP-Fis1 to assess possible degradation. As controls, the *Repebody* construct lacking the p62-nanobody (*Repebody*-mTagBFP2-HA) was transfected with both targets. Each target was also transfected with the empty vector pcDNA3.1 as an additional reference. <br>
 For each double transfection, a mastermix was prepared and split to transfect two wells of a 6-well plate. <br>
 At 36 hours post-transfection, one well of each pair was subjected to starvation treatment by replacing DMEM with Earle's Balanced Salt Solution (EBSS) starvation medium. Two hours later, the second well of each pair was also switched to EBSS for 0 hours, ensuring both samples were treated the same way. <br>
 Following starvation, cells were harvested and each sample was split into two Falcon tubes. One aliquot was prepared for Western blot (WB) analysis, and the other for flow cytometry. The WB and Flow Cytometry samples are therefore identical in terms of transfection, treatment, and timing. (See Protocol)
@@ -1314,38 +1317,38 @@ Following starvation, cells were harvested and each sample was split into two Fa
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/tpdresult/tpd-result-figure-17.avif"
 alt="missing"
-caption="**Figure 63**: Western blot for degradation. Two different targets were expressed, each were co-transfected with the Repebody-degrader (Repebody-mTagBFP2-HA-A1E) (a.) and with pcDNA3.1 (b.) as a negative control. Additionally, each construct was treated with EBSS medium for 0 hr or 2 hr to starve the cells and potentially induce or increase degradation rate. This image shows the membrane probing with anti-HA antibodies, detecting the Repebody-degrader on the left side(a.)."
+caption="**Figure 63:** Western blot for degradation. Two different targets were expressed, each were co-transfected with the *Repebody*-degrader (*Repebody*-mTagBFP2-HA-A1E) (a.) and with pcDNA3.1 (b.) as a negative control. Additionally, each construct was treated with EBSS medium for 0 hr or 2 hr to starve the cells and potentially induce or increase degradation rate. This image shows the membrane probing with anti-HA antibodies, detecting the *Repebody*-degrader on the left side(a.)."
 >}}
 
-We would expect a band at approximately 72 kDa if the Repebody–degrader construct (Repebody-mTagBFP2-HA-A1E) was fully expressed. However, this band was not detected in the western blot. The multiple bands observed in panel (a.) may represent degradation products of the Repebody–degrader, and their intensity increases after cell starvation in EBSS medium. The degradation of the Repebody–degrader could also explain the absence of the mTagBFP2 signal in the FACS experiments. 
+We would expect a band at approximately 72 kDa if the Repebody–degrader construct (*Repebody*-mTagBFP2-HA-A1E) was fully expressed. However, this band was not detected in the western blot. The multiple bands observed in panel (a.) may represent degradation products of the Repebody–degrader, and their intensity increases after cell starvation in EBSS medium. The degradation of the Repebody–degrader could also explain the absence of the mTagBFP2 signal in the FACS experiments. 
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/tpdresult/tpd-result-figure-20.avif"
 alt="missing"
-caption="**Figure 64**: Western blot for degradation Two different targets were expressed in HeLa cells, each were co-transfected with the Repebody-mTagBFP2-HA (a.) and with pcDNA3.1 (b.) as a negative control. Additionally, each construct was treated with an EBSS medium for 0 or 2 hr to starve the cells and potentially induce or increase degradation rate. This image shows the membrane probing with anti-HA antibodies, detecting the Repebody-mTagBFP2-HA on the left side."
+caption="**Figure 64:** Western blot for degradation Two different targets were expressed in HeLa cells, each were co-transfected with the *Repebody*-mTagBFP2-HA (a.) and with pcDNA3.1 (b.) as a negative control. Additionally, each construct was treated with an EBSS medium for 0 or 2 hr to starve the cells and potentially induce or increase degradation rate. This image shows the membrane probing with anti-HA antibodies, detecting the *Repebody*-mTagBFP2-HA on the left side."
 >}}
 
-The Western blot results suggest non-specific binding of the antibodies, as we failed to detect a clear band corresponding to our Repebody-mTagBFP2-HA constructs at the expected molecular weight of 57 kDa. This is further supported by the slightly higher signal observed on the right side of the blot (b), which should have been devoid of any HA-tagged proteins. <br>
-Therefore,in conclusion, although flow cytometry confirmed the presence of the degrader construct via mTagBFP2 fluorescence, detection using the HA-tag failed entirely. A plausible explanation for this is the inaccessibility of the HA epitope in the Repebody-mTagBFP2-HA construct for anti-HA-antibody. Notably, the Repebody-degrader construct (Repebody-mTagBFP2-HA-A1E) includes a linker positioned between mTagBFP2 and the HA tag, which leads us to believe that the multiple bands presented in (Figure 63) for the degrader construct might due to protein degradation and not unspecific binding of antibody.
+The Western blot results suggest non-specific binding of the antibodies, as we failed to detect a clear band corresponding to our *Repebody*-mTagBFP2-HA constructs at the expected molecular weight of 57 kDa. This is further supported by the slightly higher signal observed on the right side of the blot (b), which should have been devoid of any HA-tagged proteins. <br>
+Therefore,in conclusion, although flow cytometry confirmed the presence of the degrader construct via mTagBFP2 fluorescence, detection using the HA-tag failed entirely. A plausible explanation for this is the inaccessibility of the HA epitope in the *Repebody*-mTagBFP2-HA construct for anti-HA-antibody. Notably, the *Repebody*-degrader construct (*Repebody*-mTagBFP2-HA-A1E) includes a linker positioned between mTagBFP2 and the HA tag, which leads us to believe that the multiple bands presented in (Figure 63) for the degrader construct might due to protein degradation and not unspecific binding of antibody.
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/tpdresult/tpd-result-figure-19.avif"
 alt="missing"
-caption="**Figure 65 : Expression of Repebody-mTagBFP2-HA via Western Blot.** Western Blot attempting to detect expression of Repebody-mTagBFP2-HA 24, 36, 48 and 60h after transfection, via anti-HA staining (top). The household gene GAPDH was stained via anti-GAPDH antibody and used as a loading control."
+caption="**Figure 65:** Expression of *Repebody*-mTagBFP2-HA via Western Blot. Western Blot attempting to detect expression of *Repebody*-mTagBFP2-HA 24, 36, 48 and 60h after transfection, via anti-HA staining (top). The household gene GAPDH was stained via anti-GAPDH antibody and used as a loading control."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/tpdresult/tpd-result-figure-18.avif"
 alt="missing"
-caption="**Figure 66 : Evaluation of degradation ability of *Repebody*-mTagBFP2-HA-A1E via Western Blot.** Two different targets were expressed, each were co-transfected with the Repebody-degrader (c) and with pcDNA3.1 (d) as a negative control. Additionally, each construct is treated with EBSS medium for 0 or 2 hr to starve the cells and potentially induce or increase degradation rate. This image shows the staining with anti-mCherry antibodies, detecting the targets with the Repebody-degrader present, and with an empty vector-pcDNA3.1."
+caption="**Figure 66:** Evaluation of degradation ability of *Repebody*-mTagBFP2-HA-A1E via Western Blot. Two different targets were expressed, each were co-transfected with the *Repebody*-degrader (c) and with pcDNA3.1 (d) as a negative control. Additionally, each construct is treated with EBSS medium for 0 or 2 hr to starve the cells and potentially induce or increase degradation rate. This image shows the staining with anti-mCherry antibodies, detecting the targets with the *Repebody*-degrader present, and with an empty vector-pcDNA3.1."
 >}}
 
-When looking into western blot for Repebody-degraders and pcDNA probed with Anti-mCherry (Figure 66) and compare the two side (c.) and (d.), there’s a reduction of the EGFP-mCherry target samples under different EBSS treatment time. This by itself can’t claim to be a successful degradation, as simply the increased metabolic burden from expressing the Repebody-degrader could also result in this. To confirm whether this is from the degradation, we have to look into the anti-mCherry staining of the non-degrading negative control, Repebody-mTagBFP2-HA (Figure 67), and see if the same reduction is observed.
+When looking into western blot for *Repebody*-degraders and pcDNA probed with Anti-mCherry (Figure 66) and compare the two side (c.) and (d.), there’s a reduction of the EGFP-mCherry target samples under different EBSS treatment time. This by itself can’t claim to be a successful degradation, as simply the increased metabolic burden from expressing the *Repebody*-degrader could also result in this. To confirm whether this is from the degradation, we have to look into the anti-mCherry staining of the non-degrading negative control, *Repebody*-mTagBFP2-HA (Figure 67), and see if the same reduction is observed.
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/tpdresult/tpd-result-figure-21.avif"
 alt="missing"
-caption="**Figure 67: Evaluation of degradation ability of *Repebody*-mTagBFP2-HA via Western Blot.** Two different targets were expressed, each were co-transfected with the Repebody-mTagBFP2-HA (c) and with pcDNA3.1 (d) as a negative control. Additionally, each construct is treated with an EBSS medium for 0 hr or 2 hr to starve the cells and potentially induce or increase degradation rate. This image shows the staining with anti-mCherry antibodies, detecting the targets with Repebody-mTagBFP2-HA present, and with empty vector, pcDNA3.1"
+caption="**Figure 67:** Evaluation of degradation ability of *Repebody*-mTagBFP2-HA via Western Blot. Two different targets were expressed, each were co-transfected with the Repebody-mTagBFP2-HA (c) and with pcDNA3.1 (d) as a negative control. Additionally, each construct is treated with an EBSS medium for 0 hr or 2 hr to starve the cells and potentially induce or increase degradation rate. This image shows the staining with anti-mCherry antibodies, detecting the targets with Repebody-mTagBFP2-HA present, and with empty vector, pcDNA3.1"
 >}}
 
 The western blot (Figure 67) revealed the same reduction of EGFP-mCherry construct as observed in the previous western blot (Figure 66 (c)). This indicates the absence of signals might not be due to degradation, but rather errors with loading the gel or sample preparation. <br>
@@ -1354,35 +1357,35 @@ To further investigate how degradation looks like when analyzed via western blot
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/tpdresult/tpd-result-figure-22.avif"
 alt="missing"
-caption="**Figure 68**: Western blot of p62-mCherry construct expressed in HeLa cells, intended to visualize degradation. Anti-mCherry staining reveals p62-mCherry construct (~90kDa), GAPDH staining was used to normalize for cell amount/expression. Multiple bands are visible, which are assumed to correspond to various fragments of p62-mCherry that were degraded. Notably, the band corresponding to the full size of p62-mCherry construct is still visible(~90kDa), indicating incomplete degradation."
+caption="**Figure 68:** Western blot of p62-mCherry construct expressed in HeLa cells, intended to visualize degradation. Anti-mCherry staining reveals p62-mCherry construct (~90kDa), GAPDH staining was used to normalize for cell amount/expression. Multiple bands are visible, which are assumed to correspond to various fragments of p62-mCherry that were degraded. Notably, the band corresponding to the full size of p62-mCherry construct is still visible(~90kDa), indicating incomplete degradation."
 >}}
 
 p62 in theory has a molecular weight of around 50 kDa, but is known to run consistently at 62 kDa, as its name. When fusing to mCherry (around 28 kDa), the construct is expected to run at around 90 kDa. For this transfection, we would assume some level of degradation of the target protein is occurring, as p62 is known to facilitate this process. However, as observed in (Figure 68), the degradation isn't fast enough to completely break down all the expressed constructs. <br> 
-After seeing how the potential degradation rate could be, we would therefore expect to see a distinct band corresponding to the full molecular weight of the target construct, even when degradation happened for our *Repebody*-degrader experiments (Figure 63). Since the full construct was not observed, we would conclude that the multiple bands observed in this figure are likely not true degradation products but the artifacts caused by low signal strength and non-specific binding of the HA antibody.
+After seeing how the potential degradation rate could be, we would therefore expect to see a distinct band corresponding to the full molecular weight of the target construct, even when degradation happened for our *Repebody*-degrader experiments (Figure 63). Since the full construct was not observed, we would conclude that the multiple bands observed in this Figure are likely not true degradation products but the artifacts caused by low signal strength and non-specific binding of the HA antibody.
 
 #### Discussion and Conclusion
-1) Discrepancy of signals from Repebody-mTagBFP2-HA construct in FACS and WB<br>
-One serious discrepancy exists between our flow cytometry and the western blot data concerning the expression of the Repebody-mTagBFP2-HA construct. While the flow cytometry shows mTagBFP2-positive rate of approximately 35% (Figure 59), indicating the successful protein expression that should be detectable, no obvious signals were detected on the western blot probed with anti-HA antibodies(Figure 64). This conflict is likely due to the lack of a linker between the mTagBFP2 fluorescent protein and the HA tag. We hypothesize that the C-terminal amino acids of mTagBFP2 sterically block the small HA epitope, making it inaccessible to the antibody. This corresponds to the degrader expression western blot we did, as it also showed no clean bands after 60 hours after transfection (Figure 65). This hypothesis is also supported by our literature review, which showed that published constructs using mTagBFP2-HA consistently included at least two intervening amino acids, suggesting that incorporating a short linker is standard practice to ensure the HA tag is functionally exposed. The failure of our blotting procedure is therefore likely attributed to this structural constraint, not a lack of protein expression. <a class=”ref” href="#ref13">[13,</a> <a class=”ref” href="#ref19">19,</a>  <a class=”ref” href="#ref20">20]</a>. <br>
+1) Discrepancy of signals from *Repebody*-mTagBFP2-HA construct in FACS and WB<br>
+One serious discrepancy exists between our flow cytometry and the western blot data concerning the expression of the *Repebody*-mTagBFP2-HA construct. While the flow cytometry shows mTagBFP2-positive rate of approximately 35% (Figure 59), indicating the successful protein expression that should be detectable, no obvious signals were detected on the western blot probed with anti-HA antibodies(Figure 64). This conflict is likely due to the lack of a linker between the mTagBFP2 fluorescent protein and the HA tag. We hypothesize that the C-terminal amino acids of mTagBFP2 sterically block the small HA epitope, making it inaccessible to the antibody. This corresponds to the degrader expression western blot we did, as it also showed no clean bands after 60 hours after transfection (Figure 65). This hypothesis is also supported by our literature review, which showed that published constructs using mTagBFP2-HA consistently included at least two intervening amino acids, suggesting that incorporating a short linker is standard practice to ensure the HA tag is functionally exposed. The failure of our blotting procedure is therefore likely attributed to this structural constraint, not a lack of protein expression. <a class=”ref” href="#ref13">[13,</a> <a class=”ref” href="#ref19">19,</a>  <a class=”ref” href="#ref20">20]</a>. <br>
 To address the unexpected behavior of our non-degrading binding control-Repebody-mTagBFP2-HA in the western blot, a better approach would be to mutate the A1E nanobody in the control construct to render it non-functional while preserving the overall size and structure. This modification would create a more comparable negative control than simply omitting A1E.<br><br>
-2) Several bands observed in Repebody-mTagBFP2-HA-A1E<br>
-Analysis of the Western blot following co-transfection of Repebody-mTagBFP2-HA-A1E and its targets revealed multiple bands. These bands could represent either non-specific antibody binding or successful lysosomal degradation of the construct (Figure 63). <br>
-To distinguish between these possibilities, we compared the result to a blot of the control construct-Repebody-mTagBFP2-HA (lacking the A1E nanobody). The Repebody-mTagBFP2-HA blot showed very low signal for both the HA-tagged protein and the pcDNA3.1 (negative control) (Figure 64). As discussed above, If we assume the HA-tag on Repebody-mTagBFP2-HA is sterically inaccessible, this result would rule out non-specific binding of the anti-HA antibody. <br>
+2) Several bands observed in *Repebody*-mTagBFP2-HA-A1E<br>
+Analysis of the Western blot following co-transfection of *Repebody*-mTagBFP2-HA-A1E and its targets revealed multiple bands. These bands could represent either non-specific antibody binding or successful lysosomal degradation of the construct (Figure 63). <br>
+To distinguish between these possibilities, we compared the result to a blot of the control construct-*Repebody*-mTagBFP2-HA (lacking the A1E nanobody). The *Repebody*-mTagBFP2-HA blot showed very low signal for both the HA-tagged protein and the pcDNA3.1 (negative control) (Figure 64). As discussed above, If we assume the HA-tag on *Repebody*-mTagBFP2-HA is sterically inaccessible, this result would rule out non-specific binding of the anti-HA antibody. <br>
 Further discussion into the *Repebody*-degrader blot, the negative control with pcDNA3.1 showed much weaker bands (Figure 63, (b)), thus validating the HA signal detecting in Figure 63, (a). This outcome aligns with flow cytometry data, which detected non-zero levels of mTagBFP2 in the same samples, suggesting a signal detectable by Western blot.(Figure 59)<br><br>
 3) Potential explanation for inefficient degradation<br>
-One potential reasons resulting from the inefficient degradation presented in our western blot might be due to the insufficient affinity of our Repebody to its targets or its folding kinetics in mammalian cell environment is significantly slower than that of the A1E nanobody (the lysosome-targeting domain). This kinetic imbalance could mean that the entire Repebody-A1E construct is degraded after A1E binds p62, but before the Repebody is successfully folded and bound to its intended target, preventing its delivery to the lysosome. <br>
+One potential reasons resulting from the inefficient degradation presented in our western blot might be due to the insufficient affinity of our *Repebody* to its targets or its folding kinetics in mammalian cell environment is significantly slower than that of the A1E nanobody (the lysosome-targeting domain). This kinetic imbalance could mean that the entire *Repebody*-A1E construct is degraded after A1E binds p62, but before the *Repebody* is successfully folded and bound to its intended target, preventing its delivery to the lysosome. <br>
 Another potential reason is the saturation of the endogenous p62. The EBSS treatment was implemented to induce endogenous p62 production, which would then bind to the A1E domain of the degrader. However, the consistent signal observed in the mTagBFP2 channel (indicating degrader levels) suggests that the starvation treatment did not reduce the amount of degrader present(Figure 59). This implies that the construct may have already been saturated with naturally occurring endogenous p62 prior to the onset of the starvation treatment, rendering the EBSS induction ineffective. <br>
 Overall, these experiments were inconclusive due to multiple complex factors. The construct design and experimental setup must be refined in the future to properly assess the degrader’s efficacy.
 
 
-### Outlook and future experiments
+### Outlook and future experiments {#h5-4}
 To improve our degrader system and experimental design. These adjustments including construct engineering, assay refinement, and alternative induction methods can be made.
 
 #### Construct Design
 ##### Construct and Affinity Optimization
-To optimize fluorescent tags and binding domains. We can consider replacing the current fluorescent reporter with mOrange, as previous work suggests it interacts more strongly with this specific Repebody variant than mCherry. Moreover, to make the affinity and folding speeds of the Repebody and A1E domains be balanced for coherent function. We can use a mutation and selection system to generate a library of Repebody variants. Using this library, we can select variants that bind the fluorescent reporter and its folding speed in mammalian cells to compare to the A1E domain.
+To optimize fluorescent tags and binding domains. We can consider replacing the current fluorescent reporter with mOrange, as previous work suggests it interacts more strongly with this specific *Repebody* variant than mCherry. Moreover, to make the affinity and folding speeds of the *Repebody* and A1E domains be balanced for coherent function. We can use a mutation and selection system to generate a library of *Repebody* variants. Using this library, we can select variants that bind the fluorescent reporter and its folding speed in mammalian cells to compare to the A1E domain.
 
 ##### Improve Target-Degrader Linkage
-To ensure a proper ratio and proximity between the target and the degrader, we could encode the following construct on the same plasmid backbone. First, inserting the P2A Site between the coding sequences to ensure a 1:1 stoichiometric ratio of target to degrader upon translation <a class=”ref” href="#ref18">[18]</a>. This immediate proximity should improve degradation efficiency by giving the Repebody more time to attach to the target before the degrader construct is recruited to p62. Alternatively, using an Internal Ribosome Entry Site (IRES) between the two sequences could be leveraged to express the degrader in excess compared to the target, as the IRES site typically favors the translation of one sequence over the other. While not applicable to degrading endogenous proteins, this approach would serve as a crucial proof-of-concept for the system's core function.
+To ensure a proper ratio and proximity between the target and the degrader, we could encode the following construct on the same plasmid backbone. First, inserting the P2A Site between the coding sequences to ensure a 1:1 stoichiometric ratio of target to degrader upon translation <a class=”ref” href="#ref18">[18]</a>. This immediate proximity should improve degradation efficiency by giving the *Repebody* more time to attach to the target before the degrader construct is recruited to p62. Alternatively, using an Internal Ribosome Entry Site (IRES) between the two sequences could be leveraged to express the degrader in excess compared to the target, as the IRES site typically favors the translation of one sequence over the other. While not applicable to degrading endogenous proteins, this approach would serve as a crucial proof-of-concept for the system's core function.
 
 #### Assay Refinements
 ##### Western Blotting Improvements
@@ -1396,7 +1399,7 @@ To establish a more consistent and adjustable system, we can create a stable cel
 One adjustment could be changing the mTagBFP2 reporter. Since mTagBFP2 is difficult to use with the standard nucleus staining dye DAPI, consider using alternative fluorophores for the degrader could ensure there is no spectral overlap with the target reporters to maintain proper flow cytometry detection. Moreover, perform live-imaging instead of fixed-cell microscopy, as cell fixation can quench some fluorescence. This should improve visualization of positive cells.
 
 ##### Lysosomal Function Assay
-To definitively test whether low degrader signal is due to rapid turnover, we can treat cells expressing the Repebody constructs with Bafilomycin A1, a drug that inhibits lysosomal acidification and autophagosome-lysosome fusion. We can also monitor fluorescence in the mTagBFP2 channel to help determine if the low emission of the A1E construct is, as hypothesized, attributable to rapid post-expression degradation. Another alternative to induce degradation for the mitochondrial-anchored targets (the Fis1 constructs) could be switching from using EBSS, which induces general, unselective autophagy via nutrient deprivation to treating with Rapamycin. Rapamycin inhibits mTORC1 and is the preferred method for inducing more selective forms of autophagy, such as mitophagy.
+To definitively test whether low degrader signal is due to rapid turnover, we can treat cells expressing the *Repebody* constructs with Bafilomycin A1, a drug that inhibits lysosomal acidification and autophagosome-lysosome fusion. We can also monitor fluorescence in the mTagBFP2 channel to help determine if the low emission of the A1E construct is, as hypothesized, attributable to rapid post-expression degradation. Another alternative to induce degradation for the mitochondrial-anchored targets (the Fis1 constructs) could be switching from using EBSS, which induces general, unselective autophagy via nutrient deprivation to treating with Rapamycin. Rapamycin inhibits mTORC1 and is the preferred method for inducing more selective forms of autophagy, such as mitophagy.
 
 
 
@@ -1405,7 +1408,8 @@ To definitively test whether low degrader signal is due to rapid turnover, we ca
 
 
 ## References {#re}
-<p>
+<span class="references">
+
 <!-- Repebody characterization -->
 [1]: Kim et al. (2016). https://doi.org/10.1016/j.bbrc.2016.01.129
 
@@ -1457,3 +1461,5 @@ https://pubs.acs.org/doi/full/10.1021/acssynbio.2c00058
 </p>
 
 [21] <a class=”ref” name="ref21"></a>M.G. Schubert, D.B. Goodman, T.M. Wannier, D. Kaur, F. Farzadfard, T.K. Lu, S.L. Shipman, & G.M. Church, High-throughput functional variant screens via in vivo production of single-stranded DNA, Proc. Natl. Acad. Sci. U.S.A. 118 (18) e2018181118, https://doi.org/10.1073/pnas.2018181118 (2021). 
+
+</span>

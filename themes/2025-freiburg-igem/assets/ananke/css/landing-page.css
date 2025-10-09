@@ -27,6 +27,17 @@
     font-size: 1.4vw;
 }
 
+.box-with-shadow-front-page {
+  background-color:#faefdb;
+  border-radius: 1.5vw;
+  padding: 1vw 2vw;
+  word-spacing: -2px;
+  height: auto;
+  margin-left: 0.75vw;
+  margin-bottom: 2.25vw;
+  box-shadow: -1.3vw 1vw #fa907a;
+}
+
 .box-with-shadow-reduced-padding
 {
     padding-top: 0;
@@ -35,7 +46,7 @@
     padding-right: 0.5vw;
     border-radius: 1.5vw;
     background-color:#faefdb;
-    box-shadow: -0.65rem 0.5rem #fa907a;
+    box-shadow: -1.3vw 1vw #fa907a;
 }
 
 .info-box::before

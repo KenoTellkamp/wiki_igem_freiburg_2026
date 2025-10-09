@@ -75,7 +75,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
         const canvasTop = canvas.getBoundingClientRect().top;
         const canvasHeight = canvas.getBoundingClientRect().height;
-        const canvasScroll = (window.scrollY - canvasTop - window.innerHeight / 2) / canvasHeight / 2;
+        const canvasScroll = (window.scrollY - canvasTop) / canvasHeight / 2;
 
         ctx.clearRect(0, 0, canvas.width, canvas.height);
         currentY = drawLineNew(ctx, scaledKnots, 1.17 * progress);
@@ -181,8 +181,8 @@ function drawLineNew(ctx, knots, t)
     let currentLength = 0;
     curve = curve.slice(1);
 
-    lineWidth = 5;
-    circleRadius = 25;
+    lineWidth = 0.4 * ctx.canvas.width / 100;
+    circleRadius = 2 * ctx.canvas.width / 100;
 
     totalLength = 0;
     for (let i = 0; i < curve.length; i++)
