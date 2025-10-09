@@ -44,6 +44,8 @@ toc:
         text: "Degrader Expression"
       - id: "h5-3"
         text: "Degradation"
+      - id: "h5-4"
+        text: "Outlook"
   - id: "re"
     text: "References"  
 ---
@@ -1115,7 +1117,7 @@ We employed a multi-faceted approach utilizing different techniques to analyze t
 First, confocal microscopy was performed using U2OS cells, which were chosen for their large, flat morphology and strong adherence. This allows us to perform high-resolution imaging and precise analysis of fluorescent signal co-localization at the single-cell level. Secondly, flow cytometry using HeLa cells was implemented for high-throughput population analysis, enabling the accurate quantification of transfection efficiency and overall protein degradation across numerous cells. We ensured the data accuracy by gating first on live cells then single cells. Afterwards, we gated on EGFP and mCherry signals to track target protein behavior (e.g., lysosomal delivery) and mTagBFP2 fluorescence to monitor the presence of the degrader construct. Lastly, we performed western blot analysis for assessment of the total expression level of our construct and allowed for the detection of degradation intermediates, as evidenced by the presence of multiple bands.
 
 
-### Target expression via confocal microscopy
+### Target expression via confocal microscopy {#h5-1}
 #### Aim
 Proof expression of the target constructs EGFP-mCherry, EGFP-mCherry-Fis1 and mCherry-EGFP-Fis1 in mammalian cells. Assess the localization of the mitochondrial targets.
 
@@ -1195,7 +1197,7 @@ In both analyzed targets, a distinct continuous diagonal distribution extending 
 Based on this pattern, we can conclude that our degradation assay, which relies on comparing EGFP to mCherry fluorescence, can be employed using the cloned targets. 
 
 
-### Degrader expression via confocal microscopy
+### Degrader expression via confocal microscopy {#h5-2}
 #### Aim
 Prove expression of *Repebody* degrader construct on mammalian cells.
 
@@ -1254,7 +1256,7 @@ Few cells expressing the degrader constructs were found during imaging. However,
 Finally, the fixation process can also interfere with the signal of fluorescent proteins. Therefore, we could try exploring live cell imaging for microscopy in the future <a class=”ref” href="#ref17">[17]</a>.
 
 
-### Degradation ability via flow cytometry [experiments](/freiburg/Labbook/#h5) 
+### Degradation ability via flow cytometry [experiments](/freiburg/Labbook/#h5) {#h5-3}
 #### Aim
 Assess potential degradation of soluble target EGFP-mCherry and the mitochondrial-anchored target mCherry-EGFP-Fis1 by *Repebody*-mediated autophagy under nutrient starvation.
 
@@ -1375,7 +1377,7 @@ Another potential reason is the saturation of the endogenous p62. The EBSS treat
 Overall, these experiments were inconclusive due to multiple complex factors. The construct design and experimental setup must be refined in the future to properly assess the degrader’s efficacy.
 
 
-### Outlook and future experiments
+### Outlook and future experiments {#h5-4}
 To improve our degrader system and experimental design. These adjustments including construct engineering, assay refinement, and alternative induction methods can be made.
 
 #### Construct Design
