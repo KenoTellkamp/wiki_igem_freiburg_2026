@@ -431,16 +431,19 @@ To monitor potential editing events, two qPCR primer pairs were designed:
 
 If retron-mediated integration occurred, it would disrupt the q:mut primer binding site, preventing efficient amplification. This disruption would result in a higher cycle threshold (Ct) value for q:mut relative to q:ref. The magnitude of this Ct shift would allow estimation of the proportion of edited plasmid in the sample.
 
+The two retron constructs, pMS366-ret and pMS366-RiboJ-ret, were used to compare mutation outcomes.
+
 #### Sub-Experiment 1: Annealing temperature optimization
 ##### Aim
-First, we needed to test our primer pairs against a temperature gradient, aiming to find the optimal annealing temperature, where the Ct values of both primer pairs [q:mut and q:ref](/freiburg/labbook/#h2-3) were as close as possible.
+First, we needed to test our primer pairs against a temperature gradient, aiming to find the optimal annealing temperature. At his temperature, the Ct values of both primer pairs [q:mut and q:ref](/freiburg/labbook/#h2-3) should be as close as possible.
 
 ##### Experimental Design
-To identify the optimal annealing temperature for the q:mut and q:ref primer pairs, a qPCR thermal gradient experiment was performed. The temperature gradient block on the qPCR instrument enabled simultaneous testing of a range of annealing temperatures in a single run. Identical reactions containing fixed primer concentrations and the same template DNA (pMS366) were prepared for each primer pair. <br>
+To identify the optimal annealing temperature for the q:mut and q:ref primer pairs, a qPCR thermal gradient experiment was performed. The temperature gradient block on the qPCR instrument enabled us to test of a range of annealing temperatures simultaneous in a single run. Identical reactions containing fixed primer concentrations and the same template DNA (pMS366) were prepared for each primer pair.
+
 The tested annealing temperature range spanned approximately 55°C to 70°C, covering temperatures above and below the predicted melting temperature (Tm) of the primers. Ct values were recorded for each temperature, and amplification specificity was assessed by melt curve analysis and agarose gel electrophoresis.
 
 ##### Results
-We only approximated the optimal annealing temperature with the unusually high temperature of 67˚C, where the Ct values of the two primer pairs were close, but still not equal.
+We only approximated the optimal annealing temperature at an unusually high 67˚C, where the Ct values of the two primer pairs were close, but still not equal. Melt curve analysis and gel electrophoresis confirmed the specificity of primer binding.
 
 #### Sub-Experiment 2: Standard curve generation
 ##### Aim
@@ -458,13 +461,13 @@ Miniprepped DNA provided consistent results (Figure 27).
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/retrons/standard-curve-from-pms-366-liquid-culturecurves.svg"
 alt=""
-caption="**Figure 26**: Differences in mean Ct values by differing amplification of q:mut (qT, mutation detecting primer pair) and q:ref (qR, reference primer pair) amplifying resuspended bacterial culture containing pMS_366 in different dilutions."
+caption="**Figure 26**: Differences in mean Ct values by differing amplification of q:mut (qT, mutation detecting primer pair) and q:ref (qR, reference primer pair) amplifying resuspended bacterial culture containing pMS366 in different dilutions."
 >}}
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/retrons/standard-curve-from-pms-366-miniprepcurves.svg"
 alt=""
-caption="**Figure 27**: Differences in mean Ct values by differing amplification of q:mut (qT, mutation detecting primer pair) and q:ref (qR, reference primer pair) amplifying miniprepped pMS_366 sample"
+caption="**Figure 27**: Differences in mean Ct values by differing amplification of q:mut (qT, mutation detecting primer pair) and q:ref (qR, reference primer pair) amplifying miniprepped pMS366 sample"
 >}}
 
 ##### Conclusion
@@ -475,11 +478,14 @@ We decided to only use miniprepped DNA for the qPCR experiments, because those y
 We aimed to use qPCR to detect retron-mediated plasmid editing. Successful integration of mutation inducing ssDNAs at this site was expected to disrupt primer binding, leading to a relative increase in Ct values for the target primer pair (q:mut) compared to a reference region (q:ref). This proportion can be used to calculate the editing rate of the plasmid.
 
 ##### Experimental Design
-As our [pMS366](/freiburg/plasmid-design/#pms) based constructs have the pBAD promoter, they express [retron](https://registry.igem.org/parts/bba-25rswby3) RNA, reverse transcriptase, and CspRecT when induced with arabinose. These genes are necessary for retron based recombination. The retron ncRNA serves as a template for reverse transcription into ssDNA by the reverse transcriptase. CspRecT increases the annealing of the retron-produced ssDNA during replication.
-We prepared samples for each plasmid design (pMS366 and pMS366-RibojRet) and induced them according to our [induction protocol](/freiburg/protocols/#h1-2). 20 µL of the 50 mL pre-culture were diluted with 20 mL of LB media with chloramphenicol (25 µg/ml) and 0.2% arabinose. This was repeated once again after 24 hours to estimate the number of replications by doing a 1:1000  dilution twice. The liquid cultures were miniprepped after 48 hours of induction.
+Our [pMS366](/freiburg/plasmid-design/#pms) based constructs have the pBAD promoter, they express [retron](https://registry.igem.org/parts/bba-25rswby3) RNA, reverse transcriptase, and CspRecT when induced with arabinose. These genes are necessary for retron-based recombination. The retron ncRNA serves as a template for reverse transcription into ssDNA by the reverse transcriptase. CspRecT increases the annealing of the retron-produced ssDNA during replication.
 
-##### Results/Conclusion
-We compared the resulting mean Ct values of diluted miniprepped plasmid DNA produced in *E. coli* bMS.346 to the linear regression of the standard curves. A larger gap between the q:mut and q:ref primers could be misinterpreted as retron activity, if it was analyzed with the pMS366 linear regression. 
+We prepared samples for each plasmid design (pMS366 and pMS366-RibojRet) and induced them according to [induction protocol](/freiburg/protocols/#h1-2). 20 µL of the 50 mL pre-culture was diluted with 20 mL of LB media containing chloramphenicol (25 µg/ml) and 0.2% arabinose. After 24 hours, this process was repeated to estimate the number of replications by doing a 1:1000 dilution twice. The liquid cultures were miniprepped after 48 hours of induction.
+
+##### Results
+We compared the resulting mean Ct values of the diluted miniprepped pMS366-RibojRet plasmid DNA produced in the bMS.346 with the linear regression from the standard curves (Figure 28). If analyzed with the pMS366 linear regression, a larger gap (mean Ct value) between the q:mut and q:ref primers could be misinterpreted as retron activity. Therefore, we created a standard curve for each retron plasmid. For each plasmid, a specific qPCR standard curve was constructed using purified DNA. Figure 29 shows the creation of individual standard curves for each plasmid to avoid false positives. 
+
+Initially, we initially assumed that plasmids with and without retron inserts would amplify identically. However, this led to a misleading Ct gap between q:mut and q:ref that superficially resembled an editing signal despite no true mutation (Figures 28, 29). This observation revealed that structural differences, including retron DNA sequences, could inherently shift Ct values. Even uninduced samples displayed differences between q:mut and q:ref that could be explained by differences in molar mass, suggesting that the observed variations reflected plasmid structure rather than actual mutations. We also compared induced plasmids to the serial dilution of the same plasmids before induction.
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/retrons/pms-366curves.svg"
@@ -487,8 +493,11 @@ alt=""
 caption="**Figure 28**:  Differences in mean Ct values by differing amplification of q:mut(qT, mutation detecting primer pair) and q:ref(qR, reference primer pair) amplifying miniprepped pMS366 sample, compared to mean ct values of pMS366-RibojRet (pms_366RiRe) extracted from induced culture."
 >}}
 
-We falsely assumed that plasmids with and without retron inserts would amplify identically. This led to a misleading Ct gap between q:mut and q:ref, superficially resembling an editing signal despite no true mutation Figures 40-41.
-This revealed that structural differences including retron DNA sequences could inherently shift Ct values. Even uninduced samples displayed differences between q:mut and q:ref that cannot be accounted for by molar mass differences suggesting that observed variations reflected plasmid structure interference rather than actual mutation.
+#### Conclusion
+
+We incorrectly assumed that plasmids with and without retron inserts would amplify identically. This resulted in a misleading Ct gap between q:mut and q:ref, that superficially resembling an editing signal, despite there being no true mutation (Figures 28, 30).
+
+This revealed that structural differences, including retron DNA sequences could, inherently shift Ct values. Even uninduced samples displayed differences between q:mut and q:ref could not be explained by differences in molar mass, suggesting that the observed variations reflected interference with plasmid structure rather than actual mutations.
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/retrons/comparison-pms-366-based-plasmidscurves.svg"
@@ -510,7 +519,7 @@ alt=""
 caption="**Figure 31**:  Differences in mean Ct values by differing amplification of q:mut (qT, mutation detecting primer pair) and q:ref (qR, reference primer pair) amplifying miniprepped pMS366-Ret (pms366Re):sample, compared to mean ct values of pMS366-Ret (pms366Re) extracted from induced culture."
 >}}
 
-At least one sample per run was sent in for sequencing. The results showed an identical sequence compared with the negative control, without any uncertainty in mutation sites. This indicates low mutation rates or failure of mutagenesis in its entirety, which is consistent with the ambiguous qPCR results.
+At least one sample per run was sent in for sequencing. The results showed an identical sequence with the negative control, without any uncertainty in mutation sites. These results suggest either low mutation rates or complete failure of mutagenesis, which is consistent with the ambiguous qPCR results.
 
 #### Sub-Experiment 4: Single colony PCR
 ##### Aim
