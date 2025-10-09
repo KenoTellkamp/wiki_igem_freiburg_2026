@@ -271,7 +271,7 @@ The proteins analyzed were the ssDNA-*Repebody*, the unmodified-*Repebody*, and 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/gelfiltrations/overlaysbfpbottom-letters.avif"
 alt="Gel filtration with purified mCherry-TEV-10xHis."
-caption="**Figure 13**: Overlay of gel filtration chromatograms recorded at the excitation maxima of mCherry (578 nm), EGFP (488 nm) and mTagBFP2 (399 nm). The black trace represents each fluorescent protein alone, while the coloured trace shows the mixture of ssDNA-Repebody (A, C, E) or unmodified-Repebody (B, D, F)  with fluorescent protein (2:1 molar ratio). The mixtures with mCherry both exhibit an earlier elution peak, indicating complex formation. EGFP and mTagBFP2 do not show this behaviour."
+caption="**Figure 13**: Overlay of gel filtration chromatograms recorded at the excitation maxima of mCherry (578 nm), EGFP (488 nm) and mTagBFP2 (399 nm). The black trace represents each fluorescent protein alone, while the coloured trace shows the mixture of ssDNA-*Repebody* (A, C, E) or unmodified-*Repebody* (B, D, F)  with fluorescent protein (2:1 molar ratio). The mixtures with mCherry both exhibit an earlier elution peak, indicating complex formation. EGFP and mTagBFP2 do not show this behaviour."
 >}}
 
 ##### Conclusion
@@ -291,7 +291,7 @@ Having established the binding of the *Repebody* to mCherry, this modification t
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/repebody/westernblot.svg"
 alt="Schematic of a far western blot."
-caption="**Figure 14**: Schematic of a far western blot. Uses standard western blot principles, but applies the Repebody first, which gets detected by an anti-His antibody, allowing detection by HRP-conjugated secondary antibodies."
+caption="**Figure 14**: Schematic of a far western blot. Uses standard western blot principles, but applies the *Repebody* first, which gets detected by an anti-His antibody, allowing detection by HRP-conjugated secondary antibodies."
 >}}
 
 ##### Experimental design
@@ -530,7 +530,7 @@ Given the absence of verified mutation, several possible explanations were consi
 2. The unused rpoB-targeting retron donor present in pMS366 could compete for reverse transcriptase activity or interfere with retron complex assembly.
 
 
-#### Sub-Experiment 5: Integration into the Repebody
+#### Sub-Experiment 5: Integration into the *Repebody*
 ##### Aim
 Our objective was to assess whether retron-mediated integration could occur within the variable leucine rich repeats (LRRVs) of the ssDNA-optimized-mCherry-binding-*Repebody* ([BBa_25IQCJ3B](https://registry.igem.org/parts/bba-25iqcj3b)) gene.
 
@@ -1019,7 +1019,7 @@ alt="missing"
 caption="**Figure 53**: Degradation ability via quantification of mCherry  positive cells (y-axis, % of parent, single cell, living population). Two different targets were transiently transfected, each were co-transfected with empty vector pcDNA3.1 (left), *Repebody*-mTagBFP2-HA (middle) or *Repebody*-mTagBFP2-HA-A1E (right). For each condition shown on the x-axis, one sample was treated with EBBS starvation for 2 hours."
 >}}
 
-When comparing fluorescence detection of the targets across EGFP and mCherry channels, a consistently higher number of mCherry-positive cells was observed in all samples. Additionally, the overall fluorescence profiles of EGFP and mCherry followed similar trends. Notably, samples subjected to EBSS-induced starvation for 2 hours exhibited an increased number of fluorescently positive cells in both channels, with the exception of the co-transfected samples *Repebody*-mTagBFP2-HA + EGFP-mCherry and Repebody-mTagBFP2-HA-A1E + mCherry-EGFP-Fis1.
+When comparing fluorescence detection of the targets across EGFP and mCherry channels, a consistently higher number of mCherry-positive cells was observed in all samples. Additionally, the overall fluorescence profiles of EGFP and mCherry followed similar trends. Notably, samples subjected to EBSS-induced starvation for 2 hours exhibited an increased number of fluorescently positive cells in both channels, with the exception of the co-transfected samples *Repebody*-mTagBFP2-HA + EGFP-mCherry and *Repebody*-mTagBFP2-HA-A1E + mCherry-EGFP-Fis1.
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/bar-charts/mcherry-to-egfp-ratio-facs.webp"
@@ -1051,7 +1051,7 @@ alt="missing"
 caption="**Figure 55**: Western blot for degradation. Two different targets were expressed, each were co-transfected with the *Repebody*-degrader (*Repebody*-mTagBFP2-HA-A1E) (a.) and with pcDNA3.1 (b.) as a negative control. Additionally, each construct was treated with EBSS medium for 0 hr or 2 hr to starve the cells and potentially induce or increase degradation rate. This image shows the membrane probing with anti-HA antibodies, detecting the *Repebody*-degrader on the left side(a.)."
 >}}
 
-We would expect a band at approximately 72 kDa if the Repebody–degrader construct (*Repebody*-mTagBFP2-HA-A1E) was fully expressed. However, this band was not detected in the western blot. The multiple bands observed in panel (a.) may represent degradation products of the Repebody–degrader, and their intensity increases after cell starvation in EBSS medium. The degradation of the Repebody–degrader could also explain the absence of the mTagBFP2 signal in the FACS experiments. 
+We would expect a band at approximately 72 kDa if the *Repebody*–degrader construct (*Repebody*-mTagBFP2-HA-A1E) was fully expressed. However, this band was not detected in the western blot. The multiple bands observed in panel (a.) may represent degradation products of the *Repebody*–degrader, and their intensity increases after cell starvation in EBSS medium. The degradation of the *Repebody*–degrader could also explain the absence of the mTagBFP2 signal in the FACS experiments. 
 
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/tpdresult/tpd-result-figure-20.avif"
@@ -1079,7 +1079,7 @@ When looking into western blot for *Repebody*-degraders and pcDNA probed with An
 {{< figure
 src="https://static.igem.wiki/teams/5672/figures/tpdresult/tpd-result-figure-21.avif"
 alt="missing"
-caption="**Figure 59**: Evaluation of degradation ability of *Repebody*-mTagBFP2-HA via Western Blot. Two different targets were expressed, each were co-transfected with the Repebody-mTagBFP2-HA (c) and with pcDNA3.1 (d) as a negative control. Additionally, each construct is treated with an EBSS medium for 0 hr or 2 hr to starve the cells and potentially induce or increase degradation rate. This image shows the staining with anti-mCherry antibodies, detecting the targets with Repebody-mTagBFP2-HA present, and with empty vector, pcDNA3.1"
+caption="**Figure 59**: Evaluation of degradation ability of *Repebody*-mTagBFP2-HA via Western Blot. Two different targets were expressed, each were co-transfected with the *Repebody*-mTagBFP2-HA (c) and with pcDNA3.1 (d) as a negative control. Additionally, each construct is treated with an EBSS medium for 0 hr or 2 hr to starve the cells and potentially induce or increase degradation rate. This image shows the staining with anti-mCherry antibodies, detecting the targets with *Repebody*-mTagBFP2-HA present, and with empty vector, pcDNA3.1"
 >}}
 
 The western blot (Figure 59) revealed the same reduction of EGFP-mCherry construct as observed in the previous western blot (Figure 58 (c)). This indicates the absence of signals might not be due to degradation, but rather errors with loading the gel or sample preparation. <br>
