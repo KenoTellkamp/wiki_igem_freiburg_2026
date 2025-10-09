@@ -363,6 +363,7 @@ Advancements in TPD have demonstrated the transformative potential of event-driv
 
 
 ## References {#re}
+<span class="references">
 
 [1] <a class="ref" name="overview-ref1"></a> Palma, J., Tokarz-Deptuła, B., Deptuła, J., & Deptuła, W. (2018). Natural antibodies – facts known and unknown. *Central European Journal of Immunology, 43*(4), 466–475. [https://doi.org/10.5114/ceji.2018.81354](https://doi.org/10.5114/ceji.2018.81354)
 
@@ -370,7 +371,7 @@ Advancements in TPD have demonstrated the transformative potential of event-driv
 
 [3] <a class="ref" name="overview-ref3"></a> Roche. (n.d.). *Antibody development: From discovery to therapeutic application*. Roche. [https://www.roche.com/stories/antibody-development](https://www.roche.com/stories/antibody-development), retrieved on: 07.09.2025.
 
-[4] <a class="ref" name="overview-ref4"></a> MBL. (n.d.). *Antibody development technology: Strengths of MBL*. MBL. [https://www.mblbio.com/e/company/strengths/antibody_development_technology02.html](https://www.mblbio.com/e/company/strengths/antibody_development_technology02.html), retrieved on: 07.09.2025.
+[4] <a class="ref" name="overview-ref4"></a> MBL. (n.d.). *Antibody development technology: Strengths of MBL*. MBL. [https://www.mblbio.com/e/<wbr>company/strengths/<wbr>antibody_development_technology02.html](https://www.mblbio.com/e/company/strengths/antibody_development_technology02.html), retrieved on: 07.09.2025.
 
 [5] <a class="ref" name="overview-ref5"></a> Zhou, Y., Zhang, Y., & Xu, W. (2023). Antibody engineering for infectious diseases: Advances and prospects. *mAbs, 15*(1), 2273018. https://doi.org/10.1080/19420862.2023.2273018
 
@@ -476,3 +477,5 @@ https://doi.org/10.1038/nn.3637
 [55] <a class="ref" name="tpd-ref14"></a> Cha-Molstad, H., Yu, J. E., Feng, Z., Lee, S. H., Kim, J. G., Yang, P., Han, B., Sung, K. W., Yoo, Y. D., Hwang, J., McGuire, T., Shim, S. M., Song, H. D., Ganipisetti, S., Wang, N., Jang, J. M., Lee, M. J., Kim, S. J., Lee, K. H., Hong, J. T., … Kim, B. Y. (2017). p62/SQSTM1/Sequestosome-1 is an N-recognin of the N-end rule pathway which modulates autophagosome biogenesis. Nature communications, 8(1), 102. https://doi.org/10.1038/s41467-017-00085-7
 
 [56] <a class="ref" name="tpd-ref15"></a> Jia, W., Li, W., Li, Z. et al. An all-in-one targeted protein degradation platform guided by degradation condensates-bridging bi-specific nanobodies. Cell Res 34, 389–392 (2024). https://doi.org/10.1038/s41422-024-00942-3.
+
+</span>
