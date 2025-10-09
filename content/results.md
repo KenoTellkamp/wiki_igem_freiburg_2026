@@ -1070,7 +1070,7 @@ Assess potential degradation of soluble target EGFP-mCherry and the mitochondria
 The degrader construct *Repebody*-mTagBFP2-HA-A1E was transfected together with the target constructs EGFP-mCherry and mCherry-EGFP-Fis1 to assess possible degradation. As controls, the *Repebody* construct lacking the p62-nanobody (*Repebody*-mTagBFP2-HA) was transfected with both targets. Each target was also transfected with the empty vector pcDNA3.1 as an additional reference. <br>
 For each double transfection, a mastermix was prepared and split to transfect two wells of a 6-well plate. <br>
 At 36 hours post-transfection, one well of each pair was subjected to starvation treatment by replacing DMEM with Earle's Balanced Salt Solution (EBSS) starvation medium. Two hours later, the second well of each pair was also switched to EBSS for 0 hours, ensuring both samples were treated the same way. <br>
-Following starvation, cells were harvested and each sample was split into two Falcon tubes. One aliquot was prepared for Western blot (WB) analysis, and the other for flow cytometry. The WB and Flow Cytometry samples are therefore identical in terms of transfection, treatment, and timing. (See Protocol)
+Following starvation, cells were harvested and each sample was split into two Falcon tubes. One aliquot was prepared for Western blot (WB) analysis, and the other for flow cytometry. The WB and Flow Cytometry samples are therefore identical in terms of transfection, treatment, and timing. (See Protocol [FACS/WB: *Repebody* degradation + EBSS treatment](/freiburg/labbook#h5))
 
 #### Results
 {{< figure
