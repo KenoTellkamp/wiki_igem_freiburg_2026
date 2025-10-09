@@ -71,7 +71,7 @@ As a first step we decided to test the binding specificity of a mCherry-binding-
     {{< /eng-slide >}}    
     {{< eng-slide stage="Build">}}
 We created two versions of the mCherry-binding-*Repebody*:
-The unmodified-mCherry-binding-*Repebody* ([BBa_25X0LA8K](https://registry.igem.org/parts/bba-25x0la8k)), with an *E.coli* codon-optimized version of the original sequence.
+The unmodified-mCherry-binding-*Repebody* ([BBa_25X0LA8K](https://registry.igem.org/parts/bba-25x0la8k)), with an *E. coli* codon-optimized version of the original sequence.
 The ssDNA-optimized-mCherry-binding-*Repebody* ([BBa_25IQCJ3B](https://registry.igem.org/parts/bba-25iqcj3b)), which was specifically built to function with the retron mutation system. 
 We decided to use EGFP as a negative control for all our experiments, because it has a very similar size and structure to mCherry, and no interactions between EGFP and the mCherry-binding-*Repebody* have been reported <a class="ref" href="#ref5">[5]</a>. The *Repebodies* were tagged with a 6xHis-tag and mCherry and EGFP with an HA-tag, to facilitate experiments such as pulldowns and Western blot. 
 
