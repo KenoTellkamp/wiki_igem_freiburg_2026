@@ -81,7 +81,7 @@ Jana Wilken is a science communicator and spokesperson for *Tierversuche Versteh
 
 ## Bioeconomy
 The production of antibodies is currently highly centralized and relies heavily on large companies with specialized infrastructure. This dependency limits the autonomy of individual researchers and institutions, as they cannot produce novel antibodies themselves and must instead rely on ordering them from external providers. 
-In conversation with Prof. Dr. Joachin Boldt, it became clear that we must always think about the challenges in biology on a global scale, particularly through the bioethical principle of *Global Justice*. As described by Dr. Joseph Millium and Dr. Ezekiel J. Emanuel in their book *Global Justice and Bioethics*, fairness and equity in distributing the benefits and burdens in biological research are essential.
+In conversation with Prof. Dr. Joachin Boldt, it became clear that we must always think about the challenges in biology on a global scale, particularly through the bioethical principle of *Global Justice*. As described by Dr. Joseph Millium and Dr. Ezekiel J. Emanuel in their book *Global Justice and Bioethics*, fairness and equity in distributing the benefits and burdens in biological research are essential <a class="ref" href="#ref106">[6]</a>.
 The centralization of antibody production in companies reinforces the inequality in the scientific landscape, as only laboratories with sufficient investment can afford to order the needed antibodies. Since discovery in research is linked to the available technologies, the centralization of resources feeds a cycle of inequality that limits global scientific practice. 
 
 <strong class="hp-value-strong">More about Joachim Boldt</strong>
@@ -249,6 +249,8 @@ Developing *Repebodies* with **improved biocompatibility**, integrating **comput
 [4] <a class="ref" name="ref104"></a>European Parliament & Council of the European Union. (2010, September 22). Directive 2010/63/EU on the protection of animals used for scientific purposes (OJ L 276, pp. 33–79). https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2010:276:0033:0079:en:PDF 
 
 [5] <a class="ref" name="ref105"></a>Deutsches Zentrum zum Schutz von Versuchstieren (Bf3R). (2023). Zahlen 2023 – Tabelle 14: Anzahl der Tiere in der Routineproduktion. In Versuchstierzahlen 2023. https://www.bf3r.de/angebote/versuchstierzahlen/versuchstierzahlen-2023/ 
+
+[6] <a class="ref" name="ref106"></a>Millum, J., & Emanuel, E. J. (Eds.). (2012). A Global justice and bioethics. Oxford University Press.
 
 
 
