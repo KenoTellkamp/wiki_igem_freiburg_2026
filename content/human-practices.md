@@ -892,13 +892,13 @@ field_of_study="Computer Science and Machine Learning" >}}
 </p>
 <header>Contribution</header>
 <p>
-    The idea to use an AI model would involve generating or optimizing sequences specific to a given target. There are advantages and disadvantages to *Repebodies* compared to antibodies when working with AI. On one hand, there is no large database for *Repebodies* to train the AI. On the other hand, the number of variables and subsequently the number of possible sequences is significantly lower.
+    The idea to use an AI model would involve generating or optimizing sequences specific to a given target. There are advantages and disadvantages to <i>Repebodies</i> compared to antibodies when working with AI. On one hand, there is no large database for <i>Repebodies</i> to train the AI. On the other hand, the number of variables and subsequently the number of possible sequences is significantly lower.
     Dr. Kalweit talked to us about two different pathways we could use to implement AI in project:
 
-    <ol>
-        <li>The first approach builds on datasets of existing complex structures, similar to the <i>Repebody</i>, using <i>RF Diffusion</i> as a way to generate sequences based on structural information.</li>
-        <li>The second approach is presumably better suited to our project, because it does not require a database. Instead, the idea is to use <i>RosETTAFold</i> to create a physical model through combinations of fixed sequence blocks. To then optimize the generated sequences, and to weed out major errors, we would put them through a forward folding process using <i>AlphaFold</i>. </li>
-    </ol>
+<ol>
+    <li>The first approach builds on datasets of existing complex structures, similar to the <i>Repebody</i>, using <i>RF Diffusion</i> as a way to generate sequences based on structural information.</li>
+    <li>The second approach is presumably better suited to our project, because it does not require a database. Instead, the idea is to use <i>RosETTAFold</i> to create a physical model through combinations of fixed sequence blocks. To then optimize the generated sequences, and to weed out major errors, we would put them through a forward folding process using <i>AlphaFold</i>. </li>
+</ol>
 </p>
 <header>Outlook</header>
 <p>
