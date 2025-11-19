@@ -354,13 +354,13 @@ caption="**Figure 20 (native samples)**: (A) Far-western blot using the *Repebod
 The transfer time was reduced further (by an additional 33%), however even samples diluted 1:4 showed a detectable signal under native conditions and a strong signal when denatured (Figures 21 and 22). With all controls functioning properly, this final experiment supports the reproducibility of the previous results and benefits from the use of samples with known concentrations [(Figures 10 and 11)](/freiburg/results#fluorstand), allowing for semi-quantitative estimation of *Repebody* affinities toward mCherry and EGFP.
 
 {{< figure
-src="https://static.igem.wiki/teams/5672/figures/sds-page/farwb4-denatured.webp"
+src="https://static.igem.wiki/teams/5672/figures/sds-page/new-farwb4-denatured.avif"
 alt="Far western blot against denatured targets."
 caption="**Figure 21 (denatured samples)**: (A) Far-western blot using the *Repebody* blotting solution. (B) Anti-HA staining confirming the presence of both mCherry-HA and EGFP-HA. (C) Anti-His staining used as a control."
 >}}
 
 {{< figure
-src="https://static.igem.wiki/teams/5672/figures/sds-page/farwb4-denatured.webp"
+src="https://static.igem.wiki/teams/5672/figures/sds-page/farwb4-native.webp"
 alt="Far western blot against native targets."
 caption="**Figure 22 (native samples)**: (A) Far-western blot using the *Repebody* blotting solution. (B) Anti-HA staining confirming the presence of both mCherry-HA and EGFP-HA. (C) Anti-His staining used as a control."
 >}}
