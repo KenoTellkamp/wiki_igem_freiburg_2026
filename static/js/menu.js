@@ -148,4 +148,8 @@ document.addEventListener('DOMContentLoaded', function() {
   });
 });
   
-  
+document.addEventListener('DOMContentLoaded', function () {
+  document.querySelectorAll('.references a').forEach(function (a) {
+    a.innerHTML = a.innerHTML.replace(/\//g, '/<wbr>');
+  });
+});
