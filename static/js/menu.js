@@ -148,6 +148,7 @@ document.addEventListener('DOMContentLoaded', function() {
   });
 });
   
+// Insert word break opportunities in reference links
 document.addEventListener('DOMContentLoaded', function () {
   document.querySelectorAll('.references a').forEach(function (a) {
     a.innerHTML = a.innerHTML.replace(/\//g, '/<wbr>');
