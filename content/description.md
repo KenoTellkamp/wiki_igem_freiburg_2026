@@ -235,7 +235,7 @@ For our project, this means that large libraries of [*Repebody*](/freiburg/descr
   caption="**Figure 8**: Magnetic particle being pulled on by a magnet."
   >}}
 
-  To implement a novel selection approach we plan to modify the magnetic *E. coli* described in this article by attaching the target antigen on their surface via a SpyTag/SpyCatcher-system. In turn, another strain of bacteria, expressing our randomized *Repebodies* on their surface, would be able to bind the target antigen, depending on their *Repebodies* binding affinity (see Fig. X below). 
+  To implement a novel selection approach we plan to modify the magnetic *E. coli* described in this article by attaching the target antigen on their surface via a SpyTag/SpyCatcher-system. In turn, another strain of bacteria, expressing our randomized *Repebodies* on their surface, would be able to bind the target antigen, depending on their *Repebodies* binding affinity (see Fig. 9 below). 
 
   {{< figure 
   src="https://static.igem.wiki/teams/5672/figures/surfacepresentation/surface-display.svg" 
