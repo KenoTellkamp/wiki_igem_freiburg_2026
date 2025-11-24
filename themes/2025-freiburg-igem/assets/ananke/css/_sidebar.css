@@ -26,6 +26,7 @@
     transform-origin: center; /* Ensure the image rotates around its center */
     max-width: none;
     position: relative;
+    min-width: 1.4rem;
 }
 /* Second arrow in different color */
 .second-triangle {
