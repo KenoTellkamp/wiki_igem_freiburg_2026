@@ -3,7 +3,17 @@
     display: block;
     margin: 0 auto;   /* centers horizontally */
     max-height: 60vh;
-    margin-bottom: 3rem;
+    margin-right: 3rem;
+}
+
+.awards-overview {
+  display: flex;
+  margin-bottom: 3rem;
+}
+
+.awards-overview p {
+  margin: 0;
+  margin-top: auto;
 }
 
 .video-container-contribution {
