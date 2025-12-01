@@ -57,7 +57,7 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
     </a>
 </div>
 
-### Team videos {#h4}
+## Team videos {#h4}
 #### Promotion Video
 
 <div class="video-container-contribution">
