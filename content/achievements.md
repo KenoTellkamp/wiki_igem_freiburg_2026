@@ -14,7 +14,7 @@ toc:
   - id: "h2"
     text: "Lab achievements"
   - id: "h3"
-    text: "Gold medal criteria"
+    text: "Special prizes"
   - id: "h4"
     text: "Team videos"
 ---
@@ -33,14 +33,14 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 <div class="awards-lab-container">
     <img class="awards-lab-image" src="https://static.igem.wiki/teams/5672/homepage/toolkit.svg" alt="Concave toolkit icon">
     <ul class="awards-lab-achievement"> 
-        <li>Achievements go here. </li>
-        <li>Achievements go here. </li>
-        <li>Achievements go here. </li>
+        <li>Designed and characterized the ssDNA-optimized mCherry-binding-<i>Repebody</i></li>
+        <li>Tested the retron mutation system</li>
+        <li>Made the first steps towards targeted protein degradation with <i>Repebodies</i></li>
     </ul>
 </div>
 
 
-## Gold medal criteria {#h3}
+## Chosen special prizes {#h3}
 
 <div class="flex awards-special-container">
     <a class="awards-special" href="https://registry.igem.org/parts/bba-25iqcj3b">
