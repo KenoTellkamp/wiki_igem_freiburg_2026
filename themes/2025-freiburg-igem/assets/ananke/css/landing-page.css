@@ -119,4 +119,10 @@
     text-align: center; 
     font-weight: bold;
     font-size: 1.5vw;
+    transition: color .15s ease-in;
+}
+
+.read-more:hover
+{
+    color:#fa907a;
 }
