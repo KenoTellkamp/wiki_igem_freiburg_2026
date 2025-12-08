@@ -24,7 +24,7 @@ toc:
 
 <div class="awards-overview flex mb5 content-center">
 
-<img class="awards-house" src="https://static.igem.wiki/teams/5672/awards/brick-house3.svg" alt="house made of awards">
+<img class="awards-house" src="https://static.igem.wiki/teams/5672/awards/brick-house4.svg" alt="house made of awards">
 <div class="awards-overview-text">
 
 With the Grand Jamboree in Paris, iGEM 2025 came to an end. The experiences we had, the people we met and the interesting projects we learned about, made all the hard work of the past year well worth it. The cherry on top are the nominations and awards we managed to secure:
