@@ -3,7 +3,7 @@
     display: block;
     margin: 0 auto;   /* centers horizontally */
     max-height: 60vh;
-    margin-right: 3rem;
+    margin-right: 2rem;
 }
 
 .awards-overview {
@@ -158,4 +158,20 @@
 .awards-lab-achievement li {
     font-size: clamp(1.2rem, 1.5vw, 2rem);
     margin: auto 2rem;
+}
+
+.awards-list {
+  list-style: none;    /* remove the dot */
+  margin-top: 0.25rem;
+  padding-left: 2rem;
+}
+
+.awards-overview-text {
+  overflow-y: auto;
+  height: 60vh;
+  padding-right: 1rem;
+}
+
+.awards-overview-strong {
+    color: #911b29;
 }

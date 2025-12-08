@@ -25,8 +25,35 @@ toc:
 <div class="awards-overview flex mb5 content-center">
 
 <img class="awards-house" src="https://static.igem.wiki/teams/5672/awards/brick-house2.svg" alt="house made of awards">
+<div class="awards-overview-text">
 
-Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit 
+With the Grand Jamboree in Paris, iGEM 2025 came to an end. The experiences we had, the people we met and the interesting projects we learned about, made all the hard work of the past year well worth it. The cherry on top are the nominations and awards we managed to secure:
+<br>
+<br>
+
+<strong class="awards-overview-strong">Nominations:</strong>
+<ul class="awards-list">
+    <li><strong>Best Wiki</strong></li>
+    <li><strong>Best Presentation Video</strong></li>
+</ul>
+
+<strong class="awards-overview-strong">Awards:</strong>
+<ul class="awards-list">
+    <li><strong>Best Foundational Advance Project</strong></li>
+    <li><strong>Best New Basic Part:</strong> awarded to our <a href="https://registry.igem.org/parts/bba-25iqcj3b">ssDNA optimized mCherry-binding <i>Repebody</i></a></li>
+    <li><strong>Gold Medal</strong></li>
+    <li><strong>Best Veteran Judge:</strong> awarded deservedly to our PI, Dr. Nicole Gensch</li>
+</ul>
+<br>
+
+Additionally, we were placed among the **Top 10** overgrad teams. 
+
+Sadly two of our team members were not able to take part in the Final Day Show. 
+Eric caught a severe ear infection and pneumonia and could not participate at the Grand Jamboree. Yang-Yun twisted her ankle on the way to the convention center and had to go to the hospital, accompanied by a few of our advisors. 
+
+We want to extend our gratitude towards our PIs, supervisors and external advisors, as well as our sponsors and supporters, without whom Concave would not have been possible.
+We also want to congratulate all the other teams, for their incredible work, especially this years Grand Price winners [Brno](https://2025.igem.wiki/brno-czech-republic/), [McGill](https://2025.igem.wiki/mcgill/) and [GreatBay-SCIE](https://2025.igem.wiki/greatbay-scie/). We at iGEM Freiburg are proud to be part of the incredible iGEM community and hope to contribute further in the future.
+</div>
 </div>
 
 

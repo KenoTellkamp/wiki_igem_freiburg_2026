@@ -77,7 +77,7 @@ js: "team-members.js"
         answers="General interest in synthetic biology and to gain more wet lab experience./Jump into a black hole." 
         Zoom="1.4" >}}
         {{< member-introduction-left 
-        Name="Yang-Yun, Chen"
+        Name="Yang-Yun Chen"
         src="https://static.igem.wiki/teams/5672/membersintroduction/introductionpictures/solar.webp" 
         questions="Why did you join iGEM?/What's the last thing you did for the first time?" 
         answers="I heard about iGEM from one of my classmate who joined iGEM in her second semester, and i like the vision of it. I also think it’s a very precious opportunity for bachelor students to have the whole experience in designing, conducting and refining experiments./I played my first LEGO ever like a few weeks ago, it’s pretty fun." 
