@@ -8,7 +8,6 @@ leftRocks: true
 rightRocks: true
 headerTitle: true
 description: 
-featured_image: 'https://static.igem.wiki/teams/5057/featuredimages/achievements.png'
 ---
 
 <!-- !!! LEAVE THE IFRAME CODE BELOW AS IT IS, THE ATTRIBUTION FORM OF YOUR TEAM !!! -->
