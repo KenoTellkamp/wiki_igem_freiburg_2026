@@ -3,10 +3,14 @@
 <div style="display: flex-column">
   <div style="background: white; z-index: -1; position: relative">
     <img style="position: relative; left: 50%; margin-left: -30%; width: 60%; margin-top: 3%" src="https://static.igem.wiki/teams/5672/homepage/higher-concave.svg">
-    <div id="three-container" style="width: 100vw; height: 60vw; position: relative; margin-bottom: -15%; margin-top: -20%">
+    <div id="awards-frontpage" style="position: absolute; top: 0; right: 0; width: 10%; margin-right: 2%; margin-top: 2%">
+      <img style="position: relative; right: 0; width: 100%" src="https://static.igem.wiki/teams/5672/awards/bestfoundationaladvance.svg">
+      <img style="position: relative; right: 0; width: 100%; margin-top: 5%" src="https://static.igem.wiki/teams/5672/awards/bestbasicpart1.svg">
+    </div>
+    <div id="three-container" style="width: 100%; height: 60vw; position: relative; margin-bottom: -15%; margin-top: -20%">
       <script type="module">
         import { renderModel } from '/freiburg/js/test/render_repebody.js';
-        if (Math.random() < 1)
+        if (Math.random() < 0.99)
         {
           renderModel({ 
             modelPath:'https://static.igem.wiki/teams/5672/models/repebody-colored-touchup.glb', 
