@@ -120,3 +120,7 @@ name = "Team"
     name = "Human Practices"
     pageRef = "/human-practices/"
     weight = 50
+[[menu.main]]
+    name = "Achievements"
+    pageRef = "/achievements/"
+    weight = 60
