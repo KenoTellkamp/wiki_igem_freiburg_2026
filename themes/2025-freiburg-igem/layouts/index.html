@@ -1,22 +1,31 @@
 {{ define "main" }}
 
 <div style="display: flex-column">
-  <div style="background: white; z-index: -1; position: relative">
+  <div style="background: white; z-index: 1; position: relative">
     <img style="position: relative; left: 50%; margin-left: -30%; width: 60%; margin-top: 3%" src="https://static.igem.wiki/teams/5672/homepage/higher-concave.svg">
-    <div id="awards-frontpage" style="position: absolute; top: 0; right: 0; width: 10%; margin-right: 2%; margin-top: 2%">
-      <img style="position: relative; right: 0; width: 100%" src="https://static.igem.wiki/teams/5672/awards/bestfoundationaladvance.svg">
-      <img style="position: relative; right: 0; width: 100%; margin-top: 5%" src="https://static.igem.wiki/teams/5672/awards/bestbasicpart1.svg">
-    </div>
+      <div id="awards-frontpage" style="position: absolute; top: 0; right: 0; width: 16%; height: 10%; margin-right: 2%; margin-top: 2%">
+      <div style="color:#30646d; font-weight: bold; margin-bottom: 4%" class="verdana">
+        Check out our awards!
+      </div>
+      <div style="position: relative; display: flex; width: 100%; height: 100%">
+        <a href="https://registry.igem.org/parts/bba-25iqcj3b" style="cursor: pointer; text-decoration: none; position: relative; z-index: 10; right: 0; width: 50%; height: 100%">
+          <img src="https://static.igem.wiki/teams/5672/awards/bestbasicpart1.svg">
+        </a> 
+        <a href="./achievements" style="cursor: pointer; text-decoration: none; position: relative; z-index: 10; right: 0; width: 50%; height: 100%">
+          <img style="position: relative; height: 100%" src="https://static.igem.wiki/teams/5672/awards/bestfoundationaladvance.svg">
+        </a>
+        </div>
+      </div>
     <div id="three-container" style="width: 100%; height: 60vw; position: relative; margin-bottom: -15%; margin-top: -20%">
       <script type="module">
-        import { renderModel } from '/freiburg/js/test/render_repebody.js';
-        if (Math.random() < 0.99)
-        {
-          renderModel({ 
-            modelPath:'https://static.igem.wiki/teams/5672/models/repebody-colored-touchup.glb', 
-            containerID: "three-container",
-            animationFunc: (model, deltaTime, elapsedTime) => {
-              //model.rotation.x += 1 * 2 * 3.1415 * deltaTime / 1000;
+      import { renderModel } from '/freiburg/js/test/render_repebody.js';
+      if (Math.random() < 0.99)
+      {
+        renderModel({ 
+        modelPath:'https://static.igem.wiki/teams/5672/models/repebody-colored-touchup.glb', 
+        containerID: "three-container",
+        animationFunc: (model, deltaTime, elapsedTime) => {
+          //model.rotation.x += 1 * 2 * 3.1415 * deltaTime / 1000;
               model.rotation.z = 3.1415 + 0.05 * Math.sin(0.5 * elapsedTime/1000);
               model.position.y = Math.sin(elapsedTime / 1000) * 0.02 - 0.1;
             }
